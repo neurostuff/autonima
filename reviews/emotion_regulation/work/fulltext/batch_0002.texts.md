@@ -1,143 +1,89 @@
-======== ITEM 15501593: Neural basis of emotional self-regulation in childhood. ========
+======== ITEM 38832959: Family and parenting factors are associated with emotion regulation neural function in early adolescent girls with elevated internalizing symptoms. ========
 NEUROSTORE RECORD
 
-Title: Neural basis of emotional self-regulation in childhood.
+Title: Family and parenting factors are associated with emotion regulation neural function in early adolescent girls with elevated internalizing symptoms.
 
-Abstract: Emotional self-regulation plays a pivotal role in socialization and moral development. This capacity critically depends on the development of the prefrontal cortex (PFC). The present functional magnetic resonance imaging study was conducted to identify the neural circuitry underlying voluntary self-regulation of sadness in healthy girls (aged 8-10). A 2 x 2 factorial design was implemented with Emotion (No Sadness vs. Sadness) and Regulation (No Reappraisal vs. Reappraisal) as factors. In the No Reappraisal conditions, subjects were instructed to react normally to neutral and sad film excerpts whereas in the Reappraisal conditions, subjects were asked to voluntarily suppress any emotional reaction in response to comparable stimuli. A significant interaction of the Emotion and Regulation factors revealed that reappraisal of sad film excerpts was associated with bilateral activations of the lateral PFC (LPFC; Brodmann areas [BA] 9 and 10), orbitofrontal cortex (OFC; BA 11), and
-medial PFC (BA 9 and 10). Significant loci of activations were also detected in the right anterior cingulate cortex (BA 24/32) and right ventrolateral PFC (BA 47). In an identical study previously conducted by our group in adult women [Biol Psychiatry 53 (2003) 502], reappraisal of sad film excerpts was associated with activation of the right OFC (BA 11) and right LPFC (BA 9). The greater number of prefrontal loci of activation found in children relative to adults during voluntary self-regulation of sadness may be related to the immaturity of the prefronto-limbic connections in childhood.
+Abstract: A prominent tripartite model proposes that parent role modeling of emotion regulation, emotion socialization behaviors, and the emotional climate of the family are important for young people's emotional development. However, limited research has examined the neural mechanisms at play. Here, we examined the associations between family and parenting factors, the neural correlates of emotional reactivity and regulation, and internalizing symptoms in early adolescent girls. Sixty-four female adolescents aged 10-12 years with elevated internalizing symptoms completed emotional reactivity, implicit (affect labeling) and explicit (cognitive reappraisal) emotion regulation tasks during functional magnetic resonance imaging. Positive family emotional climate was associated with greater activation in the anterior cingulate and middle temporal cortices during emotional reactivity. Maternal emotion regulation difficulties were associated with increased frontal pole and supramarginal
+gyrus activation during affect labeling, whereas supportive maternal emotion socialization and positive family emotional climate were associated with activation in prefrontal regions, including inferior frontal and superior frontal gyri, respectively, during cognitive reappraisal. No mediating effects of brain function were observed in the associations between family/parenting factors and adolescent symptoms. These findings highlight the role of family and parenting behaviors in adolescent emotion regulation neurobiology, and contribute to prominent models of adolescent emotional development.
 
-Analyses (3). Each lists only what NeuroStore's extraction states; a feature it is silent on is left out. 'Model fit over' is where the model was estimated (an estimate at every voxel of the whole brain, or of a region only). 'Inference over' or 'Inference restricted to' is where significance was tested, which can be a subset of where the model was fit, as in a small-volume correction.
+Analyses (15). Each lists only what NeuroStore's extraction states; a feature it is silent on is left out. 'Model fit over' is where the model was estimated (an estimate at every voxel of the whole brain, or of a region only). 'Inference over' or 'Inference restricted to' is where significance was tested, which can be a subset of where the model was fit, as in a small-volume correction.
 
-Analysis 15501593-SjPDrEn9gxdR: main effect of emotion
+Analysis 38832959-aRMwp65EPgry: Affect Label > Shape Label
   No features were extracted for this analysis.
-  Reported peaks: 6
+  Reported peaks: 2 (Table s1-table-003)
 
-Analysis 15501593-gypzbECgUVbR: main effect of regulation
-  Contrast: Reappraisal; No Sadness/Reappraisal; Sadness/Reappraisal > No Reappraisal; No Sadness/No Reappraisal; Sadness/No Reappraisal [contrast, within-group]
-  Result: contrast
-  Model fit over: whole brain
-  Inference restricted to: region of interest
-  Thresholding: small volume correction; cluster extent 5; voxel-level
-  Task: Emotion Regulation Task; design: block; stimuli: Eight different sad film excerpts depicting the death of a father, mother, or friend; Eight different neutral film excerpts depicting human activities such as interviews and carpentry; Blue cyan screen during resting periods; instructions: React normally in No Reappraisal conditions; suppress emotion in Reappraisal conditions by taking a distance fr...
-  Participants: n = 14; healthy participants; age mean 9.9, min 8.0, max 10.0; 14 female, 0 male; All subjects were prepubescent according to their mothers.
-  Measure: bold response (functional bold)
-  Design: allocation not applicable; assignment structure within subject
-  Model: random-effects model; fixed-effects model; terms: Emotion; Regulation; Realignment parameters
-  Coordinate space: MNI
-  Reported peaks: 9
-
-Analysis 15501593-CWVoWd9j5Ltk: Interaction of Emotion and Regulation factors
-  Contrast: Sadness; Sadness/No Reappraisal; Sadness/Reappraisal; Reappraisal; No Sadness/Reappraisal > No Sadness; No Sadness/No Reappraisal; No Sadness/Reappraisal; No Reappraisal; Sadness/No Reappraisal [interaction, within-group]
-  Result: contrast
-  Model fit over: whole brain
-  Inference restricted to: region of interest
-  Thresholding: small volume correction; cluster extent 5; voxel-level
-  Task: Emotion Regulation Task; design: block; stimuli: Eight different sad film excerpts depicting the death of a father, mother, or friend; Eight different neutral film excerpts depicting human activities such as interviews and carpentry; Blue cyan screen during resting periods; instructions: React normally in No Reappraisal conditions; suppress emotion in Reappraisal conditions by taking a distance fr...
-  Participants: n = 14; healthy participants; age mean 9.9, min 8.0, max 10.0; 14 female, 0 male; All subjects were prepubescent according to their mothers.
-  Measure: bold response (functional bold)
-  Design: allocation not applicable; assignment structure within subject
-  Model: random-effects model; fixed-effects model; terms: Emotion; Regulation; Realignment parameters
-  Coordinate space: Talairach
-  Reported peaks: 13 (Table tbl1)
-
-======== ITEM 15691521: Neural substrates for voluntary suppression of negative affect: a functional magnetic resonance imaging study. ========
-NEUROSTORE RECORD
-
-Title: Neural substrates for voluntary suppression of negative affect: a functional magnetic resonance imaging study.
-
-Abstract: BACKGROUND: Successful control of affect partly depends on the capacity to modulate negative emotional responses through the use of cognitive strategies. Although the capacity to regulate emotions is critical to mental well-being, its neural substrates remain unclear.
-METHODS: We used functional magnetic resonance imaging to ascertain brain regions involved in the voluntary regulation of emotion and whether dynamic changes in negative emotional experience can modulate their activation. Fourteen healthy subjects were scanned while they either maintained the negative affect evoked by highly arousing and aversive pictures (e.g., experience naturally) or suppressed their affect using cognitive reappraisal. In addition to a condition-based analysis, online subjective ratings of intensity of negative affect were used as covariates of brain activity.
-RESULTS: Inhibition of negative affect was associated with activation of dorsal anterior cingulate, dorsal medial prefrontal, and lateral prefrontal cortices, and attenuation of brain activity within limbic regions (e.g., nucleus accumbens/extended amygdala). Furthermore, activity within dorsal anterior cingulate was inversely related to intensity of negative affect, whereas activation of the amygdala was positively covaried with increasing negative affect.
-CONCLUSIONS: These findings highlight a functional dissociation of corticolimbic brain responses, involving enhanced activation of prefrontal cortex and attenuation of limbic areas, during volitional suppression of negative emotion.
-
-Analyses (8). Each lists only what NeuroStore's extraction states; a feature it is silent on is left out. 'Model fit over' is where the model was estimated (an estimate at every voxel of the whole brain, or of a region only). 'Inference over' or 'Inference restricted to' is where significance was tested, which can be a subset of where the model was fit, as in a small-volume correction.
-
-Analysis 15691521-CgEHK5spnHEN: Suppress > Baseline
-  Contrast: Suppress > Baseline [contrast, within-group]
-  Model fit over: whole brain
-  Inference restricted to: region of interest
-  Thresholding: none; p < 0.005; cluster extent 5; voxel-level
-  Task: Emotion Regulation Task; design: block; stimuli: 40 highly aversive and arousing International Affective Picture System pictures, transformed to gray scale; Five blank gray-scale images with a centered fixation cross; instructions: Maintain the evoked affect during Maintain blocks; use reappraisal to decrease negative affect during Suppress blocks. Do not look away or distract with irrelevant thou...
-  Participants: n = 14; healthy participants; age mean 27.6, sd 4.4, min 22.0, max 38.0; 8 female, 6 male; semistructured clinical interview; Normal or corrected-normal vision; no history of psychiatric or neurologic illness, verified by semistructured clinical interview.
-  Measure: bold response (functional bold)
-  Design: allocation not applicable; assignment structure observational cohorts
-  Model: general linear model; multiple regression analysis; terms: task
-  Coordinate space: MNI
-  Reported peaks: 13
-
-Analysis 15691521-LLppQci77Rsy: Maintain > Baseline
-  Contrast: Maintain > Baseline [contrast, within-group]
-  Model fit over: whole brain
-  Inference restricted to: region of interest
-  Thresholding: none; p < 0.005; cluster extent 5; voxel-level
-  Task: Emotion Regulation Task; design: block; stimuli: 40 highly aversive and arousing International Affective Picture System pictures, transformed to gray scale; Five blank gray-scale images with a centered fixation cross; instructions: Maintain the evoked affect during Maintain blocks; use reappraisal to decrease negative affect during Suppress blocks. Do not look away or distract with irrelevant thou...
-  Participants: n = 14; healthy participants; age mean 27.6, sd 4.4, min 22.0, max 38.0; 8 female, 6 male; semistructured clinical interview; Normal or corrected-normal vision; no history of psychiatric or neurologic illness, verified by semistructured clinical interview.
-  Measure: bold response (functional bold)
-  Design: allocation not applicable; assignment structure observational cohorts
-  Model: general linear model; multiple regression analysis; terms: task
-  Coordinate space: MNI
-  Reported peaks: 12
-
-Analysis 15691521-6VwSSSgGBmnx: Suppress > Maintain
+Analysis 38832959-M5tPc9ad5pxi: Shape Label > Affect Label
   No features were extracted for this analysis.
-  Reported peaks: 5
+  Reported peaks: 4 (Table s1-table-003)
 
-Analysis 15691521-7Wjvmak5wmUF: negative correlation with left amygdala
+Analysis 38832959-psBMdLWVAPdV: Affect Label > Shape Label
   No features were extracted for this analysis.
-  Reported peaks: 1
+  Reported peaks: 11 (Table s1-table-004)
 
-Analysis 15691521-Bvfr2HvmpZK3: Increasing Activity During Suppress (S > M)
-  Contrast: Suppress > Maintain [contrast, within-group]
-  Result: contrast
-  Model fit over: whole brain
-  Inference restricted to: region of interest
-  Thresholding: none; p < 0.005; cluster extent 5; voxel-level
-  Task: Emotion Regulation Task; design: block; stimuli: 40 highly aversive and arousing International Affective Picture System pictures, transformed to gray scale; Five blank gray-scale images with a centered fixation cross; instructions: Maintain the evoked affect during Maintain blocks; use reappraisal to decrease negative affect during Suppress blocks. Do not look away or distract with irrelevant thou...
-  Participants: n = 14; healthy participants; age mean 27.6, sd 4.4, min 22.0, max 38.0; 8 female, 6 male; semistructured clinical interview; Normal or corrected-normal vision; no history of psychiatric or neurologic illness, verified by semistructured clinical interview.
-  Measure: bold response (functional bold)
-  Design: allocation not applicable; assignment structure observational cohorts
-  Model: general linear model; multiple regression analysis; terms: task
-  Coordinate space: MNI
-  Reported peaks: 9 (Table tbl1)
+Analysis 38832959-RtB7dTpxprgc: Shape Label > Affect Label
+  No features were extracted for this analysis.
+  Reported peaks: 13 (Table s1-table-004)
 
-Analysis 15691521-NYSpLhBbJd5V: Decreasing Activity During Suppress (M > S)
-  Contrast: Maintain > Suppress [contrast, within-group]
-  Result: contrast
-  Model fit over: whole brain
-  Inference restricted to: region of interest
-  Thresholding: none; p < 0.005; cluster extent 5; voxel-level
-  Task: Emotion Regulation Task; design: block; stimuli: 40 highly aversive and arousing International Affective Picture System pictures, transformed to gray scale; Five blank gray-scale images with a centered fixation cross; instructions: Maintain the evoked affect during Maintain blocks; use reappraisal to decrease negative affect during Suppress blocks. Do not look away or distract with irrelevant thou...
-  Participants: n = 14; healthy participants; age mean 27.6, sd 4.4, min 22.0, max 38.0; 8 female, 6 male; semistructured clinical interview; Normal or corrected-normal vision; no history of psychiatric or neurologic illness, verified by semistructured clinical interview.
-  Measure: bold response (functional bold)
-  Design: allocation not applicable; assignment structure observational cohorts
-  Model: general linear model; multiple regression analysis; terms: task
-  Coordinate space: MNI
-  Reported peaks: 3 (Table tbl1)
+Analysis 38832959-Ut2SZMmZMfsJ: Affect Label > Observe
+  No features were extracted for this analysis.
+  Reported peaks: 13 (Table s1-table-004)
 
-Analysis 15691521-Mzt3JRGNZXEK: Decreasing Negative Emotion
-  Contrast: parametric modulation, within-group
-  Result: association
-  Model fit over: whole brain
-  Inference restricted to: region of interest
-  Thresholding: none; p < 0.005; cluster extent 5; voxel-level
-  Task: Emotion Regulation Task; design: block; stimuli: 40 highly aversive and arousing International Affective Picture System pictures, transformed to gray scale; Five blank gray-scale images with a centered fixation cross; instructions: Maintain the evoked affect during Maintain blocks; use reappraisal to decrease negative affect during Suppress blocks. Do not look away or distract with irrelevant thou...
-  Participants: n = 14; healthy participants; age mean 27.6, sd 4.4, min 22.0, max 38.0; 8 female, 6 male; semistructured clinical interview; Normal or corrected-normal vision; no history of psychiatric or neurologic illness, verified by semistructured clinical interview.
-  Measure: bold response (functional bold)
-  Design: allocation not applicable; assignment structure observational cohorts
-  Model: one-sample t test across the 14 subjects in a second-level, random-effects analysis; individualized analysis using subjective ratings as a covariate of brain activation; terms: intensity of negative emotion
-  Coordinate space: MNI
-  Reported peaks: 6 (Table tbl2)
+Analysis 38832959-r3SAHgqBmqVo: Observe > Affect Label
+  No features were extracted for this analysis.
+  Reported peaks: 17 (Table s1-table-004)
 
-Analysis 15691521-4XtC3ccfCNgM: Increasing negative emotion
-  Contrast: parametric modulation, within-group
-  Result: association
+Analysis 38832959-wkuTyTnaSW6C: Look Negative > Look Neutral
+  No features were extracted for this analysis.
+  Reported peaks: 11 (Table s1-table-004)
+
+Analysis 38832959-tyAASeFuE9y3: Look neutral > Look Negative
+  No features were extracted for this analysis.
+  Reported peaks: 8 (Table s1-table-004)
+
+Analysis 38832959-D3egjMrE6Qip: Reappraisal > Look Negative
+  No features were extracted for this analysis.
+  Reported peaks: 7 (Table s1-table-004)
+
+Analysis 38832959-HpkUuKPRAtsn: Look Negative > Reappraisal
+  No features were extracted for this analysis.
+  Reported peaks: 6 (Table s1-table-004)
+
+Analysis 38832959-RBtKhiVPkanx: Shape Label > Affect Label
+  No features were extracted for this analysis.
+  Reported peaks: 1 (Table s1-table-005)
+
+Analysis 38832959-aJ4Lud5mQjVN: Reappraisal > Look Negative
+  No features were extracted for this analysis.
+  Reported peaks: 2 (Table s1-table-005)
+
+Analysis 38832959-a7EjEPdBG6yj: Look Negative > Look Neutral
+  Contrast: look negative > look neutral [cross subject regression, within-group]
   Model fit over: whole brain
-  Inference restricted to: region of interest
-  Thresholding: none; p < 0.005; cluster extent 5; voxel-level
-  Task: Emotion Regulation Task; design: block; stimuli: 40 highly aversive and arousing International Affective Picture System pictures, transformed to gray scale; Five blank gray-scale images with a centered fixation cross; instructions: Maintain the evoked affect during Maintain blocks; use reappraisal to decrease negative affect during Suppress blocks. Do not look away or distract with irrelevant thou...
-  Participants: n = 14; healthy participants; age mean 27.6, sd 4.4, min 22.0, max 38.0; 8 female, 6 male; semistructured clinical interview; Normal or corrected-normal vision; no history of psychiatric or neurologic illness, verified by semistructured clinical interview.
+  Inference over: whole brain
+  Thresholding: Cluster-level FWE; Bonferroni adjustment across four predictors; uncorrected p < 0.001; cluster-level
+  Task: Emotion Regulation Task; design: block; stimuli: Neutral and negative pictures; two parents requested replacement of pictures depicting violence with pictures of similar valence and arousal; instructions: Reappraise negative pictures to feel better, or look at pictures and let yourself feel whatever they make you feel.
+  Participants: n = 62; patients; age mean 11.45, sd 0.77, min 10.0, max 12.0; 64 female, 0 male; Revised Children’s Anxiety and Depression Scale (RCADS); Screening RCADS raw score mean 66.84, SD 17.15, range 45–115; elevated symptoms generally did not meet the clinical threshold.
+  Medical condition: Elevated internalizing symptoms
   Measure: bold response (functional bold)
-  Design: allocation not applicable; assignment structure observational cohorts
-  Model: one-sample t test across the 14 subjects in a second-level, random-effects analysis; individualized analysis using subjective ratings as a covariate of brain activation; terms: intensity of negative emotion
+  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts
+  Model: Separate GLM; general linear model; terms: Family emotional climate; Adolescent age; cognitive reappraisal task condition
   Coordinate space: MNI
-  Reported peaks: 4 (Table tbl2)
+  Reported peaks: 2 (Table tab2)
+
+Analysis 38832959-AUdyKhMimpaL: Affect Label > Observe
+  Contrast: affect label > observe [cross subject regression, within-group]
+  Model fit over: whole brain
+  Inference over: whole brain
+  Thresholding: Cluster-level FWE; Bonferroni adjustment across four predictors; uncorrected p < 0.001; cluster-level
+  Task: emotion; design: block; stimuli: Negative sad, fear, and angry faces from the NimStim set; Shapes; Emotional labels: afraid, angry, sad, miserable, mad, scared; Shape labels: triangle, rectangle, oval; instructions: Label emotional faces or shapes, or observe faces while pressing the thumb against the button box.
+  Participants: n = 63; patients; age mean 11.45, sd 0.77, min 10.0, max 12.0; 64 female, 0 male; Revised Children’s Anxiety and Depression Scale (RCADS); Screening RCADS raw score mean 66.84, SD 17.15, range 45–115; elevated symptoms generally did not meet the clinical threshold.
+  Medical condition: Elevated internalizing symptoms
+  Measure: bold response (functional bold)
+  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts
+  Model: Separate GLM; general linear model; terms: Maternal emotion regulation difficulties; Adolescent age; affect labeling task condition
+  Coordinate space: MNI
+  Reported peaks: 2 (Table tab2)
+
+Analysis 38832959-5pfTQAVKCRVq: Reappraisal > Look Negative
+  No features were extracted for this analysis.
+  Reported peaks: 2 (Table tab2)
