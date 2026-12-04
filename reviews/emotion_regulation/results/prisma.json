@@ -6,37 +6,43 @@
   "without_abstract": 6
  },
  "abstract_screening": {
-  "screened": 0,
-  "include": 0,
-  "uncertain": 0,
-  "exclude": 0,
-  "pending": 1933
+  "screened": 40,
+  "include": 11,
+  "uncertain": 3,
+  "exclude": 26,
+  "pending": 1893
  },
  "fulltext_retrieval": {
-  "sought": 0,
-  "by_source": {},
-  "without_neurostore_record": {}
+  "sought": 14,
+  "unavailable": 7,
+  "available": 7,
+  "by_source": {
+   "neurostore": 7
+  },
+  "without_neurostore_record": {
+   "no_features": 7
+  }
  },
  "fulltext_screening": {
-  "screened": 0,
-  "include": 0,
-  "exclude": 0,
+  "screened": 7,
+  "include": 3,
+  "exclude": 4,
   "text_incomplete": 0,
   "pending": 0,
   "decisions_with_ungrounded_evidence": 0,
   "decisions_with_inexact_evidence": 0,
-  "excluded_no_eligible_analysis": 0
+  "excluded_no_eligible_analysis": 1
  },
  "extraction": {
-  "studies": 0,
-  "extracted": 0,
-  "with_analyses": 0,
-  "analyses": 0,
-  "points": 0,
+  "studies": 3,
+  "extracted": 3,
+  "with_analyses": 3,
+  "analyses": 13,
+  "points": 100,
   "points_verified_row": 0,
   "points_verified_table_only": 0,
   "points_unverified": 0,
-  "points_from_records": 0,
+  "points_from_records": 100,
   "pending": 0,
   "pending_without_record": 0,
   "fallback": "none"
@@ -45,16 +51,16 @@
   "pending_studies": 0,
   "targets": {
    "down_regulation": {
-    "analyses_included": 0,
-    "studies_included": 0
+    "analyses_included": 3,
+    "studies_included": 2
    },
    "up_regulation": {
     "analyses_included": 0,
     "studies_included": 0
    },
    "maintain": {
-    "analyses_included": 0,
-    "studies_included": 0
+    "analyses_included": 3,
+    "studies_included": 2
    }
   }
  },
@@ -65,7 +71,21 @@
   "selection": "ac33cba975332f14"
  },
  "protocol": {
-  "registered": false
+  "registered": true,
+  "version": 1,
+  "amendments": 0,
+  "matches_live": true,
+  "versions": [
+   {
+    "version": 1,
+    "kind": "registration",
+    "registered_at": "2026-12-04T19:45:35+00:00",
+    "reason": null,
+    "sha256": "20184bfc79628827",
+    "judgments": 105
+   }
+  ],
+  "judgments_without_version": 0
  },
  "package": {
   "lock": "ok",
@@ -74,5 +94,5 @@
   "git_commit": "36e0a1856bec",
   "python": "/home/user/autonima/reviews/.venv/bin/python"
  },
- "generated_at": "2026-12-04T19:42:03+00:00"
+ "generated_at": "2026-12-04T19:47:41+00:00"
 }

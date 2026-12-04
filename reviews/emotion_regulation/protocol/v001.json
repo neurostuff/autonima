@@ -1,0 +1,37 @@
+{
+ "version": 1,
+ "kind": "registration",
+ "registered_at": "2026-12-04T19:45:35+00:00",
+ "reason": null,
+ "spec_sha256": "b4e7c27d3eb13cf5d83d7dbacbacfb9fa29f2437c53ec91a054904c00ba46286",
+ "criteria_hashes": {
+  "abstract": "b4205cf78fe723c0",
+  "fulltext": "ac33cba975332f14",
+  "extraction": "373f19c6167c7486",
+  "selection": "ac33cba975332f14"
+ },
+ "judge_settings": {
+  "efforts": {
+   "abstract": "low",
+   "fulltext": "medium",
+   "extraction": "low",
+   "selection": "medium"
+  },
+  "judge_input_views": null,
+  "judge_output_formats": null,
+  "judge_thinking_budgets": null
+ },
+ "transport_sha256": "7196dbe0facc4786",
+ "review_yaml": "# Emotion regulation CBMA: NeuroStore records, combined screening and selection.\n# Drafted from the Synthesizer emotion-regulation example; not yet registered.\nobjective: >\n  Identify task-based neuroimaging studies in which participants (healthy or\n  clinical) are instructed to regulate their emotions, and that report\n  whole-brain activation coordinates, for coordinate-based meta-analyses of\n  down-regulation, up-regulation and maintenance of emotion.\n\njudges:\n  harness: claude\n  model: claude-sonnet-5-5\n\nsearch:\n  # Topic terms only: NeuroStore indexes neuroimaging studies, so no fMRI or PET clause.\n  query: >-\n    (\"emotion regulation\"[tiab] OR \"emotional regulation\"[tiab] OR \"regulation of emotion\"[tiab]\n    OR \"cognitive reappraisal\"[tiab] OR \"emotion reappraisal\"[tiab] OR \"reappraisal\"[tiab]\n    OR \"expressive suppression\"[tiab] OR \"emotion suppression\"[tiab]\n    OR \"regulate emotion\"[tiab] OR \"regulating emotion\"[tiab] OR \"regulate their emotion\"[tiab]\n    OR \"up-regulation of emotion\"[tiab] OR \"down-regulation of emotion\"[tiab]\n    OR \"upregulation of emotion\"[tiab] OR \"downregulation of emotion\"[tiab])\n  neurostore:\n    search_full_text: false\n    data_type: coordinate\n\nscreening:\n  abstract:\n    inclusion:\n      - Human participants\n      - A task in which participants are instructed to regulate, or to maintain, their emotional response\n      - Functional MRI (fMRI) of brain activation\n    exclusion:\n      - Review, meta-analysis, commentary, editorial or protocol without new data\n      - Animal study\n  fulltext:\n    inclusion:\n      - Human participants, healthy or clinical, any age\n      - A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli\n      - Task-based fMRI (not PET or other modalities)\n      - Whole-brain activation results reported as stereotaxic peak coordinates\n    exclusion:\n      - Results reported only for regions of interest, with no whole-brain coordinates\n      - Review, meta-analysis or reanalysis of previously published data only\n      - Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response\n      - PET or other non-fMRI modality\n    select_analyses: true\n\nfulltext:\n  sources:\n    - type: neurostore\n\nextraction:\n  neurostore: {}\n\nselection:\n  global:\n    inclusion:\n      - Whole-brain analysis (not restricted to a region of interest)\n    exclusion:\n      - Conjunction analysis\n      - Region-of-interest or small-volume-corrected analysis\n      - Between-group contrast (for example patients versus controls)\n      - Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response\n      - Correlation with a behavioural, clinical or other covariate\n      - Connectivity or other non-activation maps\n  targets:\n    - name: down_regulation\n      description: Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition\n      inclusion:\n        - Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit\n        - The regulation strategy is reappraisal\n      exclusion:\n        - Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)\n        - Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)\n        - Distraction or attention-deployment tasks with no instruction to change emotion\n    - name: up_regulation\n      description: Activation when participants increase their emotional response using reappraisal, compared with a baseline condition\n      inclusion:\n        - Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit\n        - The regulation strategy is reappraisal\n      exclusion:\n        - Strategies other than reappraisal\n        - Passive emotional reactivity contrasts with no regulation instruction\n    - name: maintain\n      description: Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline\n      inclusion:\n        - Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm\n      exclusion:\n        - Contrasts of regulation (up or down) against maintain, which belong to the regulation targets\n\nmeta:\n  estimator: mkdadensity\n  corrector: fdr\n",
+ "package": {
+  "lock_sha256": "85d371d2f24e5ee7f18906effe05a8659ac52ccb55d359f2f9a5710c204502b3",
+  "git": {
+   "commit": "36e0a1856bec28c3f378d80eda7441e16d545436",
+   "dirty": false
+  },
+  "drift": "ok"
+ },
+ "judgments_recorded_before": {},
+ "previous_sha256": null,
+ "sha256": "20184bfc7962882703230d0b63aff930babd7ac57f8f36deef6fc4d0ae463248"
+}

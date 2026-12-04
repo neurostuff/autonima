@@ -1,0 +1,146 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0002",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0002.out.jsonl",
+ "items": [
+  {
+   "pmid": "25433095",
+   "title": "Prefrontal engagement by cognitive reappraisal of negative faces.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/25433095/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/25433095/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "25433095-Dd4PavuWZeqE",
+     "table_id": "tbl0005",
+     "table_label": "tbl0005",
+     "table_caption": "",
+     "name": "M>L",
+     "description": "Analysis 25433095-Dd4PavuWZeqE: M>L\n  Contrast: M; Maintain-Neg > L; Look-Neut [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 21; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 unique images from the NimStim Set of Facial Expressions: 24 neutral, 24 fearful, and 24 angry expressions; White fixation cross on a black background; instructions: Look at neutral faces; naturally experience negative faces during Maintain; reinterpret or reframe negative faces to decrease negative emotion during Reappraise. Use the most effecti...\n  Participants: n = 21; healthy participants; age mean 25.2, sd 5.8, min 18.0, max 55.0; 11 female, 0 male; DSM-IV; structured clinical interview for DSM-IV; board-certified psychiatrist examination; No participant tested positive for alcohol or illegal substances at scanning.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects statistical model; general linear model; terms: condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl0005)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "25433095-vTd8DvW6a73C",
+     "table_id": "tbl0005",
+     "table_label": "tbl0005",
+     "table_caption": "",
+     "name": "R>M",
+     "description": "Analysis 25433095-vTd8DvW6a73C: R>M\n  Contrast: R; Reappraise-Neg > M; Maintain-Neg [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 21; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 unique images from the NimStim Set of Facial Expressions: 24 neutral, 24 fearful, and 24 angry expressions; White fixation cross on a black background; instructions: Look at neutral faces; naturally experience negative faces during Maintain; reinterpret or reframe negative faces to decrease negative emotion during Reappraise. Use the most effecti...\n  Participants: n = 21; healthy participants; age mean 25.2, sd 5.8, min 18.0, max 55.0; 11 female, 0 male; DSM-IV; structured clinical interview for DSM-IV; board-certified psychiatrist examination; No participant tested positive for alcohol or illegal substances at scanning.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects statistical model; general linear model; terms: condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 13 (Table tbl0005)",
+     "n_points": 13
+    }
+   ]
+  },
+  {
+   "pmid": "25533974",
+   "title": "Cognitive reappraisal of peer rejection in depressed versus non-depressed adolescents: functional connectivity differences.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/25533974/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/25533974/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "25533974-attnVzrAMeGk",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "reappraisal > attend",
+     "description": "Analysis 25533974-attnVzrAMeGk: reappraisal > attend\n  Contrast: reappraisal > attend [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR-corrected cluster threshold, as determined by the AlphaSim function; Z < 2.3; cluster extent 157; cluster-level\n  Task: Social Evaluative Feedback Task; design: block; stimuli: 40 adolescent faces (20 female); Text 'Less interested'; Prompts 'How are you feeling?' and 'Unhelpful → Helpful'; instructions: Allow the natural emotional response during attend trials; implement reappraisal training during reappraisal trials.\n  Participants: n = 30; patients and healthy participants; age mean 15.2; 15.6, sd 0.9; 1.2, min 15.0, max 17.0; 26 female, 4 male; DSM-IV; Kiddie Schedule for Affective Disorders and Schizophrenia-Present and Lifetime Version; Seven had no comorbidity; six had one anxiety diagnosis; two had two anxiety diagnoses. Eleven received primary CAMHS early intervention, one received CAMHS treatment, and three received n...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; generalized anxiety disorder; obsessive-compulsive disorder; Obsessive-Compulsive Disorder; social phobia (+6 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: Higher-level (group) analysis; General Linear Model; terms: task condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "25533974-aSdqrhezS8nK",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "reappraisal > attend",
+     "description": "Analysis 25533974-aSdqrhezS8nK: reappraisal > attend\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "25533974-iqdExC7qtaug",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Group mean",
+     "description": "Analysis 25533974-iqdExC7qtaug: Group mean\n  Contrast: reappraisal > attend [contrast, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions right frontal pole\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR-corrected cluster threshold, as determined by the AlphaSim function; Z < 2.3; cluster extent 157; cluster-level\n  Regions: right frontal pole (defined by same study analysis)\n  Task: Social Evaluative Feedback Task; design: block; stimuli: 40 adolescent faces (20 female); Text 'Less interested'; Prompts 'How are you feeling?' and 'Unhelpful → Helpful'; instructions: Allow the natural emotional response during attend trials; implement reappraisal training during reappraisal trials.\n  Participants: n = 30; patients and healthy participants; age mean 15.2; 15.6, sd 0.9; 1.2, min 15.0, max 17.0; 26 female, 4 male; DSM-IV; Kiddie Schedule for Affective Disorders and Schizophrenia-Present and Lifetime Version; Seven had no comorbidity; six had one anxiety diagnosis; two had two anxiety diagnoses. Eleven received primary CAMHS early intervention, one received CAMHS treatment, and three received n...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; generalized anxiety disorder; obsessive-compulsive disorder; Obsessive-Compulsive Disorder; social phobia (+6 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: Higher-level (group) analysis of PPI data; Psychophysiological interaction (PPI) analysis; terms: group; task; seed time-course; psychophysiological interaction\n  Coordinate space: MNI\n  Reported peaks: 11 (Table tbl3)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "25533974-n9XJRSa2be7a",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Depressed > Non-depressed",
+     "description": "Analysis 25533974-n9XJRSa2be7a: Depressed > Non-depressed\n  Contrast: Depressed; reappraisal (patients) > Non-depressed; attend (healthy participants) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions right frontal pole\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR-corrected cluster threshold, as determined by the AlphaSim function; Z < 2.3; cluster extent 157; cluster-level\n  Regions: right frontal pole (defined by same study analysis)\n  Task: Social Evaluative Feedback Task; design: block; stimuli: 40 adolescent faces (20 female); Text 'Less interested'; Prompts 'How are you feeling?' and 'Unhelpful → Helpful'; instructions: Allow the natural emotional response during attend trials; implement reappraisal training during reappraisal trials.\n  Participants: n = 30; patients and healthy participants; age mean 15.2; 15.6, sd 0.9; 1.2, min 15.0, max 17.0; 26 female, 4 male; DSM-IV; Kiddie Schedule for Affective Disorders and Schizophrenia-Present and Lifetime Version; Seven had no comorbidity; six had one anxiety diagnosis; two had two anxiety diagnoses. Eleven received primary CAMHS early intervention, one received CAMHS treatment, and three received n...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; generalized anxiety disorder; obsessive-compulsive disorder; Obsessive-Compulsive Disorder; social phobia (+6 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: Higher-level (group) analysis of PPI data; Psychophysiological interaction (PPI) analysis; terms: group; task; seed time-course; psychophysiological interaction\n  Coordinate space: MNI\n  Reported peaks: 8 (Table tbl3)",
+     "n_points": 8
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "25433095": "ace3f5e1d531968f",
+  "25533974": "53f8564d72c76d66"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0002.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "25433095": "48602c51610e6fe9",
+  "25533974": "a427d8e7609bcd4d"
+ }
+}

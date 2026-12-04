@@ -1,0 +1,394 @@
+{
+ "pmid": "25533974",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "tbl3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 19,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 19
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "25533974-attnVzrAMeGk",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "reappraisal > attend",
+   "description": "Analysis 25533974-attnVzrAMeGk: reappraisal > attend\n  Contrast: reappraisal > attend [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR-corrected cluster threshold, as determined by the AlphaSim function; Z < 2.3; cluster extent 157; cluster-level\n  Task: Social Evaluative Feedback Task; design: block; stimuli: 40 adolescent faces (20 female); Text 'Less interested'; Prompts 'How are you feeling?' and 'Unhelpful → Helpful'; instructions: Allow the natural emotional response during attend trials; implement reappraisal training during reappraisal trials.\n  Participants: n = 30; patients and healthy participants; age mean 15.2; 15.6, sd 0.9; 1.2, min 15.0, max 17.0; 26 female, 4 male; DSM-IV; Kiddie Schedule for Affective Disorders and Schizophrenia-Present and Lifetime Version; Seven had no comorbidity; six had one anxiety diagnosis; two had two anxiety diagnoses. Eleven received primary CAMHS early intervention, one received CAMHS treatment, and three received n...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; generalized anxiety disorder; obsessive-compulsive disorder; Obsessive-Compulsive Disorder; social phobia (+6 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: Higher-level (group) analysis; General Linear Model; terms: task condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      20.0,
+      64.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.84
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25533974-aSdqrhezS8nK",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "reappraisal > attend",
+   "description": "Analysis 25533974-aSdqrhezS8nK: reappraisal > attend\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      20.0,
+      64.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25533974-iqdExC7qtaug",
+   "table_id": "tbl3",
+   "table_label": "tbl3",
+   "table_caption": "",
+   "name": "Group mean",
+   "description": "Analysis 25533974-iqdExC7qtaug: Group mean\n  Contrast: reappraisal > attend [contrast, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions right frontal pole\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR-corrected cluster threshold, as determined by the AlphaSim function; Z < 2.3; cluster extent 157; cluster-level\n  Regions: right frontal pole (defined by same study analysis)\n  Task: Social Evaluative Feedback Task; design: block; stimuli: 40 adolescent faces (20 female); Text 'Less interested'; Prompts 'How are you feeling?' and 'Unhelpful → Helpful'; instructions: Allow the natural emotional response during attend trials; implement reappraisal training during reappraisal trials.\n  Participants: n = 30; patients and healthy participants; age mean 15.2; 15.6, sd 0.9; 1.2, min 15.0, max 17.0; 26 female, 4 male; DSM-IV; Kiddie Schedule for Affective Disorders and Schizophrenia-Present and Lifetime Version; Seven had no comorbidity; six had one anxiety diagnosis; two had two anxiety diagnoses. Eleven received primary CAMHS early intervention, one received CAMHS treatment, and three received n...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; generalized anxiety disorder; obsessive-compulsive disorder; Obsessive-Compulsive Disorder; social phobia (+6 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: Higher-level (group) analysis of PPI data; Psychophysiological interaction (PPI) analysis; terms: group; task; seed time-course; psychophysiological interaction\n  Coordinate space: MNI\n  Reported peaks: 11 (Table tbl3)",
+   "n_points": 11,
+   "points": [
+    {
+     "xyz": [
+      34.0,
+      -2.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      66.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      -8.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -94.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      10.0,
+      6.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      -92.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -64.0,
+      -2.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      -58.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.47
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -30.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      76.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      -32.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.03
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25533974-n9XJRSa2be7a",
+   "table_id": "tbl3",
+   "table_label": "tbl3",
+   "table_caption": "",
+   "name": "Depressed > Non-depressed",
+   "description": "Analysis 25533974-n9XJRSa2be7a: Depressed > Non-depressed\n  Contrast: Depressed; reappraisal (patients) > Non-depressed; attend (healthy participants) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions right frontal pole\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR-corrected cluster threshold, as determined by the AlphaSim function; Z < 2.3; cluster extent 157; cluster-level\n  Regions: right frontal pole (defined by same study analysis)\n  Task: Social Evaluative Feedback Task; design: block; stimuli: 40 adolescent faces (20 female); Text 'Less interested'; Prompts 'How are you feeling?' and 'Unhelpful → Helpful'; instructions: Allow the natural emotional response during attend trials; implement reappraisal training during reappraisal trials.\n  Participants: n = 30; patients and healthy participants; age mean 15.2; 15.6, sd 0.9; 1.2, min 15.0, max 17.0; 26 female, 4 male; DSM-IV; Kiddie Schedule for Affective Disorders and Schizophrenia-Present and Lifetime Version; Seven had no comorbidity; six had one anxiety diagnosis; two had two anxiety diagnoses. Eleven received primary CAMHS early intervention, one received CAMHS treatment, and three received n...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; generalized anxiety disorder; obsessive-compulsive disorder; Obsessive-Compulsive Disorder; social phobia (+6 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: Higher-level (group) analysis of PPI data; Psychophysiological interaction (PPI) analysis; terms: group; task; seed time-course; psychophysiological interaction\n  Coordinate space: MNI\n  Reported peaks: 8 (Table tbl3)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      -34.0,
+      -38.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      -36.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -52.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -38.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      -42.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      22.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      72.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -76.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.61
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T19:46:20+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "53f8564d72c76d66",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/25533974.analyses.json",
+  "sha256": "1671e5ab01f6f710"
+ }
+}

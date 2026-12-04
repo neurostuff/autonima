@@ -1,0 +1,4850 @@
+{
+ "schema": 1,
+ "base_url": "https://neurostore.org/api",
+ "papers": {
+  "4mMkCXm5dHfe": {
+   "fetched_at": "2026-12-04T19:46:16.358220",
+   "studies": {
+    "JXrZmMmfjMWB": {
+     "attnVzrAMeGk": {
+      "name": "reappraisal > attend",
+      "features": {
+       "medical_condition": {
+        "ids": [
+         "MONDO:0002009",
+         "ONVOC:0000207",
+         "MONDO:0001942",
+         "MONDO:0008114",
+         "ONVOC:0000212",
+         "MONDO:0001247",
+         "ONVOC:0000225",
+         "MONDO:0005383",
+         "ONVOC:0000206",
+         "MONDO:0001098",
+         "MONDO:0003699",
+         "ONVOC:0000205"
+        ],
+        "role_ids": [
+         "primary|MONDO:0002009",
+         "primary|ONVOC:0000207",
+         "primary|MONDO:0001942",
+         "primary|MONDO:0008114",
+         "primary|ONVOC:0000212",
+         "primary|MONDO:0001247",
+         "primary|ONVOC:0000225",
+         "primary|MONDO:0005383",
+         "primary|ONVOC:0000206",
+         "primary|MONDO:0001098",
+         "primary|MONDO:0003699",
+         "primary|ONVOC:0000205"
+        ],
+        "text": [
+         "major depressive disorder",
+         "Depressive Disorder",
+         "generalized anxiety disorder",
+         "obsessive-compulsive disorder",
+         "Obsessive-Compulsive Disorder",
+         "social phobia",
+         "Social Phobia",
+         "panic disorder",
+         "Panic Disorder",
+         "separation anxiety disorder",
+         "phobic disorder",
+         "Phobia"
+        ]
+       },
+       "has_patients": true,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "tct_threat_social_evaluation"
+        ],
+        "family_ids": [
+         "social_cognition_and_games"
+        ],
+        "text": [
+         "Social Evaluative Feedback Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "bold_response",
+       "measure_family": "functional_bold",
+       "details_type": "MassUnivariateDetails",
+       "is_meta_analysis": false,
+       "n": 30,
+       "contrast": {
+        "key": {
+         "ids": [
+          "social_cognition_and_games|regulation:reappraise|control_state"
+         ]
+        },
+        "kind": "contrast",
+        "groups": "between",
+        "positive": {
+         "name": [
+          "reappraisal"
+         ],
+         "timepoint": [
+          "post_intervention"
+         ],
+         "facet": [
+          "regulation:reappraise"
+         ]
+        },
+        "negative": {
+         "name": [
+          "attend"
+         ],
+         "facet": [
+          "control_state"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "single_arm",
+        "assignment_structure": "within_subject",
+        "arm_kind": [
+         "behavioural_intervention"
+        ],
+        "longitudinal": true
+       },
+       "groups": {
+        "age_mean": [
+         15.2,
+         15.6
+        ],
+        "age_standard_deviation": [
+         0.9,
+         1.2
+        ],
+        "age_minimum": [
+         15.0
+        ],
+        "age_maximum": [
+         17.0
+        ],
+        "female_count": 26,
+        "male_count": 4,
+        "female_percent": 86.66666666666667,
+        "enrolled_count": 30,
+        "acquired_count": 30,
+        "diagnostic_instrument": [
+         "Kiddie Schedule for Affective Disorders and Schizophrenia-Present and Lifetime Version"
+        ],
+        "diagnostic_system": [
+         "DSM-IV"
+        ],
+        "clinical_characteristics": [
+         "Seven had no comorbidity; six had one anxiety diagnosis; two had two anxiety diagnoses. Eleven received primary CAMHS early intervention, one received CAMHS treatment, and three received no treatment. Mean 26-item CDI score 25.4, SD 4.6.",
+         "Mean 26-item CDI score 4.5, SD 3.7."
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "cluster"
+        ],
+        "height_threshold_value": 2.3,
+        "height_threshold_type": [
+         "Z"
+        ],
+        "cluster_extent_threshold": 157,
+        "clusterwise_threshold_value": 0.001,
+        "multiple_comparison_method": [
+         "FDR-corrected cluster threshold, as determined by the AlphaSim function"
+        ],
+        "correction_scope": "whole_brain",
+        "alpha_level": 0.001
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ]
+       },
+       "preprocessing": {
+        "software": [
+         "FMRIB Software Library v5.0.5"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "Higher-level (group) analysis",
+         "General Linear Model"
+        ],
+        "software": [
+         "FMRIB Software Library v5.0.5"
+        ],
+        "terms": {
+         "name": [
+          "task condition"
+         ],
+         "type": [
+          "categorical"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "z"
+        }
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "contrast"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "40 adolescent faces (20 female)",
+         "Text 'Less interested'",
+         "Prompts 'How are you feeling?' and 'Unhelpful \u2192 Helpful'"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "covert_response"
+        ],
+        "design_type": [
+         "block"
+        ],
+        "instructions": [
+         "Allow the natural emotional response during attend trials; implement reappraisal training during reappraisal trials."
+        ],
+        "performance_measures": [
+         "Retrospective pre- and post-reappraisal negative mood",
+         "Retrospective pre- and post-reappraisal belief in negative thoughts"
+        ]
+       }
+      }
+     },
+     "iqdExC7qtaug": {
+      "name": "Group mean",
+      "features": {
+       "medical_condition": {
+        "ids": [
+         "MONDO:0002009",
+         "ONVOC:0000207",
+         "MONDO:0001942",
+         "MONDO:0008114",
+         "ONVOC:0000212",
+         "MONDO:0001247",
+         "ONVOC:0000225",
+         "MONDO:0005383",
+         "ONVOC:0000206",
+         "MONDO:0001098",
+         "MONDO:0003699",
+         "ONVOC:0000205"
+        ],
+        "role_ids": [
+         "primary|MONDO:0002009",
+         "primary|ONVOC:0000207",
+         "primary|MONDO:0001942",
+         "primary|MONDO:0008114",
+         "primary|ONVOC:0000212",
+         "primary|MONDO:0001247",
+         "primary|ONVOC:0000225",
+         "primary|MONDO:0005383",
+         "primary|ONVOC:0000206",
+         "primary|MONDO:0001098",
+         "primary|MONDO:0003699",
+         "primary|ONVOC:0000205"
+        ],
+        "text": [
+         "major depressive disorder",
+         "Depressive Disorder",
+         "generalized anxiety disorder",
+         "obsessive-compulsive disorder",
+         "Obsessive-Compulsive Disorder",
+         "social phobia",
+         "Social Phobia",
+         "panic disorder",
+         "Panic Disorder",
+         "separation anxiety disorder",
+         "phobic disorder",
+         "Phobia"
+        ]
+       },
+       "has_patients": true,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "tct_threat_social_evaluation"
+        ],
+        "family_ids": [
+         "social_cognition_and_games"
+        ],
+        "text": [
+         "Social Evaluative Feedback Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "connectivity_strength",
+       "measure_family": "functional_bold",
+       "details_type": "ConnectivityDetails",
+       "is_meta_analysis": false,
+       "n": 30,
+       "contrast": {
+        "key": {
+         "ids": [
+          "social_cognition_and_games|regulation:reappraise|control_state"
+         ]
+        },
+        "kind": "contrast",
+        "groups": "between",
+        "positive": {
+         "name": [
+          "reappraisal"
+         ],
+         "timepoint": [
+          "post_intervention"
+         ],
+         "facet": [
+          "regulation:reappraise"
+         ]
+        },
+        "negative": {
+         "name": [
+          "attend"
+         ],
+         "facet": [
+          "control_state"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "single_arm",
+        "assignment_structure": "within_subject",
+        "arm_kind": [
+         "behavioural_intervention"
+        ],
+        "longitudinal": true
+       },
+       "groups": {
+        "age_mean": [
+         15.2,
+         15.6
+        ],
+        "age_standard_deviation": [
+         0.9,
+         1.2
+        ],
+        "age_minimum": [
+         15.0
+        ],
+        "age_maximum": [
+         17.0
+        ],
+        "female_count": 26,
+        "male_count": 4,
+        "female_percent": 86.66666666666667,
+        "enrolled_count": 30,
+        "acquired_count": 30,
+        "diagnostic_instrument": [
+         "Kiddie Schedule for Affective Disorders and Schizophrenia-Present and Lifetime Version"
+        ],
+        "diagnostic_system": [
+         "DSM-IV"
+        ],
+        "clinical_characteristics": [
+         "Seven had no comorbidity; six had one anxiety diagnosis; two had two anxiety diagnoses. Eleven received primary CAMHS early intervention, one received CAMHS treatment, and three received no treatment. Mean 26-item CDI score 25.4, SD 4.6.",
+         "Mean 26-item CDI score 4.5, SD 3.7."
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "cluster"
+        ],
+        "height_threshold_value": 2.3,
+        "height_threshold_type": [
+         "Z"
+        ],
+        "cluster_extent_threshold": 157,
+        "clusterwise_threshold_value": 0.001,
+        "multiple_comparison_method": [
+         "FDR-corrected cluster threshold, as determined by the AlphaSim function"
+        ],
+        "correction_scope": "whole_brain",
+        "alpha_level": 0.001
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ]
+       },
+       "preprocessing": {
+        "software": [
+         "FMRIB Software Library v5.0.5"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "Higher-level (group) analysis of PPI data",
+         "Psychophysiological interaction (PPI) analysis"
+        ],
+        "software": [
+         "FMRIB Software Library v5.0.5"
+        ],
+        "hrf_model": [
+         "haemodynamic response function"
+        ],
+        "terms": {
+         "name": [
+          "group",
+          "task",
+          "seed time-course",
+          "psychophysiological interaction"
+         ],
+         "type": [
+          "categorical",
+          "continuous"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "z"
+        }
+       },
+       "details": {
+        "connectivity_method": "ppi",
+        "inference_target": "connectivity_parameter",
+        "seed_regions": [
+         "right frontal pole"
+        ]
+       },
+       "regions": {
+        "name": [
+         "right frontal pole"
+        ],
+        "region_type": [
+         "functional_cluster"
+        ],
+        "definition_method": [
+         "same_study_analysis"
+        ]
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "connectivity"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "40 adolescent faces (20 female)",
+         "Text 'Less interested'",
+         "Prompts 'How are you feeling?' and 'Unhelpful \u2192 Helpful'"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "covert_response"
+        ],
+        "design_type": [
+         "block"
+        ],
+        "instructions": [
+         "Allow the natural emotional response during attend trials; implement reappraisal training during reappraisal trials."
+        ],
+        "performance_measures": [
+         "Retrospective pre- and post-reappraisal negative mood",
+         "Retrospective pre- and post-reappraisal belief in negative thoughts"
+        ]
+       }
+      }
+     },
+     "n9XJRSa2be7a": {
+      "name": "Depressed > Non-depressed",
+      "features": {
+       "medical_condition": {
+        "ids": [
+         "MONDO:0002009",
+         "ONVOC:0000207",
+         "MONDO:0001942",
+         "MONDO:0008114",
+         "ONVOC:0000212",
+         "MONDO:0001247",
+         "ONVOC:0000225",
+         "MONDO:0005383",
+         "ONVOC:0000206",
+         "MONDO:0001098",
+         "MONDO:0003699",
+         "ONVOC:0000205"
+        ],
+        "role_ids": [
+         "primary|MONDO:0002009",
+         "primary|ONVOC:0000207",
+         "primary|MONDO:0001942",
+         "primary|MONDO:0008114",
+         "primary|ONVOC:0000212",
+         "primary|MONDO:0001247",
+         "primary|ONVOC:0000225",
+         "primary|MONDO:0005383",
+         "primary|ONVOC:0000206",
+         "primary|MONDO:0001098",
+         "primary|MONDO:0003699",
+         "primary|ONVOC:0000205"
+        ],
+        "text": [
+         "major depressive disorder",
+         "Depressive Disorder",
+         "generalized anxiety disorder",
+         "obsessive-compulsive disorder",
+         "Obsessive-Compulsive Disorder",
+         "social phobia",
+         "Social Phobia",
+         "panic disorder",
+         "Panic Disorder",
+         "separation anxiety disorder",
+         "phobic disorder",
+         "Phobia"
+        ]
+       },
+       "has_patients": true,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "tct_threat_social_evaluation"
+        ],
+        "family_ids": [
+         "social_cognition_and_games"
+        ],
+        "text": [
+         "Social Evaluative Feedback Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "connectivity_strength",
+       "measure_family": "functional_bold",
+       "details_type": "ConnectivityDetails",
+       "is_meta_analysis": false,
+       "n": 30,
+       "contrast": {
+        "key": {
+         "ids": [
+          "social_cognition_and_games|regulation:reappraise|control_state"
+         ]
+        },
+        "kind": "interaction",
+        "groups": "between",
+        "positive": {
+         "name": [
+          "Depressed",
+          "reappraisal"
+         ],
+         "has_patients": true,
+         "has_healthy": false,
+         "medical_condition": {
+          "ids": [
+           "MONDO:0002009",
+           "ONVOC:0000207",
+           "MONDO:0001942",
+           "MONDO:0008114",
+           "ONVOC:0000212",
+           "MONDO:0001247",
+           "ONVOC:0000225",
+           "MONDO:0005383",
+           "ONVOC:0000206",
+           "MONDO:0001098",
+           "MONDO:0003699",
+           "ONVOC:0000205"
+          ]
+         },
+         "timepoint": [
+          "post_intervention"
+         ],
+         "facet": [
+          "regulation:reappraise"
+         ]
+        },
+        "negative": {
+         "name": [
+          "Non-depressed",
+          "attend"
+         ],
+         "has_patients": false,
+         "has_healthy": true,
+         "facet": [
+          "control_state"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "single_arm",
+        "assignment_structure": "within_subject",
+        "arm_kind": [
+         "behavioural_intervention"
+        ],
+        "longitudinal": true
+       },
+       "groups": {
+        "age_mean": [
+         15.2,
+         15.6
+        ],
+        "age_standard_deviation": [
+         0.9,
+         1.2
+        ],
+        "age_minimum": [
+         15.0
+        ],
+        "age_maximum": [
+         17.0
+        ],
+        "female_count": 26,
+        "male_count": 4,
+        "female_percent": 86.66666666666667,
+        "enrolled_count": 30,
+        "acquired_count": 30,
+        "diagnostic_instrument": [
+         "Kiddie Schedule for Affective Disorders and Schizophrenia-Present and Lifetime Version"
+        ],
+        "diagnostic_system": [
+         "DSM-IV"
+        ],
+        "clinical_characteristics": [
+         "Seven had no comorbidity; six had one anxiety diagnosis; two had two anxiety diagnoses. Eleven received primary CAMHS early intervention, one received CAMHS treatment, and three received no treatment. Mean 26-item CDI score 25.4, SD 4.6.",
+         "Mean 26-item CDI score 4.5, SD 3.7."
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "cluster"
+        ],
+        "height_threshold_value": 2.3,
+        "height_threshold_type": [
+         "Z"
+        ],
+        "cluster_extent_threshold": 157,
+        "clusterwise_threshold_value": 0.001,
+        "multiple_comparison_method": [
+         "FDR-corrected cluster threshold, as determined by the AlphaSim function"
+        ],
+        "correction_scope": "whole_brain",
+        "alpha_level": 0.001
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ]
+       },
+       "preprocessing": {
+        "software": [
+         "FMRIB Software Library v5.0.5"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "Higher-level (group) analysis of PPI data",
+         "Psychophysiological interaction (PPI) analysis"
+        ],
+        "software": [
+         "FMRIB Software Library v5.0.5"
+        ],
+        "hrf_model": [
+         "haemodynamic response function"
+        ],
+        "terms": {
+         "name": [
+          "group",
+          "task",
+          "seed time-course",
+          "psychophysiological interaction"
+         ],
+         "type": [
+          "categorical",
+          "continuous"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "z"
+        }
+       },
+       "details": {
+        "connectivity_method": "ppi",
+        "inference_target": "connectivity_parameter",
+        "seed_regions": [
+         "right frontal pole"
+        ]
+       },
+       "regions": {
+        "name": [
+         "right frontal pole"
+        ],
+        "region_type": [
+         "functional_cluster"
+        ],
+        "definition_method": [
+         "same_study_analysis"
+        ]
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "connectivity"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "40 adolescent faces (20 female)",
+         "Text 'Less interested'",
+         "Prompts 'How are you feeling?' and 'Unhelpful \u2192 Helpful'"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "covert_response"
+        ],
+        "design_type": [
+         "block"
+        ],
+        "instructions": [
+         "Allow the natural emotional response during attend trials; implement reappraisal training during reappraisal trials."
+        ],
+        "performance_measures": [
+         "Retrospective pre- and post-reappraisal negative mood",
+         "Retrospective pre- and post-reappraisal belief in negative thoughts"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "5WeBY7twxodP": {
+   "fetched_at": "2026-12-04T19:46:16.358220",
+   "studies": {
+    "5FkQQxrbUF9m": {
+     "dmzQegHYJVrF": {
+      "name": "COMMON REGIONS OF DE-ACTIVATION (CONJUNCTION OF LABEL < OBSERVE AND REAPPRAISE < OBSERVE)",
+      "features": {
+       "has_patients": false,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "emotion"
+        ],
+        "text": [
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "bold_response",
+       "measure_family": "functional_bold",
+       "details_type": "ConjunctionDetails",
+       "is_meta_analysis": false,
+       "n": 39,
+       "contrast": {
+        "key": {
+         "ids": [
+          "emotion|congruency:congruent,emotion:disgust,emotion:sad,phase:decision,referent:other,referent:self,stimulus:words;regulation:reappraise,stimulus:houses_scenes|vs:motor_mode:observation,stimulus:houses_scenes:reversed"
+         ]
+        },
+        "kind": "contrast",
+        "groups": "within",
+        "positive": {
+         "name": [
+          "Observe"
+         ],
+         "facet": [
+          "motor_mode:observation",
+          "stimulus:houses_scenes"
+         ]
+        },
+        "negative": {
+         "name": [
+          "Label",
+          "Reappraise"
+         ],
+         "facet": [
+          "congruency:congruent",
+          "emotion:disgust",
+          "emotion:sad",
+          "phase:decision",
+          "referent:other",
+          "referent:self",
+          "stimulus:words",
+          "regulation:reappraise",
+          "stimulus:houses_scenes"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "not_applicable",
+        "assignment_structure": "observational_cohorts",
+        "longitudinal": false
+       },
+       "groups": {
+        "age_mean": [
+         64.65
+        ],
+        "age_standard_deviation": [
+         7.25
+        ],
+        "age_minimum": [
+         55.0
+        ],
+        "age_maximum": [
+         75.0
+        ],
+        "female_count": 31,
+        "male_count": 8,
+        "female_percent": 79.48717948717949,
+        "enrolled_count": 41,
+        "acquired_count": 41,
+        "excluded_count": 2,
+        "clinical_characteristics": [
+         "The sample was described as quite healthy given the strict inclusion and exclusion criteria."
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel with cluster-extent threshold"
+        ],
+        "height_threshold_value": 0.003,
+        "height_threshold_type": [
+         "uncorrected p"
+        ],
+        "multiple_comparison_method": [
+         "AlphaSim cluster-extent correction"
+        ],
+        "correction_scope": "roi-specific and whole-brain extent thresholds"
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         1.5
+        ],
+        "repetition_time_seconds": [
+         3.0
+        ],
+        "echo_time_seconds": [
+         0.025
+        ],
+        "acquisition_voxel_size_mm": [
+         3.125
+        ],
+        "device": [
+         "Siemens Sonata"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         8.0
+        ],
+        "software": [
+         "SPM5",
+         "MarsBaR"
+        ],
+        "steps": [
+         "Realignment for head motion",
+         "Coregistration to high-resolution structural images",
+         "Normalization to MNI stereotactic space",
+         "Gaussian spatial smoothing"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "conjunction null hypothesis",
+         "fixed-effects model"
+        ],
+        "software": [
+         "SPM5",
+         "SPM5 and MarsBaR"
+        ],
+        "hrf_model": [
+         "Boxcar function convolved with the canonical hemodynamic response"
+        ],
+        "terms": {
+         "name": [
+          "condition"
+         ],
+         "type": [
+          "categorical"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "t"
+        }
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "contrast"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "International Affective Picture System (IAPS) negative scenes",
+         "Geometric shapes",
+         "Fixation crosshair",
+         "Condition instruction cues"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "button_press",
+         "covert_response"
+        ],
+        "design_type": [
+         "block"
+        ],
+        "instructions": [
+         "Passively observe, label one's own emotional response, reappraise to reduce distress, or match shapes; focus on the fixation crosshair during fixation."
+        ],
+        "performance_measures": [
+         "Post-block unpleasantness ratings from 0 to 3"
+        ]
+       }
+      }
+     },
+     "EfQwSxBryyLc": {
+      "name": "REGIONS OF ACTIVATION FOR REAPPRAISE > LABEL",
+      "features": {
+       "has_patients": false,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "emotion"
+        ],
+        "text": [
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "bold_response",
+       "measure_family": "functional_bold",
+       "details_type": "MassUnivariateDetails",
+       "is_meta_analysis": false,
+       "n": 39,
+       "contrast": {
+        "key": {
+         "ids": [
+          "emotion|regulation:reappraise,stimulus:houses_scenes|vs:congruency:congruent,emotion:disgust,emotion:sad,phase:decision,referent:other,referent:self,stimulus:words"
+         ]
+        },
+        "kind": "contrast",
+        "groups": "within",
+        "positive": {
+         "name": [
+          "Reappraise"
+         ],
+         "facet": [
+          "regulation:reappraise",
+          "stimulus:houses_scenes"
+         ]
+        },
+        "negative": {
+         "name": [
+          "Label"
+         ],
+         "facet": [
+          "congruency:congruent",
+          "emotion:disgust",
+          "emotion:sad",
+          "phase:decision",
+          "referent:other",
+          "referent:self",
+          "stimulus:words"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "not_applicable",
+        "assignment_structure": "observational_cohorts",
+        "longitudinal": false
+       },
+       "groups": {
+        "age_mean": [
+         64.65
+        ],
+        "age_standard_deviation": [
+         7.25
+        ],
+        "age_minimum": [
+         55.0
+        ],
+        "age_maximum": [
+         75.0
+        ],
+        "female_count": 31,
+        "male_count": 8,
+        "female_percent": 79.48717948717949,
+        "enrolled_count": 41,
+        "acquired_count": 41,
+        "excluded_count": 2,
+        "clinical_characteristics": [
+         "The sample was described as quite healthy given the strict inclusion and exclusion criteria."
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel with cluster-extent threshold"
+        ],
+        "height_threshold_value": 0.005,
+        "height_threshold_type": [
+         "uncorrected p"
+        ],
+        "multiple_comparison_method": [
+         "AlphaSim cluster-extent correction"
+        ],
+        "correction_scope": "roi-specific and whole-brain extent thresholds"
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         1.5
+        ],
+        "repetition_time_seconds": [
+         3.0
+        ],
+        "echo_time_seconds": [
+         0.025
+        ],
+        "acquisition_voxel_size_mm": [
+         3.125
+        ],
+        "device": [
+         "Siemens Sonata"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         8.0
+        ],
+        "software": [
+         "SPM5",
+         "MarsBaR"
+        ],
+        "steps": [
+         "Realignment for head motion",
+         "Coregistration to high-resolution structural images",
+         "Normalization to MNI stereotactic space",
+         "Gaussian spatial smoothing"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "random-effects analyses",
+         "fixed-effects model"
+        ],
+        "software": [
+         "SPM5",
+         "SPM5 and MarsBaR"
+        ],
+        "hrf_model": [
+         "Boxcar function convolved with the canonical hemodynamic response"
+        ],
+        "terms": {
+         "name": [
+          "condition"
+         ],
+         "type": [
+          "categorical"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "t"
+        }
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "contrast"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "International Affective Picture System (IAPS) negative scenes",
+         "Geometric shapes",
+         "Fixation crosshair",
+         "Condition instruction cues"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "button_press",
+         "covert_response"
+        ],
+        "design_type": [
+         "block"
+        ],
+        "instructions": [
+         "Passively observe, label one's own emotional response, reappraise to reduce distress, or match shapes; focus on the fixation crosshair during fixation."
+        ],
+        "performance_measures": [
+         "Post-block unpleasantness ratings from 0 to 3"
+        ]
+       }
+      }
+     },
+     "ohvYGTXw5sD6": {
+      "name": "REGIONS OF ACTIVATION FOR LABEL > REAPPRAISE",
+      "features": {
+       "has_patients": false,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "emotion"
+        ],
+        "text": [
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "bold_response",
+       "measure_family": "functional_bold",
+       "details_type": "MassUnivariateDetails",
+       "is_meta_analysis": false,
+       "n": 39,
+       "contrast": {
+        "key": {
+         "ids": [
+          "emotion|congruency:congruent,emotion:disgust,emotion:sad,phase:decision,referent:other,referent:self,stimulus:words|vs:regulation:reappraise,stimulus:houses_scenes"
+         ]
+        },
+        "kind": "contrast",
+        "groups": "within",
+        "positive": {
+         "name": [
+          "Label"
+         ],
+         "facet": [
+          "congruency:congruent",
+          "emotion:disgust",
+          "emotion:sad",
+          "phase:decision",
+          "referent:other",
+          "referent:self",
+          "stimulus:words"
+         ]
+        },
+        "negative": {
+         "name": [
+          "Reappraise"
+         ],
+         "facet": [
+          "regulation:reappraise",
+          "stimulus:houses_scenes"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "not_applicable",
+        "assignment_structure": "observational_cohorts",
+        "longitudinal": false
+       },
+       "groups": {
+        "age_mean": [
+         64.65
+        ],
+        "age_standard_deviation": [
+         7.25
+        ],
+        "age_minimum": [
+         55.0
+        ],
+        "age_maximum": [
+         75.0
+        ],
+        "female_count": 31,
+        "male_count": 8,
+        "female_percent": 79.48717948717949,
+        "enrolled_count": 41,
+        "acquired_count": 41,
+        "excluded_count": 2,
+        "clinical_characteristics": [
+         "The sample was described as quite healthy given the strict inclusion and exclusion criteria."
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel with cluster-extent threshold"
+        ],
+        "height_threshold_value": 0.005,
+        "height_threshold_type": [
+         "uncorrected p"
+        ],
+        "multiple_comparison_method": [
+         "AlphaSim cluster-extent correction"
+        ],
+        "correction_scope": "roi-specific and whole-brain extent thresholds"
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         1.5
+        ],
+        "repetition_time_seconds": [
+         3.0
+        ],
+        "echo_time_seconds": [
+         0.025
+        ],
+        "acquisition_voxel_size_mm": [
+         3.125
+        ],
+        "device": [
+         "Siemens Sonata"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         8.0
+        ],
+        "software": [
+         "SPM5",
+         "MarsBaR"
+        ],
+        "steps": [
+         "Realignment for head motion",
+         "Coregistration to high-resolution structural images",
+         "Normalization to MNI stereotactic space",
+         "Gaussian spatial smoothing"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "random-effects analyses",
+         "fixed-effects model"
+        ],
+        "software": [
+         "SPM5",
+         "SPM5 and MarsBaR"
+        ],
+        "hrf_model": [
+         "Boxcar function convolved with the canonical hemodynamic response"
+        ],
+        "terms": {
+         "name": [
+          "condition"
+         ],
+         "type": [
+          "categorical"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "t"
+        }
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "contrast"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "International Affective Picture System (IAPS) negative scenes",
+         "Geometric shapes",
+         "Fixation crosshair",
+         "Condition instruction cues"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "button_press",
+         "covert_response"
+        ],
+        "design_type": [
+         "block"
+        ],
+        "instructions": [
+         "Passively observe, label one's own emotional response, reappraise to reduce distress, or match shapes; focus on the fixation crosshair during fixation."
+        ],
+        "performance_measures": [
+         "Post-block unpleasantness ratings from 0 to 3"
+        ]
+       }
+      }
+     },
+     "R3VSP5cbjHPc": {
+      "name": "COMMON REGIONS OF ACTIVATION (CONJUNCTION OF LABEL > OBSERVE AND REAPPRAISE > OBSERVE)",
+      "features": {
+       "has_patients": false,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "emotion"
+        ],
+        "text": [
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "bold_response",
+       "measure_family": "functional_bold",
+       "details_type": "ConjunctionDetails",
+       "is_meta_analysis": false,
+       "n": 39,
+       "contrast": {
+        "key": {
+         "ids": [
+          "emotion|congruency:congruent,emotion:disgust,emotion:sad,phase:decision,referent:other,referent:self,stimulus:words;regulation:reappraise,stimulus:houses_scenes|vs:motor_mode:observation,stimulus:houses_scenes"
+         ]
+        },
+        "kind": "contrast",
+        "groups": "within",
+        "positive": {
+         "name": [
+          "Label",
+          "Reappraise"
+         ],
+         "facet": [
+          "congruency:congruent",
+          "emotion:disgust",
+          "emotion:sad",
+          "phase:decision",
+          "referent:other",
+          "referent:self",
+          "stimulus:words",
+          "regulation:reappraise",
+          "stimulus:houses_scenes"
+         ]
+        },
+        "negative": {
+         "name": [
+          "Observe"
+         ],
+         "facet": [
+          "motor_mode:observation",
+          "stimulus:houses_scenes"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "not_applicable",
+        "assignment_structure": "observational_cohorts",
+        "longitudinal": false
+       },
+       "groups": {
+        "age_mean": [
+         64.65
+        ],
+        "age_standard_deviation": [
+         7.25
+        ],
+        "age_minimum": [
+         55.0
+        ],
+        "age_maximum": [
+         75.0
+        ],
+        "female_count": 31,
+        "male_count": 8,
+        "female_percent": 79.48717948717949,
+        "enrolled_count": 41,
+        "acquired_count": 41,
+        "excluded_count": 2,
+        "clinical_characteristics": [
+         "The sample was described as quite healthy given the strict inclusion and exclusion criteria."
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel with cluster-extent threshold"
+        ],
+        "height_threshold_value": 0.003,
+        "height_threshold_type": [
+         "uncorrected p"
+        ],
+        "multiple_comparison_method": [
+         "AlphaSim cluster-extent correction"
+        ],
+        "correction_scope": "roi-specific and whole-brain extent thresholds"
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         1.5
+        ],
+        "repetition_time_seconds": [
+         3.0
+        ],
+        "echo_time_seconds": [
+         0.025
+        ],
+        "acquisition_voxel_size_mm": [
+         3.125
+        ],
+        "device": [
+         "Siemens Sonata"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         8.0
+        ],
+        "software": [
+         "SPM5",
+         "MarsBaR"
+        ],
+        "steps": [
+         "Realignment for head motion",
+         "Coregistration to high-resolution structural images",
+         "Normalization to MNI stereotactic space",
+         "Gaussian spatial smoothing"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "conjunction null hypothesis",
+         "fixed-effects model"
+        ],
+        "software": [
+         "SPM5",
+         "SPM5 and MarsBaR"
+        ],
+        "hrf_model": [
+         "Boxcar function convolved with the canonical hemodynamic response"
+        ],
+        "terms": {
+         "name": [
+          "condition"
+         ],
+         "type": [
+          "categorical"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "t"
+        }
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "contrast"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "International Affective Picture System (IAPS) negative scenes",
+         "Geometric shapes",
+         "Fixation crosshair",
+         "Condition instruction cues"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "button_press",
+         "covert_response"
+        ],
+        "design_type": [
+         "block"
+        ],
+        "instructions": [
+         "Passively observe, label one's own emotional response, reappraise to reduce distress, or match shapes; focus on the fixation crosshair during fixation."
+        ],
+        "performance_measures": [
+         "Post-block unpleasantness ratings from 0 to 3"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "6L6YqENbVaVi": {
+   "fetched_at": "2026-12-04T19:46:16.358220",
+   "studies": {}
+  },
+  "6fuBs3Spk2Dv": {
+   "fetched_at": "2026-12-04T19:46:16.358220",
+   "studies": {}
+  },
+  "CrJSgepWzp6n": {
+   "fetched_at": "2026-12-04T19:46:16.358220",
+   "studies": {
+    "SqarhGvVuiVr": {
+     "ckqdMKXinqxe": {
+      "name": "Left amygdala (BLA + CMA)",
+      "features": {
+       "has_patients": false,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_rest",
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "pseudo_tasks",
+         "emotion"
+        ],
+        "text": [
+         "Rest Task",
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "roi",
+       "coordinate_space": "MNI",
+       "measure_type": "connectivity_strength",
+       "measure_family": "functional_bold",
+       "details_type": "ConnectivityDetails",
+       "is_meta_analysis": false,
+       "contrast": {
+        "kind": "cross_subject_regression",
+        "groups": "within"
+       },
+       "design": {
+        "allocation": "not_applicable",
+        "assignment_structure": "observational_cohorts",
+        "longitudinal": false
+       },
+       "groups": {
+        "age_mean": [
+         24.4
+        ],
+        "age_standard_deviation": [
+         4.2
+        ],
+        "age_minimum": [
+         18.0
+        ],
+        "age_maximum": [
+         48.0
+        ],
+        "female_count": 64,
+        "male_count": 42,
+        "female_percent": 60.37735849056604,
+        "handedness": [
+         "right-handed"
+        ],
+        "enrolled_count": 136,
+        "acquired_count": 136,
+        "excluded_count": 29
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel"
+        ],
+        "height_threshold_value": 0.001,
+        "height_threshold_type": [
+         "p"
+        ],
+        "cluster_extent_threshold": 10,
+        "multiple_comparison_method": [
+         "none"
+        ],
+        "alpha_level": 0.001
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0,
+         3.0
+        ],
+        "repetition_time_seconds": [
+         2.41,
+         2.41
+        ],
+        "echo_time_seconds": [
+         0.025,
+         0.025
+        ],
+        "acquisition_voxel_size_mm": [
+         3.0,
+         3.0
+        ],
+        "device": [
+         "Siemens AG Magnetom Trio"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         8.0
+        ],
+        "software": [
+         "CONN 18b",
+         "SPM 12",
+         "Matlab 2019b",
+         "ART"
+        ],
+        "steps": [
+         "Spatial realignment and unwarping",
+         "Slice-time correction",
+         "ART-based outlier detection",
+         "DARTEL study-specific anatomical template",
+         "Apply anatomical normalization parameters to functional scans",
+         "Gaussian spatial smoothing",
+         "CompCor denoising",
+         "Temporal band-pass filtering 0.008\u20130.09 Hz",
+         "Model entire acquisition with additional confounding variable for ramping effects"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "multiple regression",
+         "general lineal model (GLM)"
+        ],
+        "software": [
+         "CONN 18b",
+         "CONN 18b; SPM 12; Matlab 2019b"
+        ],
+        "terms": {
+         "name": [
+          "experiential reappraisal success",
+          "Experiment",
+          "amygdala seed",
+          "six-movement parameters",
+          "ART-detected outliers"
+         ],
+         "type": [
+          "continuous",
+          "categorical"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "t"
+        }
+       },
+       "details": {
+        "connectivity_method": "seed_based",
+        "inference_target": "connectivity_parameter",
+        "seed_regions": [
+         "Left amygdala (BLA + CMA)"
+        ]
+       },
+       "regions": {
+        "name": [
+         "Prefrontal cortex (PFC) ROI mask",
+         "Left amygdala (BLA + CMA)"
+        ],
+        "atlas": [
+         "Wake Forest University (WFU) Pick-atlas toolbox",
+         "SPM Anatomy toolbox v.2.2c"
+        ],
+        "region_type": [
+         "anatomical"
+        ],
+        "definition_method": [
+         "atlas"
+        ]
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "association"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "International Affective Picture System (IAPS)",
+         "Emotional Picture Set (EmoPicS)"
+        ],
+        "stimulus_modality": [
+         "none",
+         "visual"
+        ],
+        "response_modality": [
+         "none"
+        ],
+        "design_type": [
+         "continuous",
+         "event_related"
+        ],
+        "instructions": [
+         "Permit emotions during Permit; take the position of a non-involved observer and think about the picture objectively during Detach. Strategies were trained outside the scanner."
+        ],
+        "performance_measures": [
+         "Emotional arousal ratings",
+         "Self-reported adherence to instructed strategies"
+        ]
+       }
+      }
+     },
+     "RJmGjksQsnYt": {
+      "name": "Right amygdala (BLA + CMA)",
+      "features": {
+       "has_patients": false,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_rest",
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "pseudo_tasks",
+         "emotion"
+        ],
+        "text": [
+         "Rest Task",
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "roi",
+       "coordinate_space": "MNI",
+       "measure_type": "connectivity_strength",
+       "measure_family": "functional_bold",
+       "details_type": "ConnectivityDetails",
+       "is_meta_analysis": false,
+       "contrast": {
+        "kind": "cross_subject_regression",
+        "groups": "within"
+       },
+       "design": {
+        "allocation": "not_applicable",
+        "assignment_structure": "observational_cohorts",
+        "longitudinal": false
+       },
+       "groups": {
+        "age_mean": [
+         24.4
+        ],
+        "age_standard_deviation": [
+         4.2
+        ],
+        "age_minimum": [
+         18.0
+        ],
+        "age_maximum": [
+         48.0
+        ],
+        "female_count": 64,
+        "male_count": 42,
+        "female_percent": 60.37735849056604,
+        "handedness": [
+         "right-handed"
+        ],
+        "enrolled_count": 136,
+        "acquired_count": 136,
+        "excluded_count": 29
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel"
+        ],
+        "height_threshold_value": 0.001,
+        "height_threshold_type": [
+         "p"
+        ],
+        "cluster_extent_threshold": 10,
+        "multiple_comparison_method": [
+         "none"
+        ],
+        "alpha_level": 0.001
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0,
+         3.0
+        ],
+        "repetition_time_seconds": [
+         2.41,
+         2.41
+        ],
+        "echo_time_seconds": [
+         0.025,
+         0.025
+        ],
+        "acquisition_voxel_size_mm": [
+         3.0,
+         3.0
+        ],
+        "device": [
+         "Siemens AG Magnetom Trio"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         8.0
+        ],
+        "software": [
+         "CONN 18b",
+         "SPM 12",
+         "Matlab 2019b",
+         "ART"
+        ],
+        "steps": [
+         "Spatial realignment and unwarping",
+         "Slice-time correction",
+         "ART-based outlier detection",
+         "DARTEL study-specific anatomical template",
+         "Apply anatomical normalization parameters to functional scans",
+         "Gaussian spatial smoothing",
+         "CompCor denoising",
+         "Temporal band-pass filtering 0.008\u20130.09 Hz",
+         "Model entire acquisition with additional confounding variable for ramping effects"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "multiple regression",
+         "general lineal model (GLM)"
+        ],
+        "software": [
+         "CONN 18b",
+         "CONN 18b; SPM 12; Matlab 2019b"
+        ],
+        "terms": {
+         "name": [
+          "experiential reappraisal success",
+          "Experiment",
+          "amygdala seed",
+          "six-movement parameters",
+          "ART-detected outliers"
+         ],
+         "type": [
+          "continuous",
+          "categorical"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "t"
+        }
+       },
+       "details": {
+        "connectivity_method": "seed_based",
+        "inference_target": "connectivity_parameter",
+        "seed_regions": [
+         "Right amygdala (BLA + CMA)"
+        ]
+       },
+       "regions": {
+        "name": [
+         "Prefrontal cortex (PFC) ROI mask",
+         "Right amygdala (BLA + CMA)"
+        ],
+        "atlas": [
+         "Wake Forest University (WFU) Pick-atlas toolbox",
+         "SPM Anatomy toolbox v.2.2c"
+        ],
+        "region_type": [
+         "anatomical"
+        ],
+        "definition_method": [
+         "atlas"
+        ]
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "association"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "International Affective Picture System (IAPS)",
+         "Emotional Picture Set (EmoPicS)"
+        ],
+        "stimulus_modality": [
+         "none",
+         "visual"
+        ],
+        "response_modality": [
+         "none"
+        ],
+        "design_type": [
+         "continuous",
+         "event_related"
+        ],
+        "instructions": [
+         "Permit emotions during Permit; take the position of a non-involved observer and think about the picture objectively during Detach. Strategies were trained outside the scanner."
+        ],
+        "performance_measures": [
+         "Emotional arousal ratings",
+         "Self-reported adherence to instructed strategies"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "QodwpLyg4FQ5": {
+   "fetched_at": "2026-12-04T19:46:16.358220",
+   "studies": {
+    "4XR4Mwuypqy5": {
+     "k94a55rVNWTa": {
+      "name": "Contrast: control group > active group",
+      "features": {
+       "has_patients": false,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "social_cognition_and_games"
+        ],
+        "family_ids": [
+         "social_cognition_and_games"
+        ],
+        "text": [
+         "social_cognition_and_games"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "bold_response",
+       "measure_family": "functional_bold",
+       "details_type": "MassUnivariateDetails",
+       "is_meta_analysis": false,
+       "n": 80,
+       "contrast": {
+        "key": {
+         "ids": [
+          "social_cognition_and_games|valence:negative|-"
+         ]
+        },
+        "kind": "contrast",
+        "groups": "between",
+        "positive": {
+         "name": [
+          "control group",
+          "negative"
+         ],
+         "has_patients": false,
+         "has_healthy": true,
+         "arm_kind": [
+          "active_comparator"
+         ],
+         "facet": [
+          "valence:negative"
+         ]
+        },
+        "negative": {
+         "name": [
+          "active group"
+         ],
+         "has_patients": false,
+         "has_healthy": true,
+         "arm_kind": [
+          "stimulation"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "randomized",
+        "assignment_structure": "parallel",
+        "blinding": "participant_blind",
+        "arm_kind": [
+         "stimulation",
+         "active_comparator"
+        ],
+        "longitudinal": true
+       },
+       "groups": {
+        "age_mean": [
+         19.7,
+         19.6
+        ],
+        "age_standard_deviation": [
+         1.7,
+         1.8
+        ],
+        "female_count": 41,
+        "male_count": 39,
+        "female_percent": 51.25,
+        "handedness": [
+         "r",
+         "l"
+        ],
+        "clinical_characteristics": [
+         "Screened for psychiatric or neurological disorders; mean BDI-II 8.3 \u00b1 1.2, STAI-T 42.2 \u00b1 1.5, LSAS 46.4 \u00b1 23.6, RSQ 37.9 \u00b1 16.7, and ERQ-R 31.3 \u00b1 4.4 (M \u00b1 SD).",
+         "Screened for psychiatric or neurological disorders; mean BDI-II 6.2 \u00b1 1.0, STAI-T 39.3 \u00b1 1.5, LSAS 39.1 \u00b1 22.4, RSQ 38.0 \u00b1 21.3, and ERQ-R 32.1 \u00b1 4.1 (M \u00b1 SD)."
+        ],
+        "education_summary": [
+         "College students"
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "cluster"
+        ],
+        "height_threshold_value": 0.001,
+        "height_threshold_type": [
+         "p, uncorrected"
+        ],
+        "clusterwise_threshold_value": 0.05,
+        "multiple_comparison_method": [
+         "FWE"
+        ],
+        "correction_scope": "whole_brain",
+        "alpha_level": 0.05
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ],
+        "repetition_time_seconds": [
+         1.5
+        ],
+        "echo_time_seconds": [
+         0.03
+        ],
+        "acquisition_voxel_size_mm": [
+         2.0
+        ],
+        "device": [
+         "Siemens Trio"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         6.0,
+         6.0,
+         6.0
+        ],
+        "software": [
+         "SPM12",
+         "Matlab R2021b"
+        ],
+        "steps": [
+         "Slice-timing correction",
+         "Spatial realignment and estimation of six head-motion parameters",
+         "Coregistration of high-resolution T1 image to mean functional volume",
+         "Normalization to MNI template with 2 \u00d7 2 \u00d7 2 mm voxels",
+         "Gaussian spatial smoothing",
+         "High-pass filtering with 128-second cutoff"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "second-level two-sample t-tests",
+         "general linear model (GLM)"
+        ],
+        "software": [
+         "SPM12",
+         "SPM12 in Matlab R2021b"
+        ],
+        "terms": {
+         "name": [
+          "TMS group",
+          "social feedback",
+          "participant's emotional responses",
+          "six rigid-body parameters"
+         ],
+         "type": [
+          "categorical",
+          "continuous"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "t"
+        }
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "contrast"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "50 identity photos of young adults with neutral facial expressions",
+         "Predetermined pseudo social feedback generated by the experimental program"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "button_press"
+        ],
+        "design_type": [
+         "event_related"
+        ],
+        "instructions": [
+         "Actively engage with the feedback, encompassing both the feedback sender and the conveyed information; report emotional reactions on a nine-point scale when prompted."
+        ],
+        "performance_measures": [
+         "Self-reported negativity on a 1\u20139 scale",
+         "Self-reported positivity on a 1\u20139 scale"
+        ]
+       }
+      }
+     },
+     "zhBPN8yriCJd": {
+      "name": "Contrast: active group > control group",
+      "features": {
+       "has_patients": false,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "social_cognition_and_games"
+        ],
+        "family_ids": [
+         "social_cognition_and_games"
+        ],
+        "text": [
+         "social_cognition_and_games"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "bold_response",
+       "measure_family": "functional_bold",
+       "details_type": "MassUnivariateDetails",
+       "is_meta_analysis": false,
+       "n": 80,
+       "contrast": {
+        "key": {
+         "ids": [
+          "social_cognition_and_games|valence:negative|-"
+         ]
+        },
+        "kind": "contrast",
+        "groups": "between",
+        "positive": {
+         "name": [
+          "active group",
+          "negative"
+         ],
+         "has_patients": false,
+         "has_healthy": true,
+         "arm_kind": [
+          "stimulation"
+         ],
+         "facet": [
+          "valence:negative"
+         ]
+        },
+        "negative": {
+         "name": [
+          "control group"
+         ],
+         "has_patients": false,
+         "has_healthy": true,
+         "arm_kind": [
+          "active_comparator"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "randomized",
+        "assignment_structure": "parallel",
+        "blinding": "participant_blind",
+        "arm_kind": [
+         "stimulation",
+         "active_comparator"
+        ],
+        "longitudinal": true
+       },
+       "groups": {
+        "age_mean": [
+         19.7,
+         19.6
+        ],
+        "age_standard_deviation": [
+         1.7,
+         1.8
+        ],
+        "female_count": 41,
+        "male_count": 39,
+        "female_percent": 51.25,
+        "handedness": [
+         "r",
+         "l"
+        ],
+        "clinical_characteristics": [
+         "Screened for psychiatric or neurological disorders; mean BDI-II 8.3 \u00b1 1.2, STAI-T 42.2 \u00b1 1.5, LSAS 46.4 \u00b1 23.6, RSQ 37.9 \u00b1 16.7, and ERQ-R 31.3 \u00b1 4.4 (M \u00b1 SD).",
+         "Screened for psychiatric or neurological disorders; mean BDI-II 6.2 \u00b1 1.0, STAI-T 39.3 \u00b1 1.5, LSAS 39.1 \u00b1 22.4, RSQ 38.0 \u00b1 21.3, and ERQ-R 32.1 \u00b1 4.1 (M \u00b1 SD)."
+        ],
+        "education_summary": [
+         "College students"
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "cluster"
+        ],
+        "height_threshold_value": 0.001,
+        "height_threshold_type": [
+         "p, uncorrected"
+        ],
+        "clusterwise_threshold_value": 0.05,
+        "multiple_comparison_method": [
+         "FWE"
+        ],
+        "correction_scope": "whole_brain",
+        "alpha_level": 0.05
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ],
+        "repetition_time_seconds": [
+         1.5
+        ],
+        "echo_time_seconds": [
+         0.03
+        ],
+        "acquisition_voxel_size_mm": [
+         2.0
+        ],
+        "device": [
+         "Siemens Trio"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         6.0,
+         6.0,
+         6.0
+        ],
+        "software": [
+         "SPM12",
+         "Matlab R2021b"
+        ],
+        "steps": [
+         "Slice-timing correction",
+         "Spatial realignment and estimation of six head-motion parameters",
+         "Coregistration of high-resolution T1 image to mean functional volume",
+         "Normalization to MNI template with 2 \u00d7 2 \u00d7 2 mm voxels",
+         "Gaussian spatial smoothing",
+         "High-pass filtering with 128-second cutoff"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "second-level two-sample t-tests",
+         "general linear model (GLM)"
+        ],
+        "software": [
+         "SPM12",
+         "SPM12 in Matlab R2021b"
+        ],
+        "terms": {
+         "name": [
+          "TMS group",
+          "social feedback",
+          "participant's emotional responses",
+          "six rigid-body parameters"
+         ],
+         "type": [
+          "categorical",
+          "continuous"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "t"
+        }
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "contrast"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "50 identity photos of young adults with neutral facial expressions",
+         "Predetermined pseudo social feedback generated by the experimental program"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "button_press"
+        ],
+        "design_type": [
+         "event_related"
+        ],
+        "instructions": [
+         "Actively engage with the feedback, encompassing both the feedback sender and the conveyed information; report emotional reactions on a nine-point scale when prompted."
+        ],
+        "performance_measures": [
+         "Self-reported negativity on a 1\u20139 scale",
+         "Self-reported positivity on a 1\u20139 scale"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "VAXZnZwQ2vTu": {
+   "fetched_at": "2026-12-04T19:46:16.358220",
+   "studies": {
+    "FdecNnFxPRRs": {
+     "UCCuzYgsCxV3": {
+      "name": "The MNI coordinates of the four VOIs used as nodes in the DCM analysis",
+      "features": {
+       "medical_condition": {
+        "text": [
+         "Subthreshold depression"
+        ]
+       },
+       "has_patients": true,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "emotion"
+        ],
+        "text": [
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "roi",
+       "coordinate_space": "MNI",
+       "measure_type": "connectivity_strength",
+       "measure_family": "functional_bold",
+       "details_type": "ConnectivityDetails",
+       "is_meta_analysis": false,
+       "n": 43,
+       "contrast": {
+        "kind": "cross_subject_regression",
+        "groups": "between"
+       },
+       "design": {
+        "allocation": "not_applicable",
+        "assignment_structure": "observational_cohorts"
+       },
+       "groups": {
+        "acquired_count": 43,
+        "diagnostic_instrument": [
+         "Beck Depression Inventory-II (BDI-II)",
+         "Center for Epidemiological Studies Depression Scale (CES-D)",
+         "Mini International Neuropsychiatric Interview (MINI)"
+        ],
+        "clinical_characteristics": [
+         "BDI-II mean 22.87, SD 7.18; CES-D mean 31.04, SD 9.23.",
+         "BDI-II mean 1.50, SD 1.32; CES-D mean 4.25, SD 3.17."
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "model parameters"
+        ],
+        "height_threshold_type": [
+         "posterior probability"
+        ],
+        "multiple_comparison_method": [
+         "auto-search Bayesian model reduction (BMR)"
+        ],
+        "alpha_level": 0.05
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ],
+        "device": [
+         "Siemens Trio Tim"
+        ]
+       },
+       "preprocessing": {
+        "software": [
+         "SPM12"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "parametric empirical Bayes"
+        ],
+        "model_type": [
+         "PEB design matrix"
+        ],
+        "software": [
+         "SPM12"
+        ],
+        "estimator": [
+         "parametric empirical Bayes"
+        ],
+        "terms": {
+         "name": [
+          "EES",
+          "\u03b4 (NS)",
+          "CES-D scores",
+          "BDI scores",
+          "group mean of connectivity strength"
+         ],
+         "type": [
+          "continuous"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "correlation"
+        }
+       },
+       "details": {
+        "connectivity_method": "dcm",
+        "inference_target": "connectivity_parameter",
+        "seed_regions": [
+         "dlPFC_L",
+         "dlPFC_R",
+         "Amygdala_L",
+         "Amygdala_R"
+        ],
+        "target_regions": [
+         "dlPFC_L",
+         "dlPFC_R",
+         "Amygdala_L",
+         "Amygdala_R"
+        ]
+       },
+       "regions": {
+        "name": [
+         "dlPFC_L",
+         "dlPFC_R",
+         "Amygdala_L",
+         "Amygdala_R"
+        ],
+        "region_type": [
+         "coordinate_sphere"
+        ],
+        "definition_method": [
+         "same_study_analysis"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "International Affective Picture System; 30 negative and 15 neutral images randomly chosen from Sample 1's set",
+         "Look or Control instructional cue words"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "instructions": [
+         "Control: suppress the emotional response elicited by the picture, like a poker face. Look: demonstrate feelings toward the picture."
+        ],
+        "performance_measures": [
+         "Emotional-state ratings",
+         "Self-perceived suppression success",
+         "Degree of emotion elicitation",
+         "Effect of emotional suppression",
+         "Drift diffusion parameters"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "eF6dzDvcumHm": {
+   "fetched_at": "2026-12-04T19:46:16.358220",
+   "studies": {}
+  },
+  "mYexPH7JjGqr": {
+   "fetched_at": "2026-12-04T19:46:16.358220",
+   "studies": {
+    "xnoKrA2MwjVz": {
+     "aXBdTFE4Jh8b": {
+      "name": "Training group < Improvisation group",
+      "features": {
+       "has_patients": false,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "emotion"
+        ],
+        "text": [
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "bold_response",
+       "measure_family": "functional_bold",
+       "details_type": "MassUnivariateDetails",
+       "is_meta_analysis": false,
+       "n": 36,
+       "contrast": {
+        "key": {
+         "ids": [
+          "emotion|regulation:reappraise|vs:regulation:look"
+         ]
+        },
+        "set": {
+         "ids": [
+          "emotion#2619"
+         ]
+        },
+        "kind": "interaction",
+        "groups": "between",
+        "positive": {
+         "name": [
+          "Improvisation group",
+          "decrease negative"
+         ],
+         "has_patients": false,
+         "has_healthy": true,
+         "arm_kind": [
+          "active_comparator"
+         ],
+         "facet": [
+          "regulation:reappraise"
+         ]
+        },
+        "negative": {
+         "name": [
+          "Training group",
+          "watch negative"
+         ],
+         "has_patients": false,
+         "has_healthy": true,
+         "arm_kind": [
+          "behavioural_intervention"
+         ],
+         "facet": [
+          "regulation:look"
+         ]
+        }
+       },
+       "design": {
+        "assignment_structure": "parallel",
+        "blinding": "Participants blind to their scores",
+        "arm_kind": [
+         "behavioural_intervention",
+         "active_comparator"
+        ],
+        "longitudinal": true
+       },
+       "groups": {
+        "age_mean": [
+         21.0,
+         21.0
+        ],
+        "age_standard_deviation": [
+         2.8,
+         1.9
+        ],
+        "female_count": 36,
+        "male_count": 0,
+        "female_percent": 100.0,
+        "handedness": [
+         "right-handed"
+        ],
+        "enrolled_count": 36,
+        "acquired_count": 36
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel"
+        ],
+        "multiple_comparison_method": [
+         "Gaussian random field theory small volume correction"
+        ],
+        "correction_scope": "roi",
+        "alpha_level": 0.05
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ],
+        "repetition_time_seconds": [
+         2.13
+        ],
+        "echo_time_seconds": [
+         0.04
+        ],
+        "acquisition_voxel_size_mm": [
+         3.4
+        ],
+        "device": [
+         "Siemens Allegra"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         6.0,
+         8.0
+        ],
+        "software": [
+         "SPM5",
+         "MATLAB version 7.0.4"
+        ],
+        "steps": [
+         "Gaussian smoothing of summary statistics images",
+         "Discard first three volumes",
+         "Realign using iterative rigid-body transformations",
+         "Screen for motion artifacts",
+         "Normalize to MNI EPI template at 2 \u00d7 2 \u00d7 2 mm",
+         "Gaussian spatial smoothing"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "Two-sample t tests",
+         "general linear model with epoch regressors"
+        ],
+        "software": [
+         "SPM5",
+         "SPM5 in MATLAB 7.0.4"
+        ],
+        "hrf_model": [
+         "canonical hemodynamic response"
+        ],
+        "terms": {
+         "name": [
+          "group",
+          "condition",
+          "realignment parameters"
+         ],
+         "type": [
+          "categorical",
+          "continuous"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "z"
+        }
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "contrast"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "Two sets of 42 negative International Affective Picture System pictures",
+         "Two sets of 42 positive International Affective Picture System pictures",
+         "One set of 16 neutral International Affective Picture System pictures",
+         "18 practice pictures"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "button_press"
+        ],
+        "design_type": [
+         "event_related"
+        ],
+        "instructions": [
+         "Increase or decrease emotional reactions to each picture, or view it naturally without changing the emotion; rate current emotional strength from 1 (weak) to 4 (strong)."
+        ],
+        "performance_measures": [
+         "Online emotional-arousal ratings on a 1\u20134 Likert scale"
+        ]
+       }
+      }
+     },
+     "gdmT6NdMg8ai": {
+      "name": "Training group < Improvisation group",
+      "features": {
+       "has_patients": false,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "emotion"
+        ],
+        "text": [
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "bold_response",
+       "measure_family": "functional_bold",
+       "details_type": "MassUnivariateDetails",
+       "is_meta_analysis": false,
+       "n": 36,
+       "contrast": {
+        "key": {
+         "ids": [
+          "emotion|regulation:increase|vs:regulation:look"
+         ]
+        },
+        "set": {
+         "ids": [
+          "emotion#2329"
+         ]
+        },
+        "kind": "interaction",
+        "groups": "between",
+        "positive": {
+         "name": [
+          "Improvisation group",
+          "increase positive"
+         ],
+         "has_patients": false,
+         "has_healthy": true,
+         "arm_kind": [
+          "active_comparator"
+         ],
+         "facet": [
+          "regulation:increase"
+         ]
+        },
+        "negative": {
+         "name": [
+          "Training group",
+          "watch positive"
+         ],
+         "has_patients": false,
+         "has_healthy": true,
+         "arm_kind": [
+          "behavioural_intervention"
+         ],
+         "facet": [
+          "regulation:look"
+         ]
+        }
+       },
+       "design": {
+        "assignment_structure": "parallel",
+        "blinding": "Participants blind to their scores",
+        "arm_kind": [
+         "behavioural_intervention",
+         "active_comparator"
+        ],
+        "longitudinal": true
+       },
+       "groups": {
+        "age_mean": [
+         21.0,
+         21.0
+        ],
+        "age_standard_deviation": [
+         2.8,
+         1.9
+        ],
+        "female_count": 36,
+        "male_count": 0,
+        "female_percent": 100.0,
+        "handedness": [
+         "right-handed"
+        ],
+        "enrolled_count": 36,
+        "acquired_count": 36
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel"
+        ],
+        "multiple_comparison_method": [
+         "Gaussian random field theory small volume correction"
+        ],
+        "correction_scope": "roi",
+        "alpha_level": 0.05
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ],
+        "repetition_time_seconds": [
+         2.13
+        ],
+        "echo_time_seconds": [
+         0.04
+        ],
+        "acquisition_voxel_size_mm": [
+         3.4
+        ],
+        "device": [
+         "Siemens Allegra"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         6.0,
+         8.0
+        ],
+        "software": [
+         "SPM5",
+         "MATLAB version 7.0.4"
+        ],
+        "steps": [
+         "Gaussian smoothing of summary statistics images",
+         "Discard first three volumes",
+         "Realign using iterative rigid-body transformations",
+         "Screen for motion artifacts",
+         "Normalize to MNI EPI template at 2 \u00d7 2 \u00d7 2 mm",
+         "Gaussian spatial smoothing"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "Two-sample t tests",
+         "general linear model with epoch regressors"
+        ],
+        "software": [
+         "SPM5",
+         "SPM5 in MATLAB 7.0.4"
+        ],
+        "hrf_model": [
+         "canonical hemodynamic response"
+        ],
+        "terms": {
+         "name": [
+          "group",
+          "condition",
+          "realignment parameters"
+         ],
+         "type": [
+          "categorical",
+          "continuous"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "z"
+        }
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "contrast"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "Two sets of 42 negative International Affective Picture System pictures",
+         "Two sets of 42 positive International Affective Picture System pictures",
+         "One set of 16 neutral International Affective Picture System pictures",
+         "18 practice pictures"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "button_press"
+        ],
+        "design_type": [
+         "event_related"
+        ],
+        "instructions": [
+         "Increase or decrease emotional reactions to each picture, or view it naturally without changing the emotion; rate current emotional strength from 1 (weak) to 4 (strong)."
+        ],
+        "performance_measures": [
+         "Online emotional-arousal ratings on a 1\u20134 Likert scale"
+        ]
+       }
+      }
+     },
+     "PU849qnGXkTo": {
+      "name": "Decrease negative pictures > watch negative pictures (small volume corrections)",
+      "features": {
+       "has_patients": false,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "emotion"
+        ],
+        "text": [
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "bold_response",
+       "measure_family": "functional_bold",
+       "details_type": "ConjunctionDetails",
+       "is_meta_analysis": false,
+       "n": 36,
+       "contrast": {
+        "key": {
+         "ids": [
+          "emotion|regulation:reappraise|vs:regulation:look"
+         ]
+        },
+        "set": {
+         "ids": [
+          "emotion#2619"
+         ]
+        },
+        "kind": "contrast",
+        "groups": "between",
+        "positive": {
+         "name": [
+          "decrease negative"
+         ],
+         "facet": [
+          "regulation:reappraise"
+         ]
+        },
+        "negative": {
+         "name": [
+          "watch negative"
+         ],
+         "facet": [
+          "regulation:look"
+         ]
+        }
+       },
+       "design": {
+        "assignment_structure": "parallel",
+        "blinding": "Participants blind to their scores",
+        "arm_kind": [
+         "behavioural_intervention",
+         "active_comparator"
+        ],
+        "longitudinal": true
+       },
+       "groups": {
+        "age_mean": [
+         21.0,
+         21.0
+        ],
+        "age_standard_deviation": [
+         2.8,
+         1.9
+        ],
+        "female_count": 36,
+        "male_count": 0,
+        "female_percent": 100.0,
+        "handedness": [
+         "right-handed"
+        ],
+        "enrolled_count": 36,
+        "acquired_count": 36
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel"
+        ],
+        "multiple_comparison_method": [
+         "Gaussian random field theory small volume correction"
+        ],
+        "correction_scope": "roi",
+        "alpha_level": 0.05
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ],
+        "repetition_time_seconds": [
+         2.13
+        ],
+        "echo_time_seconds": [
+         0.04
+        ],
+        "acquisition_voxel_size_mm": [
+         3.4
+        ],
+        "device": [
+         "Siemens Allegra"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         6.0,
+         8.0
+        ],
+        "software": [
+         "SPM5",
+         "MATLAB version 7.0.4"
+        ],
+        "steps": [
+         "Gaussian smoothing of summary statistics images",
+         "Discard first three volumes",
+         "Realign using iterative rigid-body transformations",
+         "Screen for motion artifacts",
+         "Normalize to MNI EPI template at 2 \u00d7 2 \u00d7 2 mm",
+         "Gaussian spatial smoothing"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "conjunction null analyses",
+         "general linear model with epoch regressors"
+        ],
+        "software": [
+         "SPM5",
+         "SPM5 in MATLAB 7.0.4"
+        ],
+        "hrf_model": [
+         "canonical hemodynamic response"
+        ],
+        "terms": {
+         "name": [
+          "condition",
+          "realignment parameters"
+         ],
+         "type": [
+          "categorical",
+          "continuous"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "z"
+        }
+       },
+       "tasks": {
+        "stimuli": [
+         "Two sets of 42 negative International Affective Picture System pictures",
+         "Two sets of 42 positive International Affective Picture System pictures",
+         "One set of 16 neutral International Affective Picture System pictures",
+         "18 practice pictures"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "button_press"
+        ],
+        "design_type": [
+         "event_related"
+        ],
+        "instructions": [
+         "Increase or decrease emotional reactions to each picture, or view it naturally without changing the emotion; rate current emotional strength from 1 (weak) to 4 (strong)."
+        ],
+        "performance_measures": [
+         "Online emotional-arousal ratings on a 1\u20134 Likert scale"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "o9JTFHFjZnrm": {
+   "fetched_at": "2026-12-04T19:46:16.358220",
+   "studies": {}
+  },
+  "pSaCzmpE2zbM": {
+   "fetched_at": "2026-12-04T19:46:16.358220",
+   "studies": {}
+  },
+  "pg7eFAPgPd8Y": {
+   "fetched_at": "2026-12-04T19:46:16.358220",
+   "studies": {
+    "CdqLUAhwv8gh": {
+     "Dd4PavuWZeqE": {
+      "name": "M>L",
+      "features": {
+       "has_patients": false,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "emotion"
+        ],
+        "text": [
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "bold_response",
+       "measure_family": "functional_bold",
+       "details_type": "MassUnivariateDetails",
+       "is_meta_analysis": false,
+       "n": 21,
+       "contrast": {
+        "key": {
+         "ids": [
+          "emotion|valence:negative|vs:regulation:look,valence:neutral"
+         ]
+        },
+        "set": {
+         "ids": [
+          "emotion#2119"
+         ]
+        },
+        "kind": "contrast",
+        "groups": "within",
+        "positive": {
+         "name": [
+          "M",
+          "Maintain-Neg"
+         ],
+         "facet": [
+          "valence:negative"
+         ]
+        },
+        "negative": {
+         "name": [
+          "L",
+          "Look-Neut"
+         ],
+         "facet": [
+          "regulation:look",
+          "valence:neutral"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "not_applicable",
+        "assignment_structure": "observational_cohorts"
+       },
+       "groups": {
+        "age_mean": [
+         25.2
+        ],
+        "age_standard_deviation": [
+         5.8
+        ],
+        "age_minimum": [
+         18.0
+        ],
+        "age_maximum": [
+         55.0
+        ],
+        "female_count": 11,
+        "male_count": 0,
+        "female_percent": 100.0,
+        "handedness": [
+         "right-handed"
+        ],
+        "enrolled_count": 22,
+        "acquired_count": 22,
+        "excluded_count": 1,
+        "diagnostic_instrument": [
+         "structured clinical interview for DSM-IV",
+         "board-certified psychiatrist examination"
+        ],
+        "diagnostic_system": [
+         "DSM-IV"
+        ],
+        "clinical_characteristics": [
+         "No participant tested positive for alcohol or illegal substances at scanning."
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel with cluster extent threshold"
+        ],
+        "height_threshold_value": 0.005,
+        "height_threshold_type": [
+         "p"
+        ],
+        "cluster_extent_threshold": 21,
+        "multiple_comparison_method": [
+         "none"
+        ],
+        "alpha_level": 0.005
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ],
+        "repetition_time_seconds": [
+         2.0
+        ],
+        "echo_time_seconds": [
+         0.025
+        ],
+        "acquisition_voxel_size_mm": [
+         5.0
+        ],
+        "device": [
+         "General Electric Signa System"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         8.0
+        ],
+        "software": [
+         "SPM8"
+        ],
+        "steps": [
+         "Temporal correction for differences in slice time collection",
+         "Spatial realignment to the first scan",
+         "Normalization to the Montreal Neurological Institute (MNI) template",
+         "Gaussian spatial smoothing"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "mixed_effects",
+         "glm"
+        ],
+        "model_type": [
+         "random-effects statistical model",
+         "general linear model"
+        ],
+        "software": [
+         "SPM8"
+        ],
+        "hrf_model": [
+         "canonical hemodynamic response function"
+        ],
+        "terms": {
+         "name": [
+          "condition",
+          "six movement parameters"
+         ],
+         "type": [
+          "categorical",
+          "continuous"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "z"
+        }
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "contrast"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "72 unique images from the NimStim Set of Facial Expressions: 24 neutral, 24 fearful, and 24 angry expressions",
+         "White fixation cross on a black background"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "covert_response",
+         "button_press"
+        ],
+        "design_type": [
+         "block"
+        ],
+        "instructions": [
+         "Look at neutral faces; naturally experience negative faces during Maintain; reinterpret or reframe negative faces to decrease negative emotion during Reappraise. Use the most effective reframing strategy for each face, without looking away, closing the eyes, or thinking about other things."
+        ],
+        "performance_measures": [
+         "Negative affect rating after each block: How negative do you feel? 1 = not at all, 5 = extremely"
+        ]
+       }
+      }
+     },
+     "vTd8DvW6a73C": {
+      "name": "R>M",
+      "features": {
+       "has_patients": false,
+       "has_healthy": true,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "emotion"
+        ],
+        "text": [
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "bold_response",
+       "measure_family": "functional_bold",
+       "details_type": "MassUnivariateDetails",
+       "is_meta_analysis": false,
+       "n": 21,
+       "contrast": {
+        "key": {
+         "ids": [
+          "emotion|regulation:reappraise|vs:stimulus:faces,valence:negative"
+         ]
+        },
+        "set": {
+         "ids": [
+          "emotion#2614"
+         ]
+        },
+        "kind": "contrast",
+        "groups": "within",
+        "positive": {
+         "name": [
+          "R",
+          "Reappraise-Neg"
+         ],
+         "facet": [
+          "regulation:reappraise"
+         ]
+        },
+        "negative": {
+         "name": [
+          "M",
+          "Maintain-Neg"
+         ],
+         "facet": [
+          "stimulus:faces",
+          "valence:negative"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "not_applicable",
+        "assignment_structure": "observational_cohorts"
+       },
+       "groups": {
+        "age_mean": [
+         25.2
+        ],
+        "age_standard_deviation": [
+         5.8
+        ],
+        "age_minimum": [
+         18.0
+        ],
+        "age_maximum": [
+         55.0
+        ],
+        "female_count": 11,
+        "male_count": 0,
+        "female_percent": 100.0,
+        "handedness": [
+         "right-handed"
+        ],
+        "enrolled_count": 22,
+        "acquired_count": 22,
+        "excluded_count": 1,
+        "diagnostic_instrument": [
+         "structured clinical interview for DSM-IV",
+         "board-certified psychiatrist examination"
+        ],
+        "diagnostic_system": [
+         "DSM-IV"
+        ],
+        "clinical_characteristics": [
+         "No participant tested positive for alcohol or illegal substances at scanning."
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel with cluster extent threshold"
+        ],
+        "height_threshold_value": 0.005,
+        "height_threshold_type": [
+         "p"
+        ],
+        "cluster_extent_threshold": 21,
+        "multiple_comparison_method": [
+         "none"
+        ],
+        "alpha_level": 0.005
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ],
+        "repetition_time_seconds": [
+         2.0
+        ],
+        "echo_time_seconds": [
+         0.025
+        ],
+        "acquisition_voxel_size_mm": [
+         5.0
+        ],
+        "device": [
+         "General Electric Signa System"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         8.0
+        ],
+        "software": [
+         "SPM8"
+        ],
+        "steps": [
+         "Temporal correction for differences in slice time collection",
+         "Spatial realignment to the first scan",
+         "Normalization to the Montreal Neurological Institute (MNI) template",
+         "Gaussian spatial smoothing"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "mixed_effects",
+         "glm"
+        ],
+        "model_type": [
+         "random-effects statistical model",
+         "general linear model"
+        ],
+        "software": [
+         "SPM8"
+        ],
+        "hrf_model": [
+         "canonical hemodynamic response function"
+        ],
+        "terms": {
+         "name": [
+          "condition",
+          "six movement parameters"
+         ],
+         "type": [
+          "categorical",
+          "continuous"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "z"
+        }
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "contrast"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "72 unique images from the NimStim Set of Facial Expressions: 24 neutral, 24 fearful, and 24 angry expressions",
+         "White fixation cross on a black background"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "covert_response",
+         "button_press"
+        ],
+        "design_type": [
+         "block"
+        ],
+        "instructions": [
+         "Look at neutral faces; naturally experience negative faces during Maintain; reinterpret or reframe negative faces to decrease negative emotion during Reappraise. Use the most effective reframing strategy for each face, without looking away, closing the eyes, or thinking about other things."
+        ],
+        "performance_measures": [
+         "Negative affect rating after each block: How negative do you feel? 1 = not at all, 5 = extremely"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "tUhEDzkgPzJD": {
+   "fetched_at": "2026-12-04T19:46:16.358220",
+   "studies": {
+    "T28MjJUY4nyz": {
+     "5DZAXR7cTuTW": {
+      "name": "Controls",
+      "features": {
+       "medical_condition": {
+        "ids": [
+         "MONDO:0008575",
+         "ONVOC:0000021"
+        ],
+        "role_ids": [
+         "primary|MONDO:0008575",
+         "primary|ONVOC:0000021"
+        ],
+        "text": [
+         "nicotine dependence",
+         "Substance Dependence"
+        ]
+       },
+       "has_patients": true,
+       "has_healthy": false,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "emotion"
+        ],
+        "text": [
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "bold_response",
+       "measure_family": "functional_bold",
+       "details_type": "MassUnivariateDetails",
+       "is_meta_analysis": false,
+       "n": 18,
+       "contrast": {
+        "key": {
+         "ids": [
+          "emotion|valence:negative|vs:motor_mode:observation,stimulus:objects,valence:neutral"
+         ]
+        },
+        "set": {
+         "ids": [
+          "emotion#2116"
+         ]
+        },
+        "kind": "contrast",
+        "groups": "within",
+        "positive": {
+         "name": [
+          "Maintain"
+         ],
+         "facet": [
+          "valence:negative"
+         ]
+        },
+        "negative": {
+         "name": [
+          "Observe"
+         ],
+         "facet": [
+          "motor_mode:observation",
+          "stimulus:objects",
+          "valence:neutral"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "not_applicable",
+        "assignment_structure": "observational_cohorts",
+        "longitudinal": false
+       },
+       "groups": {
+        "age_mean": [
+         30.5
+        ],
+        "age_standard_deviation": [
+         4.64
+        ],
+        "female_count": 1,
+        "male_count": 17,
+        "female_percent": 5.555555555555555,
+        "enrolled_count": 18,
+        "acquired_count": 18,
+        "diagnostic_instrument": [
+         "Structured Clinical Interview for DSM-IV Disorders-Clinician Version (SCID)",
+         "International Personality Disorders Examination",
+         "Conners' Adult ADHD Diagnostic Interview for DSM-IV (CAADID)"
+        ],
+        "diagnostic_system": [
+         "DSM-IV"
+        ],
+        "clinical_characteristics": [
+         "Monthly alcohol use 8.91 (SD 8.44) SDU; alcohol duration 91.70 (56.77) months."
+        ],
+        "education_summary": [
+         "Years of education: mean 10.56, SD 1.91."
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel"
+        ],
+        "height_threshold_value": 0.05,
+        "height_threshold_type": [
+         "FDR-corrected p"
+        ],
+        "cluster_extent_threshold": 10,
+        "multiple_comparison_method": [
+         "FDR"
+        ],
+        "correction_scope": "whole_brain",
+        "alpha_level": 0.05
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ],
+        "repetition_time_seconds": [
+         2.0
+        ],
+        "echo_time_seconds": [
+         0.035
+        ],
+        "acquisition_voxel_size_mm": [
+         4.0
+        ],
+        "device": [
+         "Philips Medical Systems Intera Achieva"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         8.0
+        ],
+        "software": [
+         "SPM8",
+         "Matlab R2009"
+        ],
+        "steps": [
+         "Slice timing correction",
+         "Re-slicing to the first image of the time series",
+         "Affine and smoothly nonlinear normalization to an MNI EPI template",
+         "Spatial Gaussian smoothing"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "one-sample t-test",
+         "first-level (single-subject) analysis"
+        ],
+        "software": [
+         "SPM8"
+        ],
+        "hrf_model": [
+         "SPM8 canonical hemodynamic response function"
+        ],
+        "terms": {
+         "name": [
+          "task condition"
+         ],
+         "type": [
+          "categorical"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "t"
+        }
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "contrast"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "24 International Affective Picture System images: eight neutral and sixteen highly unpleasant arousing pictures",
+         "Instruction prompts and fixation cross"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "button_press",
+         "covert_response"
+        ],
+        "design_type": [
+         "block"
+        ],
+        "instructions": [
+         "Observe neutral pictures, maintain emotions elicited by negative pictures, or suppress those emotions using trained re-appraisal techniques; rate negative emotion intensity after each block."
+        ],
+        "performance_measures": [
+         "Self-rated negative emotion intensity on a 1\u20135 scale"
+        ]
+       }
+      }
+     },
+     "8jJbVuEGbBDa": {
+      "name": "CDI",
+      "features": {
+       "medical_condition": {
+        "ids": [
+         "MONDO:0005186",
+         "ONVOC:0000021",
+         "MONDO:0002046",
+         "ONVOC:0000017",
+         "MONDO:0008575"
+        ],
+        "role_ids": [
+         "primary|MONDO:0005186",
+         "primary|ONVOC:0000021",
+         "primary|MONDO:0002046",
+         "primary|ONVOC:0000017",
+         "primary|MONDO:0008575"
+        ],
+        "text": [
+         "cocaine dependence",
+         "Substance Dependence",
+         "alcohol abuse",
+         "Alcohol Abuse",
+         "nicotine dependence"
+        ]
+       },
+       "has_patients": true,
+       "has_healthy": false,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "emotion"
+        ],
+        "text": [
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "bold_response",
+       "measure_family": "functional_bold",
+       "details_type": "MassUnivariateDetails",
+       "is_meta_analysis": false,
+       "n": 17,
+       "contrast": {
+        "key": {
+         "ids": [
+          "emotion|valence:negative|vs:motor_mode:observation,stimulus:objects,valence:neutral"
+         ]
+        },
+        "set": {
+         "ids": [
+          "emotion#2116"
+         ]
+        },
+        "kind": "contrast",
+        "groups": "within",
+        "positive": {
+         "name": [
+          "Maintain"
+         ],
+         "facet": [
+          "valence:negative"
+         ]
+        },
+        "negative": {
+         "name": [
+          "Observe"
+         ],
+         "facet": [
+          "motor_mode:observation",
+          "stimulus:objects",
+          "valence:neutral"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "not_applicable",
+        "assignment_structure": "observational_cohorts",
+        "longitudinal": false
+       },
+       "groups": {
+        "age_mean": [
+         36.41
+        ],
+        "age_standard_deviation": [
+         5.99
+        ],
+        "female_count": 1,
+        "male_count": 16,
+        "female_percent": 5.882352941176471,
+        "enrolled_count": 17,
+        "acquired_count": 17,
+        "diagnostic_instrument": [
+         "Structured Clinical Interview for DSM-IV Disorders-Clinician Version (SCID)",
+         "International Personality Disorders Examination"
+        ],
+        "diagnostic_system": [
+         "DSM-IV"
+        ],
+        "clinical_characteristics": [
+         "Monthly cocaine use 18.79 (SD 27.53) g; cocaine duration 56.55 (59.02) months; cocaine abstinence 2.50 (5.59) months; monthly alcohol use 30.18 (30.64) SDU; alcohol duration 91.15 (94.79) months."
+        ],
+        "education_summary": [
+         "Years of education: mean 9.76, SD 1.71."
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel"
+        ],
+        "height_threshold_value": 0.05,
+        "height_threshold_type": [
+         "FDR-corrected p"
+        ],
+        "cluster_extent_threshold": 10,
+        "multiple_comparison_method": [
+         "FDR"
+        ],
+        "correction_scope": "whole_brain",
+        "alpha_level": 0.05
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ],
+        "repetition_time_seconds": [
+         2.0
+        ],
+        "echo_time_seconds": [
+         0.035
+        ],
+        "acquisition_voxel_size_mm": [
+         4.0
+        ],
+        "device": [
+         "Philips Medical Systems Intera Achieva"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         8.0
+        ],
+        "software": [
+         "SPM8",
+         "Matlab R2009"
+        ],
+        "steps": [
+         "Slice timing correction",
+         "Re-slicing to the first image of the time series",
+         "Affine and smoothly nonlinear normalization to an MNI EPI template",
+         "Spatial Gaussian smoothing"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "one-sample t-test",
+         "first-level (single-subject) analysis"
+        ],
+        "software": [
+         "SPM8"
+        ],
+        "hrf_model": [
+         "SPM8 canonical hemodynamic response function"
+        ],
+        "terms": {
+         "name": [
+          "task condition"
+         ],
+         "type": [
+          "categorical"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "t"
+        }
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "contrast"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "24 International Affective Picture System images: eight neutral and sixteen highly unpleasant arousing pictures",
+         "Instruction prompts and fixation cross"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "button_press",
+         "covert_response"
+        ],
+        "design_type": [
+         "block"
+        ],
+        "instructions": [
+         "Observe neutral pictures, maintain emotions elicited by negative pictures, or suppress those emotions using trained re-appraisal techniques; rate negative emotion intensity after each block."
+        ],
+        "performance_measures": [
+         "Self-rated negative emotion intensity on a 1\u20135 scale"
+        ]
+       }
+      }
+     },
+     "csNeSVWKekuB": {
+      "name": "Controls>CDI",
+      "features": {
+       "medical_condition": {
+        "ids": [
+         "MONDO:0005186",
+         "ONVOC:0000021",
+         "MONDO:0002046",
+         "ONVOC:0000017",
+         "MONDO:0008575"
+        ],
+        "role_ids": [
+         "primary|MONDO:0005186",
+         "primary|ONVOC:0000021",
+         "primary|MONDO:0002046",
+         "primary|ONVOC:0000017",
+         "primary|MONDO:0008575"
+        ],
+        "text": [
+         "cocaine dependence",
+         "Substance Dependence",
+         "alcohol abuse",
+         "Alcohol Abuse",
+         "nicotine dependence"
+        ]
+       },
+       "has_patients": true,
+       "has_healthy": false,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "emotion"
+        ],
+        "text": [
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "connectivity_strength",
+       "measure_family": "functional_bold",
+       "details_type": "ConnectivityDetails",
+       "is_meta_analysis": false,
+       "n": 35,
+       "contrast": {
+        "key": {
+         "ids": [
+          "emotion|regulation:suppress|vs:valence:negative"
+         ]
+        },
+        "set": {
+         "ids": [
+          "emotion#2532"
+         ]
+        },
+        "kind": "interaction",
+        "groups": "between",
+        "positive": {
+         "name": [
+          "Controls",
+          "Suppress"
+         ],
+         "has_patients": true,
+         "has_healthy": false,
+         "medical_condition": {
+          "ids": [
+           "MONDO:0008575",
+           "ONVOC:0000021"
+          ]
+         },
+         "facet": [
+          "regulation:suppress"
+         ]
+        },
+        "negative": {
+         "name": [
+          "CDI",
+          "Maintain"
+         ],
+         "has_patients": true,
+         "has_healthy": false,
+         "medical_condition": {
+          "ids": [
+           "MONDO:0005186",
+           "ONVOC:0000021",
+           "MONDO:0002046",
+           "ONVOC:0000017",
+           "MONDO:0008575"
+          ]
+         },
+         "facet": [
+          "valence:negative"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "not_applicable",
+        "assignment_structure": "observational_cohorts",
+        "longitudinal": false
+       },
+       "groups": {
+        "age_mean": [
+         36.41,
+         30.5
+        ],
+        "age_standard_deviation": [
+         5.99,
+         4.64
+        ],
+        "female_count": 2,
+        "male_count": 33,
+        "female_percent": 5.714285714285714,
+        "enrolled_count": 35,
+        "acquired_count": 35,
+        "diagnostic_instrument": [
+         "Structured Clinical Interview for DSM-IV Disorders-Clinician Version (SCID)",
+         "International Personality Disorders Examination",
+         "Conners' Adult ADHD Diagnostic Interview for DSM-IV (CAADID)"
+        ],
+        "diagnostic_system": [
+         "DSM-IV"
+        ],
+        "clinical_characteristics": [
+         "Monthly cocaine use 18.79 (SD 27.53) g; cocaine duration 56.55 (59.02) months; cocaine abstinence 2.50 (5.59) months; monthly alcohol use 30.18 (30.64) SDU; alcohol duration 91.15 (94.79) months.",
+         "Monthly alcohol use 8.91 (SD 8.44) SDU; alcohol duration 91.70 (56.77) months."
+        ],
+        "education_summary": [
+         "Years of education: mean 9.76, SD 1.71.",
+         "Years of education: mean 10.56, SD 1.91."
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel"
+        ],
+        "height_threshold_value": 0.005,
+        "height_threshold_type": [
+         "uncorrected p"
+        ],
+        "cluster_extent_threshold": 10,
+        "multiple_comparison_method": [
+         "none"
+        ],
+        "alpha_level": 0.005
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ],
+        "repetition_time_seconds": [
+         2.0
+        ],
+        "echo_time_seconds": [
+         0.035
+        ],
+        "acquisition_voxel_size_mm": [
+         4.0
+        ],
+        "device": [
+         "Philips Medical Systems Intera Achieva"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         8.0
+        ],
+        "software": [
+         "SPM8",
+         "Matlab R2009"
+        ],
+        "steps": [
+         "Slice timing correction",
+         "Re-slicing to the first image of the time series",
+         "Affine and smoothly nonlinear normalization to an MNI EPI template",
+         "Spatial Gaussian smoothing"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "two sample t-test",
+         "psychophysiological interactions (PPI) analysis"
+        ],
+        "software": [
+         "SPM8"
+        ],
+        "terms": {
+         "name": [
+          "group",
+          "task condition",
+          "IFG physiological factor",
+          "psychological factor"
+         ],
+         "type": [
+          "categorical",
+          "continuous"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "t"
+        }
+       },
+       "details": {
+        "connectivity_method": "ppi",
+        "inference_target": "connectivity_parameter",
+        "seed_regions": [
+         "right IFG"
+        ]
+       },
+       "regions": {
+        "name": [
+         "right IFG"
+        ],
+        "region_type": [
+         "coordinate_sphere"
+        ],
+        "definition_method": [
+         "same_study_analysis"
+        ]
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "connectivity"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "24 International Affective Picture System images: eight neutral and sixteen highly unpleasant arousing pictures",
+         "Instruction prompts and fixation cross"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "button_press",
+         "covert_response"
+        ],
+        "design_type": [
+         "block"
+        ],
+        "instructions": [
+         "Observe neutral pictures, maintain emotions elicited by negative pictures, or suppress those emotions using trained re-appraisal techniques; rate negative emotion intensity after each block."
+        ],
+        "performance_measures": [
+         "Self-rated negative emotion intensity on a 1\u20135 scale"
+        ]
+       }
+      }
+     },
+     "HrGsHj6vSSdT": {
+      "name": "CDI>Controls",
+      "features": {
+       "medical_condition": {
+        "ids": [
+         "MONDO:0005186",
+         "ONVOC:0000021",
+         "MONDO:0002046",
+         "ONVOC:0000017",
+         "MONDO:0008575"
+        ],
+        "role_ids": [
+         "primary|MONDO:0005186",
+         "primary|ONVOC:0000021",
+         "primary|MONDO:0002046",
+         "primary|ONVOC:0000017",
+         "primary|MONDO:0008575"
+        ],
+        "text": [
+         "cocaine dependence",
+         "Substance Dependence",
+         "alcohol abuse",
+         "Alcohol Abuse",
+         "nicotine dependence"
+        ]
+       },
+       "has_patients": true,
+       "has_healthy": false,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "emotion"
+        ],
+        "text": [
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "connectivity_strength",
+       "measure_family": "functional_bold",
+       "details_type": "ConnectivityDetails",
+       "is_meta_analysis": false,
+       "n": 35,
+       "contrast": {
+        "key": {
+         "ids": [
+          "emotion|valence:negative|vs:motor_mode:observation,stimulus:objects,valence:neutral"
+         ]
+        },
+        "set": {
+         "ids": [
+          "emotion#2116"
+         ]
+        },
+        "kind": "interaction",
+        "groups": "between",
+        "positive": {
+         "name": [
+          "CDI",
+          "Maintain"
+         ],
+         "has_patients": true,
+         "has_healthy": false,
+         "medical_condition": {
+          "ids": [
+           "MONDO:0005186",
+           "ONVOC:0000021",
+           "MONDO:0002046",
+           "ONVOC:0000017",
+           "MONDO:0008575"
+          ]
+         },
+         "facet": [
+          "valence:negative"
+         ]
+        },
+        "negative": {
+         "name": [
+          "Controls",
+          "Observe"
+         ],
+         "has_patients": true,
+         "has_healthy": false,
+         "medical_condition": {
+          "ids": [
+           "MONDO:0008575",
+           "ONVOC:0000021"
+          ]
+         },
+         "facet": [
+          "motor_mode:observation",
+          "stimulus:objects",
+          "valence:neutral"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "not_applicable",
+        "assignment_structure": "observational_cohorts",
+        "longitudinal": false
+       },
+       "groups": {
+        "age_mean": [
+         36.41,
+         30.5
+        ],
+        "age_standard_deviation": [
+         5.99,
+         4.64
+        ],
+        "female_count": 2,
+        "male_count": 33,
+        "female_percent": 5.714285714285714,
+        "enrolled_count": 35,
+        "acquired_count": 35,
+        "diagnostic_instrument": [
+         "Structured Clinical Interview for DSM-IV Disorders-Clinician Version (SCID)",
+         "International Personality Disorders Examination",
+         "Conners' Adult ADHD Diagnostic Interview for DSM-IV (CAADID)"
+        ],
+        "diagnostic_system": [
+         "DSM-IV"
+        ],
+        "clinical_characteristics": [
+         "Monthly cocaine use 18.79 (SD 27.53) g; cocaine duration 56.55 (59.02) months; cocaine abstinence 2.50 (5.59) months; monthly alcohol use 30.18 (30.64) SDU; alcohol duration 91.15 (94.79) months.",
+         "Monthly alcohol use 8.91 (SD 8.44) SDU; alcohol duration 91.70 (56.77) months."
+        ],
+        "education_summary": [
+         "Years of education: mean 9.76, SD 1.71.",
+         "Years of education: mean 10.56, SD 1.91."
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel"
+        ],
+        "height_threshold_value": 0.005,
+        "height_threshold_type": [
+         "uncorrected p"
+        ],
+        "cluster_extent_threshold": 10,
+        "multiple_comparison_method": [
+         "none"
+        ],
+        "alpha_level": 0.005
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ],
+        "repetition_time_seconds": [
+         2.0
+        ],
+        "echo_time_seconds": [
+         0.035
+        ],
+        "acquisition_voxel_size_mm": [
+         4.0
+        ],
+        "device": [
+         "Philips Medical Systems Intera Achieva"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         8.0
+        ],
+        "software": [
+         "SPM8",
+         "Matlab R2009"
+        ],
+        "steps": [
+         "Slice timing correction",
+         "Re-slicing to the first image of the time series",
+         "Affine and smoothly nonlinear normalization to an MNI EPI template",
+         "Spatial Gaussian smoothing"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "two sample t-test",
+         "psychophysiological interactions (PPI) analysis"
+        ],
+        "software": [
+         "SPM8"
+        ],
+        "terms": {
+         "name": [
+          "group",
+          "task condition",
+          "dlPFC physiological factor",
+          "psychological factor"
+         ],
+         "type": [
+          "categorical",
+          "continuous"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "t"
+        }
+       },
+       "details": {
+        "connectivity_method": "ppi",
+        "inference_target": "connectivity_parameter",
+        "seed_regions": [
+         "right dlPFC"
+        ]
+       },
+       "regions": {
+        "name": [
+         "right dlPFC"
+        ],
+        "region_type": [
+         "coordinate_sphere"
+        ],
+        "definition_method": [
+         "same_study_analysis"
+        ]
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "connectivity"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "24 International Affective Picture System images: eight neutral and sixteen highly unpleasant arousing pictures",
+         "Instruction prompts and fixation cross"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "button_press",
+         "covert_response"
+        ],
+        "design_type": [
+         "block"
+        ],
+        "instructions": [
+         "Observe neutral pictures, maintain emotions elicited by negative pictures, or suppress those emotions using trained re-appraisal techniques; rate negative emotion intensity after each block."
+        ],
+        "performance_measures": [
+         "Self-rated negative emotion intensity on a 1\u20135 scale"
+        ]
+       }
+      }
+     },
+     "hz6QgP68GAow": {
+      "name": "CDI>Controls",
+      "features": {
+       "medical_condition": {
+        "ids": [
+         "MONDO:0005186",
+         "ONVOC:0000021",
+         "MONDO:0002046",
+         "ONVOC:0000017",
+         "MONDO:0008575"
+        ],
+        "role_ids": [
+         "primary|MONDO:0005186",
+         "primary|ONVOC:0000021",
+         "primary|MONDO:0002046",
+         "primary|ONVOC:0000017",
+         "primary|MONDO:0008575"
+        ],
+        "text": [
+         "cocaine dependence",
+         "Substance Dependence",
+         "alcohol abuse",
+         "Alcohol Abuse",
+         "nicotine dependence"
+        ]
+       },
+       "has_patients": true,
+       "has_healthy": false,
+       "species": [
+        "human"
+       ],
+       "task": {
+        "ids": [
+         "hedtsk_emotion_regulation"
+        ],
+        "family_ids": [
+         "emotion"
+        ],
+        "text": [
+         "Emotion Regulation Task"
+        ]
+       },
+       "spatial_scope": "whole_brain",
+       "coordinate_space": "MNI",
+       "measure_type": "bold_response",
+       "measure_family": "functional_bold",
+       "details_type": "MassUnivariateDetails",
+       "is_meta_analysis": false,
+       "n": 35,
+       "contrast": {
+        "key": {
+         "ids": [
+          "emotion|valence:negative|vs:motor_mode:observation,stimulus:objects,valence:neutral"
+         ]
+        },
+        "set": {
+         "ids": [
+          "emotion#2116"
+         ]
+        },
+        "kind": "interaction",
+        "groups": "between",
+        "positive": {
+         "name": [
+          "CDI",
+          "Maintain"
+         ],
+         "has_patients": true,
+         "has_healthy": false,
+         "medical_condition": {
+          "ids": [
+           "MONDO:0005186",
+           "ONVOC:0000021",
+           "MONDO:0002046",
+           "ONVOC:0000017",
+           "MONDO:0008575"
+          ]
+         },
+         "facet": [
+          "valence:negative"
+         ]
+        },
+        "negative": {
+         "name": [
+          "Controls",
+          "Observe"
+         ],
+         "has_patients": true,
+         "has_healthy": false,
+         "medical_condition": {
+          "ids": [
+           "MONDO:0008575",
+           "ONVOC:0000021"
+          ]
+         },
+         "facet": [
+          "motor_mode:observation",
+          "stimulus:objects",
+          "valence:neutral"
+         ]
+        }
+       },
+       "design": {
+        "allocation": "not_applicable",
+        "assignment_structure": "observational_cohorts",
+        "longitudinal": false
+       },
+       "groups": {
+        "age_mean": [
+         36.41,
+         30.5
+        ],
+        "age_standard_deviation": [
+         5.99,
+         4.64
+        ],
+        "female_count": 2,
+        "male_count": 33,
+        "female_percent": 5.714285714285714,
+        "enrolled_count": 35,
+        "acquired_count": 35,
+        "diagnostic_instrument": [
+         "Structured Clinical Interview for DSM-IV Disorders-Clinician Version (SCID)",
+         "International Personality Disorders Examination",
+         "Conners' Adult ADHD Diagnostic Interview for DSM-IV (CAADID)"
+        ],
+        "diagnostic_system": [
+         "DSM-IV"
+        ],
+        "clinical_characteristics": [
+         "Monthly cocaine use 18.79 (SD 27.53) g; cocaine duration 56.55 (59.02) months; cocaine abstinence 2.50 (5.59) months; monthly alcohol use 30.18 (30.64) SDU; alcohol duration 91.15 (94.79) months.",
+         "Monthly alcohol use 8.91 (SD 8.44) SDU; alcohol duration 91.70 (56.77) months."
+        ],
+        "education_summary": [
+         "Years of education: mean 9.76, SD 1.71.",
+         "Years of education: mean 10.56, SD 1.91."
+        ]
+       },
+       "inference_settings": {
+        "inference_level": [
+         "voxel"
+        ],
+        "height_threshold_value": 0.005,
+        "height_threshold_type": [
+         "uncorrected p"
+        ],
+        "cluster_extent_threshold": 10,
+        "multiple_comparison_method": [
+         "none"
+        ],
+        "alpha_level": 0.005
+       },
+       "acquisitions": {
+        "modality": [
+         "fmri"
+        ],
+        "magnetic_field_strength_tesla": [
+         3.0
+        ],
+        "repetition_time_seconds": [
+         2.0
+        ],
+        "echo_time_seconds": [
+         0.035
+        ],
+        "acquisition_voxel_size_mm": [
+         4.0
+        ],
+        "device": [
+         "Philips Medical Systems Intera Achieva"
+        ]
+       },
+       "preprocessing": {
+        "smoothing_fwhm_mm": [
+         8.0
+        ],
+        "software": [
+         "SPM8",
+         "Matlab R2009"
+        ],
+        "steps": [
+         "Slice timing correction",
+         "Re-slicing to the first image of the time series",
+         "Affine and smoothly nonlinear normalization to an MNI EPI template",
+         "Spatial Gaussian smoothing"
+        ]
+       },
+       "model_estimation": {
+        "model_family": [
+         "glm"
+        ],
+        "model_type": [
+         "two-sample t-tests",
+         "first-level (single-subject) analysis"
+        ],
+        "software": [
+         "SPM8"
+        ],
+        "hrf_model": [
+         "SPM8 canonical hemodynamic response function"
+        ],
+        "terms": {
+         "name": [
+          "group",
+          "task condition"
+         ],
+         "type": [
+          "categorical"
+         ]
+        }
+       },
+       "effect": {
+        "statistic": {
+         "family": "t"
+        }
+       },
+       "coordinate_sets": {
+        "role": [
+         "result"
+        ],
+        "result_kind": [
+         "contrast"
+        ]
+       },
+       "tasks": {
+        "stimuli": [
+         "24 International Affective Picture System images: eight neutral and sixteen highly unpleasant arousing pictures",
+         "Instruction prompts and fixation cross"
+        ],
+        "stimulus_modality": [
+         "visual"
+        ],
+        "response_modality": [
+         "button_press",
+         "covert_response"
+        ],
+        "design_type": [
+         "block"
+        ],
+        "instructions": [
+         "Observe neutral pictures, maintain emotions elicited by negative pictures, or suppress those emotions using trained re-appraisal techniques; rate negative emotion intensity after each block."
+        ],
+        "performance_measures": [
+         "Self-rated negative emotion intensity on a 1\u20135 scale"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "zuZ7LNrZamLB": {
+   "fetched_at": "2026-12-04T19:46:16.358220",
+   "studies": {}
+  }
+ }
+}
