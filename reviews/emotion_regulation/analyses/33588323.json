@@ -1,0 +1,372 @@
+{
+ "pmid": "33588323",
+ "tables": [
+  {
+   "table_id": "t0005",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 7,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 7
+  },
+  {
+   "table_id": "t0010",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 10,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 10
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "33588323-f93KJgwxzgd6",
+   "table_id": "t0005",
+   "table_label": "t0005",
+   "table_caption": "",
+   "name": "MDD",
+   "description": "Analysis 33588323-f93KJgwxzgd6: MDD\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using AFNI 3dClustSim; p < 0.05; cluster extent 64; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 negative and 20 positive emotional scenes from the International Affective Picture System; instructions: Attend to scenes or actively alter feelings. For reduce-negative: acknowledge that the scene is negative, it does not affect you, things do not stay this bad, and the scene does not reflect the whole world. For enhance-positive: acknow...\n  Participants: n = 73; patients; age mean 19.85, sd 1.63, min 16.0, max 23.0; 39 female, 0 male; DSM-IV; Structured Clinical Interview for Diagnosis, DSM-IV (Axis I, SCID-CV); urine screen; 37 participants met criteria for a major depressive episode: 32 current and five within the preceding 12 months. The remaining 40 had no current or past depressive episode.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: linear mixed effects (LME); first level general linear model; terms: MDD diagnosis; cannabis use; Medication use; age; number of alcoholic drinks consumed in the last 28 days; task condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0005)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -64.0,
+      -28.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 11.11
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33588323-fyJVuSjHuzj6",
+   "table_id": "t0005",
+   "table_label": "t0005",
+   "table_caption": "",
+   "name": "Condition",
+   "description": "Analysis 33588323-fyJVuSjHuzj6: Condition\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using AFNI 3dClustSim; p < 0.05; cluster extent 64; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 negative and 20 positive emotional scenes from the International Affective Picture System; instructions: Attend to scenes or actively alter feelings. For reduce-negative: acknowledge that the scene is negative, it does not affect you, things do not stay this bad, and the scene does not reflect the whole world. For enhance-positive: acknow...\n  Participants: n = 73; patients; age mean 19.85, sd 1.63, min 16.0, max 23.0; 39 female, 0 male; DSM-IV; Structured Clinical Interview for Diagnosis, DSM-IV (Axis I, SCID-CV); urine screen; 37 participants met criteria for a major depressive episode: 32 current and five within the preceding 12 months. The remaining 40 had no current or past depressive episode.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: linear mixed effects (LME); first level general linear model; terms: MDD diagnosis; cannabis use; Medication use; age; number of alcoholic drinks consumed in the last 28 days; task condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t0005)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -60.0,
+      -32.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 2.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      4.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 1.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      0.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 4.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      64.0,
+      -52.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 1.37
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33588323-5xA27zH7Fehj",
+   "table_id": "t0005",
+   "table_label": "t0005",
+   "table_caption": "",
+   "name": "Condition × MDD",
+   "description": "Analysis 33588323-5xA27zH7Fehj: Condition × MDD\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using AFNI 3dClustSim; p < 0.05; cluster extent 64; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 negative and 20 positive emotional scenes from the International Affective Picture System; instructions: Attend to scenes or actively alter feelings. For reduce-negative: acknowledge that the scene is negative, it does not affect you, things do not stay this bad, and the scene does not reflect the whole world. For enhance-positive: acknow...\n  Participants: n = 73; patients; age mean 19.85, sd 1.63, min 16.0, max 23.0; 39 female, 0 male; DSM-IV; Structured Clinical Interview for Diagnosis, DSM-IV (Axis I, SCID-CV); urine screen; 37 participants met criteria for a major depressive episode: 32 current and five within the preceding 12 months. The remaining 40 had no current or past depressive episode.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: linear mixed effects (LME); first level general linear model; terms: MDD diagnosis; cannabis use; Medication use; age; number of alcoholic drinks consumed in the last 28 days; task condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0005)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -68.0,
+      -20.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 9.25
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33588323-tLnStDrw9HkU",
+   "table_id": "t0005",
+   "table_label": "t0005",
+   "table_caption": "",
+   "name": "Condition × Cannabis use",
+   "description": "Analysis 33588323-tLnStDrw9HkU: Condition × Cannabis use\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using AFNI 3dClustSim; p < 0.05; cluster extent 64; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 negative and 20 positive emotional scenes from the International Affective Picture System; instructions: Attend to scenes or actively alter feelings. For reduce-negative: acknowledge that the scene is negative, it does not affect you, things do not stay this bad, and the scene does not reflect the whole world. For enhance-positive: acknow...\n  Participants: n = 73; patients; age mean 19.85, sd 1.63, min 16.0, max 23.0; 39 female, 0 male; DSM-IV; Structured Clinical Interview for Diagnosis, DSM-IV (Axis I, SCID-CV); urine screen; 37 participants met criteria for a major depressive episode: 32 current and five within the preceding 12 months. The remaining 40 had no current or past depressive episode.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: linear mixed effects (LME); first level general linear model; terms: MDD diagnosis; cannabis use; Medication use; age; number of alcoholic drinks consumed in the last 28 days; task condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0005)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -56.0,
+      4.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 6.46
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33588323-aABcRqDKL3mE",
+   "table_id": "t0010",
+   "table_label": "t0010",
+   "table_caption": "",
+   "name": "ERQ score",
+   "description": "Analysis 33588323-aABcRqDKL3mE: ERQ score\n  Contrast: omnibus, within-group\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using AFNI 3dClustSim; p < 0.05; cluster extent 64; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 negative and 20 positive emotional scenes from the International Affective Picture System; instructions: Attend to scenes or actively alter feelings. For reduce-negative: acknowledge that the scene is negative, it does not affect you, things do not stay this bad, and the scene does not reflect the whole world. For enhance-positive: acknow...\n  Participants: n = 71; patients; age mean 19.85, sd 1.63, min 16.0, max 23.0; 39 female, 0 male; DSM-IV; Structured Clinical Interview for Diagnosis, DSM-IV (Axis I, SCID-CV); urine screen; 37 participants met criteria for a major depressive episode: 32 current and five within the preceding 12 months. The remaining 40 had no current or past depressive episode.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: LME model; first level general linear model; terms: ERQ score; condition × ERQ score; age; alcohol; medication use; task condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t0010)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -4.0,
+      -72.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 16.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      60.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 10.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -60.0,
+      -32.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -44.0,
+      40.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 6.42
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33588323-YHy5EdeZzf55",
+   "table_id": "t0010",
+   "table_label": "t0010",
+   "table_caption": "",
+   "name": "HAM-D score",
+   "description": "Analysis 33588323-YHy5EdeZzf55: HAM-D score\n  Contrast: omnibus, within-group\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using AFNI 3dClustSim; p < 0.05; cluster extent 64; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 negative and 20 positive emotional scenes from the International Affective Picture System; instructions: Attend to scenes or actively alter feelings. For reduce-negative: acknowledge that the scene is negative, it does not affect you, things do not stay this bad, and the scene does not reflect the whole world. For enhance-positive: acknow...\n  Participants: n = 28; patients; DSM-IV; Structured Clinical Interview for Diagnosis, DSM-IV (Axis I, SCID-CV); Active MDD diagnosis.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: LME model; first level general linear model; terms: HAM-D score; condition × HAM-D score; age; alcohol; medication; task condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t0010)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -56.0,
+      0.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 7.38
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -44.0,
+      16.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 20.08
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      -12.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 7.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -60.0,
+      -16.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 7.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      12.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.26
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33588323-SnxUtVREXsAR",
+   "table_id": "t0010",
+   "table_label": "t0010",
+   "table_caption": "",
+   "name": "Age of Onset",
+   "description": "Analysis 33588323-SnxUtVREXsAR: Age of Onset\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using AFNI 3dClustSim; p < 0.05; cluster extent 64; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 negative and 20 positive emotional scenes from the International Affective Picture System; instructions: Attend to scenes or actively alter feelings. For reduce-negative: acknowledge that the scene is negative, it does not affect you, things do not stay this bad, and the scene does not reflect the whole world. For enhance-positive: acknow...\n  Participants: n = 34; patients; DSM-IV; Structured Clinical Interview for Diagnosis, DSM-IV (Axis I, SCID-CV); urine screen; Frequent cannabis use, defined as at least four times per week for at least three months preceding the study.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: LME model; first level general linear model; terms: age of onset; condition × age of onset; age; alcohol; medication; task condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -36.0,
+      -56.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 6.68
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "cf32b643bdcc979b",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/33588323.analyses.json",
+  "sha256": "3d4357c86d2e8b4f"
+ }
+}

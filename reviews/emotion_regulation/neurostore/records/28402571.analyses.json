@@ -1,0 +1,484 @@
+{
+ "neurostore": {
+  "base_study_id": "gSc3qQ2Hp4qo",
+  "version_id": "9E5YP24wrRM8",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:46:41.819329+00:00"
+ },
+ "analyses": [
+  {
+   "key": "TEeLNwU9RzzR",
+   "name": "Worry > Accept",
+   "description": null,
+   "table_id": "nsx025-t2",
+   "points": [
+    {
+     "coordinates": [
+      26.0,
+      2.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.9,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      -12.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.39,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      30.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.99,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      -10.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.43,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -56.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.19,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      -52.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.24,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -64.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.79,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      -62.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.97,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      -54.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.69,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      -56.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.61,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 28402571-TEeLNwU9RzzR: Worry > Accept\n  Contrast: Worry > Accept [contrast, within-group]\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Small-volume correction with AFNI 3dClustSim Monte Carlo simulation; amygdala P < 0.01 and k \u2265 10, cortical P < 0.005; additional moderate-to-large effect-size requirement.; cluster-level\n  Regions: a priori ROIs (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Thirty-six personally relevant worry statements per participant, generated from interviews using the Catastrophic Interview Technique, edited to 6\u20138 syllables and phrased as What if\u2026? questions; Fixation cross; instructions: Observe and accept; Don\u2019t think or feel; Worry as usual.\n  Participants: n = 21; patients; age mean 29.48, sd 8.44; 21 female, 0 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV\u2014Lifetime Version (ADIS-IV-L); Mini-ADIS-IV; Generalized Anxiety Disorder Questionnaire 4th Edition (GAD-Q-IV)\n  Medical condition: primary: generalized anxiety disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level flexible factorial model; First level fixed-effects general linear modeling; terms: regulation condition; phase of regulation; Statement, Rate and Fixation blocks; Movement and artifact parameters\n  Coordinate space: MNI\n  Reported peaks: 10 (Table nsx025-t2)"
+  },
+  {
+   "key": "EqWUkGrkbfiy",
+   "name": "Accept > Worry",
+   "description": null,
+   "table_id": "nsx025-t2",
+   "points": [
+    {
+     "coordinates": [
+      14.0,
+      26.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.83,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      40.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.6,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 28402571-EqWUkGrkbfiy: Accept > Worry\n  Contrast: Accept > Worry [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Small-volume correction with AFNI 3dClustSim Monte Carlo simulation; amygdala P < 0.01 and k \u2265 10, cortical P < 0.005; additional moderate-to-large effect-size requirement.; cluster-level\n  Regions: a priori ROIs (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Thirty-six personally relevant worry statements per participant, generated from interviews using the Catastrophic Interview Technique, edited to 6\u20138 syllables and phrased as What if\u2026? questions; Fixation cross; instructions: Observe and accept; Don\u2019t think or feel; Worry as usual.\n  Participants: n = 21; patients; age mean 29.48, sd 8.44; 21 female, 0 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV\u2014Lifetime Version (ADIS-IV-L); Mini-ADIS-IV; Generalized Anxiety Disorder Questionnaire 4th Edition (GAD-Q-IV)\n  Medical condition: primary: generalized anxiety disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level flexible factorial model; First level fixed-effects general linear modeling; terms: regulation condition; phase of regulation; Statement, Rate and Fixation blocks; Movement and artifact parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table nsx025-t2)"
+  },
+  {
+   "key": "xsDVnZieUpr7",
+   "name": "Worry > Suppress",
+   "description": null,
+   "table_id": "nsx025-t3",
+   "points": [
+    {
+     "coordinates": [
+      30.0,
+      -8.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.42,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -36.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.06,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 28402571-xsDVnZieUpr7: Worry > Suppress\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table nsx025-t3)"
+  },
+  {
+   "key": "Yx5VncSkLVPZ",
+   "name": "Suppress > Worry",
+   "description": null,
+   "table_id": "nsx025-t3",
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      18.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.7,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      6.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.7,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      58.0,
+      16.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.92,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      8.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.51,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      28.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.94,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      10.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.58,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 28402571-Yx5VncSkLVPZ: Suppress > Worry\n  Contrast: Suppress > Worry [contrast, within-group]\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Small-volume correction with AFNI 3dClustSim Monte Carlo simulation; amygdala P < 0.01 and k \u2265 10, cortical P < 0.005; additional moderate-to-large effect-size requirement.; cluster-level\n  Regions: a priori ROIs (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Thirty-six personally relevant worry statements per participant, generated from interviews using the Catastrophic Interview Technique, edited to 6\u20138 syllables and phrased as What if\u2026? questions; Fixation cross; instructions: Observe and accept; Don\u2019t think or feel; Worry as usual.\n  Participants: n = 21; patients; age mean 29.48, sd 8.44; 21 female, 0 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV\u2014Lifetime Version (ADIS-IV-L); Mini-ADIS-IV; Generalized Anxiety Disorder Questionnaire 4th Edition (GAD-Q-IV)\n  Medical condition: primary: generalized anxiety disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level flexible factorial model; First level fixed-effects general linear modeling; terms: regulation condition; phase of regulation; Statement, Rate and Fixation blocks; Movement and artifact parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table nsx025-t3)"
+  },
+  {
+   "key": "3ZfY7T7BHB6V",
+   "name": "Suppress > Accept",
+   "description": null,
+   "table_id": "nsx025-t4",
+   "points": [
+    {
+     "coordinates": [
+      -40.0,
+      -14.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.65,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      8.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.21,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      4.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.27,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      52.0,
+      14.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.06,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      6.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.73,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 28402571-3ZfY7T7BHB6V: Suppress > Accept\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table nsx025-t4)"
+  },
+  {
+   "key": "qnQ9r3tqv8cM",
+   "name": "Accept > Suppress",
+   "description": null,
+   "table_id": "nsx025-t4",
+   "points": [
+    {
+     "coordinates": [
+      16.0,
+      32.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.64,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -14.0,
+      38.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.03,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      14.0,
+      42.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.57,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      16.0,
+      8.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.57,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      9.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.62,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 28402571-qnQ9r3tqv8cM: Accept > Suppress\n  Contrast: Accept > Suppress [contrast, within-group]\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Small-volume correction with AFNI 3dClustSim Monte Carlo simulation; amygdala P < 0.01 and k \u2265 10, cortical P < 0.005; additional moderate-to-large effect-size requirement.; cluster-level\n  Regions: a priori ROIs (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Thirty-six personally relevant worry statements per participant, generated from interviews using the Catastrophic Interview Technique, edited to 6\u20138 syllables and phrased as What if\u2026? questions; Fixation cross; instructions: Observe and accept; Don\u2019t think or feel; Worry as usual.\n  Participants: n = 21; patients; age mean 29.48, sd 8.44; 21 female, 0 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV\u2014Lifetime Version (ADIS-IV-L); Mini-ADIS-IV; Generalized Anxiety Disorder Questionnaire 4th Edition (GAD-Q-IV)\n  Medical condition: primary: generalized anxiety disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level flexible factorial model; First level fixed-effects general linear modeling; terms: regulation condition; phase of regulation; Statement, Rate and Fixation blocks; Movement and artifact parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table nsx025-t4)"
+  }
+ ]
+}

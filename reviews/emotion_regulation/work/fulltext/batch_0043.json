@@ -1,0 +1,218 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0043",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0043.out.jsonl",
+ "items": [
+  {
+   "pmid": "22998631",
+   "title": "Neural mechanisms of subclinical depressive symptoms in women: a pilot functional brain imaging study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/22998631/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/22998631/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "22998631-TQES3Ym58rEj",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Sad Reappraise > Sad View",
+     "description": "Analysis 22998631-TQES3Ym58rEj: Sad Reappraise > Sad View\n  Contrast: Sad-Reappraise > Sad-View [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; z < 2.3; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad and neutral images; Auditory instructions; instructions: Reappraise, distract, or view images according to the auditory instruction; report ER success on a four-point scale or indicate no emotion.\n  Participants: n = 12; patients; age mean 23.3, sd 4.3; 12 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV, Patient Version, with Psychotic Screen (SCID); Beck Depression Inventory-II; BDI mean 11.33 (SD 10.21, range 0–26) on the resting-state and WOF scan day; mean 9.92 (SD 9.02, range 0–24) on the ER scan day.\n  Medical condition: Subclinical depressive symptoms without MDD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed effects analysis; general linear model; terms: ER response type\n  Coordinate space: MNI\n  Reported peaks: 10 (Table t1)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "22998631-V3tRzkH5pdnn",
+     "table_id": "t10",
+     "table_label": "t10",
+     "table_caption": "",
+     "name": "Clusters showing significant activation during the outcome phase on non-win trials of the Wheel of Fortune task",
+     "description": "Analysis 22998631-V3tRzkH5pdnn: Clusters showing significant activation during the outcome phase on non-win trials of the Wheel of Fortune task\n  Contrast: non-win > control [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; z < 2.3; cluster extent 10; voxel-level\n  Task: Reward Processing Task (unspecified); design: event related; stimuli: Segmented wheel of fortune; Monetary amounts and cumulative winnings; Pictorial Likert scale; instructions: Select a wheel segment, rate certainty of winning, and rate feelings after the outcome.\n  Participants: n = 12; patients; age mean 23.3, sd 4.3; 12 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV, Patient Version, with Psychotic Screen (SCID); Beck Depression Inventory-II; BDI mean 11.33 (SD 10.21, range 0–26) on the resting-state and WOF scan day; mean 9.92 (SD 9.02, range 0–24) on the ER scan day.\n  Medical condition: Subclinical depressive symptoms without MDD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed effects analysis; general linear model; terms: WOF response type\n  Coordinate space: MNI\n  Reported peaks: 25 (Table t10)",
+     "n_points": 25
+    },
+    {
+     "analysis_id": "22998631-kKWoyBtNj4er",
+     "table_id": "t11",
+     "table_label": "t11",
+     "table_caption": "",
+     "name": "Clusters inversely associated with BDI scores during the outcome phase of the Wheel of Fortune task",
+     "description": "Analysis 22998631-kKWoyBtNj4er: Clusters inversely associated with BDI scores during the outcome phase of the Wheel of Fortune task\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; z < 2.3; cluster extent 10; voxel-level\n  Task: Reward Processing Task (unspecified); design: event related; stimuli: Segmented wheel of fortune; Monetary amounts and cumulative winnings; Pictorial Likert scale; instructions: Select a wheel segment, rate certainty of winning, and rate feelings after the outcome.\n  Participants: n = 12; patients; age mean 23.3, sd 4.3; 12 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV, Patient Version, with Psychotic Screen (SCID); Beck Depression Inventory-II; BDI mean 11.33 (SD 10.21, range 0–26) on the resting-state and WOF scan day; mean 9.92 (SD 9.02, range 0–24) on the ER scan day.\n  Medical condition: Subclinical depressive symptoms without MDD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group-level models, with mean-centered BDI scores as regressors; general linear model; terms: BDI scores; WOF response type\n  Coordinate space: MNI\n  Reported peaks: 16 (Table t11)",
+     "n_points": 16
+    },
+    {
+     "analysis_id": "22998631-MbSeU9EyBA9J",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Sad Reappraise > Sad View",
+     "description": "Analysis 22998631-MbSeU9EyBA9J: Sad Reappraise > Sad View\n  Contrast: Sad-Reappraise > Sad-View [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; z < 2.3; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad and neutral images; Auditory instructions; instructions: Reappraise, distract, or view images according to the auditory instruction; report ER success on a four-point scale or indicate no emotion.\n  Participants: n = 12; patients; age mean 23.3, sd 4.3; 12 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV, Patient Version, with Psychotic Screen (SCID); Beck Depression Inventory-II; BDI mean 11.33 (SD 10.21, range 0–26) on the resting-state and WOF scan day; mean 9.92 (SD 9.02, range 0–24) on the ER scan day.\n  Medical condition: Subclinical depressive symptoms without MDD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group-level models, with mean-centered BDI scores as regressors; general linear model; terms: BDI scores; ER response type\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "22998631-qPHrhsosW4nM",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Sad Distract > Sad View",
+     "description": "Analysis 22998631-qPHrhsosW4nM: Sad Distract > Sad View\n  Contrast: Sad-Distract > Sad-View [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; z < 2.3; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad and neutral images; Auditory instructions; instructions: Reappraise, distract, or view images according to the auditory instruction; report ER success on a four-point scale or indicate no emotion.\n  Participants: n = 12; patients; age mean 23.3, sd 4.3; 12 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV, Patient Version, with Psychotic Screen (SCID); Beck Depression Inventory-II; BDI mean 11.33 (SD 10.21, range 0–26) on the resting-state and WOF scan day; mean 9.92 (SD 9.02, range 0–24) on the ER scan day.\n  Medical condition: Subclinical depressive symptoms without MDD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed effects analysis; general linear model; terms: ER response type\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t3)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "22998631-vhmVY2ZwcQwm",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "Sad Distract > Sad View",
+     "description": "Analysis 22998631-vhmVY2ZwcQwm: Sad Distract > Sad View\n  Contrast: Sad-Distract > Sad-View [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; z < 2.3; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad and neutral images; Auditory instructions; instructions: Reappraise, distract, or view images according to the auditory instruction; report ER success on a four-point scale or indicate no emotion.\n  Participants: n = 12; patients; age mean 23.3, sd 4.3; 12 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV, Patient Version, with Psychotic Screen (SCID); Beck Depression Inventory-II; BDI mean 11.33 (SD 10.21, range 0–26) on the resting-state and WOF scan day; mean 9.92 (SD 9.02, range 0–24) on the ER scan day.\n  Medical condition: Subclinical depressive symptoms without MDD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group-level models, with mean-centered BDI scores as regressors; general linear model; terms: BDI scores; ER response type\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t4)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "22998631-yKd588McMT4f",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "Clusters showing significant connectivity with the precuneus seed region during the resting state scan",
+     "description": "Analysis 22998631-yKd588McMT4f: Clusters showing significant connectivity with the precuneus seed region during the resting state scan\n  Contrast: parametric modulation, within-group\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions precuneus\n  Model fit over: whole brain\n  Thresholding: none; z < 2.9; cluster extent 10; voxel-level\n  Regions: precuneus (defined by prior literature)\n  Task: Rest Task; design: continuous; instructions: Close their eyes and relax but not fall asleep.\n  Participants: n = 12; patients; age mean 23.3, sd 4.3; 12 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV, Patient Version, with Psychotic Screen (SCID); Beck Depression Inventory-II; BDI mean 11.33 (SD 10.21, range 0–26) on the resting-state and WOF scan day; mean 9.92 (SD 9.02, range 0–24) on the ER scan day.\n  Medical condition: Subclinical depressive symptoms without MDD\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level model; GLM; terms: precuneus seed timecourse; motion parameters\n  Coordinate space: MNI\n  Reported peaks: 15 (Table t5)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "22998631-8rESpDGZyy46",
+     "table_id": "t6",
+     "table_label": "t6",
+     "table_caption": "",
+     "name": "Clusters directly associated with BDI scores during the resting state scan",
+     "description": "Analysis 22998631-8rESpDGZyy46: Clusters directly associated with BDI scores during the resting state scan\n  Contrast: cross subject regression, within-group\n  Result: association\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions precuneus\n  Model fit over: whole brain\n  Thresholding: none; z < 2.9; cluster extent 10; voxel-level\n  Regions: precuneus (defined by prior literature)\n  Task: Rest Task; design: continuous; instructions: Close their eyes and relax but not fall asleep.\n  Participants: n = 12; patients; age mean 23.3, sd 4.3; 12 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV, Patient Version, with Psychotic Screen (SCID); Beck Depression Inventory-II; BDI mean 11.33 (SD 10.21, range 0–26) on the resting-state and WOF scan day; mean 9.92 (SD 9.02, range 0–24) on the ER scan day.\n  Medical condition: Subclinical depressive symptoms without MDD\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group-level models, with mean-centered BDI scores as regressors; GLM; terms: BDI scores; precuneus seed timecourse; motion parameters\n  Coordinate space: MNI\n  Reported peaks: 20 (Table t6)",
+     "n_points": 20
+    },
+    {
+     "analysis_id": "22998631-DM5zXCrC7DKG",
+     "table_id": "t7",
+     "table_label": "t7",
+     "table_caption": "",
+     "name": "Clusters showing significant activation during the selection phase of the Wheel of Fortune task",
+     "description": "Analysis 22998631-DM5zXCrC7DKG: Clusters showing significant activation during the selection phase of the Wheel of Fortune task\n  Contrast: selection > control [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; z < 2.3; cluster extent 10; voxel-level\n  Task: Reward Processing Task (unspecified); design: event related; stimuli: Segmented wheel of fortune; Monetary amounts and cumulative winnings; Pictorial Likert scale; instructions: Select a wheel segment, rate certainty of winning, and rate feelings after the outcome.\n  Participants: n = 12; patients; age mean 23.3, sd 4.3; 12 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV, Patient Version, with Psychotic Screen (SCID); Beck Depression Inventory-II; BDI mean 11.33 (SD 10.21, range 0–26) on the resting-state and WOF scan day; mean 9.92 (SD 9.02, range 0–24) on the ER scan day.\n  Medical condition: Subclinical depressive symptoms without MDD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed effects analysis; general linear model; terms: WOF response type\n  Coordinate space: MNI\n  Reported peaks: 11 (Table t7)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "22998631-VhLfPKifyM9h",
+     "table_id": "t8",
+     "table_label": "t8",
+     "table_caption": "",
+     "name": "Clusters showing significant activation during the anticipation phase of the Wheel of Fortune task",
+     "description": "Analysis 22998631-VhLfPKifyM9h: Clusters showing significant activation during the anticipation phase of the Wheel of Fortune task\n  Contrast: anticipation > control [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; z < 2.3; cluster extent 10; voxel-level\n  Task: Reward Processing Task (unspecified); design: event related; stimuli: Segmented wheel of fortune; Monetary amounts and cumulative winnings; Pictorial Likert scale; instructions: Select a wheel segment, rate certainty of winning, and rate feelings after the outcome.\n  Participants: n = 12; patients; age mean 23.3, sd 4.3; 12 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV, Patient Version, with Psychotic Screen (SCID); Beck Depression Inventory-II; BDI mean 11.33 (SD 10.21, range 0–26) on the resting-state and WOF scan day; mean 9.92 (SD 9.02, range 0–24) on the ER scan day.\n  Medical condition: Subclinical depressive symptoms without MDD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed effects analysis; general linear model; terms: WOF response type\n  Coordinate space: MNI\n  Reported peaks: 12 (Table t8)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "22998631-eETRW3US9KWS",
+     "table_id": "t9",
+     "table_label": "t9",
+     "table_caption": "",
+     "name": "Clusters showing significant activation during the outcome phase on win trials of the Wheel of Fortune task",
+     "description": "Analysis 22998631-eETRW3US9KWS: Clusters showing significant activation during the outcome phase on win trials of the Wheel of Fortune task\n  Contrast: win > control [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; z < 2.3; cluster extent 10; voxel-level\n  Task: Reward Processing Task (unspecified); design: event related; stimuli: Segmented wheel of fortune; Monetary amounts and cumulative winnings; Pictorial Likert scale; instructions: Select a wheel segment, rate certainty of winning, and rate feelings after the outcome.\n  Participants: n = 12; patients; age mean 23.3, sd 4.3; 12 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV, Patient Version, with Psychotic Screen (SCID); Beck Depression Inventory-II; BDI mean 11.33 (SD 10.21, range 0–26) on the resting-state and WOF scan day; mean 9.92 (SD 9.02, range 0–24) on the ER scan day.\n  Medical condition: Subclinical depressive symptoms without MDD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed effects analysis; general linear model; terms: WOF response type\n  Coordinate space: MNI\n  Reported peaks: 18 (Table t9)",
+     "n_points": 18
+    }
+   ]
+  },
+  {
+   "pmid": "23111120",
+   "title": "Prefrontal dysfunction during emotion regulation in generalized anxiety and panic disorders.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/23111120/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/23111120/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "23111120-zJb8pdU88yNN",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Reappraise versus Maintain",
+     "description": "Analysis 23111120-zJb8pdU88yNN: Reappraise versus Maintain\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23111120-47ghDX2aqeC9",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "A. Maintain versus Baseline contrast",
+     "description": "Analysis 23111120-47ghDX2aqeC9: A. Maintain versus Baseline contrast\n  Contrast: Maintain > Baseline [omnibus, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Twelve negatively valenced images for each condition from the International Affective Picture System; Pixel-wise scrambled versions of each image; instructions: Maintain your emotional reaction until the picture disappears; for reappraisal, change the way that you think about the picture in order to decrease your negative emotions.\n  Participants: n = 63; patients and healthy participants; age mean 27.0; 35.0; 29.0, sd 9.0; 11.0; 7.0; 43 female, 0 male; DSM-IV; semi-structured diagnostic interview; Anxiety severity 0.8 (SD 1.2); worry 12.6 (SD 1.1); anxiety sensitivity 7.5 (SD 5.6); depression 2.1 (SD 1.2). No current or past major depressive disorder.; Two participants had comorbid major depression, two obsessive-compulsive disorder, and e...\n  Medical condition: primary: generalized anxiety disorder; panic disorder; Panic Disorder; agoraphobia; Phobia; comorbid: major depressive disorder; Depressive Disorder; obsessive-compulsive disorder; Obsessive-Compulsive Disorder; social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: linear mixed effects model; Single subject analysis of functional images; terms: group; condition; emotion rating periods; post-rating viewing period; linear trends; quadratic trends (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 24 (Table t3)",
+     "n_points": 24
+    },
+    {
+     "analysis_id": "23111120-5ioa2r5P88Cp",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "B. Reappraise versus Baseline contrast",
+     "description": "Analysis 23111120-5ioa2r5P88Cp: B. Reappraise versus Baseline contrast\n  Contrast: Reappraise > Baseline [omnibus, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Twelve negatively valenced images for each condition from the International Affective Picture System; Pixel-wise scrambled versions of each image; instructions: Maintain your emotional reaction until the picture disappears; for reappraisal, change the way that you think about the picture in order to decrease your negative emotions.\n  Participants: n = 63; patients and healthy participants; age mean 27.0; 35.0; 29.0, sd 9.0; 11.0; 7.0; 43 female, 0 male; DSM-IV; semi-structured diagnostic interview; Anxiety severity 0.8 (SD 1.2); worry 12.6 (SD 1.1); anxiety sensitivity 7.5 (SD 5.6); depression 2.1 (SD 1.2). No current or past major depressive disorder.; Two participants had comorbid major depression, two obsessive-compulsive disorder, and e...\n  Medical condition: primary: generalized anxiety disorder; panic disorder; Panic Disorder; agoraphobia; Phobia; comorbid: major depressive disorder; Depressive Disorder; obsessive-compulsive disorder; Obsessive-Compulsive Disorder; social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: linear mixed effects model; Single subject analysis of functional images; terms: group; condition; emotion rating periods; post-rating viewing period; linear trends; quadratic trends (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 7 (Table t3)",
+     "n_points": 7
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "22998631": "f4d688ceeba2154f",
+  "23111120": "edf63545be217488"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0043.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "22998631": "688fb57cc3c5a49b",
+  "23111120": "b46242ebe396c194"
+ }
+}

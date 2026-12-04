@@ -1,0 +1,135 @@
+{
+ "neurostore": {
+  "base_study_id": "LDzB4BK22Zn7",
+  "version_id": "paYJtszrzuth",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:34:46.285544+00:00"
+ },
+ "analyses": [
+  {
+   "key": "FrMn8rHtoA3w",
+   "name": "group by reappraisal interaction whole-brain analysis",
+   "description": null,
+   "table_id": "tbl0002",
+   "points": [
+    {
+     "coordinates": [
+      -9.0,
+      33.0,
+      49.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 6.39,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -37.0,
+      12.0,
+      49.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 7.72,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30071419-FrMn8rHtoA3w: group by reappraisal interaction whole-brain analysis\n  Contrast: controls (healthy participants) [interaction, between-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim, version 16.3.03; p < 0.05; cluster extent 65; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Negative images; Scrambled image; Rate Emotion (1\u20134) prompt; Reduce Emotion or Maintain Emotion cue; instructions: Reduce: interpret the image to minimize emotional response. Maintain: notice what you are feeling without trying to change it and maintain emotional reactions.\n  Participants: n = 75; patients and healthy participants; age mean 16.1; 16.0, sd 1.4; 1.5; 50 female, 25 male; Schedule for Affective Disorders and Schizophrenia for School-Age Children (KSADS-PL); Diagnostic Interview Schedule for Children version 4.0; Diagnostic Predictive Scale; Standardized CDRS-R 73.3 \u00b1 8.5; standardized RADS-2 total 66.5 \u00b1 7.1; CGAS 64 \u00b1 11.5.; Standardized CDRS-R 34.1 \u00b1 5.8; standardized...\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise ANCOVA; generalized least squares regression model; terms: group; Reappraisal Success; age; Tanner stage; socioeconomic status; sex (+4 more)\n  Coordinate space: MNI152\n  Reported peaks: 2 (Table tbl0002)"
+  },
+  {
+   "key": "af5KWcgN98yp",
+   "name": "dmPFC as a seed region",
+   "description": null,
+   "table_id": "tbl0003",
+   "points": [
+    {
+     "coordinates": [
+      47.0,
+      23.0,
+      2.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": -2.43,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -43.0,
+      30.0,
+      0.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": -2.57,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      -23.0,
+      -16.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": -2.52,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30071419-af5KWcgN98yp: dmPFC as a seed region\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table tbl0003)"
+  },
+  {
+   "key": "gMEysFvcvgxD",
+   "name": "Significant clusters in the functional connectivity analysis using dlPFC as a seed region. The results reported here are from a two-tailed t-test (MDD versus NCL).",
+   "description": null,
+   "table_id": "tbl0004",
+   "points": [
+    {
+     "coordinates": [
+      -44.0,
+      31.0,
+      2.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": -2.68,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      -26.0,
+      -14.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": -2.44,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30071419-gMEysFvcvgxD: Significant clusters in the functional connectivity analysis using dlPFC as a seed region. The results reported here are from a two-tailed t-test (MDD versus NCL).\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table tbl0004)"
+  }
+ ]
+}

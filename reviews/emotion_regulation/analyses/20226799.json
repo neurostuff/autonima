@@ -1,0 +1,900 @@
+{
+ "pmid": "20226799",
+ "tables": [
+  {
+   "table_id": "tbl1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 13,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 13
+  },
+  {
+   "table_id": "tbl2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 12,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 12
+  },
+  {
+   "table_id": "tbl3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 14,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 14
+  },
+  {
+   "table_id": "tbl4",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 11,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 11
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "20226799-NhCkMn3zJj86",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "Negative ≥ neutral",
+   "description": "Analysis 20226799-NhCkMn3zJj86: Negative ≥ neutral\n  Contrast: negative; negative-look; negative-distance > neutral; neutral-look; neutral-distance [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 85; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Pictures System (IAPS) images depicting negative and neutral interpersonal situations; Auditory maintain and suppress instructions; Relax screen; instructions: For distance, relate to the image as though personally unconnected to the pictured individuals or context, like an anthropologist or emergency room doctor main...\n  Participants: n = 16; healthy participants; age mean 31.8, sd 7.7, min 18.0, max 50.0; 9 female, 7 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID-I/P); Schedule for Interviewing DSM-IV Personality Disorders-IV (SIDP-IV)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis; General linear modeling; terms: instruction type; picture type; rating valence\n  Coordinate space: MNI\n  Reported peaks: 8 (Table tbl1)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      36.0,
+      -70.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -2.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      -48.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -50.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      54.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      32.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      26.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      -16.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.64
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "20226799-E9TSHdiZWuLZ",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "Neutral ≥ negative",
+   "description": "Analysis 20226799-E9TSHdiZWuLZ: Neutral ≥ negative\n  Contrast: neutral; neutral-look; neutral-distance > negative; negative-look; negative-distance [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 85; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Pictures System (IAPS) images depicting negative and neutral interpersonal situations; Auditory maintain and suppress instructions; Relax screen; instructions: For distance, relate to the image as though personally unconnected to the pictured individuals or context, like an anthropologist or emergency room doctor main...\n  Participants: n = 16; healthy participants; age mean 31.8, sd 7.7, min 18.0, max 50.0; 9 female, 7 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID-I/P); Schedule for Interviewing DSM-IV Personality Disorders-IV (SIDP-IV)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis; General linear modeling; terms: instruction type; picture type; rating valence\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl1)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      26.0,
+      48.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      4.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      -60.0,
+      -34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      -68.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      22.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "20226799-RbE4H9EaTCPE",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Distancing ≥ looking",
+   "description": "Analysis 20226799-RbE4H9EaTCPE: Distancing ≥ looking\n  Contrast: Distancing; negative-distance; neutral-distance > looking; negative-look; neutral-look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 85; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Pictures System (IAPS) images depicting negative and neutral interpersonal situations; Auditory maintain and suppress instructions; Relax screen; instructions: For distance, relate to the image as though personally unconnected to the pictured individuals or context, like an anthropologist or emergency room doctor main...\n  Participants: n = 16; healthy participants; age mean 31.8, sd 7.7, min 18.0, max 50.0; 9 female, 7 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID-I/P); Schedule for Interviewing DSM-IV Personality Disorders-IV (SIDP-IV)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis; General linear modeling; terms: instruction type; picture type; rating valence\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl2)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      4.0,
+      -24.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      -52.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -54.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      -18.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -62.0,
+      -42.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.57
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "20226799-D8VWSZDT9uMx",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Looking ≥ distancing",
+   "description": "Analysis 20226799-D8VWSZDT9uMx: Looking ≥ distancing\n  Contrast: Looking; negative-look; neutral-look > distancing; negative-distance; neutral-distance [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 85; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Pictures System (IAPS) images depicting negative and neutral interpersonal situations; Auditory maintain and suppress instructions; Relax screen; instructions: For distance, relate to the image as though personally unconnected to the pictured individuals or context, like an anthropologist or emergency room doctor main...\n  Participants: n = 16; healthy participants; age mean 31.8, sd 7.7, min 18.0, max 50.0; 9 female, 7 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID-I/P); Schedule for Interviewing DSM-IV Personality Disorders-IV (SIDP-IV)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis; General linear modeling; terms: instruction type; picture type; rating valence\n  Coordinate space: MNI\n  Reported peaks: 7 (Table tbl2)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      -88.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -60.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -32.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      56.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -70.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -46.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      -6.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.65
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "20226799-8Wvie5UYMSav",
+   "table_id": "tbl3",
+   "table_label": "tbl3",
+   "table_caption": "",
+   "name": "Distancing (neg - neu) ≥ looking (neg - neu)",
+   "description": "Analysis 20226799-8Wvie5UYMSav: Distancing (neg - neu) ≥ looking (neg - neu)\n  Contrast: Distancing; negative-distance; neutral-distance; neg; negative-look > looking; negative-look; neutral-look; neu; neutral-distance [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 85; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Pictures System (IAPS) images depicting negative and neutral interpersonal situations; Auditory maintain and suppress instructions; Relax screen; instructions: For distance, relate to the image as though personally unconnected to the pictured individuals or context, like an anthropologist or emergency room doctor main...\n  Participants: n = 16; healthy participants; age mean 31.8, sd 7.7, min 18.0, max 50.0; 9 female, 7 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID-I/P); Schedule for Interviewing DSM-IV Personality Disorders-IV (SIDP-IV)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis; General linear modeling; terms: instruction type; picture type; rating valence\n  Coordinate space: MNI\n  Reported peaks: 9 (Table tbl3)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      46.0,
+      -64.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -60.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -16.0,
+      -66.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      28.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -20.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      18.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      54.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      54.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      56.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.45
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "20226799-6C3s6i2CSgAh",
+   "table_id": "tbl3",
+   "table_label": "tbl3",
+   "table_caption": "",
+   "name": "Looking (neg - neu) ≥ distancing (neg - neu)",
+   "description": "Analysis 20226799-6C3s6i2CSgAh: Looking (neg - neu) ≥ distancing (neg - neu)\n  Contrast: Looking; negative-look; neutral-look; neg; negative-distance > distancing; negative-distance; neutral-distance; neu; neutral-look [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 85; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Pictures System (IAPS) images depicting negative and neutral interpersonal situations; Auditory maintain and suppress instructions; Relax screen; instructions: For distance, relate to the image as though personally unconnected to the pictured individuals or context, like an anthropologist or emergency room doctor main...\n  Participants: n = 16; healthy participants; age mean 31.8, sd 7.7, min 18.0, max 50.0; 9 female, 7 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID-I/P); Schedule for Interviewing DSM-IV Personality Disorders-IV (SIDP-IV)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis; General linear modeling; terms: instruction type; picture type; rating valence\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl3)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      4.0,
+      -84.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -44.0,
+      0.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -58.0,
+      -4.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      -14.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      -6.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.34
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "20226799-TgjPViqPC4Hj",
+   "table_id": "tbl4",
+   "table_label": "tbl4",
+   "table_caption": "",
+   "name": "Distancing ≥ looking",
+   "description": "Analysis 20226799-TgjPViqPC4Hj: Distancing ≥ looking\n  Contrast: Distancing; negative-distance; neutral-distance > looking; negative-look; neutral-look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 85; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Pictures System (IAPS) images depicting negative and neutral interpersonal situations; Auditory maintain and suppress instructions; Relax screen; instructions: For distance, relate to the image as though personally unconnected to the pictured individuals or context, like an anthropologist or emergency room doctor main...\n  Participants: n = 16; healthy participants; age mean 31.8, sd 7.7, min 18.0, max 50.0; 9 female, 7 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID-I/P); Schedule for Interviewing DSM-IV Personality Disorders-IV (SIDP-IV)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis; General linear modeling; terms: instruction type; picture type; rating valence\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tbl4)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      4.0,
+      -24.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      -56.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -56.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -58.0,
+      -52.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      62.0,
+      -36.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      56.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.85
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "20226799-LT52AoRw8bsj",
+   "table_id": "tbl4",
+   "table_label": "tbl4",
+   "table_caption": "",
+   "name": "Looking ≥ distancing",
+   "description": "Analysis 20226799-LT52AoRw8bsj: Looking ≥ distancing\n  Contrast: Looking; negative-look; neutral-look > distancing; negative-distance; neutral-distance [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 85; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Pictures System (IAPS) images depicting negative and neutral interpersonal situations; Auditory maintain and suppress instructions; Relax screen; instructions: For distance, relate to the image as though personally unconnected to the pictured individuals or context, like an anthropologist or emergency room doctor main...\n  Participants: n = 16; healthy participants; age mean 31.8, sd 7.7, min 18.0, max 50.0; 9 female, 7 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID-I/P); Schedule for Interviewing DSM-IV Personality Disorders-IV (SIDP-IV)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis; General linear modeling; terms: instruction type; picture type; rating valence\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl4)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -40.0,
+      -78.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      -72.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      -86.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -32.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      -12.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.31
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "a8131e43039ebd80",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/20226799.analyses.json",
+  "sha256": "f85da4fe6e608e65"
+ }
+}

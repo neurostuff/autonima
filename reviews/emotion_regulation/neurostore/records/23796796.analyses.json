@@ -1,0 +1,135 @@
+{
+ "neurostore": {
+  "base_study_id": "3myrCWvfLtQa",
+  "version_id": "otSEd6mPmMCR",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:38:11.883399+00:00"
+ },
+ "analyses": [
+  {
+   "key": "qi8yUr4FDXgw",
+   "name": "Clusters showing decreased activation in the rMDD relative to the control group while viewing sad>neutral images during the pre-regulation phase of the task (there were no areas with relatively increased activation in the rMDD group).",
+   "description": null,
+   "table_id": "t0010",
+   "points": [
+    {
+     "coordinates": [
+      -16.0,
+      56.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.88,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -56.0,
+      22.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.86,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      20.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.46,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      0.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.22,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -58.0,
+      -4.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.19,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23796796-qi8yUr4FDXgw: Clusters showing decreased activation in the rMDD relative to the control group while viewing sad>neutral images during the pre-regulation phase of the task (there were no areas with relatively increased activation in the rMDD group).\n  Contrast: control; sad images; attend-sad (healthy participants) > rMDD; neutral images; attend-neutral (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; Normed sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate emotion during attend trials; reinterpret sad images to reduce negative tone during reappraise trials. Rate post-trial affect using a visual analogue...\n  Participants: n = 37; patients and healthy participants; age mean 24.8; 27.9, sd 4.7; 6.3; 26 female, 11 male; SCID I semi-structured interview; BDI 2.9 (SD 5.0); previous depressive episodes 1.6 (SD 0.9); months since previous episode 40.4 (SD 46.2). Two participants were receiving psychotherapy; five had previously used psychotropic medications.; BDI 1.4 (SD 2.4); no participants receiving psychotherapy.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group (rMDD, control)\u00d7Trial Type (sad images, neutral images) model; terms: Group; Trial Type\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t0010)"
+  },
+  {
+   "key": "cgooD5jYcrFE",
+   "name": "rMDD<Control",
+   "description": null,
+   "table_id": "t0015",
+   "points": [
+    {
+     "coordinates": [
+      42.0,
+      10.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.73,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23796796-cgooD5jYcrFE: rMDD<Control\n  Contrast: control; reappraise-sad (healthy participants) > rMDD; attend-sad (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; Normed sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate emotion during attend trials; reinterpret sad images to reduce negative tone during reappraise trials. Rate post-trial affect using a visual analogue...\n  Participants: n = 37; patients and healthy participants; age mean 24.8; 27.9, sd 4.7; 6.3; 26 female, 11 male; SCID I semi-structured interview; BDI 2.9 (SD 5.0); previous depressive episodes 1.6 (SD 0.9); months since previous episode 40.4 (SD 46.2). Two participants were receiving psychotherapy; five had previously used psychotropic medications.; BDI 1.4 (SD 2.4); no participants receiving psychotherapy.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group (rMDD, control)\u00d7Trial Type (reappraise-sad, attend-sad) models during emotion regulation; terms: Group; Trial Type\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0015)"
+  },
+  {
+   "key": "UJEac6UDB56f",
+   "name": "rMDD>Control",
+   "description": null,
+   "table_id": "t0015",
+   "points": [
+    {
+     "coordinates": [
+      4.0,
+      44.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.07,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23796796-UJEac6UDB56f: rMDD>Control\n  Contrast: rMDD; reappraise-sad (patients) > control; attend-sad (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; Normed sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate emotion during attend trials; reinterpret sad images to reduce negative tone during reappraise trials. Rate post-trial affect using a visual analogue...\n  Participants: n = 37; patients and healthy participants; age mean 24.8; 27.9, sd 4.7; 6.3; 26 female, 11 male; SCID I semi-structured interview; BDI 2.9 (SD 5.0); previous depressive episodes 1.6 (SD 0.9); months since previous episode 40.4 (SD 46.2). Two participants were receiving psychotherapy; five had previously used psychotropic medications.; BDI 1.4 (SD 2.4); no participants receiving psychotherapy.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group (rMDD, control)\u00d7Trial Type (reappraise-sad, attend-sad) models during emotion regulation; terms: Group; Trial Type\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0015)"
+  }
+ ]
+}

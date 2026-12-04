@@ -1,0 +1,1508 @@
+{
+ "pmid": "26083379",
+ "tables": [
+  {
+   "table_id": "pone-0128005-t001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "pone-0128005-t002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 22,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 22
+  },
+  {
+   "table_id": "pone-0128005-t003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 9,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 9
+  },
+  {
+   "table_id": "pone-0128005-t004",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 17,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 17
+  },
+  {
+   "table_id": "s1-table-001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 41,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 41
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "26083379-VjP5QwaVLAeQ",
+   "table_id": "pone-0128005-t001",
+   "table_label": "pone-0128005-t001",
+   "table_caption": "",
+   "name": "Suppress negative > Look negative",
+   "description": "Analysis 26083379-VjP5QwaVLAeQ: Suppress negative > Look negative\n  Contrast: Suppress negative; Suppress-negative > Look negative; Look-negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 21 neutral and 63 negative International Affective Picture System (IAPS) pictures; Look, Suppress, and Observe cue words; 9-point negative-affect Likert scale; Fixation cross; instructions: Look naturally, suppress emotional responses, or objectively observe and mentally describe internal experiences without suppressing emotions, according t...\n  Participants: n = 21; healthy participants; age mean 25.1, sd 5.5, min 20.0, max 41.0; 11 female, 10 male; None reported a history of neurological or psychiatric disorders or current use of medication.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects model; general linear model (GLM); terms: task condition\n  Coordinate space: MNI\n  Reported peaks: 3 (Table pone-0128005-t001)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -48.0,
+      32.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      64.0,
+      -44.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -62.0,
+      -52.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.52
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26083379-BW3xqGmbM4Bp",
+   "table_id": "pone-0128005-t002",
+   "table_label": "pone-0128005-t002",
+   "table_caption": "",
+   "name": "Observe negative > Look negative",
+   "description": "Analysis 26083379-BW3xqGmbM4Bp: Observe negative > Look negative\n  Contrast: Observe negative; Observe-negative > Look negative; Look-negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 21 neutral and 63 negative International Affective Picture System (IAPS) pictures; Look, Suppress, and Observe cue words; 9-point negative-affect Likert scale; Fixation cross; instructions: Look naturally, suppress emotional responses, or objectively observe and mentally describe internal experiences without suppressing emotions, according t...\n  Participants: n = 21; healthy participants; age mean 25.1, sd 5.5, min 20.0, max 41.0; 11 female, 10 male; None reported a history of neurological or psychiatric disorders or current use of medication.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects model; general linear model (GLM); terms: task condition\n  Coordinate space: MNI\n  Reported peaks: 22 (Table pone-0128005-t002)",
+   "n_points": 22,
+   "points": [
+    {
+     "xyz": [
+      -50.0,
+      0.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      16.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      16.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      6.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      52.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      46.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      -36.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -48.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -32.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      8.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -2.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      16.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -68.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      -62.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -66.0,
+      -50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      16.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      24.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      58.0,
+      24.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.92
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      8.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      2.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      54.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      -60.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.44
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26083379-Erz89Fg3Mygv",
+   "table_id": "pone-0128005-t003",
+   "table_label": "pone-0128005-t003",
+   "table_caption": "",
+   "name": "Observe negative > Look negative",
+   "description": "Analysis 26083379-Erz89Fg3Mygv: Observe negative > Look negative\n  Contrast: cross subject regression, within-group\n  Result: association\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left AMG\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel with cluster extent threshold-level\n  Regions: left AMG (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 21 neutral and 63 negative International Affective Picture System (IAPS) pictures; Look, Suppress, and Observe cue words; 9-point negative-affect Likert scale; Fixation cross; instructions: Look naturally, suppress emotional responses, or objectively observe and mentally describe internal experiences without suppressing emotions, according t...\n  Participants: n = 21; healthy participants; age mean 25.1, sd 5.5, min 20.0, max 41.0; 11 female, 10 male; None reported a history of neurological or psychiatric disorders or current use of medication.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Correlation between regional AMG activity and functional connectivity to the AMG; seed-based functional connectivity analysis; general linear model (GLM); terms: Observe-negative minus Look-negative AMG response; AMG BOLD time series; WM signals; CSF signals; motion parameters; task condition\n  Coordinate space: MNI\n  Reported peaks: 9 (Table pone-0128005-t003)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      48.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      46.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      -14.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      36.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      40.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      -6.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      -40.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -24.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      16.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.19
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26083379-7VSvCgstGf8B",
+   "table_id": "pone-0128005-t004",
+   "table_label": "pone-0128005-t004",
+   "table_caption": "",
+   "name": "Suppress negative > Look negative",
+   "description": "Analysis 26083379-7VSvCgstGf8B: Suppress negative > Look negative\n  Contrast: cross subject regression, within-group\n  Result: association\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left AMG\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel with cluster extent threshold-level\n  Regions: left AMG (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 21 neutral and 63 negative International Affective Picture System (IAPS) pictures; Look, Suppress, and Observe cue words; 9-point negative-affect Likert scale; Fixation cross; instructions: Look naturally, suppress emotional responses, or objectively observe and mentally describe internal experiences without suppressing emotions, according t...\n  Participants: n = 21; healthy participants; age mean 25.1, sd 5.5, min 20.0, max 41.0; 11 female, 10 male; None reported a history of neurological or psychiatric disorders or current use of medication.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Correlation between regional AMG activity and functional connectivity to the AMG; seed-based functional connectivity analysis; general linear model (GLM); terms: Suppress-negative minus Look-negative AMG response; AMG BOLD time series; WM signals; CSF signals; motion parameters; task condition\n  Coordinate space: MNI\n  Reported peaks: 17 (Table pone-0128005-t004)",
+   "n_points": 17,
+   "points": [
+    {
+     "xyz": [
+      -48.0,
+      -10.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      12.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      10.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      -44.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      -70.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      -8.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -44.0,
+      -28.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      -68.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      10.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -10.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -56.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -80.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -8.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -2.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -60.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -4.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      -56.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.92
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26083379-hhXDQw9iA8ia",
+   "table_id": "s1-table-001",
+   "table_label": "s1-table-001",
+   "table_caption": "",
+   "name": "Look negative > Look neutral",
+   "description": "Analysis 26083379-hhXDQw9iA8ia: Look negative > Look neutral\n  No features were extracted for this analysis.\n  Reported peaks: 41 (Table s1-table-001)",
+   "n_points": 41,
+   "points": [
+    {
+     "xyz": [
+      -46.0,
+      -80.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -96.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      -98.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      -78.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      -92.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -102.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      4.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      8.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      16.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      0.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      2.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      4.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -68.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      -64.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      58.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      60.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      28.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      26.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      26.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      -58.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      22.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      18.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      14.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      -28.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      14.0,
+      72.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -26.0,
+      -92.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      -54.0,
+      -42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      34.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      36.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      52.0,
+      26.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      40.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      -8.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      0.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -26.0,
+      -72.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -68.0,
+      -50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      28.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -36.0,
+      -50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      60.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      -16.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -60.0,
+      -36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -20.0,
+      -86.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.46
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "edba48f8d83f7c82",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/26083379.analyses.json",
+  "sha256": "a8bdbf7ffd4dd3da"
+ }
+}

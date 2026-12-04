@@ -1,0 +1,272 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0117",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0117.out.jsonl",
+ "items": [
+  {
+   "pmid": "30245249",
+   "title": "Pretreatment brain connectivity during positive emotion upregulation predicts decreased anhedonia following behavioral activation therapy for depression.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/30245249/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/30245249/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "30245249-RSwzi7mXG4Rg",
+     "table_id": "tbl0001",
+     "table_label": "tbl0001",
+     "table_caption": "",
+     "name": "MDD < CON",
+     "description": "Analysis 30245249-RSwzi7mXG4Rg: MDD < CON\n  Contrast: CON; Positive Increase Instructions; Increase instructions (positive images) (healthy participants) > MDD; Positive View Instructions; View instructions (positive and neutral images) (patients) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left middle frontal gyrus\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using Gaussian random field theory; Z < 2.3; cluster-level\n  Regions: left middle frontal gyrus (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: Positive images from the International Affective Picture System based on normative positive ratings; A normed set of neutral images used in previous MDD imaging studies; instructions: For view, do not regulate emotional responses; for increase, mentally place oneself in the scene or interpret the image to exaggerate positive content.\n  Participants: n = 53; patients and healthy participants; age mean 33.0; 31.0, min 21.0; 20.0, max 45.0; 44.0; 0 female, 17 male; DSM-IV; Structured Clinical Interview for DSM-IV-TR Axis I Disorders; Pretreatment BDI total mean 25.27 (SD 8.52); anhedonia subscale mean 4.91 (SD 2.26).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: FMRIB Local Analysis of Mixed Effects; generalized psychophysiological interaction (gPPI); general linear model; terms: group; left middle frontal gyrus timecourse; left middle frontal gyrus PPI interaction terms; task event; Temporal derivatives; standard motion parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0001)",
+     "n_points": 5
+    }
+   ]
+  },
+  {
+   "pmid": "30261360",
+   "title": "Insight and emotion regulation in schizophrenia: A brain activation and functional connectivity study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/30261360/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/30261360/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "30261360-XGe2rUaZZSe8",
+     "table_id": "s1-table-005",
+     "table_label": "s1-table-005",
+     "table_caption": "",
+     "name": "Reappraisal > attend negative",
+     "description": "Analysis 30261360-XGe2rUaZZSe8: Reappraisal > attend negative\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-005)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "30261360-oXYVirTiJFTu",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Inferior frontal gyrus, insula, superior temporal pole",
+     "description": "Analysis 30261360-oXYVirTiJFTu: Inferior frontal gyrus, insula, superior temporal pole\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-006)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "30261360-NbMWBFHAa22j",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Middle temporal gyrus",
+     "description": "Analysis 30261360-NbMWBFHAa22j: Middle temporal gyrus\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-006)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "30261360-uDwA74bbCYWp",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Cerebellum (vermis)",
+     "description": "Analysis 30261360-uDwA74bbCYWp: Cerebellum (vermis)\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-006)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "30261360-2BHdepn5uHtY",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Inferior parietal lobule (angular gyrus), middle temporal gyrus",
+     "description": "Analysis 30261360-2BHdepn5uHtY: Inferior parietal lobule (angular gyrus), middle temporal gyrus\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-006)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "30261360-ngSqGmVvazfx",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Superior frontal gyrus, middle frontal gyrus",
+     "description": "Analysis 30261360-ngSqGmVvazfx: Superior frontal gyrus, middle frontal gyrus\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-006)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30261360-kuEy34hBhxX7",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Middle cingulate gyrus",
+     "description": "Analysis 30261360-kuEy34hBhxX7: Middle cingulate gyrus\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-006)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "30261360-sSk5yxwbnnEo",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Caudate",
+     "description": "Analysis 30261360-sSk5yxwbnnEo: Caudate\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-006)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "30261360-sp288JfcP8pZ",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Middle frontal gyrus",
+     "description": "Analysis 30261360-sp288JfcP8pZ: Middle frontal gyrus\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-006)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "30261360-CpAfWdnzgEDv",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Middle temporal gyrus",
+     "description": "Analysis 30261360-CpAfWdnzgEDv: Middle temporal gyrus\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-006)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "30261360-8ovPTWsgJZnw",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Precuneus",
+     "description": "Analysis 30261360-8ovPTWsgJZnw: Precuneus\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-006)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "30261360-tJWpHsnwRReq",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Reappraisal > attend negative HC > SZ",
+     "description": "Analysis 30261360-tJWpHsnwRReq: Reappraisal > attend negative HC > SZ\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-006)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "30261360-2qq4F9zv6x5Q",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Suppression > attend negative",
+     "description": "Analysis 30261360-2qq4F9zv6x5Q: Suppression > attend negative\n  No features were extracted for this analysis.\n  Reported peaks: 12 (Table s1-table-006)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "30261360-sZKXSGFigndW",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Attend negative > suppression",
+     "description": "Analysis 30261360-sZKXSGFigndW: Attend negative > suppression\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-006)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "30261360-Yy6f72AjbjvZ",
+     "table_id": "s1-table-007",
+     "table_label": "s1-table-007",
+     "table_caption": "",
+     "name": "Increase > attend negative",
+     "description": "Analysis 30261360-Yy6f72AjbjvZ: Increase > attend negative\n  No features were extracted for this analysis.\n  Reported peaks: 21 (Table s1-table-007)",
+     "n_points": 21
+    },
+    {
+     "analysis_id": "30261360-CUsckU7ZriCH",
+     "table_id": "s1-table-007",
+     "table_label": "s1-table-007",
+     "table_caption": "",
+     "name": "Attend negative > increase",
+     "description": "Analysis 30261360-CUsckU7ZriCH: Attend negative > increase\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-007)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "30261360-6G2hfApFu3B7",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Suppression > attend negative and SAI-E relabeling of symptoms",
+     "description": "Analysis 30261360-6G2hfApFu3B7: Suppression > attend negative and SAI-E relabeling of symptoms\n  Contrast: suppression > attend negative [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures: 66 negative and 22 neutral; Dutch regulation instructions; Fixation cross; instructions: Dutch instructions to view, attend, reappraise, suppress or increase emotional responses; rate negative affect from 1 to 4; relax.\n  Participants: n = 30; patients; age mean 35.0, sd 10.16, min 20.0, max 57.0; 0 female, 22 male; DSM-IV-TR and ICD-10; Mini International Neuropsychiatric Interview (MINI-plus); Illness onset age 23.83 (SD 7.73) years; illness duration 11.10 (SD 8.60) years. PANSS total 57.90 (SD 14.71).\n  Medical condition: primary: schizophrenia; Schizophrenia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole brain random effects multiple regression; general linear model (GLM); terms: SAI-E Relabeling of symptoms; condition; six estimated motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 15 (Table t0010)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "30261360-yEpXGJZjbe7i",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Suppression > attend negative and BCIS self-reflection",
+     "description": "Analysis 30261360-yEpXGJZjbe7i: Suppression > attend negative and BCIS self-reflection\n  Contrast: suppression > attend negative [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures: 66 negative and 22 neutral; Dutch regulation instructions; Fixation cross; instructions: Dutch instructions to view, attend, reappraise, suppress or increase emotional responses; rate negative affect from 1 to 4; relax.\n  Participants: n = 30; patients; age mean 35.0, sd 10.16, min 20.0, max 57.0; 0 female, 22 male; DSM-IV-TR and ICD-10; Mini International Neuropsychiatric Interview (MINI-plus); Illness onset age 23.83 (SD 7.73) years; illness duration 11.10 (SD 8.60) years. PANSS total 57.90 (SD 14.71).\n  Medical condition: primary: schizophrenia; Schizophrenia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole brain random effects multiple regression; general linear model (GLM); terms: BCIS self-reflection; condition; six estimated motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t0010)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "30261360-oiU93NPXSZau",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Suppression > attend negative and SAI-E subtotal (seed: midline medial frontal gyrus)",
+     "description": "Analysis 30261360-oiU93NPXSZau: Suppression > attend negative and SAI-E subtotal (seed: midline medial frontal gyrus)\n  Contrast: suppression > attend negative [cross subject regression, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions midline MFG\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Regions: midline MFG (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures: 66 negative and 22 neutral; Dutch regulation instructions; Fixation cross; instructions: Dutch instructions to view, attend, reappraise, suppress or increase emotional responses; rate negative affect from 1 to 4; relax.\n  Participants: n = 30; patients; age mean 35.0, sd 10.16, min 20.0, max 57.0; 0 female, 22 male; DSM-IV-TR and ICD-10; Mini International Neuropsychiatric Interview (MINI-plus); Illness onset age 23.83 (SD 7.73) years; illness duration 11.10 (SD 8.60) years. PANSS total 57.90 (SD 14.71).\n  Medical condition: primary: schizophrenia; Schizophrenia\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects multiple regression; first level (individual) GLM analysis; terms: SAI-E subtotal; condition; seed region timecourse; PPI terms\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t0010)",
+     "n_points": 3
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "30245249": "2bcf9c4a5e64d5e5",
+  "30261360": "5eadbdd87b91175e"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0117.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "30245249": "66683b51f3f90851",
+  "30261360": "bd8fd9d94d397c22"
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "pmid": "28946039",
+ "tables": [
+  {
+   "table_id": "tbl0005",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  },
+  {
+   "table_id": "tbl0010",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "28946039-LXSwqQNwfDYc",
+   "table_id": "tbl0005",
+   "table_label": "tbl0005",
+   "table_caption": "",
+   "name": "Stress-Reactive Rumination",
+   "description": "Analysis 28946039-LXSwqQNwfDYc: Stress-Reactive Rumination\n  Contrast: NegLabel > NegObserve [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions bilateral amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dFWHMx spatial autocorrelation function and 3dClustSim cluster-size correction, following Eklund et al. (2016); p < 0.005; cluster extent 66; cluster-level\n  Regions: bilateral amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: NimStim photographs of women expressing negative and positive emotions; half African American and half European American models; instructions: Passively observe faces in passive blocks; in active blocks match the facial expression to one of two emotion labels and select the correct label with a button response.\n  Participants: n = 41; age mean 15.42, sd 0.33; 41 female, 0 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: whole brain PPI regression; fixed-effects general linear model; terms: stress-reactive rumination; emotion regulation condition\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl0005)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      48.0,
+      32.0,
+      13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -40.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -1.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      66.0,
+      -37.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.34
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "28946039-Vk2XzEHgKBiD",
+   "table_id": "tbl0005",
+   "table_label": "tbl0005",
+   "table_caption": "",
+   "name": "Depressive Symptoms",
+   "description": "Analysis 28946039-Vk2XzEHgKBiD: Depressive Symptoms\n  Contrast: NegLabel > NegObserve [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions bilateral amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dFWHMx spatial autocorrelation function and 3dClustSim cluster-size correction, following Eklund et al. (2016); p < 0.005; cluster extent 66; cluster-level\n  Regions: bilateral amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: NimStim photographs of women expressing negative and positive emotions; half African American and half European American models; instructions: Passively observe faces in passive blocks; in active blocks match the facial expression to one of two emotion labels and select the correct label with a button response.\n  Participants: n = 41; age mean 15.42, sd 0.33; 41 female, 0 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: whole brain PPI regression; fixed-effects general linear model; terms: depressive symptoms; emotion regulation condition\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0005)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      54.0,
+      32.0,
+      7.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      23.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.31
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "28946039-sUA92UWTkNNY",
+   "table_id": "tbl0010",
+   "table_label": "tbl0010",
+   "table_caption": "",
+   "name": "Whole-brain regression with stress-reactive rumination for the PosLabel > PosObserve contrast in the PPI with the amygdala as a seed region.",
+   "description": "Analysis 28946039-sUA92UWTkNNY: Whole-brain regression with stress-reactive rumination for the PosLabel > PosObserve contrast in the PPI with the amygdala as a seed region.\n  Contrast: PosLabel > PosObserve [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions bilateral amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dFWHMx spatial autocorrelation function and 3dClustSim cluster-size correction, following Eklund et al. (2016); p < 0.005; cluster extent 71; cluster-level\n  Regions: bilateral amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: NimStim photographs of women expressing negative and positive emotions; half African American and half European American models; instructions: Passively observe faces in passive blocks; in active blocks match the facial expression to one of two emotion labels and select the correct label with a button response.\n  Participants: n = 41; age mean 15.42, sd 0.33; 41 female, 0 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: whole brain PPI regression; fixed-effects general linear model; terms: stress-reactive rumination; emotion regulation condition\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0010)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      6.0,
+      -34.0,
+      37.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      -67.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.61
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "4820b006f0315a53",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/28946039.analyses.json",
+  "sha256": "8dc3c30454e209fd"
+ }
+}

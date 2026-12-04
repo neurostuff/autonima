@@ -1,0 +1,89 @@
+{
+ "neurostore": {
+  "base_study_id": "5uzvJ5RTuaFR",
+  "version_id": "8hqRFMpfZUXv",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:48:44.383947+00:00"
+ },
+ "analyses": [
+  {
+   "key": "5x69LZx4n5fq",
+   "name": "MNI coordinates",
+   "description": null,
+   "table_id": "1",
+   "points": [
+    {
+     "coordinates": [
+      -20.0,
+      -6.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.19,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      10.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.44,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      14.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.06,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      16.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.99,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      38.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.55,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32960214-5x69LZx4n5fq: MNI coordinates\n  Contrast: LookNegative > Regulate; Reappraise [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Complex imagery of people from the International Affective Picture System (IAPS), Empathy Picture System database, and online sources; Fixation cross; instructions: Look at neutral or negative images without changing elicited emotions, or use trained reappraisal strategies to decrease responses to negative images; rate distress from 1 (not bad at al...\n  Participants: healthy participants; age mean 19.9, sd 2.77, min 15.0, max 25.0; 57 female, 0 male; SCID nonpatient version\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random-effects GLM using a one-sample t-test design; First-level (single-subject) SPM; terms: task condition\n  Coordinate space: MNI\n  Reported peaks: 5 (Table 1)"
+  }
+ ]
+}

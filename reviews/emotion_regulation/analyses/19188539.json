@@ -1,0 +1,701 @@
+{
+ "pmid": "19188539",
+ "tables": [
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 14,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 14
+  },
+  {
+   "table_id": "t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 20,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 20
+  },
+  {
+   "table_id": "t4",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "19188539-XGbXdog8yLKA",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "SAD > HC",
+   "description": "Analysis 19188539-XGbXdog8yLKA: SAD > HC\n  Contrast: SAD; Look Harsh Face (patients) > HC; Look Neutral Scene (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 4; cluster-level\n  Task: Emotional Face Matching Task; design: event related; stimuli: Color photographs of 25 male and 25 female actors displaying combined anger and contempt against a black background; Color photographs of a person being violently attacked by one or more aggressors; Non-arousing, non-social color photographs of mundane scenes such as pavement, garage door, and wood siding; instructions: Just look withou...\n  Participants: n = 32; patients and healthy participants; age mean 31.6; 32.1, sd 9.7; 9.3; 18 female, 0 male; DSM-IV; Anxiety Disorder Inventory Schedule–IV (ADIS-IV); LSAS-SR 67.6 ± 21.1; BFNE 44.1 ± 9.4; BDI-II 11.9 ± 11.3; STAI-S 38.7 ± 11.3; PANAS-Neg 19.8 ± 9.6.; LSAS-SR 29.3 ± 20.9; BFNE 32.8 ± 5.2; BDI-II 3.4 ± 2.6; STAI-S 30.0 ± 8.4; PANAS-Neg 13.7 ± 4.2.\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects model; between-group t-test; multiple-regression model; terms: Group; condition; mean; linear trend; quadratic trend; motion-related variance\n  Coordinate space: Talairach & Tournoux Deamon Atlas\n  Reported peaks: 11 (Table t2)",
+   "n_points": 11,
+   "points": [
+    {
+     "xyz": [
+      -8.0,
+      49.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -13.0,
+      25.0,
+      -12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -27.0,
+      -6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      19.0,
+      -28.0,
+      -3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -55.0,
+      -24.0,
+      56.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -43.0,
+      -17.0,
+      49.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -55.0,
+      67.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      -74.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -89.0,
+      -5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      10.0,
+      -55.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -79.0,
+      28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.52
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "19188539-9bCfEPQYPoxu",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "HC > SAD",
+   "description": "Analysis 19188539-9bCfEPQYPoxu: HC > SAD\n  Contrast: HC; Look Harsh Face (healthy participants) > SAD; Look Neutral Scene (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 4; cluster-level\n  Task: Emotional Face Matching Task; design: event related; stimuli: Color photographs of 25 male and 25 female actors displaying combined anger and contempt against a black background; Color photographs of a person being violently attacked by one or more aggressors; Non-arousing, non-social color photographs of mundane scenes such as pavement, garage door, and wood siding; instructions: Just look withou...\n  Participants: n = 32; patients and healthy participants; age mean 31.6; 32.1, sd 9.7; 9.3; 18 female, 0 male; DSM-IV; Anxiety Disorder Inventory Schedule–IV (ADIS-IV); LSAS-SR 67.6 ± 21.1; BFNE 44.1 ± 9.4; BDI-II 11.9 ± 11.3; STAI-S 38.7 ± 11.3; PANAS-Neg 19.8 ± 9.6.; LSAS-SR 29.3 ± 20.9; BFNE 32.8 ± 5.2; BDI-II 3.4 ± 2.6; STAI-S 30.0 ± 8.4; PANAS-Neg 13.7 ± 4.2.\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects model; between-group t-test; multiple-regression model; terms: Group; condition; mean; linear trend; quadratic trend; motion-related variance\n  Coordinate space: Talairach & Tournoux Deamon Atlas\n  Reported peaks: 3 (Table t2)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      7.0,
+      -54.0,
+      35.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -49.0,
+      -55.0,
+      48.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -54.0,
+      29.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.99
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "19188539-nGA98cMvoxzb",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "HC > SAD",
+   "description": "Analysis 19188539-nGA98cMvoxzb: HC > SAD\n  No features were extracted for this analysis.\n  Reported peaks: 20 (Table t3)",
+   "n_points": 20,
+   "points": [
+    {
+     "xyz": [
+      7.0,
+      51.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      10.0,
+      -6.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -10.0,
+      46.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      41.0,
+      -20.0,
+      5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      41.0,
+      -20.0,
+      60.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -7.0,
+      -89.0,
+      32.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      10.0,
+      -89.0,
+      5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -61.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -20.0,
+      53.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      -58.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -65.0,
+      63.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      31.0,
+      -48.0,
+      63.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -41.0,
+      -37.0,
+      50.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      17.0,
+      -58.0,
+      15.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -48.0,
+      70.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      41.0,
+      -55.0,
+      -19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -58.0,
+      -17.0,
+      12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      62.0,
+      -17.0,
+      15.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -68.0,
+      -19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      65.0,
+      -13.0,
+      5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.13
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "19188539-6Cdmjaxc2P42",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "SAD > HC",
+   "description": "Analysis 19188539-6Cdmjaxc2P42: SAD > HC\n  Contrast: SAD; Regulate Violent Scene (patients) > HC; Look Violent Scene (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 4; cluster-level\n  Task: Emotional Face Matching Task; design: event related; stimuli: Color photographs of 25 male and 25 female actors displaying combined anger and contempt against a black background; Color photographs of a person being violently attacked by one or more aggressors; Non-arousing, non-social color photographs of mundane scenes such as pavement, garage door, and wood siding; instructions: Just look withou...\n  Participants: n = 32; patients and healthy participants; age mean 31.6; 32.1, sd 9.7; 9.3; 18 female, 0 male; DSM-IV; Anxiety Disorder Inventory Schedule–IV (ADIS-IV); LSAS-SR 67.6 ± 21.1; BFNE 44.1 ± 9.4; BDI-II 11.9 ± 11.3; STAI-S 38.7 ± 11.3; PANAS-Neg 19.8 ± 9.6.; LSAS-SR 29.3 ± 20.9; BFNE 32.8 ± 5.2; BDI-II 3.4 ± 2.6; STAI-S 30.0 ± 8.4; PANAS-Neg 13.7 ± 4.2.\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects model; between-group t-test; multiple-regression model; terms: Group; condition; mean; linear trend; quadratic trend; motion-related variance\n  Coordinate space: Talairach & Tournoux Deamon Atlas\n  Reported peaks: 3 (Table t4)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      21.0,
+      49.0,
+      29.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      10.0,
+      4.0,
+      -6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      -4.0,
+      -6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.04
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "19188539-bm4VXazmwsww",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "HC > SAD",
+   "description": "Analysis 19188539-bm4VXazmwsww: HC > SAD\n  Contrast: HC; Regulate Violent Scene (healthy participants) > SAD; Look Violent Scene (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 4; cluster-level\n  Task: Emotional Face Matching Task; design: event related; stimuli: Color photographs of 25 male and 25 female actors displaying combined anger and contempt against a black background; Color photographs of a person being violently attacked by one or more aggressors; Non-arousing, non-social color photographs of mundane scenes such as pavement, garage door, and wood siding; instructions: Just look withou...\n  Participants: n = 32; patients and healthy participants; age mean 31.6; 32.1, sd 9.7; 9.3; 18 female, 0 male; DSM-IV; Anxiety Disorder Inventory Schedule–IV (ADIS-IV); LSAS-SR 67.6 ± 21.1; BFNE 44.1 ± 9.4; BDI-II 11.9 ± 11.3; STAI-S 38.7 ± 11.3; PANAS-Neg 19.8 ± 9.6.; LSAS-SR 29.3 ± 20.9; BFNE 32.8 ± 5.2; BDI-II 3.4 ± 2.6; STAI-S 30.0 ± 8.4; PANAS-Neg 13.7 ± 4.2.\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects model; between-group t-test; multiple-regression model; terms: Group; condition; mean; linear trend; quadratic trend; motion-related variance\n  Coordinate space: Talairach & Tournoux Deamon Atlas\n  Reported peaks: 3 (Table t4)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      58.0,
+      4.0,
+      36.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -62.0,
+      -20.0,
+      5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      -27.0,
+      12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.18
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "990b5433dcb31e72",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/19188539.analyses.json",
+  "sha256": "576bff8c7b694130"
+ }
+}

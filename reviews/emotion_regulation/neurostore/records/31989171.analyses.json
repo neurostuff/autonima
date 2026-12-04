@@ -1,0 +1,581 @@
+{
+ "neurostore": {
+  "base_study_id": "MDXtKaTpguKE",
+  "version_id": "xEptkYhzRZ5X",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:58:43.151924+00:00"
+ },
+ "analyses": [
+  {
+   "key": "dcsffcKSZNyF",
+   "name": "Accept (Hot>Warm Temperatures) > REACT (Hot>Warm Temperatures)",
+   "description": null,
+   "table_id": "s1-table-003",
+   "points": [
+    {
+     "coordinates": [
+      -42.0,
+      -12.0,
+      36.0
+     ],
+     "space": "TAL",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31989171-dcsffcKSZNyF: Accept (Hot>Warm Temperatures) > REACT (Hot>Warm Temperatures)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)"
+  },
+  {
+   "key": "8NspP85Xa26h",
+   "name": "A. Negative images > neutral images",
+   "description": null,
+   "table_id": "tb1",
+   "points": [
+    {
+     "coordinates": [
+      -45.0,
+      -66.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.43,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      45.0,
+      36.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.68,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      9.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.54,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -30.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.83,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      24.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.44,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -45.0,
+      0.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.77,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31989171-8NspP85Xa26h: A. Negative images > neutral images\n  Contrast: Negative; REACT-negative images; ACCEPT-negative images > Neutral; REACT-neutral images; ACCEPT-neutral images [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim, implemented within NeuroElf; smoothness estimated from residual maps and Monte Carlo simulation used to estimate cluster size and intensity thresholds.; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 30 neutral and 30 negative images from the International Affective Picture System; 30 warm and 30 painfully hot thermal stimulations delivered to the non-dominant forearm using a Medoc TSA 2001; Individualized warm temperatures 40.5\u201344\u00b0C and hot temperatures 45\u201348\u00b0C; instructions: REACT: react naturally, whatever your response might be. ACCEPT: atte...\n  Participants: n = 16; age mean 31.75, sd 5.18, min 18.0, max 45.0; 5 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level random effects analysis; first-level statistical analysis using outlier-resistant robust regression; terms: instruction; image intensity; temperature intensity; six motion parameters; high-pass filter; global white matter signal\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tb1)"
+  },
+  {
+   "key": "hk75QPhJFaon",
+   "name": "A. neutral images > Negative images",
+   "description": null,
+   "table_id": "tb1",
+   "points": [
+    {
+     "coordinates": [
+      15.0,
+      -48.0,
+      72.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.4,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      69.0,
+      -12.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.38,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -66.0,
+      -39.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.88,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      -21.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.68,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31989171-hk75QPhJFaon: A. neutral images > Negative images\n  Contrast: Neutral; REACT-neutral images; ACCEPT-neutral images > Negative; REACT-negative images; ACCEPT-negative images [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim, implemented within NeuroElf; smoothness estimated from residual maps and Monte Carlo simulation used to estimate cluster size and intensity thresholds.; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 30 neutral and 30 negative images from the International Affective Picture System; 30 warm and 30 painfully hot thermal stimulations delivered to the non-dominant forearm using a Medoc TSA 2001; Individualized warm temperatures 40.5\u201344\u00b0C and hot temperatures 45\u201348\u00b0C; instructions: REACT: react naturally, whatever your response might be. ACCEPT: atte...\n  Participants: n = 16; age mean 31.75, sd 5.18, min 18.0, max 45.0; 5 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level random effects analysis; first-level statistical analysis using outlier-resistant robust regression; terms: instruction; image intensity; temperature intensity; six motion parameters; high-pass filter; global white matter signal\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tb1)"
+  },
+  {
+   "key": "qnXQDMP9SJPc",
+   "name": "B. Accept > react for negative images",
+   "description": null,
+   "table_id": "tb1",
+   "points": [
+    {
+     "coordinates": [
+      42.0,
+      21.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -5.54,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -3.0,
+      63.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -5.43,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      -18.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -5.09,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31989171-qnXQDMP9SJPc: B. Accept > react for negative images\n  Contrast: REACT; REACT-neutral images; REACT-negative images; REACT-warm; REACT-hot > ACCEPT; ACCEPT-neutral images; ACCEPT-negative images; ACCEPT-warm; ACCEPT-hot [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim, implemented within NeuroElf; smoothness estimated from residual maps and Monte Carlo simulation used to estimate cluster size and intensity thresholds.; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 30 neutral and 30 negative images from the International Affective Picture System; 30 warm and 30 painfully hot thermal stimulations delivered to the non-dominant forearm using a Medoc TSA 2001; Individualized warm temperatures 40.5\u201344\u00b0C and hot temperatures 45\u201348\u00b0C; instructions: REACT: react naturally, whatever your response might be. ACCEPT: atte...\n  Participants: n = 16; age mean 31.75, sd 5.18, min 18.0, max 45.0; 5 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level random effects analysis; first-level statistical analysis using outlier-resistant robust regression; terms: instruction; image intensity; temperature intensity; six motion parameters; high-pass filter; global white matter signal\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tb1)"
+  },
+  {
+   "key": "qmX3RHkfKnvF",
+   "name": "C. Painfully hot > warm temperatures",
+   "description": null,
+   "table_id": "tb1",
+   "points": [
+    {
+     "coordinates": [
+      54.0,
+      -21.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.01,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -3.0,
+      -78.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.08,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      39.0,
+      -42.0,
+      -36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.24,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      45.0,
+      6.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.07,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31989171-qmX3RHkfKnvF: C. Painfully hot > warm temperatures\n  Contrast: Painfully hot; REACT-hot; ACCEPT-hot > Warm; REACT-warm; ACCEPT-warm [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim, implemented within NeuroElf; smoothness estimated from residual maps and Monte Carlo simulation used to estimate cluster size and intensity thresholds.; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 30 neutral and 30 negative images from the International Affective Picture System; 30 warm and 30 painfully hot thermal stimulations delivered to the non-dominant forearm using a Medoc TSA 2001; Individualized warm temperatures 40.5\u201344\u00b0C and hot temperatures 45\u201348\u00b0C; instructions: REACT: react naturally, whatever your response might be. ACCEPT: atte...\n  Participants: n = 16; age mean 31.75, sd 5.18, min 18.0, max 45.0; 5 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level random effects analysis; first-level statistical analysis using outlier-resistant robust regression; terms: instruction; image intensity; temperature intensity; six motion parameters; high-pass filter; global white matter signal\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tb1)"
+  },
+  {
+   "key": "SkzHDNRfUANS",
+   "name": "D. Accept > react for painful heat",
+   "description": null,
+   "table_id": "tb1",
+   "points": [
+    {
+     "coordinates": [
+      51.0,
+      -24.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -6.03,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -45.0,
+      -81.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -5.29,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      3.0,
+      -45.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.61,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      57.0,
+      -66.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -5.17,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -27.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -5.51,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      45.0,
+      -72.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -5.14,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      63.0,
+      9.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -5.89,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      72.0,
+      -33.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.32,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      15.0,
+      0.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -5.56,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31989171-SkzHDNRfUANS: D. Accept > react for painful heat\n  Contrast: REACT; REACT-neutral images; REACT-negative images; REACT-warm; REACT-hot > ACCEPT; ACCEPT-neutral images; ACCEPT-negative images; ACCEPT-warm; ACCEPT-hot [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim, implemented within NeuroElf; smoothness estimated from residual maps and Monte Carlo simulation used to estimate cluster size and intensity thresholds.; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 30 neutral and 30 negative images from the International Affective Picture System; 30 warm and 30 painfully hot thermal stimulations delivered to the non-dominant forearm using a Medoc TSA 2001; Individualized warm temperatures 40.5\u201344\u00b0C and hot temperatures 45\u201348\u00b0C; instructions: REACT: react naturally, whatever your response might be. ACCEPT: atte...\n  Participants: n = 16; age mean 31.75, sd 5.18, min 18.0, max 45.0; 5 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level random effects analysis; first-level statistical analysis using outlier-resistant robust regression; terms: instruction; image intensity; temperature intensity; six motion parameters; high-pass filter; global white matter signal\n  Coordinate space: MNI\n  Reported peaks: 9 (Table tb1)"
+  },
+  {
+   "key": "cDeayrdXtWTH",
+   "name": "E. Conjunction: (A. negative images > neutral images) and (B. accept > react for negative images)",
+   "description": null,
+   "table_id": "tb1",
+   "points": [
+    {
+     "coordinates": [
+      21.0,
+      -9.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.46,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31989171-cDeayrdXtWTH: E. Conjunction: (A. negative images > neutral images) and (B. accept > react for negative images)\n  Contrast: Negative; REACT-negative images; ACCEPT-negative images; REACT; REACT-neutral images; REACT-warm (+1 more) > Neutral; REACT-neutral images; ACCEPT-neutral images; ACCEPT; ACCEPT-negative images; ACCEPT-warm (+1 more) [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim, implemented within NeuroElf; smoothness estimated from residual maps and Monte Carlo simulation used to estimate cluster size and intensity thresholds.; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 30 neutral and 30 negative images from the International Affective Picture System; 30 warm and 30 painfully hot thermal stimulations delivered to the non-dominant forearm using a Medoc TSA 2001; Individualized warm temperatures 40.5\u201344\u00b0C and hot temperatures 45\u201348\u00b0C; instructions: REACT: react naturally, whatever your response might be. ACCEPT: atte...\n  Participants: n = 16; age mean 31.75, sd 5.18, min 18.0, max 45.0; 5 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level random effects analysis; first-level statistical analysis using outlier-resistant robust regression; terms: instruction; image intensity; temperature intensity; six motion parameters; high-pass filter; global white matter signal\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tb1)"
+  },
+  {
+   "key": "9xyLLtYL2JLM",
+   "name": "F. Conjunction: (C. painfully hot > warm temperatures) and (D. accept > react for painful heat)",
+   "description": null,
+   "table_id": "tb1",
+   "points": [
+    {
+     "coordinates": [
+      -60.0,
+      -27.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.67,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      15.0,
+      -3.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.7,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      -3.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.19,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      -24.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.9,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.75,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      -27.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.02,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      69.0,
+      -21.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.54,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      -33.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.65,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31989171-9xyLLtYL2JLM: F. Conjunction: (C. painfully hot > warm temperatures) and (D. accept > react for painful heat)\n  Contrast: painfully hot; REACT-hot; ACCEPT-hot; REACT; REACT-neutral images; REACT-negative images (+1 more) > Warm; REACT-warm; ACCEPT-warm; ACCEPT; ACCEPT-neutral images; ACCEPT-negative images (+1 more) [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim, implemented within NeuroElf; smoothness estimated from residual maps and Monte Carlo simulation used to estimate cluster size and intensity thresholds.; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 30 neutral and 30 negative images from the International Affective Picture System; 30 warm and 30 painfully hot thermal stimulations delivered to the non-dominant forearm using a Medoc TSA 2001; Individualized warm temperatures 40.5\u201344\u00b0C and hot temperatures 45\u201348\u00b0C; instructions: REACT: react naturally, whatever your response might be. ACCEPT: atte...\n  Participants: n = 16; age mean 31.75, sd 5.18, min 18.0, max 45.0; 5 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level random effects analysis; first-level statistical analysis using outlier-resistant robust regression; terms: instruction; image intensity; temperature intensity; six motion parameters; high-pass filter; global white matter signal\n  Coordinate space: MNI\n  Reported peaks: 8 (Table tb1)"
+  }
+ ]
+}

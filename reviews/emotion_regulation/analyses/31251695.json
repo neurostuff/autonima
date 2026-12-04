@@ -1,0 +1,739 @@
+{
+ "pmid": "31251695",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 9,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 9
+  },
+  {
+   "table_id": "s1-table-002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 15,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 15
+  },
+  {
+   "table_id": "s1-table-003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 13,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 13
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "31251695-Srhm9Zbjd6Hs",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "incongruent > congruent trials",
+   "description": "Analysis 31251695-Srhm9Zbjd6Hs: incongruent > congruent trials\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -22.0,
+      50.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.003
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      60.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31251695-kKPZcAsaDTXZ",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "aggression x incongruent > congruent",
+   "description": "Analysis 31251695-kKPZcAsaDTXZ: aggression x incongruent > congruent\n  No features were extracted for this analysis.\n  Reported peaks: 4",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -18.0,
+      58.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.021
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      58.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.001
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      2.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      2.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.019
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31251695-ygR5JN57DmhY",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "congruency-by-aggression-by-testosterone interaction effect",
+   "description": "Analysis 31251695-ygR5JN57DmhY: congruency-by-aggression-by-testosterone interaction effect\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -24.0,
+      54.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.001
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31251695-fA2kocvTsspf",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "congruency-by-aggression-by-testosterone interaction",
+   "description": "Analysis 31251695-fA2kocvTsspf: congruency-by-aggression-by-testosterone interaction\n  Contrast: incongruent; approach–angry; avoid–happy > congruent; approach–happy; avoid–angry [interaction, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions bilateral amygdala; target regions bilateral aPFC\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; p, uncorrected < 0.005; peak-level\n  Regions: bilateral amygdala; bilateral aPFC (defined by atlas)\n  Task: Approach-Avoidance Task; design: event related; stimuli: Facial expressions from 36 models (18 male), each showing happy and angry emotions; AM10HAS and AM10ANS from the Karolinska Directed Emotional Faces database; instructions: Respond to each facial expression as quickly as possible by pushing the joystick away or pulling it toward oneself, depending on the valence of the facial expression; res...\n  Participants: n = 275; healthy participants; age mean 24.7, sd 5.32, min 18.0, max 45.0; 66 female, 209 male; Average aggression and testosterone levels were within the normal range for their respective groups.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: multiple-regression analysis; psychophysiological-interaction analysis; terms: gender-normalized RPQ scores; log-transformed testosterone levels; log-transformed cortisol levels; RPQ-sum-score-by-testosterone interaction; congruency; amygdala VOI time course (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      52.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.035
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31251695-VLMfhxufZPU8",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "police recruits > independent control sample: incongruent > congruent",
+   "description": "Analysis 31251695-VLMfhxufZPU8: police recruits > independent control sample: incongruent > congruent\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      34.0,
+      62.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.028
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31251695-Ua9HEjXnK3CY",
+   "table_id": "s1-table-002",
+   "table_label": "s1-table-002",
+   "table_caption": "",
+   "name": "Incongruent > Congruent",
+   "description": "Analysis 31251695-Ua9HEjXnK3CY: Incongruent > Congruent\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-002)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -34.0,
+      -52.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      30.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      50.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.57
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31251695-jr6pdPyLCcZ9",
+   "table_id": "s1-table-002",
+   "table_label": "s1-table-002",
+   "table_caption": "",
+   "name": "Congruent > Incongruent",
+   "description": "Analysis 31251695-jr6pdPyLCcZ9: Congruent > Incongruent\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-002)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      50.0,
+      -54.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      34.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -70.0,
+      -32.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      -50.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      38.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -76.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      -48.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.54
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31251695-fJJfkGfz5xK8",
+   "table_id": "s1-table-002",
+   "table_label": "s1-table-002",
+   "table_caption": "",
+   "name": "Aggression: Incongruent > Congruent",
+   "description": "Analysis 31251695-fJJfkGfz5xK8: Aggression: Incongruent > Congruent\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-002)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      20.0,
+      50.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      58.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      58.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.96
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31251695-meFkEYDGKeng",
+   "table_id": "s1-table-002",
+   "table_label": "s1-table-002",
+   "table_caption": "",
+   "name": "Aggression: Congruent > Incongruent",
+   "description": "Analysis 31251695-meFkEYDGKeng: Aggression: Congruent > Incongruent\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-002)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      50.0,
+      -2.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      18.0,
+      -40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.36
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31251695-wJrZ2KK2ybrJ",
+   "table_id": "s1-table-003",
+   "table_label": "s1-table-003",
+   "table_caption": "",
+   "name": "SVC over anatomically defined ROI",
+   "description": "Analysis 31251695-wJrZ2KK2ybrJ: SVC over anatomically defined ROI\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table s1-table-003)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      10.0,
+      -40.0,
+      -34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      78.0,
+      -56.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -40.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -4.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      -46.0,
+      -38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      31.0,
+      28.0,
+      -80.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      -26.0,
+      -90.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      73.0,
+      -18.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      84.0,
+      24.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.71
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31251695-kNqxroNSMhYq",
+   "table_id": "s1-table-003",
+   "table_label": "s1-table-003",
+   "table_caption": "",
+   "name": "Testosterone: Congruent > Incongruent",
+   "description": "Analysis 31251695-kNqxroNSMhYq: Testosterone: Congruent > Incongruent\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      27.0,
+      14.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.16
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31251695-fE5KSMypjpNf",
+   "table_id": "s1-table-003",
+   "table_label": "s1-table-003",
+   "table_caption": "",
+   "name": "Testosterone x Aggression: Congruent > Incongruent",
+   "description": "Analysis 31251695-fE5KSMypjpNf: Testosterone x Aggression: Congruent > Incongruent\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-003)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      12.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      78.0,
+      -24.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.78
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31251695-YwFXCjK2Pbqa",
+   "table_id": "s1-table-003",
+   "table_label": "s1-table-003",
+   "table_caption": "",
+   "name": "Psycho-physiological interaction (amygdala seed): Testosterone x Aggression: Incongruent > Congruent",
+   "description": "Analysis 31251695-YwFXCjK2Pbqa: Psycho-physiological interaction (amygdala seed): Testosterone x Aggression: Incongruent > Congruent\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      42.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "d9a6d335e37eb805",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/31251695.analyses.json",
+  "sha256": "0c71f863742445e0"
+ }
+}

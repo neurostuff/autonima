@@ -1,0 +1,236 @@
+{
+ "pmid": "26833918",
+ "tables": [
+  {
+   "table_id": "1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  },
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "26833918-42kV82Cr7ELA",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "Left amygdala seed: linear increase",
+   "description": "Analysis 26833918-42kV82Cr7ELA: Left amygdala seed: linear increase\n  Contrast: session 3; session 4 > session 1; session 2 [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo simulations using AFNI 3dClustSim; p, uncorrected < 0.001; cluster extent 45; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Rest Task; design: continuous; instructions: Keep one’s eyes open.\n  Participants: n = 8; patients; age mean 33.6, sd 9.5; 8 female, 0 male; International Personality Disorder Examination; Comorbid disorders typical for BPD were present; details are in Supplementary Table S1. Two patients dropped out before the third session.\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: SPM8’s flexible factorial model; terms: Session; Subject\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      45.0,
+      23.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.13
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26833918-NRbgELy5wcBr",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "Left amygdala seed: linear decrease",
+   "description": "Analysis 26833918-NRbgELy5wcBr: Left amygdala seed: linear decrease\n  Contrast: session 1; session 2 > session 3; session 4 [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo simulations using AFNI 3dClustSim; p, uncorrected < 0.001; cluster extent 45; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Rest Task; design: continuous; instructions: Keep one’s eyes open.\n  Participants: n = 8; patients; age mean 33.6, sd 9.5; 8 female, 0 male; International Personality Disorder Examination; Comorbid disorders typical for BPD were present; details are in Supplementary Table S1. Two patients dropped out before the third session.\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: SPM8’s flexible factorial model; terms: Session; Subject\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 1)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -12.0,
+      -31.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -52.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -31.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.71
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26833918-9jKHwciaA9vG",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "Right amygdala seed: linear increase",
+   "description": "Analysis 26833918-9jKHwciaA9vG: Right amygdala seed: linear increase\n  Contrast: session 3; session 4 > session 1; session 2 [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo simulations using AFNI 3dClustSim; p, uncorrected < 0.001; cluster extent 45; cluster-level\n  Regions: right amygdala (defined by atlas)\n  Task: Rest Task; design: continuous; instructions: Keep one’s eyes open.\n  Participants: n = 8; patients; age mean 33.6, sd 9.5; 8 female, 0 male; International Personality Disorder Examination; Comorbid disorders typical for BPD were present; details are in Supplementary Table S1. Two patients dropped out before the third session.\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: SPM8’s flexible factorial model; terms: Session; Subject\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 1)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      30.0,
+      -22.0,
+      49.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      -34.0,
+      76.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.91
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26833918-zYbKYiKjvwwo",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "regulate > view main effect",
+   "description": "Analysis 26833918-zYbKYiKjvwwo: regulate > view main effect\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      18.0,
+      -1.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.25
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26833918-eJmEHqrWWdNG",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "right amygdala seed: session 1, ‘regulate>neutral’ vs ‘view>neutral’",
+   "description": "Analysis 26833918-eJmEHqrWWdNG: right amygdala seed: session 1, ‘regulate>neutral’ vs ‘view>neutral’\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -12.0,
+      47.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.21
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26833918-VTGg7YWZLXP3",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "regulate > view",
+   "description": "Analysis 26833918-VTGg7YWZLXP3: regulate > view\n  Contrast: session 4; regulate > session 1; view [interaction, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; voxel-level\n  Regions: right amygdala (defined by atlas)\n  Task: Neurofeedback Training; design: event related; stimuli: 100 pictures from published sets (Lang et al., 2008; Wessa et al., 2010); 40 pictures from the internet depicting war, accidents, and people and animals suffering; Thermometer feedback display; Scrambled pictures; instructions: Down-regulate the thermometer in regulate; respond naturally to picture content in view. During transfer, apply down...\n  Participants: n = 8; patients; age mean 33.6, sd 9.5; 8 female, 0 male; International Personality Disorder Examination; Comorbid disorders typical for BPD were present; details are in Supplementary Table S1. Two patients dropped out before the third session.\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: SPM8’s flexible factorial model; Psychophysiological interaction analysis; terms: Session; Subject; condition; right amygdala BOLD signal time course; task-related stimulus functions; interaction terms\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -12.0,
+      47.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "3c5f7b15338b709e",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/26833918.analyses.json",
+  "sha256": "9b522d77341c03b2"
+ }
+}

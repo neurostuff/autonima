@@ -1,0 +1,140 @@
+{
+ "neurostore": {
+  "base_study_id": "aqadgHvawxmr",
+  "version_id": "iJsadHemTTJo",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:56:48.001281+00:00"
+ },
+ "analyses": [
+  {
+   "key": "nDwZQ5R2isWx",
+   "name": "positive correlation with incentive magnitude",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -16.0,
+      8.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.17,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      4.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.42,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      -16.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.19,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      22.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.75,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      16.0,
+      -28.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.34,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      -58.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.38,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30481355-nDwZQ5R2isWx: positive correlation with incentive magnitude\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Simple Motor Execution Task; design: event related; stimuli: Monetary incentives: $0, $25, $50, $75, $100; Gain and Loss block cues; Virtual spring-mass system with white finger cursor, yellow mass cursor, target square, and green/red success/failure feedback; instructions: Imagine the financial and emotional consequences of success or failure, interpreting the incentive as a potential gain in bas...\n  Participants: n = 36; age mean 27.0, min 18.0, max 49.0; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: voxel-wise analysis of the BOLD signal across the whole brain; terms: incentive magnitude at incentive presentation; incentive magnitude at motor task performance\n  Coordinate space: MNI\n  Reported peaks: 6"
+  },
+  {
+   "key": "eYG29HGx6sjr",
+   "name": "effects of incentive magnitude during motor task performance",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -34.0,
+      -60.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.18,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -28.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.04,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30481355-eYG29HGx6sjr: effects of incentive magnitude during motor task performance\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Simple Motor Execution Task; design: event related; stimuli: Monetary incentives: $0, $25, $50, $75, $100; Gain and Loss block cues; Virtual spring-mass system with white finger cursor, yellow mass cursor, target square, and green/red success/failure feedback; instructions: Imagine the financial and emotional consequences of success or failure, interpreting the incentive as a potential gain in bas...\n  Participants: n = 36; age mean 27.0, min 18.0, max 49.0; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: voxel-wise analysis of the BOLD signal across the whole brain; terms: incentive magnitude at incentive presentation; incentive magnitude at motor task performance\n  Coordinate space: MNI\n  Reported peaks: 2"
+  }
+ ]
+}

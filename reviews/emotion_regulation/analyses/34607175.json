@@ -1,0 +1,1056 @@
+{
+ "pmid": "34607175",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 14,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 14
+  },
+  {
+   "table_id": "s1-table-001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 46,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 46
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "34607175-zgRexVGtJW8T",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "placebo > E2",
+   "description": "Analysis 34607175-zgRexVGtJW8T: placebo > E2\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      18.0,
+      -94.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34607175-Gk3bygLVLdu9",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "drug condition x emotion regulation interaction",
+   "description": "Analysis 34607175-Gk3bygLVLdu9: drug condition x emotion regulation interaction\n  Contrast: placebo; down-regulation > E2; view [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 100; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 24 highly aversive International Affective Picture System (IAPS) pictures; Downward-facing arrow and equal-sign instructions; Fixation cross; instructions: Down-regulate emotional responses by changing perspective or meaning, or view emotions without changing them; rate emotional state after each picture.\n  Participants: n = 29; healthy participants; age mean 24.42, sd 3.47, min 20.0, max 31.0; 32 female, 0 male; SCID; Nulliparous; no present or past mental, neurological or endocrine disorders.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding double blind\n  Model: flexible factorial analysis; First-level analyses; terms: drug condition; emotion regulation; first-level condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -45.0,
+      20.0,
+      35.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34607175-2nxkwGgXQKQL",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "drug condition effect",
+   "description": "Analysis 34607175-2nxkwGgXQKQL: drug condition effect\n  Contrast: placebo > E2 [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: right medial OFC (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 24 highly aversive International Affective Picture System (IAPS) pictures; Downward-facing arrow and equal-sign instructions; Fixation cross; instructions: Down-regulate emotional responses by changing perspective or meaning, or view emotions without changing them; rate emotional state after each picture.\n  Participants: n = 29; healthy participants; age mean 24.42, sd 3.47, min 20.0, max 31.0; 32 female, 0 male; SCID; Nulliparous; no present or past mental, neurological or endocrine disorders.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding double blind\n  Model: 2 × 2 rmANOVA; First-level analyses; terms: drug condition; first-level condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      3.0,
+      51.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 5.02
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34607175-vqRUuRRfKgox",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "right lateral OFC ROI",
+   "description": "Analysis 34607175-vqRUuRRfKgox: right lateral OFC ROI\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      39.0,
+      36.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34607175-UkYtRewx6Sg7",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "left lateral OFC ROI",
+   "description": "Analysis 34607175-UkYtRewx6Sg7: left lateral OFC ROI\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -45.0,
+      36.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34607175-Q4AfixCCYoQi",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "right hippocampus ROI",
+   "description": "Analysis 34607175-Q4AfixCCYoQi: right hippocampus ROI\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      -9.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34607175-Ba45GRwouLBk",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "left hippocampus ROI",
+   "description": "Analysis 34607175-Ba45GRwouLBk: left hippocampus ROI\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -30.0,
+      -30.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 5.75
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34607175-2Ccr3ynabPRv",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "2 × 2 rmANOVA",
+   "description": "Analysis 34607175-2Ccr3ynabPRv: 2 × 2 rmANOVA\n  Contrast: omnibus, within-group\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Bonferroni correction for laterality; region-level\n  Regions: left amygdala (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 24 highly aversive International Affective Picture System (IAPS) pictures; Downward-facing arrow and equal-sign instructions; Fixation cross; instructions: Down-regulate emotional responses by changing perspective or meaning, or view emotions without changing them; rate emotional state after each picture.\n  Participants: n = 29; healthy participants; age mean 24.42, sd 3.47, min 20.0, max 31.0; 32 female, 0 male; SCID; Nulliparous; no present or past mental, neurological or endocrine disorders.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding double blind\n  Model: 2 × 2 rmANOVA; First-level analyses; terms: drug condition; emotion regulation; first-level condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      -6.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -3.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34607175-k6u8CiKXTm5i",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "E2 < Placebo",
+   "description": "Analysis 34607175-k6u8CiKXTm5i: E2 < Placebo\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      18.0,
+      -94.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34607175-nT9MkJF7zuiX",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "drug condition x regulation interaction",
+   "description": "Analysis 34607175-nT9MkJF7zuiX: drug condition x regulation interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -45.0,
+      20.0,
+      35.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34607175-UrKuKzopp4ti",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "E2 < placebo",
+   "description": "Analysis 34607175-UrKuKzopp4ti: E2 < placebo\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -30.0,
+      -30.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      51.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34607175-kiL9DfxSJt6Z",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "down-regulation",
+   "description": "Analysis 34607175-kiL9DfxSJt6Z: down-regulation\n  Contrast: down-regulation > view [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: right dlPFC (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 24 highly aversive International Affective Picture System (IAPS) pictures; Downward-facing arrow and equal-sign instructions; Fixation cross; instructions: Down-regulate emotional responses by changing perspective or meaning, or view emotions without changing them; rate emotional state after each picture.\n  Participants: n = 29; healthy participants; age mean 24.42, sd 3.47, min 20.0, max 31.0; 32 female, 0 male; SCID; Nulliparous; no present or past mental, neurological or endocrine disorders.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding double blind\n  Model: 2 × 2 rmANOVA; First-level analyses; terms: emotion regulation; first-level condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      30.0,
+      47.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34607175-4XFoAJc7trLE",
+   "table_id": "s1-table-001",
+   "table_label": "s1-table-001",
+   "table_caption": "",
+   "name": "Down-regulation > view",
+   "description": "Analysis 34607175-4XFoAJc7trLE: Down-regulation > view\n  No features were extracted for this analysis.\n  Reported peaks: 13 (Table s1-table-001)",
+   "n_points": 13,
+   "points": [
+    {
+     "xyz": [
+      -9.0,
+      17.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      14.0,
+      53.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      50.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      26.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      14.0,
+      65.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      47.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      23.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      14.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      20.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -47.0,
+      17.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      50.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      47.0,
+      29.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      50.0,
+      23.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.79
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34607175-qXcUCLZ4YcH3",
+   "table_id": "s1-table-001",
+   "table_label": "s1-table-001",
+   "table_caption": "",
+   "name": "Placebo down-regulation > Placebo view",
+   "description": "Analysis 34607175-qXcUCLZ4YcH3: Placebo down-regulation > Placebo view\n  No features were extracted for this analysis.\n  Reported peaks: 14 (Table s1-table-001)",
+   "n_points": 14,
+   "points": [
+    {
+     "xyz": [
+      -9.0,
+      17.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      14.0,
+      53.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      50.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      26.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      14.0,
+      65.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      47.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      23.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      14.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      20.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      17.0,
+      53.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      17.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      50.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      47.0,
+      29.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      50.0,
+      23.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.79
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34607175-WfWGkmqf7A9P",
+   "table_id": "s1-table-001",
+   "table_label": "s1-table-001",
+   "table_caption": "",
+   "name": "E2 down-regulation < Placebo down-regulation",
+   "description": "Analysis 34607175-WfWGkmqf7A9P: E2 down-regulation < Placebo down-regulation\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-001)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -12.0,
+      -100.0,
+      -1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -97.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -85.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -91.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.92
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34607175-pSEPZxWL7v5L",
+   "table_id": "s1-table-001",
+   "table_label": "s1-table-001",
+   "table_caption": "",
+   "name": "E2 view < Placebo view",
+   "description": "Analysis 34607175-pSEPZxWL7v5L: E2 view < Placebo view\n  No features were extracted for this analysis.\n  Reported peaks: 15 (Table s1-table-001)",
+   "n_points": 15,
+   "points": [
+    {
+     "xyz": [
+      21.0,
+      -94.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -67.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      -67.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      -58.0,
+      -7.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -55.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -85.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -88.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -79.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      -61.0,
+      -1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -97.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -76.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -100.0,
+      -1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -97.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -85.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -91.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.77
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "d43ae9f5fc8d9637",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/34607175.analyses.json",
+  "sha256": "6f4e40d57d9a7450"
+ }
+}

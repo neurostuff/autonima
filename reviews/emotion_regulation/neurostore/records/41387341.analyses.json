@@ -1,0 +1,135 @@
+{
+ "neurostore": {
+  "base_study_id": "B6WpAkPyvHCn",
+  "version_id": "dSHNhtKFGqpB",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:21:32.347213+00:00"
+ },
+ "analyses": [
+  {
+   "key": "SWFxmaatrXNq",
+   "name": "Group by time interaction during self\u2010other face recognition",
+   "description": null,
+   "table_id": "jnr70097-tbl-0002",
+   "points": [
+    {
+     "coordinates": [
+      50.0,
+      -34.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 21.74,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      42.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 18.13,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      20.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 14.92,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 41387341-SWFxmaatrXNq: Group by time interaction during self\u2010other face recognition\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala; right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim (v. 18.2.06), using 3dFWHMx smoothness estimates; p < 0.001; cluster extent 162; cluster-level\n  Regions: left amygdala; right amygdala (defined by atlas)\n  Task: Old/New Recognition Memory Task; design: block; stimuli: 168 faces with high or low percentages of self-features across Happy, Neutral, or Sad expressions; instructions: Indicate own or unfamiliar face by button press.\n  Participants: n = 53; patients and healthy participants; age mean 16.08; 16.26, sd 1.27; 1.19; 36 female, 17 male; K-SADS-PL; CDRS 49.85 \u00b1 16.15; no imminent suicide attempts. Table 1 reports 14 MDD, 1 MDD with psychotic features, 4 dysthymia, 1 melancholic depression, and 15 depressive disorder-NOS, totaling 35 despite the stated group N of 34.; CDRS 19.21 \u00b1 3.57; no imminent suicide attempts.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; melancholia; depressive disorder (+5 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: 2nd level general linear model (GLM); psychophysiological interactions (PPI); terms: diagnosis; time; amygdala hemisphere; IQ; medication; ESOM condition (+6 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table jnr70097-tbl-0002)"
+  },
+  {
+   "key": "TfXVKks2DrQ5",
+   "name": "Group by amygdala hemisphere interaction during self\u2010other face recognition",
+   "description": null,
+   "table_id": "jnr70097-tbl-0002",
+   "points": [
+    {
+     "coordinates": [
+      14.0,
+      -84.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 13.84,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 41387341-TfXVKks2DrQ5: Group by amygdala hemisphere interaction during self\u2010other face recognition\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala; right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim (v. 18.2.06), using 3dFWHMx smoothness estimates; p < 0.001; cluster extent 162; cluster-level\n  Regions: left amygdala; right amygdala (defined by atlas)\n  Task: Old/New Recognition Memory Task; design: block; stimuli: 168 faces with high or low percentages of self-features across Happy, Neutral, or Sad expressions; instructions: Indicate own or unfamiliar face by button press.\n  Participants: n = 53; patients and healthy participants; age mean 16.08; 16.26, sd 1.27; 1.19; 36 female, 17 male; K-SADS-PL; CDRS 49.85 \u00b1 16.15; no imminent suicide attempts. Table 1 reports 14 MDD, 1 MDD with psychotic features, 4 dysthymia, 1 melancholic depression, and 15 depressive disorder-NOS, totaling 35 despite the stated group N of 34.; CDRS 19.21 \u00b1 3.57; no imminent suicide attempts.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; melancholia; depressive disorder (+5 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: 2nd level general linear model (GLM); psychophysiological interactions (PPI); terms: diagnosis; time; amygdala hemisphere; IQ; medication; ESOM condition (+6 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table jnr70097-tbl-0002)"
+  },
+  {
+   "key": "PheWWC8psvdQ",
+   "name": "Time by amygdala hemisphere Interaction during self\u2010other face recognition",
+   "description": null,
+   "table_id": "jnr70097-tbl-0002",
+   "points": [
+    {
+     "coordinates": [
+      56.0,
+      -24.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 19.68,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      56.0,
+      -38.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 15.98,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      26.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 15.45,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 41387341-PheWWC8psvdQ: Time by amygdala hemisphere Interaction during self\u2010other face recognition\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala; right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim (v. 18.2.06), using 3dFWHMx smoothness estimates; p < 0.001; cluster extent 162; cluster-level\n  Regions: left amygdala; right amygdala (defined by atlas)\n  Task: Old/New Recognition Memory Task; design: block; stimuli: 168 faces with high or low percentages of self-features across Happy, Neutral, or Sad expressions; instructions: Indicate own or unfamiliar face by button press.\n  Participants: n = 53; patients and healthy participants; age mean 16.08; 16.26, sd 1.27; 1.19; 36 female, 17 male; K-SADS-PL; CDRS 49.85 \u00b1 16.15; no imminent suicide attempts. Table 1 reports 14 MDD, 1 MDD with psychotic features, 4 dysthymia, 1 melancholic depression, and 15 depressive disorder-NOS, totaling 35 despite the stated group N of 34.; CDRS 19.21 \u00b1 3.57; no imminent suicide attempts.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; melancholia; depressive disorder (+5 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: 2nd level general linear model (GLM); psychophysiological interactions (PPI); terms: diagnosis; time; amygdala hemisphere; IQ; medication; ESOM condition (+6 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table jnr70097-tbl-0002)"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0125",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0125.out.jsonl",
+ "items": [
+  {
+   "pmid": "30739618",
+   "title": "Neural predictors and effects of cognitive behavioral therapy for depression: the role of emotional reactivity and regulation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/30739618/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/30739618/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "30739618-BxADRrk5k2FY",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "MDD group emotional reactivity at time 1",
+     "description": "Analysis 30739618-BxADRrk5k2FY: MDD group emotional reactivity at time 1\n  Contrast: Look Negative > Look Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; z < 3.1; cluster-level\n  Task: Affective Picture Viewing Task; design: event related; stimuli: 72 negative and 36 neutral IAPS images; 15 additional negative images for training; LOOK and DISTANCE instruction cue words; instructions: LOOK: look at and respond naturally to the image. DISTANCE: consider the image as a detached, objective, impartial observer, or imagine the pictured events occurred far away or a long time ago. Kee...\n  Participants: n = 32; patients; DSM-IV; Structured Clinical Interview (SCID) for DSM-IV; Mean BDI 28.1 ± 7.6; mean HDRS-17 19.1 ± 4.4. Twelve participants had comorbid anxiety disorders and nine had comorbid personality disorders.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; comorbid: anxiety disorder; personality disorder; Personality Disorders\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: FLAME stage 1 and stage 2; Fixed Effects GLM; general linear model (GLM); terms: scan site; trial type; cue phase; valence rating epochs; outlier volume indicator regressors\n  Coordinate space: MNI\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "30739618-JCDeNFrPuxtH",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "emotional reactivity contrast predicting poorer treatment outcome (HDRS-17)",
+     "description": "Analysis 30739618-JCDeNFrPuxtH: emotional reactivity contrast predicting poorer treatment outcome (HDRS-17)\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "30739618-yNJTFPyZV5p6",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "emotional reactivity contrast predicting BDI",
+     "description": "Analysis 30739618-yNJTFPyZV5p6: emotional reactivity contrast predicting BDI\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30739618-EQ3EbBPC25bo",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "increase in emotion regulation-related deactivation from pre-treatment to post-treatment associated with better clinical outcome (BDI) in MDD group",
+     "description": "Analysis 30739618-EQ3EbBPC25bo: increase in emotion regulation-related deactivation from pre-treatment to post-treatment associated with better clinical outcome (BDI) in MDD group\n  No features were extracted for this analysis.\n  Reported peaks: 4",
+     "n_points": 4
+    }
+   ]
+  },
+  {
+   "pmid": "30946860",
+   "title": "Restoring emotional stability: Cortisol effects on the neural network of cognitive emotion regulation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/30946860/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/30946860/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "30946860-XVvt8UXREXCv",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "[view NEG – view NEU]",
+     "description": "Analysis 30946860-XVvt8UXREXCv: [view NEG – view NEU]\n  Contrast: view NEG; view negative > view NEU; view neutral [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction based on Gaussian random field theory; voxel-level\n  Regions: amygdala; insula; anterior cingulate cortex (ACC); dorsolateral PFC (dlPFC); ventrolateral PFC (vlPFC) (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS): 30 negative and 10 neutral landscape pictures, 1024 × 768 pixels, matched for content and complexity; instructions: View and respond naturally to neutral or negative pictures, or regulate the upcoming emotional response to negative pictures using distraction or positive reappraisal; rate negativ...\n  Participants: n = 62; healthy participants; 32 female, 32 male; Healthy students; chronic or acute illnesses, history of psychiatric or neurological treatment, and standard MRI contraindications were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: full factorial model; general linear model; terms: treatment; sex; condition; button presses; cues; ratings (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0010)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "30946860-RJoSs8S8RxqH",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "[view NEG – distract]",
+     "description": "Analysis 30946860-RJoSs8S8RxqH: [view NEG – distract]\n  Contrast: view NEG; view negative > distract [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction based on Gaussian random field theory; voxel-level\n  Regions: amygdala; insula; anterior cingulate cortex (ACC); dorsolateral PFC (dlPFC); ventrolateral PFC (vlPFC) (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS): 30 negative and 10 neutral landscape pictures, 1024 × 768 pixels, matched for content and complexity; instructions: View and respond naturally to neutral or negative pictures, or regulate the upcoming emotional response to negative pictures using distraction or positive reappraisal; rate negativ...\n  Participants: n = 62; healthy participants; 32 female, 32 male; Healthy students; chronic or acute illnesses, history of psychiatric or neurological treatment, and standard MRI contraindications were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: full factorial model; general linear model; terms: treatment; sex; condition; button presses; cues; ratings (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30946860-JWG7KPdQdhBQ",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "[distract – view NEG]",
+     "description": "Analysis 30946860-JWG7KPdQdhBQ: [distract – view NEG]\n  Contrast: distract > view NEG; view negative [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction based on Gaussian random field theory; voxel-level\n  Regions: amygdala; insula; anterior cingulate cortex (ACC); dorsolateral PFC (dlPFC); ventrolateral PFC (vlPFC) (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS): 30 negative and 10 neutral landscape pictures, 1024 × 768 pixels, matched for content and complexity; instructions: View and respond naturally to neutral or negative pictures, or regulate the upcoming emotional response to negative pictures using distraction or positive reappraisal; rate negativ...\n  Participants: n = 62; healthy participants; 32 female, 32 male; Healthy students; chronic or acute illnesses, history of psychiatric or neurological treatment, and standard MRI contraindications were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: full factorial model; general linear model; terms: treatment; sex; condition; button presses; cues; ratings (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0010)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "30946860-DujA5JGiEuBj",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "cortisol – placebo",
+     "description": "Analysis 30946860-DujA5JGiEuBj: cortisol – placebo\n  Contrast: cortisol; distract (healthy participants) > placebo; view NEG; view negative (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction based on Gaussian random field theory; voxel-level\n  Regions: amygdala; insula; anterior cingulate cortex (ACC); dorsolateral PFC (dlPFC); ventrolateral PFC (vlPFC) (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS): 30 negative and 10 neutral landscape pictures, 1024 × 768 pixels, matched for content and complexity; instructions: View and respond naturally to neutral or negative pictures, or regulate the upcoming emotional response to negative pictures using distraction or positive reappraisal; rate negativ...\n  Participants: n = 62; healthy participants; 32 female, 32 male; Healthy students; chronic or acute illnesses, history of psychiatric or neurological treatment, and standard MRI contraindications were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: full factorial model; general linear model; terms: treatment; sex; condition; button presses; cues; ratings (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30946860-da9VeQudSmzh",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "[reappraise – view NEG]",
+     "description": "Analysis 30946860-da9VeQudSmzh: [reappraise – view NEG]\n  Contrast: reappraise > view NEG; view negative [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction based on Gaussian random field theory; voxel-level\n  Regions: amygdala; insula; anterior cingulate cortex (ACC); dorsolateral PFC (dlPFC); ventrolateral PFC (vlPFC) (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS): 30 negative and 10 neutral landscape pictures, 1024 × 768 pixels, matched for content and complexity; instructions: View and respond naturally to neutral or negative pictures, or regulate the upcoming emotional response to negative pictures using distraction or positive reappraisal; rate negativ...\n  Participants: n = 62; healthy participants; 32 female, 32 male; Healthy students; chronic or acute illnesses, history of psychiatric or neurological treatment, and standard MRI contraindications were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: full factorial model; general linear model; terms: treatment; sex; condition; button presses; cues; ratings (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl0010)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "30946860-PcXS7N8N6WJt",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "placebo – cortisol",
+     "description": "Analysis 30946860-PcXS7N8N6WJt: placebo – cortisol\n  Contrast: placebo; reappraise (healthy participants) > cortisol; view NEG; view negative (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction based on Gaussian random field theory; voxel-level\n  Regions: amygdala; insula; anterior cingulate cortex (ACC); dorsolateral PFC (dlPFC); ventrolateral PFC (vlPFC) (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS): 30 negative and 10 neutral landscape pictures, 1024 × 768 pixels, matched for content and complexity; instructions: View and respond naturally to neutral or negative pictures, or regulate the upcoming emotional response to negative pictures using distraction or positive reappraisal; rate negativ...\n  Participants: n = 62; healthy participants; 32 female, 32 male; Healthy students; chronic or acute illnesses, history of psychiatric or neurological treatment, and standard MRI contraindications were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: full factorial model; general linear model; terms: treatment; sex; condition; button presses; cues; ratings (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0010)",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "30739618": "25db8690884160c2",
+  "30946860": "8e308c321b10e735"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0125.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "30739618": "b6d5a36b812ec384",
+  "30946860": "64068ceaec93c8fc"
+ }
+}

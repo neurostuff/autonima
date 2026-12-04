@@ -1,0 +1,254 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0027",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0027.out.jsonl",
+ "items": [
+  {
+   "pmid": "21345342",
+   "title": "Effects of emotion regulation strategy on brain responses to the valence and social content of visual scenes.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/21345342/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/21345342/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "21345342-J7pqTUBoG64z",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "SC x VAL interaction during REAP",
+     "description": "Analysis 21345342-J7pqTUBoG64z: SC x VAL interaction during REAP\n  Contrast: SN; NAT; REAP; ESUP; negative > NSN; NAT; REAP; ESUP; positive [interaction, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: posterior right MFG (defined by same study analysis)\n  Task: Emotion Regulation Task; design: mixed; stimuli: 240 emotional color pictures selected from IAPS or the internet, 60 per social/nonsocial × positive/negative category; 40 neutral IAPS images, 20 with humans and 20 without humans; instructions: Judge photographic quality in BASE; imagine personally experiencing real situations in NAT; pretend unreal in REAP; suppress visible emotional expression in...\n  Participants: n = 19; healthy participants; age mean 24.82, sd 4.0; 19 female, 0 male; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3 (INST) × 2 (VAL) × 2 (SC) repeated-measure ANOVA; general linear model; terms: INST; SC; VAL; BASE event types; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21345342-SFtyFDtGVMZc",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "NEG > POS images, INST × VAL interaction",
+     "description": "Analysis 21345342-SFtyFDtGVMZc: NEG > POS images, INST × VAL interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21345342-CjGaKqt7xtNs",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "VAL x INST interaction",
+     "description": "Analysis 21345342-CjGaKqt7xtNs: VAL x INST interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21345342-NrRR9SyrpTY3",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "NAT NSOC > NAT SOC > ESUP NSOC − ESUP SOC",
+     "description": "Analysis 21345342-NrRR9SyrpTY3: NAT NSOC > NAT SOC > ESUP NSOC − ESUP SOC\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21345342-U8J2x3QVz3ZC",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "NAT NSOC > NAT SOC > REAP NSOC − REAP SOC",
+     "description": "Analysis 21345342-U8J2x3QVz3ZC: NAT NSOC > NAT SOC > REAP NSOC − REAP SOC\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21345342-2mMQaASpZiwN",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "SOC > NSOC, INST × SC interaction",
+     "description": "Analysis 21345342-2mMQaASpZiwN: SOC > NSOC, INST × SC interaction\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "21345342-CUSRmLkscVqk",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "INST × SC interaction",
+     "description": "Analysis 21345342-CUSRmLkscVqk: INST × SC interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21345342-iDopk5bWvUFA",
+     "table_id": "tbl0005",
+     "table_label": "tbl0005",
+     "table_caption": "",
+     "name": "Social>Nonsocial",
+     "description": "Analysis 21345342-iDopk5bWvUFA: Social>Nonsocial\n  Contrast: social; NAT; REAP; ESUP > nonsocial; NAT; REAP; ESUP [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 6; voxel-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 240 emotional color pictures selected from IAPS or the internet, 60 per social/nonsocial × positive/negative category; 40 neutral IAPS images, 20 with humans and 20 without humans; instructions: Judge photographic quality in BASE; imagine personally experiencing real situations in NAT; pretend unreal in REAP; suppress visible emotional expression in...\n  Participants: n = 19; healthy participants; age mean 24.82, sd 4.0; 19 female, 0 male; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-stage random-effect analysis using one-sample t-tests; general linear model; terms: INST; SC; VAL; BASE event types; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 18 (Table tbl0005)",
+     "n_points": 18
+    },
+    {
+     "analysis_id": "21345342-76kz7tnwVZZf",
+     "table_id": "tbl0005",
+     "table_label": "tbl0005",
+     "table_caption": "",
+     "name": "Nonsocial>Social",
+     "description": "Analysis 21345342-76kz7tnwVZZf: Nonsocial>Social\n  Contrast: nonsocial; NAT; REAP; ESUP > social; NAT; REAP; ESUP [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 6; voxel-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 240 emotional color pictures selected from IAPS or the internet, 60 per social/nonsocial × positive/negative category; 40 neutral IAPS images, 20 with humans and 20 without humans; instructions: Judge photographic quality in BASE; imagine personally experiencing real situations in NAT; pretend unreal in REAP; suppress visible emotional expression in...\n  Participants: n = 19; healthy participants; age mean 24.82, sd 4.0; 19 female, 0 male; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-stage random-effect analysis using one-sample t-tests; general linear model; terms: INST; SC; VAL; BASE event types; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 28 (Table tbl0005)",
+     "n_points": 28
+    },
+    {
+     "analysis_id": "21345342-koDBVEBSW572",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "Positive>Negative",
+     "description": "Analysis 21345342-koDBVEBSW572: Positive>Negative\n  Contrast: positive; NAT; REAP; ESUP > negative; NAT; REAP; ESUP [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 6; voxel-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 240 emotional color pictures selected from IAPS or the internet, 60 per social/nonsocial × positive/negative category; 40 neutral IAPS images, 20 with humans and 20 without humans; instructions: Judge photographic quality in BASE; imagine personally experiencing real situations in NAT; pretend unreal in REAP; suppress visible emotional expression in...\n  Participants: n = 19; healthy participants; age mean 24.82, sd 4.0; 19 female, 0 male; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-stage random-effect analysis using one-sample t-tests; general linear model; terms: INST; SC; VAL; BASE event types; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0010)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "21345342-gFmF7NmbrgyX",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "Negative>Positive",
+     "description": "Analysis 21345342-gFmF7NmbrgyX: Negative>Positive\n  Contrast: negative; NAT; REAP; ESUP > positive; NAT; REAP; ESUP [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 6; voxel-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 240 emotional color pictures selected from IAPS or the internet, 60 per social/nonsocial × positive/negative category; 40 neutral IAPS images, 20 with humans and 20 without humans; instructions: Judge photographic quality in BASE; imagine personally experiencing real situations in NAT; pretend unreal in REAP; suppress visible emotional expression in...\n  Participants: n = 19; healthy participants; age mean 24.82, sd 4.0; 19 female, 0 male; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-stage random-effect analysis using one-sample t-tests; general linear model; terms: INST; SC; VAL; BASE event types; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 23 (Table tbl0010)",
+     "n_points": 23
+    },
+    {
+     "analysis_id": "21345342-i5uAM2eFKjz4",
+     "table_id": "tbl0015",
+     "table_label": "tbl0015",
+     "table_caption": "",
+     "name": "Reappraisal>Suppression",
+     "description": "Analysis 21345342-i5uAM2eFKjz4: Reappraisal>Suppression\n  Contrast: REAP > ESUP [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 6; voxel-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 240 emotional color pictures selected from IAPS or the internet, 60 per social/nonsocial × positive/negative category; 40 neutral IAPS images, 20 with humans and 20 without humans; instructions: Judge photographic quality in BASE; imagine personally experiencing real situations in NAT; pretend unreal in REAP; suppress visible emotional expression in...\n  Participants: n = 19; healthy participants; age mean 24.82, sd 4.0; 19 female, 0 male; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-stage random-effect analysis using one-sample t-tests; general linear model; terms: INST; SC; VAL; BASE event types; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl0015)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "21345342-mqxyfp7QVjAq",
+     "table_id": "tbl0015",
+     "table_label": "tbl0015",
+     "table_caption": "",
+     "name": "Suppression>Reappraisal",
+     "description": "Analysis 21345342-mqxyfp7QVjAq: Suppression>Reappraisal\n  Contrast: ESUP > REAP [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 6; voxel-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 240 emotional color pictures selected from IAPS or the internet, 60 per social/nonsocial × positive/negative category; 40 neutral IAPS images, 20 with humans and 20 without humans; instructions: Judge photographic quality in BASE; imagine personally experiencing real situations in NAT; pretend unreal in REAP; suppress visible emotional expression in...\n  Participants: n = 19; healthy participants; age mean 24.82, sd 4.0; 19 female, 0 male; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-stage random-effect analysis using one-sample t-tests; general linear model; terms: INST; SC; VAL; BASE event types; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0015)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "21345342-yw4eai3oTnC7",
+     "table_id": "tbl0020",
+     "table_label": "tbl0020",
+     "table_caption": "",
+     "name": "INST×SC interactions",
+     "description": "Analysis 21345342-yw4eai3oTnC7: INST×SC interactions\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table tbl0020)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "21345342-WKatWFVx35yR",
+     "table_id": "tbl0020",
+     "table_label": "tbl0020",
+     "table_caption": "",
+     "name": "INST×SC Interactions",
+     "description": "Analysis 21345342-WKatWFVx35yR: INST×SC Interactions\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table tbl0020)",
+     "n_points": 5
+    }
+   ]
+  },
+  {
+   "pmid": "21373973",
+   "title": "Healthy brooders employ more attentional resources when disengaging from the negative: an event-related fMRI study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/21373973/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/21373973/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "21373973-4jU4MawmsmWk",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with interindividual brooding scores: happy/no-go > sad/no-go",
+     "description": "Analysis 21373973-4jU4MawmsmWk: positive correlation with interindividual brooding scores: happy/no-go > sad/no-go\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21373973-EtYWRr76MNyY",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative correlation with behavioral difference in accuracy in inhibiting-negative-inhibiting-positive information",
+     "description": "Analysis 21373973-EtYWRr76MNyY: negative correlation with behavioral difference in accuracy in inhibiting-negative-inhibiting-positive information\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21373973-ZP8XGBN2dJG5",
+     "table_id": "table-3",
+     "table_label": "table-3",
+     "table_caption": "",
+     "name": "correct no-go > null event",
+     "description": "Analysis 21373973-ZP8XGBN2dJG5: correct no-go > null event\n  Contrast: correct no-go; happy/no-go; sad/no-go > null event; null events [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE\n  Task: Go/No-Go Task; design: event related; stimuli: 45 faces (25 female and 20 male actors) from the Karolinska Directed Emotional Faces data set (KDEF), each shown with happy and sad expressions, matched on arousal; Blank screens; instructions: Look continuously at the center of the screen and press a button with the right thumb as quickly and accurately as possible for the facial expression that appe...\n  Participants: n = 34; healthy participants; age mean 21.56, sd 2.35; 25 female, 9 male; BDI-II mean 5.53, SD 3.95; range 0–14.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analysis; general linear model; terms: go blocks; no-go events; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 8 (Table table-3)",
+     "n_points": 8
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "21345342": "36a644f114234b21",
+  "21373973": "755074ada08b9055"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0027.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "21345342": "ee2870762dd62b61",
+  "21373973": "99886b9fb7004f66"
+ }
+}

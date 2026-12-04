@@ -1,0 +1,317 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0145",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0145.out.jsonl",
+ "items": [
+  {
+   "pmid": "32567667",
+   "title": "Emotion Regulation Modulates Dietary Decision-Making via Activity in the Prefrontal-Striatal Valuation System.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/32567667/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/32567667/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "32567667-mR6ZdvLdphuY",
+     "table_id": "tb10",
+     "table_label": "tb10",
+     "table_caption": "",
+     "name": "Decrease — Parametric health pos",
+     "description": "Analysis 32567667-mR6ZdvLdphuY: Decrease — Parametric health pos\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table tb10)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "32567667-GZCPR8PMWHWL",
+     "table_id": "tb10",
+     "table_label": "tb10",
+     "table_caption": "",
+     "name": "Decrease — Parametric health neg",
+     "description": "Analysis 32567667-GZCPR8PMWHWL: Decrease — Parametric health neg\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table tb10)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "32567667-xe4FhmqtYzYp",
+     "table_id": "tb10",
+     "table_label": "tb10",
+     "table_caption": "",
+     "name": "Look — Parametric health neg",
+     "description": "Analysis 32567667-xe4FhmqtYzYp: Look — Parametric health neg\n  No features were extracted for this analysis.\n  Reported peaks: 14 (Table tb10)",
+     "n_points": 14
+    },
+    {
+     "analysis_id": "32567667-68FiGB22rB4P",
+     "table_id": "tb7",
+     "table_label": "tb7",
+     "table_caption": "",
+     "name": "Decrease > Look",
+     "description": "Analysis 32567667-68FiGB22rB4P: Decrease > Look\n  Contrast: Decrease > Look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 10; cluster-level\n  Task: Food Choice / Portion Selection Task; design: event related; stimuli: 140 aversive International Affective Picture System pictures; 70 high-caloric and 70 low-caloric Food-pics images; Aversive pictures; Food items; instructions: Apply the instructed emotion regulation strategy, then indicate willingness to consume the food using a continuous slider. One chosen item would be eaten, selected pseudo...\n  Participants: n = 35; healthy participants; age mean 23.17, sd 3.44; 29 female, 0 male; Mean BMI 21.26 ± 2.38.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level analysis; GLM1; terms: ER phase; food choice phase; instruction cue; emotion rating phase; motion parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tb7)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "32567667-cJBxRFdf65yh",
+     "table_id": "tb8",
+     "table_label": "tb8",
+     "table_caption": "",
+     "name": "Food-YesDecrease + Food-YesLook > Food-NoDecrease + Food-NoLook",
+     "description": "Analysis 32567667-cJBxRFdf65yh: Food-YesDecrease + Food-YesLook > Food-NoDecrease + Food-NoLook\n  Contrast: Food-Yes Decrease; Food-Yes Look > Food-No Decrease; Food-No Look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 10; cluster-level\n  Task: Food Choice / Portion Selection Task; design: event related; stimuli: 140 aversive International Affective Picture System pictures; 70 high-caloric and 70 low-caloric Food-pics images; Aversive pictures; Food items; instructions: Apply the instructed emotion regulation strategy, then indicate willingness to consume the food using a continuous slider. One chosen item would be eaten, selected pseudo...\n  Participants: n = 35; healthy participants; age mean 23.17, sd 3.44; 29 female, 0 male; Mean BMI 21.26 ± 2.38.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level analysis; GLM1; terms: ER phase; food choice phase; instruction cue; emotion rating phase; motion parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tb8)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "32567667-Xc6yVUxd7mZT",
+     "table_id": "tb8",
+     "table_label": "tb8",
+     "table_caption": "",
+     "name": "Food-NoDecrease + Food-NoLook >",
+     "description": "Analysis 32567667-Xc6yVUxd7mZT: Food-NoDecrease + Food-NoLook >\n  Contrast: Food-No Decrease; Food-No Look > Food-Yes Decrease; Food-Yes Look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 10; cluster-level\n  Task: Food Choice / Portion Selection Task; design: event related; stimuli: 140 aversive International Affective Picture System pictures; 70 high-caloric and 70 low-caloric Food-pics images; Aversive pictures; Food items; instructions: Apply the instructed emotion regulation strategy, then indicate willingness to consume the food using a continuous slider. One chosen item would be eaten, selected pseudo...\n  Participants: n = 35; healthy participants; age mean 23.17, sd 3.44; 29 female, 0 male; Mean BMI 21.26 ± 2.38.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level analysis; GLM1; terms: ER phase; food choice phase; instruction cue; emotion rating phase; motion parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tb8)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32567667-s2F7YJHiJw4B",
+     "table_id": "tb8",
+     "table_label": "tb8",
+     "table_caption": "",
+     "name": "Food-YesDecrease + Food-YesLook",
+     "description": "Analysis 32567667-s2F7YJHiJw4B: Food-YesDecrease + Food-YesLook\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table tb8)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32567667-EbhHeJtUnGTU",
+     "table_id": "tb9",
+     "table_label": "tb9",
+     "table_caption": "",
+     "name": "Parametric preference pos",
+     "description": "Analysis 32567667-EbhHeJtUnGTU: Parametric preference pos\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 10; cluster-level\n  Task: Food Choice / Portion Selection Task; design: event related; stimuli: 140 aversive International Affective Picture System pictures; 70 high-caloric and 70 low-caloric Food-pics images; Aversive pictures; Food items; instructions: Apply the instructed emotion regulation strategy, then indicate willingness to consume the food using a continuous slider. One chosen item would be eaten, selected pseudo...\n  Participants: n = 35; healthy participants; age mean 23.17, sd 3.44; 29 female, 0 male; Mean BMI 21.26 ± 2.38.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level analysis; GLM2; terms: instruction cue; ER phase; food choice phase; preferences for the food item; emotion rating phase; motion parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tb9)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "32567667-47vLN7hrvQeF",
+     "table_id": "tb9",
+     "table_label": "tb9",
+     "table_caption": "",
+     "name": "Parametric preference neg",
+     "description": "Analysis 32567667-47vLN7hrvQeF: Parametric preference neg\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 10; cluster-level\n  Task: Food Choice / Portion Selection Task; design: event related; stimuli: 140 aversive International Affective Picture System pictures; 70 high-caloric and 70 low-caloric Food-pics images; Aversive pictures; Food items; instructions: Apply the instructed emotion regulation strategy, then indicate willingness to consume the food using a continuous slider. One chosen item would be eaten, selected pseudo...\n  Participants: n = 35; healthy participants; age mean 23.17, sd 3.44; 29 female, 0 male; Mean BMI 21.26 ± 2.38.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level analysis; GLM2; terms: instruction cue; ER phase; food choice phase; preferences for the food item; emotion rating phase; motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tb9)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "32567667-y7ygJBaJFZKs",
+     "table_id": "tb9",
+     "table_label": "tb9",
+     "table_caption": "",
+     "name": "Parametric health neg",
+     "description": "Analysis 32567667-y7ygJBaJFZKs: Parametric health neg\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 10; cluster-level\n  Task: Food Choice / Portion Selection Task; design: event related; stimuli: 140 aversive International Affective Picture System pictures; 70 high-caloric and 70 low-caloric Food-pics images; Aversive pictures; Food items; instructions: Apply the instructed emotion regulation strategy, then indicate willingness to consume the food using a continuous slider. One chosen item would be eaten, selected pseudo...\n  Participants: n = 35; healthy participants; age mean 23.17, sd 3.44; 29 female, 0 male; Mean BMI 21.26 ± 2.38.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level analysis; GLM3; terms: instruction cue; emotion regulation phase; food choice phase; healthiness of the food item; emotion rating phase; motion parameters\n  Coordinate space: MNI\n  Reported peaks: 14 (Table tb9)",
+     "n_points": 14
+    }
+   ]
+  },
+  {
+   "pmid": "32584213",
+   "title": "Interaction of irritability and anxiety on emotional responding and emotion regulation: a functional MRI study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/32584213/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/32584213/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "32584213-uzXBqHtpBBqj",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Main effect of condition",
+     "description": "Analysis 32584213-uzXBqHtpBBqj: Main effect of condition\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-001)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "32584213-aHoFGseh4uqM",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Main effect of emotion",
+     "description": "Analysis 32584213-aHoFGseh4uqM: Main effect of emotion\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-001)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "32584213-FBQaQzJqFbaQ",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Group-by-Condition",
+     "description": "Analysis 32584213-FBQaQzJqFbaQ: Group-by-Condition\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-002)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "32584213-5oZoupsTf9Yu",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Condition by irritability symptom level",
+     "description": "Analysis 32584213-5oZoupsTf9Yu: Condition by irritability symptom level\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-003)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "32584213-BRzFNFKJe8g5",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Condition by emotion by anxiety symptom level",
+     "description": "Analysis 32584213-BRzFNFKJe8g5: Condition by emotion by anxiety symptom level\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32584213-coUCuKwCbMmB",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Condition by emotion by irritability by anxiety symptom level",
+     "description": "Analysis 32584213-coUCuKwCbMmB: Condition by emotion by irritability by anxiety symptom level\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32584213-3nSLxzAZrShw",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Condition by irritability symptom level",
+     "description": "Analysis 32584213-3nSLxzAZrShw: Condition by irritability symptom level\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-004)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "32584213-6E4FC7bF7SDy",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Condition by emotion by anxiety symptom level",
+     "description": "Analysis 32584213-6E4FC7bF7SDy: Condition by emotion by anxiety symptom level\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-004)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32584213-CPg9cNBGZZ4c",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Condition by emotion by irritability by anxiety symptom level",
+     "description": "Analysis 32584213-CPg9cNBGZZ4c: Condition by emotion by irritability by anxiety symptom level\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-004)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32584213-Ekosr2SZXyrf",
+     "table_id": "s1-table-005",
+     "table_label": "s1-table-005",
+     "table_caption": "",
+     "name": "Condition by irritability symptom level",
+     "description": "Analysis 32584213-Ekosr2SZXyrf: Condition by irritability symptom level\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-005)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "32584213-PQg2DdhQLrMP",
+     "table_id": "s1-table-005",
+     "table_label": "s1-table-005",
+     "table_caption": "",
+     "name": "Condition by emotion by anxiety symptom level",
+     "description": "Analysis 32584213-PQg2DdhQLrMP: Condition by emotion by anxiety symptom level\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32584213-FXdFEttEZSjq",
+     "table_id": "s1-table-005",
+     "table_label": "s1-table-005",
+     "table_caption": "",
+     "name": "Condition by emotion by irritability by anxiety symptom level",
+     "description": "Analysis 32584213-FXdFEttEZSjq: Condition by emotion by irritability by anxiety symptom level\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32584213-FXFbMW3uBvYq",
+     "table_id": "tab02",
+     "table_label": "tab02",
+     "table_caption": "",
+     "name": "Condition-by-irritability symptom level",
+     "description": "Analysis 32584213-FXFbMW3uBvYq: Condition-by-irritability symptom level\n  Contrast: omnibus, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim Monte Carlo spatial clustering with autocorrelation function (-acf); p < 0.001; cluster extent 27; cluster-level\n  Task: Emotional Stroop Task; design: event related; stimuli: 16 positive, 16 negative, and 16 neutral pictures selected from the International Affective Picture System; Numerical arrays with numerosity 3–6; instructions: Press a button corresponding to how many numbers were displayed on congruent/incongruent trials; do not respond on view trials.\n  Participants: n = 155; patients; age mean 15.3, sd 2.17, min 10.0, max 18.0; 63 female, 92 male; psychiatric interviews; Mean IQ 102.89 (SD 11.63); ARI 2.68 (SD 2.84); SCARED 19.46 (SD 14.91). Diagnoses were not mutually exclusive. No structured or semi-structured diagnostic interview was implemented.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; generalized anxiety disorder; post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3 (condition) by 3 (emotion) repeated-measures ANCOVA; GLM; terms: ARI; SCARED; IQ; condition; emotion; six motion regressors (+2 more)\n  Coordinate space: Talairach and Tournoux\n  Reported peaks: 3 (Table tab02)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "32584213-8GEgeEFnvGej",
+     "table_id": "tab02",
+     "table_label": "tab02",
+     "table_caption": "",
+     "name": "Condition-by-emotion-by-anxiety symptom level",
+     "description": "Analysis 32584213-8GEgeEFnvGej: Condition-by-emotion-by-anxiety symptom level\n  Contrast: omnibus, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim Monte Carlo spatial clustering with autocorrelation function (-acf); p < 0.001; cluster extent 27; cluster-level\n  Task: Emotional Stroop Task; design: event related; stimuli: 16 positive, 16 negative, and 16 neutral pictures selected from the International Affective Picture System; Numerical arrays with numerosity 3–6; instructions: Press a button corresponding to how many numbers were displayed on congruent/incongruent trials; do not respond on view trials.\n  Participants: n = 155; patients; age mean 15.3, sd 2.17, min 10.0, max 18.0; 63 female, 92 male; psychiatric interviews; Mean IQ 102.89 (SD 11.63); ARI 2.68 (SD 2.84); SCARED 19.46 (SD 14.91). Diagnoses were not mutually exclusive. No structured or semi-structured diagnostic interview was implemented.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; generalized anxiety disorder; post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3 (condition) by 3 (emotion) repeated-measures ANCOVA; GLM; terms: ARI; SCARED; IQ; condition; emotion; six motion regressors (+2 more)\n  Coordinate space: Talairach and Tournoux\n  Reported peaks: 1 (Table tab02)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32584213-96YGYnFpquNx",
+     "table_id": "tab02",
+     "table_label": "tab02",
+     "table_caption": "",
+     "name": "Condition-by-emotion-by-irritability-by-anxiety symptom level",
+     "description": "Analysis 32584213-96YGYnFpquNx: Condition-by-emotion-by-irritability-by-anxiety symptom level\n  Contrast: omnibus, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim Monte Carlo spatial clustering with autocorrelation function (-acf); p < 0.001; cluster extent 27; cluster-level\n  Task: Emotional Stroop Task; design: event related; stimuli: 16 positive, 16 negative, and 16 neutral pictures selected from the International Affective Picture System; Numerical arrays with numerosity 3–6; instructions: Press a button corresponding to how many numbers were displayed on congruent/incongruent trials; do not respond on view trials.\n  Participants: n = 155; patients; age mean 15.3, sd 2.17, min 10.0, max 18.0; 63 female, 92 male; psychiatric interviews; Mean IQ 102.89 (SD 11.63); ARI 2.68 (SD 2.84); SCARED 19.46 (SD 14.91). Diagnoses were not mutually exclusive. No structured or semi-structured diagnostic interview was implemented.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; generalized anxiety disorder; post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3 (condition) by 3 (emotion) repeated-measures ANCOVA; GLM; terms: ARI; SCARED; IQ; condition; emotion; six motion regressors (+2 more)\n  Coordinate space: Talairach and Tournoux\n  Reported peaks: 1 (Table tab02)",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "32567667": "6dcb02c85fa3dab1",
+  "32584213": "1deb66aede771963"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0145.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "32567667": "8b1552b6a0cc1077",
+  "32584213": "2ac5499e65b89d4f"
+ }
+}

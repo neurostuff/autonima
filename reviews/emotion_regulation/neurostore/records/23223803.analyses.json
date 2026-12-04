@@ -1,0 +1,228 @@
+{
+ "neurostore": {
+  "base_study_id": "wUGMTG6aFEjP",
+  "version_id": "885RzthPMaxy",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:29:51.195792+00:00"
+ },
+ "analyses": [
+  {
+   "key": "vV3fUepzJ4Uc",
+   "name": "positive correlation with positive affect at 2 months, controlling for baseline positive affect and sustained nucleus accumbens activity at baseline",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      18.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.5,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23223803-vV3fUepzJ4Uc: positive correlation with positive affect at 2 months, controlling for baseline positive affect and sustained nucleus accumbens activity at baseline\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "bNiJVua9S9nb",
+   "name": "positive correlation with gains in positive affect, controlling for change in negative affect",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -22.0,
+      60.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.61,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23223803-bNiJVua9S9nb: positive correlation with gains in positive affect, controlling for change in negative affect\n  Contrast: 2nd half; 2-month > 1st half; baseline [cross subject regression, within-group]\n  Result: connectivity\n  Connectivity: inference target connectivity parameter; seed regions nucleus accumbens\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: corrected for multiple comparisons; voxel-level\n  Regions: nucleus accumbens (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 positive and 72 negative images from the International Affective Picture System; Fixation cross and auditory tone; Auditory regulation instructions; instructions: Classify each image as positive or negative at onset; then enhance, suppress, or continue attending to the image according to the auditory instruction. Cognitive reappraisal str...\n  Participants: n = 21; patients; DSM-IV; Baseline HAM-D mean 20.6 (SD 2.39). At 2 months, nine patients were in remission, six were responders, and six were nonresponders.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: Voxelwise regression; Single-subject general linear models; terms: change in positive affect; change in negative affect; scan occasion; trial type; session phase; six motion nuisance covariates\n  Coordinate space: MNI152\n  Reported peaks: 1"
+  },
+  {
+   "key": "Zf5GnnxQziVF",
+   "name": "Results of a Voxelwise Regression Examining the Relationship Between Sustained Brain Activity and Self-Reported Positive Affect After 2 Months of Antidepressant Treatment, Controlling for Baseline Values",
+   "description": null,
+   "table_id": "table-1",
+   "points": [
+    {
+     "coordinates": [
+      60.0,
+      8.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.33,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      34.0,
+      20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 5.37,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      0.0,
+      62.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.02,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      -56.0,
+      38.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.73,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      70.0,
+      -42.0,
+      -4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 6.1,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      54.0,
+      -4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.32,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -60.0,
+      -50.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.24,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      -96.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 5.28,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23223803-Zf5GnnxQziVF: Results of a Voxelwise Regression Examining the Relationship Between Sustained Brain Activity and Self-Reported Positive Affect After 2 Months of Antidepressant Treatment, Controlling for Baseline Values\n  Contrast: 2nd half > 1st half [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: corrected for multiple comparisons; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 positive and 72 negative images from the International Affective Picture System; Fixation cross and auditory tone; Auditory regulation instructions; instructions: Classify each image as positive or negative at onset; then enhance, suppress, or continue attending to the image according to the auditory instruction. Cognitive reappraisal str...\n  Participants: n = 21; patients; DSM-IV; Baseline HAM-D mean 20.6 (SD 2.39). At 2 months, nine patients were in remission, six were responders, and six were nonresponders.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: Voxelwise regression; Single-subject general linear models; terms: positive affect at 2 months; baseline positive affect; sustained brain activity at baseline; trial type; session phase; six motion nuisance covariates\n  Coordinate space: MNI152\n  Reported peaks: 8 (Table table-1)"
+  },
+  {
+   "key": "FPRdeWB6mR2s",
+   "name": "Results of a Voxelwise Regression Examining the Relationship Between Change in Sustained Nucleus Accumbens Connectivity and Change in Self-Reported Positive Affect, Controlling for Change in Negative Affect",
+   "description": null,
+   "table_id": "table-2",
+   "points": [
+    {
+     "coordinates": [
+      36.0,
+      22.0,
+      0.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.19,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      32.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.81,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      60.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.9,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23223803-FPRdeWB6mR2s: Results of a Voxelwise Regression Examining the Relationship Between Change in Sustained Nucleus Accumbens Connectivity and Change in Self-Reported Positive Affect, Controlling for Change in Negative Affect\n  Contrast: 2nd half; 2-month > 1st half; baseline [cross subject regression, within-group]\n  Result: connectivity\n  Connectivity: inference target connectivity parameter; seed regions nucleus accumbens\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: corrected for multiple comparisons; voxel-level\n  Regions: nucleus accumbens (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 positive and 72 negative images from the International Affective Picture System; Fixation cross and auditory tone; Auditory regulation instructions; instructions: Classify each image as positive or negative at onset; then enhance, suppress, or continue attending to the image according to the auditory instruction. Cognitive reappraisal str...\n  Participants: n = 21; patients; DSM-IV; Baseline HAM-D mean 20.6 (SD 2.39). At 2 months, nine patients were in remission, six were responders, and six were nonresponders.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: Voxelwise regression; Single-subject general linear models; terms: change in positive affect; change in negative affect; scan occasion; trial type; session phase; six motion nuisance covariates\n  Coordinate space: MNI152\n  Reported peaks: 3 (Table table-2)"
+  }
+ ]
+}

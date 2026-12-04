@@ -1,0 +1,232 @@
+{
+ "pmid": "32394803",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "t1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "32394803-B9EtTByz4PxC",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "partner > stranger",
+   "description": "Analysis 32394803-B9EtTByz4PxC: partner > stranger\n  Contrast: partner > stranger [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions vmPFC\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory; z < 1.96; cluster-level\n  Regions: threat > safety mask; vmPFC (defined by same study analysis; prior literature)\n  Task: Threat-of-Shock / Threat Anticipation; design: event related; stimuli: Red X on black background; Blue O on black background; Fixation cross; Small dot; Electric shocks; instructions: Respond to stimuli using a button box; rate current arousal and valence after each block.\n  Participants: n = 110; age min 23.0, max 26.0; 51 female, 59 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FSL ordinary least squares; first level FEAT analysis; terms: handholding condition; threat cues; vmPFC physiological regressor; vmPFC PPI; all other regressors used in the initial analysis\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -40.0,
+      28.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.86
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32394803-pKC7wZaTWfUv",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "PPI with vmPFC seed: handholding > threat",
+   "description": "Analysis 32394803-pKC7wZaTWfUv: PPI with vmPFC seed: handholding > threat\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -40.0,
+      28.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32394803-SzC3xFGJf4DM",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "dlPFC Connectivity Partner - Alone",
+   "description": "Analysis 32394803-SzC3xFGJf4DM: dlPFC Connectivity Partner - Alone\n  Contrast: partner > alone [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions dlPFC\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: random field theory; z < 1.96; cluster-level\n  Regions: dlPFC (defined by prior literature)\n  Task: Threat-of-Shock / Threat Anticipation; design: event related; stimuli: Red X on black background; Blue O on black background; Fixation cross; Small dot; Electric shocks; instructions: Respond to stimuli using a button box; rate current arousal and valence after each block.\n  Participants: n = 110; age min 23.0, max 26.0; 51 female, 59 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FSL ordinary least squares; PPI; terms: handholding condition; threat cues; dlPFC physiological regressor; dlPFC PPI; all other regressors used in the initial analysis\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      54.0,
+      -70.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.24
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32394803-Wk2kazod2uRN",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "dACC Connectivity Partner - Alone",
+   "description": "Analysis 32394803-Wk2kazod2uRN: dACC Connectivity Partner - Alone\n  Contrast: partner > alone [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions dACC\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: random field theory; z < 1.96; cluster-level\n  Regions: dACC (defined by prior literature)\n  Task: Threat-of-Shock / Threat Anticipation; design: event related; stimuli: Red X on black background; Blue O on black background; Fixation cross; Small dot; Electric shocks; instructions: Respond to stimuli using a button box; rate current arousal and valence after each block.\n  Participants: n = 110; age min 23.0, max 26.0; 51 female, 59 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FSL ordinary least squares; PPI; terms: handholding condition; threat cues; dACC physiological regressor; dACC PPI; all other regressors used in the initial analysis\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      -62.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.12
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32394803-FWsCDqrW7fvW",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "dlPFC Connectivity Stranger - Partner",
+   "description": "Analysis 32394803-FWsCDqrW7fvW: dlPFC Connectivity Stranger - Partner\n  Contrast: stranger > partner [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions dlPFC\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: random field theory; z < 1.96; cluster-level\n  Regions: dlPFC (defined by prior literature)\n  Task: Threat-of-Shock / Threat Anticipation; design: event related; stimuli: Red X on black background; Blue O on black background; Fixation cross; Small dot; Electric shocks; instructions: Respond to stimuli using a button box; rate current arousal and valence after each block.\n  Participants: n = 110; age min 23.0, max 26.0; 51 female, 59 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FSL ordinary least squares; PPI; terms: handholding condition; threat cues; dlPFC physiological regressor; dlPFC PPI; all other regressors used in the initial analysis\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      54.0,
+      -70.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.24
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32394803-wjA2z8V4zn3y",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "dACC Connectivity Partner - Stranger",
+   "description": "Analysis 32394803-wjA2z8V4zn3y: dACC Connectivity Partner - Stranger\n  Contrast: partner > stranger [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions dACC\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: random field theory; z < 1.96; cluster-level\n  Regions: dACC (defined by prior literature)\n  Task: Threat-of-Shock / Threat Anticipation; design: event related; stimuli: Red X on black background; Blue O on black background; Fixation cross; Small dot; Electric shocks; instructions: Respond to stimuli using a button box; rate current arousal and valence after each block.\n  Participants: n = 110; age min 23.0, max 26.0; 51 female, 59 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FSL ordinary least squares; PPI; terms: handholding condition; threat cues; dACC physiological regressor; dACC PPI; all other regressors used in the initial analysis\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t2)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      -74.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      32.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      12.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.99
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "199195cdfe2a7a8a",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/32394803.analyses.json",
+  "sha256": "df9ead9c6223f365"
+ }
+}

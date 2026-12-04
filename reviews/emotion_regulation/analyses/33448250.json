@@ -1,0 +1,107 @@
+{
+ "pmid": "33448250",
+ "tables": [
+  {
+   "table_id": "2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "33448250-twRTHwkUHaHj",
+   "table_id": "2",
+   "table_label": "2",
+   "table_caption": "",
+   "name": "Suppress IPV > observe",
+   "description": "Analysis 33448250-twRTHwkUHaHj: Suppress IPV > observe\n  Contrast: MBG; Suppress IPV > OOG; Observe [interaction, between-group]\n  Result: contrast\n  Task: Emotion Regulation Task; design: block; stimuli: 8 neutral pictures; 16 negative valence pictures from IAPS; 16 IPV pictures collected from the internet; instructions: Observe; Experience (upregulation); Suppress (downregulation). Expert psychologists provided explanations and training before scanning.\n  Participants: n = 53; age mean 41.19; 40.0, sd 9.71; 10.65; 0 female, 53 male; Psychological violence: 15 (58%); psychological and physical violence: 11 (42%).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Inter-group differences; Neuroimaging analyses; terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      34.0,
+      14.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.9
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33448250-iK49xMwZaFqy",
+   "table_id": "2",
+   "table_label": "2",
+   "table_caption": "",
+   "name": "Suppress unpleasant > Maintain unpleasant",
+   "description": "Analysis 33448250-iK49xMwZaFqy: Suppress unpleasant > Maintain unpleasant\n  Contrast: NOG; Suppress unpleasant > MBG; Maintain unpleasant; Experience Unpleasant [interaction, between-group]\n  Result: contrast\n  Task: Emotion Regulation Task; design: block; stimuli: 8 neutral pictures; 16 negative valence pictures from IAPS; 16 IPV pictures collected from the internet; instructions: Observe; Experience (upregulation); Suppress (downregulation). Expert psychologists provided explanations and training before scanning.\n  Participants: n = 55; age mean 41.19; 38.28, sd 9.71; 8.24; 0 female, 55 male; Psychological violence: 15 (58%); psychological and physical violence: 11 (42%).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Inter-group differences; Neuroimaging analyses; terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      26.0,
+      2.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.41
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33448250-ro93i9UxYSnX",
+   "table_id": "2",
+   "table_label": "2",
+   "table_caption": "",
+   "name": "Suppress IPV > Maintain IPV",
+   "description": "Analysis 33448250-ro93i9UxYSnX: Suppress IPV > Maintain IPV\n  Contrast: MBG; Suppress IPV > NOG; Maintain IPV; Experience IPV [interaction, between-group]\n  Result: contrast\n  Task: Emotion Regulation Task; design: block; stimuli: 8 neutral pictures; 16 negative valence pictures from IAPS; 16 IPV pictures collected from the internet; instructions: Observe; Experience (upregulation); Suppress (downregulation). Expert psychologists provided explanations and training before scanning.\n  Participants: n = 55; age mean 41.19; 38.28, sd 9.71; 8.24; 0 female, 55 male; Psychological violence: 15 (58%); psychological and physical violence: 11 (42%).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Inter-group differences; Neuroimaging analyses; terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -12.0,
+      -4.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.53
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "9a5c381e3539dc38",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/33448250.analyses.json",
+  "sha256": "8bf7f92d0dc6a7f4"
+ }
+}

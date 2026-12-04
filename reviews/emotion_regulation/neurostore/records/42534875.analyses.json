@@ -1,0 +1,3010 @@
+{
+ "neurostore": {
+  "base_study_id": "rDPUMNfwA6g2",
+  "version_id": "qXAbDdRN2z9w",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:28:11.402251+00:00"
+ },
+ "analyses": [
+  {
+   "key": "33xUc8aDG58L",
+   "name": "HC > rTLE",
+   "description": null,
+   "table_id": "fcag270-t2",
+   "points": [
+    {
+     "coordinates": [
+      6.0,
+      36.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.46,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      30.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.07,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      60.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.33,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      60.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.47,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      64.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.23,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      -56.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.97,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      -58.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.91,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      -52.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.26,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      -76.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.79,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      -66.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.68,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -76.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.68,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      -64.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.99,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -52.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.62,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -62.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.27,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-33xUc8aDG58L: HC > rTLE\n  Contrast: HC; permit-negative (healthy participants) > rTLE; permit-neutral (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random field theory-based cluster-level FWE correction in SPM12; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Negative and neutral pictures from the International Affective Picture System; instructions: Up- or downregulate emotions towards negative pictures using self-generated reappraisals, or permit emotions towards negative or neutral pictures.\n  Participants: n = 35; patients and healthy participants; age mean 31.43; 42.01, sd 9.09; 12.41, min 21.0; 19.96, max 52.0; 62.32; No reported psychiatric or neurological disorders.; Mean disease duration 9.73 years (SD 9.31); mean age at epilepsy onset 32.28 years (SD 16.95). One patient was blind in the left eye.\n  Medical condition: Right temporal lobe epilepsy\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANCOVA; First-level general linear model; terms: group; age; regulation task\n  Coordinate space: MNI\n  Reported peaks: 14 (Table fcag270-t2)"
+  },
+  {
+   "key": "MCGkw9gP5KUr",
+   "name": "lTLE > rTLE",
+   "description": null,
+   "table_id": "fcag270-t2",
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      30.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.15,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      24.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.92,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      44.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.75,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      40.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.58,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      38.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.58,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -72.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.99,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      -74.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.31,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -68.0,
+      -40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.31,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-MCGkw9gP5KUr: lTLE > rTLE\n  Contrast: lTLE; permit-negative (patients) > rTLE; permit-neutral (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random field theory-based cluster-level FWE correction in SPM12; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Negative and neutral pictures from the International Affective Picture System; instructions: Up- or downregulate emotions towards negative pictures using self-generated reappraisals, or permit emotions towards negative or neutral pictures.\n  Participants: n = 39; patients; age mean 39.41; 42.01, sd 12.07; 12.41, min 20.04; 19.96, max 56.79; 62.32; Mean disease duration 11.75 years (SD 15.67); mean age at epilepsy onset 27.67 years (SD 15.32). Two patients had a short focal seizure shortly before scanning; their data were retained.; Mean disease duration 9.73 years (SD 9.31); mean age at epilepsy onset 32.28 years (SD 16.95). One patient was blind i...\n  Medical condition: Left temporal lobe epilepsy; Right temporal lobe epilepsy\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: T-test; First-level general linear model; terms: group; regulation task\n  Coordinate space: MNI\n  Reported peaks: 8 (Table fcag270-t2)"
+  },
+  {
+   "key": "vtszB8F7bQxu",
+   "name": "FLE > rTLE",
+   "description": null,
+   "table_id": "fcag270-t2",
+   "points": [
+    {
+     "coordinates": [
+      -32.0,
+      64.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.08,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      60.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.9,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      56.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.5,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -34.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.76,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -46.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.57,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -70.0,
+      -36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.25,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      -68.0,
+      -36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.19,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      52.0,
+      -56.0,
+      -38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.9,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -76.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.62,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -70.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.15,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -70.0,
+      -40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.96,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-vtszB8F7bQxu: FLE > rTLE\n  Contrast: FLE; permit-negative (patients) > rTLE; permit-neutral (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random field theory-based cluster-level FWE correction in SPM12; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Negative and neutral pictures from the International Affective Picture System; instructions: Up- or downregulate emotions towards negative pictures using self-generated reappraisals, or permit emotions towards negative or neutral pictures.\n  Participants: n = 36; patients; age mean 32.48; 42.01, sd 9.69; 12.41, min 18.81; 19.96, max 51.54; 62.32; Mean disease duration 12.37 years (SD 10.39); mean age at epilepsy onset 20.1 years (SD 12.5).; Mean disease duration 9.73 years (SD 9.31); mean age at epilepsy onset 32.28 years (SD 16.95). One patient was blind in the left eye.\n  Medical condition: primary: frontal lobe epilepsy; Epilepsy\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANCOVA; First-level general linear model; terms: group; age; age at epilepsy onset; regulation task\n  Coordinate space: MNI\n  Reported peaks: 11 (Table fcag270-t2)"
+  },
+  {
+   "key": "aZajXu7arYAs",
+   "name": "FLE > HC",
+   "description": null,
+   "table_id": "fcag270-t2",
+   "points": [
+    {
+     "coordinates": [
+      -16.0,
+      -58.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.51,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      -58.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.27,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      -62.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.22,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-aZajXu7arYAs: FLE > HC\n  Contrast: FLE; permit-negative (patients) > HC; permit-neutral (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random field theory-based cluster-level FWE correction in SPM12; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Negative and neutral pictures from the International Affective Picture System; instructions: Up- or downregulate emotions towards negative pictures using self-generated reappraisals, or permit emotions towards negative or neutral pictures.\n  Participants: n = 35; patients and healthy participants; age mean 32.48; 31.43, sd 9.69; 9.09, min 18.81; 21.0, max 51.54; 52.0; Mean disease duration 12.37 years (SD 10.39); mean age at epilepsy onset 20.1 years (SD 12.5).; No reported psychiatric or neurological disorders.\n  Medical condition: primary: frontal lobe epilepsy; Epilepsy\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: T-test; First-level general linear model; terms: group; regulation task\n  Coordinate space: MNI\n  Reported peaks: 3 (Table fcag270-t2)"
+  },
+  {
+   "key": "oCZMwS89zuwB",
+   "name": "lTLE > FLE: upregulate-negative > permit-negative",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      12.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.93,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-oCZMwS89zuwB: lTLE > FLE: upregulate-negative > permit-negative\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "MHBgVr9g79S3",
+   "name": "Healthy Controls \u2014 downregulate > permit",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      -10.0,
+      6.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.24,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      10.0,
+      68.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.2,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      24.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.79,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -36.0,
+      32.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.18,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      38.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.17,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      16.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.91,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      30.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.19,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      16.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.29,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      32.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.89,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      -62.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.31,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      -58.0,
+      -34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.19,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      -66.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.71,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      -64.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.23,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      -56.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.05,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      -62.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.88,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-MHBgVr9g79S3: Healthy Controls \u2014 downregulate > permit\n  No features were extracted for this analysis.\n  Reported peaks: 15 (Table s1-table-002)"
+  },
+  {
+   "key": "WGMnSY85pQ7A",
+   "name": "Healthy Controls \u2014 upregulate > permit",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      -4.0,
+      26.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.8,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      4.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.37,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      20.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.64,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      12.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.47,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      28.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.44,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      14.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.35,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      18.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.2,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      20.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.69,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      52.0,
+      24.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.5,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -72.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.84,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -60.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.7,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -52.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.02,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -54.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.01,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -10.0,
+      6.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.8,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -10.0,
+      -2.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.72,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      2.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.58,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      6.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.25,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      -60.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.38,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      -66.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.36,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      -50.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.16,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      -36.0,
+      -48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.72,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      -50.0,
+      -42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.46,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      -42.0,
+      -44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.17,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      -52.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.55,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -50.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.37,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -56.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.43,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-WGMnSY85pQ7A: Healthy Controls \u2014 upregulate > permit\n  No features were extracted for this analysis.\n  Reported peaks: 26 (Table s1-table-002)"
+  },
+  {
+   "key": "NLRPFpsjwBcQ",
+   "name": "Healthy Controls \u2014 permit > neutral",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      48.0,
+      26.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.88,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      32.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.69,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      24.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.58,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      -74.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.74,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-NLRPFpsjwBcQ: Healthy Controls \u2014 permit > neutral\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-002)"
+  },
+  {
+   "key": "hTY6NtHJ7t7m",
+   "name": "Healthy Controls \u2014 neutral > permit",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      -16.0,
+      -56.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.9,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -14.0,
+      -46.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.57,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -60.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.17,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      14.0,
+      -56.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.83,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      -52.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.72,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      -50.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.31,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -48.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.52,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      -40.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.01,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      -32.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.77,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      -34.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.33,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      -52.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.57,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      -44.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.51,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-hTY6NtHJ7t7m: Healthy Controls \u2014 neutral > permit\n  No features were extracted for this analysis.\n  Reported peaks: 12 (Table s1-table-002)"
+  },
+  {
+   "key": "tko8XuXvstVL",
+   "name": "Left TLE \u2014 downregulate > permit",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      -4.0,
+      6.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.46,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      8.0,
+      68.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.31,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      16.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.3,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      18.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.82,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      26.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.94,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      28.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.59,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      26.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.48,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      18.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.86,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      26.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.5,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -32.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.92,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -60.0,
+      -34.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.08,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -62.0,
+      -24.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.47,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -54.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.51,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-tko8XuXvstVL: Left TLE \u2014 downregulate > permit\n  No features were extracted for this analysis.\n  Reported peaks: 13 (Table s1-table-002)"
+  },
+  {
+   "key": "zjGzSZMKqs3E",
+   "name": "Left TLE \u2014 upregulate > permit",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      4.0,
+      74.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.36,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      8.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.15,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      0.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.9,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      18.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.82,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      16.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.62,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      28.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.71,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      24.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.47,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      12.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.24,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      28.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.98,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      2.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.54,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      2.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.9,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -2.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.68,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -64.0,
+      -46.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.69,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      -58.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.61,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      -54.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.23,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -56.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.14,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -66.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.33,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -30.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.68,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      -22.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.61,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      -54.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.06,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      -64.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.11,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      14.0,
+      -66.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.73,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      -56.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.26,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      -64.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.99,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -56.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.9,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-zjGzSZMKqs3E: Left TLE \u2014 upregulate > permit\n  No features were extracted for this analysis.\n  Reported peaks: 25 (Table s1-table-002)"
+  },
+  {
+   "key": "rNiGVfh3oqMf",
+   "name": "Left TLE \u2014 permit > neutral",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      58.0,
+      30.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.32,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      30.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.27,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      44.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.23,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      50.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.45,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      50.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.07,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      48.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.88,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -56.0,
+      -52.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.44,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -56.0,
+      -62.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.9,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -68.0,
+      -48.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.6,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      -46.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.13,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      -46.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.77,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      -48.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.7,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      -84.0,
+      -36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.65,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      -78.0,
+      -42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.4,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      -82.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.97,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      -78.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.4,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      -78.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.22,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      -72.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.93,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      -76.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.1,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      -86.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.81,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      16.0,
+      -78.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.72,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-rNiGVfh3oqMf: Left TLE \u2014 permit > neutral\n  No features were extracted for this analysis.\n  Reported peaks: 21 (Table s1-table-002)"
+  },
+  {
+   "key": "3UJ4MRkBPcbw",
+   "name": "Right TLE \u2014 downregulate > permit",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      -4.0,
+      18.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.39,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      10.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.29,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      10.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.21,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -56.0,
+      18.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.94,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      26.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.5,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      14.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.19,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      16.0,
+      12.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.82,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -60.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.6,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      -52.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.6,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      -56.0,
+      -38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.72,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      -56.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.16,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -56.0,
+      -34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.87,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -64.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.83,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      -80.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.22,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -80.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.99,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      -84.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.64,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-3UJ4MRkBPcbw: Right TLE \u2014 downregulate > permit\n  No features were extracted for this analysis.\n  Reported peaks: 16 (Table s1-table-002)"
+  },
+  {
+   "key": "W9w4Fre4m66x",
+   "name": "Right TLE \u2014 upregulate > permit",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      -2.0,
+      16.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.19,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      18.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.93,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      6.0,
+      72.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.42,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      12.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.42,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      26.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.36,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      20.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.26,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      4.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.61,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      2.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.15,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      4.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.92,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      22.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.44,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      30.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.99,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      14.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.94,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      22.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.45,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      22.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.2,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      14.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.13,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -78.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.85,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      -72.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.13,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      -62.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.84,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -52.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.49,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -60.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.77,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      -48.0,
+      -36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.79,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      -48.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.58,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -54.0,
+      -34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.89,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-W9w4Fre4m66x: Right TLE \u2014 upregulate > permit\n  No features were extracted for this analysis.\n  Reported peaks: 23 (Table s1-table-002)"
+  },
+  {
+   "key": "NXDd6uCG4izr",
+   "name": "Right TLE \u2014 neutral > permit",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      20.0,
+      20.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.29,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      28.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.97,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      34.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.69,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      14.0,
+      -50.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.51,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -58.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.98,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      14.0,
+      -58.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.24,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -40.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.34,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      -44.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.21,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      -58.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.88,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-NXDd6uCG4izr: Right TLE \u2014 neutral > permit\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table s1-table-002)"
+  },
+  {
+   "key": "QdAEnESB69fJ",
+   "name": "FLE \u2014 permit > neutral",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      -34.0,
+      -70.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.54,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      -74.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.17,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      -72.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.92,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42534875-QdAEnESB69fJ: FLE \u2014 permit > neutral\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-002)"
+  }
+ ]
+}

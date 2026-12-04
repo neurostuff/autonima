@@ -1,0 +1,227 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0154",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0154.out.jsonl",
+ "items": [
+  {
+   "pmid": "33328917",
+   "title": "Repetitive Religious Chanting Invokes Positive Emotional Schema to Counterbalance Fear: A Multi-Modal Functional and Structural MRI Study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/33328917/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/33328917/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "33328917-EiLC39W9jMd4",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Male > female",
+     "description": "Analysis 33328917-EiLC39W9jMd4: Male > female\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-002)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "33328917-4LGwWwFhFaoZ",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "RC(Fear-Neut) >NoC(Fear-Neut)",
+     "description": "Analysis 33328917-4LGwWwFhFaoZ: RC(Fear-Neut) >NoC(Fear-Neut)\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-003)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "33328917-2o8rXJMv9SYS",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "RC(Fear-Neut) >NRC(Fear-Neut)",
+     "description": "Analysis 33328917-2o8rXJMv9SYS: RC(Fear-Neut) >NRC(Fear-Neut)\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-003)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "33328917-vhXzTfE56bUd",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "religious chanting",
+     "description": "Analysis 33328917-vhXzTfE56bUd: religious chanting\n  No features were extracted for this analysis.\n  Reported peaks: 14 (Table s1-table-004)",
+     "n_points": 14
+    },
+    {
+     "analysis_id": "33328917-maqwzNKhNrT7",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Non-religious chanting",
+     "description": "Analysis 33328917-maqwzNKhNrT7: Non-religious chanting\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-004)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "33328917-2c5h4aQkcPpW",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "No-chanting",
+     "description": "Analysis 33328917-2c5h4aQkcPpW: No-chanting\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-004)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "33328917-MQMhuhMheJam",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Religious chanting (RC-Fear > RC-Neut)",
+     "description": "Analysis 33328917-MQMhuhMheJam: Religious chanting (RC-Fear > RC-Neut)\n  Contrast: RC-Fear; NRC-Fear; NoC-Fear > RC-Neut; NRC-Neut; NoC-Neut [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: International affective picture system (IAPS) fearful and neutral pictures; Picture of Amitābha Buddha; Picture of Santa Claus; Abstract color-balanced picture; instructions: Chant mentally, internally, and silently without moving the mouth; keep the same pace for religious and non-religious chanting.\n  Participants: n = 21; healthy participants; age min 40.0, max 52.0; 11 female, 0 male; Beck Depression Inventory (BDI); interviews\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects general linear model (GLM); first-level statistical model; terms: emotion; chanting\n  Coordinate space: MNI\n  Reported peaks: 14 (Table t1)",
+     "n_points": 14
+    },
+    {
+     "analysis_id": "33328917-kc9b3yorw46Y",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Non-religious chanting (NRC-Fear > NRC-Neut)",
+     "description": "Analysis 33328917-kc9b3yorw46Y: Non-religious chanting (NRC-Fear > NRC-Neut)\n  Contrast: NRC-Fear; RC-Fear; NoC-Fear > NRC-Neut; RC-Neut; NoC-Neut [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: International affective picture system (IAPS) fearful and neutral pictures; Picture of Amitābha Buddha; Picture of Santa Claus; Abstract color-balanced picture; instructions: Chant mentally, internally, and silently without moving the mouth; keep the same pace for religious and non-religious chanting.\n  Participants: n = 21; healthy participants; age min 40.0, max 52.0; 11 female, 0 male; Beck Depression Inventory (BDI); interviews\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects general linear model (GLM); first-level statistical model; terms: emotion; chanting\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "33328917-ozuC9j6ZnsfW",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "No chanting (NoC-Fear > NoC-Neut)",
+     "description": "Analysis 33328917-ozuC9j6ZnsfW: No chanting (NoC-Fear > NoC-Neut)\n  Contrast: NoC-Fear; RC-Fear; NRC-Fear > NoC-Neut; RC-Neut; NRC-Neut [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: International affective picture system (IAPS) fearful and neutral pictures; Picture of Amitābha Buddha; Picture of Santa Claus; Abstract color-balanced picture; instructions: Chant mentally, internally, and silently without moving the mouth; keep the same pace for religious and non-religious chanting.\n  Participants: n = 21; healthy participants; age min 40.0, max 52.0; 11 female, 0 male; Beck Depression Inventory (BDI); interviews\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects general linear model (GLM); first-level statistical model; terms: emotion; chanting\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "33328917-MoGefHXDaDc7",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Right > left",
+     "description": "Analysis 33328917-MoGefHXDaDc7: Right > left\n  Contrast: right > left [contrast, within-group]\n  Result: morphometric\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Participants: n = 21; healthy participants; age min 40.0, max 52.0; 11 female, 0 male; Beck Depression Inventory (BDI); interviews\n  Measure: structural morphometry other (structural morphometry)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 12-step asymmetries voxel-based morphometry (VBM) analysis; terms: hemisphere\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t2)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "33328917-aTCpbx2bWzqm",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Left > right",
+     "description": "Analysis 33328917-aTCpbx2bWzqm: Left > right\n  Contrast: left > right [contrast, within-group]\n  Result: morphometric\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Participants: n = 21; healthy participants; age min 40.0, max 52.0; 11 female, 0 male; Beck Depression Inventory (BDI); interviews\n  Measure: structural morphometry other (structural morphometry)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 12-step asymmetries voxel-based morphometry (VBM) analysis; terms: hemisphere\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t2)",
+     "n_points": 2
+    }
+   ]
+  },
+  {
+   "pmid": "33395974",
+   "title": "Rt-fMRI neurofeedback-guided cognitive reappraisal training modulates amygdala responsivity in posttraumatic stress disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/33395974/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/33395974/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "33395974-rDKUFyNvxd6k",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Main effect of neurofeedback",
+     "description": "Analysis 33395974-rDKUFyNvxd6k: Main effect of neurofeedback\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-002)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "33395974-jcdGeKtSJYv3",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "All (reappraise > view)",
+     "description": "Analysis 33395974-jcdGeKtSJYv3: All (reappraise > view)\n  Contrast: reappraise > view [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random field theory (RFT), family wise error rate (FWE); p < 0.001; cluster-level\n  Task: Visual Category Localizer; stimuli: International Affective Picture System (IAPS) pictures; instructions: Either view or reappraise negative scenes without receiving feedback on BOLD activation.\n  Participants: n = 41; patients and healthy participants; age mean 45.5; 44.1, sd 12.2; 10.9; 19 female, 0 male; DSM-IV-TR; German version of the Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); diagnostic screening; Traffic accident n=7, interpersonal violence n=12, death of a close relative n=1. Baseline ETI-PTSD 25.8 ± 9.6, described as partial PTSD; ETI total including dissociatio...\n  Medical condition: PTSD\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one sample t-test; whole-brain GLM; terms: localizer condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t0010)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "33395974-TRdjnG5sCEZ5",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Controls (reappraise > view)",
+     "description": "Analysis 33395974-TRdjnG5sCEZ5: Controls (reappraise > view)\n  Contrast: reappraise > view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random field theory (RFT), family wise error rate (FWE); p < 0.001; cluster-level\n  Task: Visual Category Localizer; stimuli: International Affective Picture System (IAPS) pictures; instructions: Either view or reappraise negative scenes without receiving feedback on BOLD activation.\n  Participants: n = 21; healthy participants; age mean 44.1, sd 10.9; 9 female, 0 male; diagnostic screening; HADS scores were unsuspicious.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one sample t-test; whole-brain GLM; terms: localizer condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t0010)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "33395974-q65wWpwo3XoV",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "PTSD (reappraise > view)",
+     "description": "Analysis 33395974-q65wWpwo3XoV: PTSD (reappraise > view)\n  Contrast: reappraise > view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random field theory (RFT), family wise error rate (FWE); p < 0.001; cluster-level\n  Task: Visual Category Localizer; stimuli: International Affective Picture System (IAPS) pictures; instructions: Either view or reappraise negative scenes without receiving feedback on BOLD activation.\n  Participants: n = 20; patients; age mean 45.5, sd 12.2; 10 female, 0 male; DSM-IV-TR; German version of the Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Traffic accident n=7, interpersonal violence n=12, death of a close relative n=1. Baseline ETI-PTSD 25.8 ± 9.6, described as partial PTSD; ETI total including dissociation 29.3 ± 12.2. Mildly elevated anxiety and depression.\n  Medical condition: PTSD\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one sample t-test; whole-brain GLM; terms: localizer condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t0010)",
+     "n_points": 4
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "33328917": "ad161904a04fb975",
+  "33395974": "6ab7b90993a16e64"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0154.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "33328917": "fd91a2d31491bda7",
+  "33395974": "581f1faffcdaabb6"
+ }
+}

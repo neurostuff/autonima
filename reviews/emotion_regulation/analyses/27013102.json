@@ -1,0 +1,96 @@
+{
+ "pmid": "27013102",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "27013102-Sry2Yb4hLpKc",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "WatchNeg > RegulateNeg",
+   "description": "Analysis 27013102-Sry2Yb4hLpKc: WatchNeg > RegulateNeg\n  Contrast: WatchNeg > RegulateNeg [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Negative and neutral pictures with social content from the Emotional Picture Set (Wessa et al., 2010), selected based on valence and arousal and matched between participants; instructions: Watch the picture and permit the upcoming emotions, or regulate emotions by self-focused reappraisal, distancing from the displayed scene and taking the p...\n  Participants: n = 108; healthy participants; age mean 26.12, sd 3.7, min 20.0, max 35.0; 55 female, 0 male; No physiological or psychological conditions which may influence brain activation.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level t-tests; general linear model; terms: task condition; instruction; rating; subject-specific motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      27.0,
+      -1.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -4.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.15
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27013102-iNX9KxnuQBnH",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "RegulateNeg > WatchNeg, covarying for self-control",
+   "description": "Analysis 27013102-iNX9KxnuQBnH: RegulateNeg > WatchNeg, covarying for self-control\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      18.0,
+      -73.0,
+      49.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.5
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "068b3e8f2bbdac14",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/27013102.analyses.json",
+  "sha256": "3cd3bec45e184e6d"
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0151",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0151.out.jsonl",
+ "items": [
+  {
+   "pmid": "33164856",
+   "title": "Longitudinal change in executive function is associated with impaired top-down frontolimbic regulation during reappraisal in older adults.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/33164856/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/33164856/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "33164856-LjceeX7QZomj",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation between FA and rLEF in left uncinate fasciculus ROI",
+     "description": "Analysis 33164856-LjceeX7QZomj: positive correlation between FA and rLEF in left uncinate fasciculus ROI\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "33164856-ivFMhVWhPYZc",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation between FA and rLEF in right uncinate fasciculus ROI",
+     "description": "Analysis 33164856-ivFMhVWhPYZc: positive correlation between FA and rLEF in right uncinate fasciculus ROI\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "33164856-ppEhi737aHPS",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Suppress > Passive",
+     "description": "Analysis 33164856-ppEhi737aHPS: Suppress > Passive\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-001)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "33164856-DMHiJNsjJA65",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Suppress > Passive x rLEF",
+     "description": "Analysis 33164856-DMHiJNsjJA65: Suppress > Passive x rLEF\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "33164856-23vEb7FPVKuD",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Enhance > Passive",
+     "description": "Analysis 33164856-23vEb7FPVKuD: Enhance > Passive\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-001)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "33164856-zb3GapeaYeaJ",
+     "table_id": "tbl0002",
+     "table_label": "tbl0002",
+     "table_caption": "",
+     "name": "Suppress > Passive",
+     "description": "Analysis 33164856-zb3GapeaYeaJ: Suppress > Passive\n  Contrast: Suppress; negative/suppress > Passive; negative/maintain [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Permutation FWE with TFCE; small-volume correction; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 96 International Affective Picture System images: 76 negative and 24 neutral; Audio instructions; instructions: Suppress, enhance or maintain the emotional response to the picture; rate its negativity after each picture.\n  Participants: n = 34; age mean 72.9, sd 6.9, min 56.0, max 83.0; 20 female, 16 male; MMSE scores ranged from 23 to 30; mean 27.1, SD 1.82.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: Main effects; fixed effects model; Block-level model with explanatory variables for instruction conditions; terms: instruction condition; valence judgement; six motion correction EVs\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl0002)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "33164856-s5Z8pgwtEg9C",
+     "table_id": "tbl0002",
+     "table_label": "tbl0002",
+     "table_caption": "",
+     "name": "Suppress > Passive x rLEF",
+     "description": "Analysis 33164856-s5Z8pgwtEg9C: Suppress > Passive x rLEF\n  Contrast: Suppress; negative/suppress > Passive; negative/maintain [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Permutation FWE with TFCE; small-volume correction; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 96 International Affective Picture System images: 76 negative and 24 neutral; Audio instructions; instructions: Suppress, enhance or maintain the emotional response to the picture; rate its negativity after each picture.\n  Participants: n = 34; age mean 72.9, sd 6.9, min 56.0, max 83.0; 20 female, 16 male; MMSE scores ranged from 23 to 30; mean 27.1, SD 1.82.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: GLM analysis; fixed effects model; Block-level model with explanatory variables for instruction conditions; terms: rLEF; cross-sectional EF; age; instruction condition; valence judgement; six motion correction EVs\n  Coordinate space: MNI\n  Reported peaks: 7 (Table tbl0002)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "33164856-4fPafSewESic",
+     "table_id": "tbl0002",
+     "table_label": "tbl0002",
+     "table_caption": "",
+     "name": "Enhance > Passive",
+     "description": "Analysis 33164856-4fPafSewESic: Enhance > Passive\n  Contrast: Enhance; negative/enhance > Passive; negative/maintain [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Permutation FWE with TFCE; small-volume correction; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 96 International Affective Picture System images: 76 negative and 24 neutral; Audio instructions; instructions: Suppress, enhance or maintain the emotional response to the picture; rate its negativity after each picture.\n  Participants: n = 34; age mean 72.9, sd 6.9, min 56.0, max 83.0; 20 female, 16 male; MMSE scores ranged from 23 to 30; mean 27.1, SD 1.82.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: Main effects; fixed effects model; Block-level model with explanatory variables for instruction conditions; terms: instruction condition; valence judgement; six motion correction EVs\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0002)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "33164856-Z7hZpEFSBxfn",
+     "table_id": "tbl0003",
+     "table_label": "tbl0003",
+     "table_caption": "",
+     "name": "Suppress > Passive",
+     "description": "Analysis 33164856-Z7hZpEFSBxfn: Suppress > Passive\n  Contrast: Suppress; negative/suppress > Passive; negative/maintain [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation FWE with TFCE; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 96 International Affective Picture System images: 76 negative and 24 neutral; Audio instructions; instructions: Suppress, enhance or maintain the emotional response to the picture; rate its negativity after each picture.\n  Participants: n = 34; age mean 72.9, sd 6.9, min 56.0, max 83.0; 20 female, 16 male; MMSE scores ranged from 23 to 30; mean 27.1, SD 1.82.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: Main effects; fixed effects model; Block-level model with explanatory variables for instruction conditions; terms: instruction condition; valence judgement; six motion correction EVs\n  Coordinate space: MNI\n  Reported peaks: 8 (Table tbl0003)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "33164856-VYiLmtUj9aem",
+     "table_id": "tbl0003",
+     "table_label": "tbl0003",
+     "table_caption": "",
+     "name": "Suppress > Passive x rLEF",
+     "description": "Analysis 33164856-VYiLmtUj9aem: Suppress > Passive x rLEF\n  Contrast: Suppress; negative/suppress > Passive; negative/maintain [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation FWE with TFCE; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 96 International Affective Picture System images: 76 negative and 24 neutral; Audio instructions; instructions: Suppress, enhance or maintain the emotional response to the picture; rate its negativity after each picture.\n  Participants: n = 34; age mean 72.9, sd 6.9, min 56.0, max 83.0; 20 female, 16 male; MMSE scores ranged from 23 to 30; mean 27.1, SD 1.82.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: GLM analysis; fixed effects model; Block-level model with explanatory variables for instruction conditions; terms: rLEF; cross-sectional EF; age; instruction condition; valence judgement; six motion correction EVs\n  Coordinate space: MNI\n  Reported peaks: 16 (Table tbl0003)",
+     "n_points": 16
+    },
+    {
+     "analysis_id": "33164856-UfNSdUtcekMY",
+     "table_id": "tbl0003",
+     "table_label": "tbl0003",
+     "table_caption": "",
+     "name": "Enhance > Passive",
+     "description": "Analysis 33164856-UfNSdUtcekMY: Enhance > Passive\n  Contrast: Enhance; negative/enhance > Passive; negative/maintain [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation FWE with TFCE; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 96 International Affective Picture System images: 76 negative and 24 neutral; Audio instructions; instructions: Suppress, enhance or maintain the emotional response to the picture; rate its negativity after each picture.\n  Participants: n = 34; age mean 72.9, sd 6.9, min 56.0, max 83.0; 20 female, 16 male; MMSE scores ranged from 23 to 30; mean 27.1, SD 1.82.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: Main effects; fixed effects model; Block-level model with explanatory variables for instruction conditions; terms: instruction condition; valence judgement; six motion correction EVs\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0003)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "33222012",
+   "title": "Lower cognitive reappraisal capacity is related to impairments in attachment and personality structure in poly-drug use: an fMRI study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/33222012/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/33222012/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "33222012-X43RzkHWYcQS",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Conjunction PUD and CG",
+     "description": "Analysis 33222012-X43RzkHWYcQS: Conjunction PUD and CG\n  Contrast: reappraisal generation [simple effect, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 21; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 anger-eliciting vignettes; Matching photographs; White question mark changing to green; instructions: Empathize with anger-eliciting situations, imagine them happening to oneself, generate reappraisals to downregulate anger, and articulate the best reappraisal when the question mark turns green.\n  Participants: n = 34; patients and healthy participants; age mean 28.11; 24.5, sd 4.78; 3.76; 0 female, 34 male; ICD-10 (F19.2); Inpatient treatment duration: mean 24 weeks, SD 17.15. Six in maintenance therapy and 12 drug-free.\n  Medical condition: Poly-drug use disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding assessor blind\n  Model: conjunction analysis; random effects one-sample t-test; First level linear t-contrasts; terms: RGT condition; Six motion parameters; white matter signal; CSF signal; global signal\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab2)",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "33164856": "bea9ef959cfc5a67",
+  "33222012": "21d5e39d26bcd359"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0151.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "33164856": "3a552b6ba1c004ac",
+  "33222012": "8e95096148548500"
+ }
+}

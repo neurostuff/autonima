@@ -1,0 +1,182 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0191",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0191.out.jsonl",
+ "items": [
+  {
+   "pmid": "39138266",
+   "title": "Brain mechanisms underlying the modulation of heart rate variability when accepting and reappraising emotions.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/39138266/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/39138266/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "39138266-sZsxdyc4my97",
+     "table_id": "s1-table-005",
+     "table_label": "s1-table-005",
+     "table_caption": "",
+     "name": "ER_reap > ER_permit",
+     "description": "Analysis 39138266-sZsxdyc4my97: ER_reap > ER_permit\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39138266-hqfkoTVT6MqS",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "ER_accept > ER_permit",
+     "description": "Analysis 39138266-hqfkoTVT6MqS: ER_accept > ER_permit\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-006)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39138266-r49T74Z6wjeW",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "ER_reap > ER_accept",
+     "description": "Analysis 39138266-r49T74Z6wjeW: ER_reap > ER_accept\n  No features were extracted for this analysis.\n  Reported peaks: 11 (Table tab2)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "39138266-9fDRtTk2uXin",
+     "table_id": "tab3",
+     "table_label": "tab3",
+     "table_caption": "",
+     "name": "Covariation of task HRV and brain activation during emotion regulation for the contrast ER_reap > ER_permit.",
+     "description": "Analysis 39138266-9fDRtTk2uXin: Covariation of task HRV and brain activation during emotion regulation for the contrast ER_reap > ER_permit.\n  Contrast: ER reap; reappraisal > ER permit; permit [parametric modulation, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation tests with TFCE, equivalent to FWE correction; voxel-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: International Affective Picture System (IAPS) neutral and negatively valenced pictures of high and low arousal; Displayed strategy sentences; Pumping red dot; Fixation cross; Individualized aversive sound; Neutral pictures (+1 more); instructions: Actively apply the displayed strategy to regulate or permit one's own negative emotional state; verbali...\n  Participants: n = 60; healthy participants; age mean 38.5, sd 10.0; 52 female, 10 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FLAME-1 mixed effects modeling; Complementary first level analyses with task HRV parametric regressor; terms: Strategy; task HRV\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39138266-Z54sGpHP5uux",
+     "table_id": "tab4",
+     "table_label": "tab4",
+     "table_caption": "",
+     "name": "Covariation of task HRV and brain activation during emotion regulation for the contrast ER_accept > ER_permit.",
+     "description": "Analysis 39138266-Z54sGpHP5uux: Covariation of task HRV and brain activation during emotion regulation for the contrast ER_accept > ER_permit.\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table tab4)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "39138266-2D4u3a9cpGjZ",
+     "table_id": "tab5",
+     "table_label": "tab5",
+     "table_caption": "",
+     "name": "Covariation of task HRV and brain activation during emotion regulation for the contrast ER_accept > ER_reap.",
+     "description": "Analysis 39138266-2D4u3a9cpGjZ: Covariation of task HRV and brain activation during emotion regulation for the contrast ER_accept > ER_reap.\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table tab5)",
+     "n_points": 5
+    }
+   ]
+  },
+  {
+   "pmid": "39142579",
+   "title": "Prefrontal cortex engagement during an fMRI task of emotion regulation as a potential predictor of treatment response in borderline personality disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/39142579/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/39142579/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "39142579-uLKhvaSGLvfx",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Table S1",
+     "description": "Analysis 39142579-uLKhvaSGLvfx: Table S1\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-001)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "39142579-9GcFWw3GZyCE",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Table S3",
+     "description": "Analysis 39142579-9GcFWw3GZyCE: Table S3\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-003)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "39142579-HCWxQAKbB9Aq",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "distance > immerse",
+     "description": "Analysis 39142579-HCWxQAKbB9Aq: distance > immerse\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table t0010)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "39142579-ZSXPt7ycQjkv",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "Brain regions during distancing associated with differential treatment response.",
+     "description": "Analysis 39142579-ZSXPt7ycQjkv: Brain regions during distancing associated with differential treatment response.\n  Contrast: SSRI; distance > DBT; immerse [interaction, between-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: p < 0.001; cluster-level\n  Task: Autobiographical Memory Task; design: block; stimuli: Brief phrases cueing eight upsetting memories from the previous six months; Immerse and distance instructional cues; Arrows; instructions: Immerse in the memory and feel emotions, or distance oneself and focus on factual details; indicate arrow direction during the active baseline.\n  Participants: n = 37; patients; age mean 28.81; 27.1, sd 10.13; 6.77, min 20.0; 18.0, max 59.0; 44.0; 37 female, 0 male; DSM-IV; Structured Clinical Interview (SCID) for DSM-IV, parts I and II; 88% had a prior suicide attempt. Baseline BDI mean 28.56 (SD 10.73); ZAN-BPD mean 13.06 (SD 4.27).; 81% had a prior suicide attempt. Baseline BDI mean 29.86 (SD 9.60); ZAN-BPD mean 16.76 (SD 6.77).\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; comorbid: mal de Debarquement; post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: mixed effects analysis; Within-subject fixed effects models; terms: baseline BDI; post-treatment BDI; treatment type; treatment type × post-treatment BDI; condition; Motion parameters (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t0015)",
+     "n_points": 3
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "39138266": "3f56734c7034a4d9",
+  "39142579": "26b143a555597585"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0191.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "39138266": "07ccdcb7dab005e1",
+  "39142579": "5e45979f55d7eb09"
+ }
+}

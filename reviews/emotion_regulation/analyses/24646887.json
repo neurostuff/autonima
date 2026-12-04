@@ -1,0 +1,632 @@
+{
+ "pmid": "24646887",
+ "tables": [
+  {
+   "table_id": "tbl0005",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "tbl0010",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 16,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 16
+  },
+  {
+   "table_id": "tbl0015",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 23,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 23
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "24646887-LsebUBhxBm6u",
+   "table_id": "tbl0005",
+   "table_label": "tbl0005",
+   "table_caption": "",
+   "name": "Main effect of condition (view sad vs. view neutral)",
+   "description": "Analysis 24646887-LsebUBhxBm6u: Main effect of condition (view sad vs. view neutral)\n  Contrast: Neutral; view neutral > sad; view sad [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; Z < 3.0; cluster extent 13; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Series; In-house images appropriate for children, including photos of other children crying; 20 neutral and 40 sad pictures; valence scores less than 4 and arousal scores greater than 4; instructions: Decrease negative emotions in response to sad images using positive cognitive reappraisal; VIEW indicates non-...\n  Participants: n = 19; healthy participants; age mean 10.05, sd 1.17, min 8.0, max 12.0; 8 female, 11 male\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: 2 (view sad vs. view neutral) × 4 (frames 5–8) repeated measures ANOVA; general linear model (GLM); terms: condition; timepoint; task condition\n  Coordinate space: OTHER\n  Reported peaks: 2 (Table tbl0005)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      43.0,
+      -63.0,
+      -1.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -11.0,
+      3.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.28
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24646887-6xaLckVY3iLy",
+   "table_id": "tbl0005",
+   "table_label": "tbl0005",
+   "table_caption": "",
+   "name": "Condition (view sad vs. view neutral) × timepoint interaction",
+   "description": "Analysis 24646887-6xaLckVY3iLy: Condition (view sad vs. view neutral) × timepoint interaction\n  Contrast: Sad; view sad; 8 > neutral; view neutral; 5 [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; Z < 3.0; cluster extent 13; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Series; In-house images appropriate for children, including photos of other children crying; 20 neutral and 40 sad pictures; valence scores less than 4 and arousal scores greater than 4; instructions: Decrease negative emotions in response to sad images using positive cognitive reappraisal; VIEW indicates non-...\n  Participants: n = 19; healthy participants; age mean 10.05, sd 1.17, min 8.0, max 12.0; 8 female, 11 male\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: 2 (view sad vs. view neutral) × 4 (frames 5–8) repeated measures ANOVA; general linear model (GLM); terms: condition; timepoint; task condition\n  Coordinate space: OTHER\n  Reported peaks: 1 (Table tbl0005)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -2.0,
+      -56.0,
+      -18.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.65
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24646887-kicX8QPidtgc",
+   "table_id": "tbl0010",
+   "table_label": "tbl0010",
+   "table_caption": "",
+   "name": "Main effect of condition (reappraise vs. view sad)",
+   "description": "Analysis 24646887-kicX8QPidtgc: Main effect of condition (reappraise vs. view sad)\n  Contrast: Reappraise sad > view sad [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; Z < 3.0; cluster extent 13; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Series; In-house images appropriate for children, including photos of other children crying; 20 neutral and 40 sad pictures; valence scores less than 4 and arousal scores greater than 4; instructions: Decrease negative emotions in response to sad images using positive cognitive reappraisal; VIEW indicates non-...\n  Participants: n = 19; healthy participants; age mean 10.05, sd 1.17, min 8.0, max 12.0; 8 female, 11 male\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: repeated measures ANOVA; general linear model (GLM); terms: condition; timepoint; task condition\n  Coordinate space: OTHER\n  Reported peaks: 5 (Table tbl0010)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -35.0,
+      25.0,
+      -17.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      25.0,
+      -10.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      -33.0,
+      -4.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -16.0,
+      -92.0,
+      -5.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -93.0,
+      -1.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.38
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24646887-9L5nLV3Pokgx",
+   "table_id": "tbl0010",
+   "table_label": "tbl0010",
+   "table_caption": "",
+   "name": "Condition (reappraise vs. view sad) × timepoint (frames 5–8) interaction effects",
+   "description": "Analysis 24646887-9L5nLV3Pokgx: Condition (reappraise vs. view sad) × timepoint (frames 5–8) interaction effects\n  Contrast: Reappraise sad; 8 > view sad; 5 [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; Z < 3.0; cluster extent 13; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Series; In-house images appropriate for children, including photos of other children crying; 20 neutral and 40 sad pictures; valence scores less than 4 and arousal scores greater than 4; instructions: Decrease negative emotions in response to sad images using positive cognitive reappraisal; VIEW indicates non-...\n  Participants: n = 19; healthy participants; age mean 10.05, sd 1.17, min 8.0, max 12.0; 8 female, 11 male\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: repeated measures ANOVA; general linear model (GLM); terms: condition; timepoint; task condition\n  Coordinate space: OTHER\n  Reported peaks: 10 (Table tbl0010)",
+   "n_points": 10,
+   "points": [
+    {
+     "xyz": [
+      46.0,
+      24.0,
+      10.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -55.0,
+      12.0,
+      5.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -8.0,
+      50.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      4.0,
+      59.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      -60.0,
+      25.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -58.0,
+      -51.0,
+      26.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      -60.0,
+      23.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      -94.0,
+      -6.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      -71.0,
+      -21.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      -57.0,
+      -24.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.21
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24646887-MqT8D5XPYPx4",
+   "table_id": "tbl0010",
+   "table_label": "tbl0010",
+   "table_caption": "",
+   "name": "Main effect of condition (reappraise vs. view sad)",
+   "description": "Analysis 24646887-MqT8D5XPYPx4: Main effect of condition (reappraise vs. view sad)\n  Contrast: View sad > reappraise sad [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: six amygdala subdivision ROIs (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Series; In-house images appropriate for children, including photos of other children crying; 20 neutral and 40 sad pictures; valence scores less than 4 and arousal scores greater than 4; instructions: Decrease negative emotions in response to sad images using positive cognitive reappraisal; VIEW indicates non-...\n  Participants: n = 19; healthy participants; age mean 10.05, sd 1.17, min 8.0, max 12.0; 8 female, 11 male\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: repeated measures ANOVA; general linear model (GLM); terms: condition; timepoint; task condition\n  Coordinate space: OTHER\n  Reported peaks: 1 (Table tbl0010)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      25.0,
+      -11.0,
+      -4.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.22
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24646887-eRxGjJvt6aJP",
+   "table_id": "tbl0015",
+   "table_label": "tbl0015",
+   "table_caption": "",
+   "name": "Results using regions from Diekhof meta-analysis of cognitive emotion regulation in adults.",
+   "description": "Analysis 24646887-eRxGjJvt6aJP: Results using regions from Diekhof meta-analysis of cognitive emotion regulation in adults.\n  Contrast: reappraise sad > view sad [contrast, within-group]\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: 23 Diekhof ROIs (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Series; In-house images appropriate for children, including photos of other children crying; 20 neutral and 40 sad pictures; valence scores less than 4 and arousal scores greater than 4; instructions: Decrease negative emotions in response to sad images using positive cognitive reappraisal; VIEW indicates non-...\n  Participants: n = 19; healthy participants; age mean 10.05, sd 1.17, min 8.0, max 12.0; 8 female, 11 male\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: analyses using the average across voxels within each of the Diekhof ROIs; general linear model (GLM); terms: condition; task condition\n  Coordinate space: OTHER\n  Reported peaks: 23 (Table tbl0015)",
+   "n_points": 23,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      16.0,
+      58.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      32.0,
+      44.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      18.0,
+      44.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      4.0,
+      48.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      22.0,
+      44.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      30.0,
+      -10.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      22.0,
+      -2.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      42.0,
+      -6.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      30.0,
+      -10.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      -66.0,
+      36.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -56.0,
+      38.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      -60.0,
+      30.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -58.0,
+      42.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -60.0,
+      -36.0,
+      -2.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      20.0,
+      -4.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      14.0,
+      0.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      40.0,
+      -22.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      38.0,
+      -18.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -64.0,
+      -4.0,
+      -22.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      60.0,
+      8.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      26.0,
+      6.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      28.0,
+      28.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      24.0,
+      58.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "d5c2e0e960fd5c33",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/24646887.analyses.json",
+  "sha256": "ed871ca53f965036"
+ }
+}

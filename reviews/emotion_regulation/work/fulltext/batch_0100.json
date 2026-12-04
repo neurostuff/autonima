@@ -1,0 +1,290 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0100",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0100.out.jsonl",
+ "items": [
+  {
+   "pmid": "28197859",
+   "title": "Imaging the up's and down's of emotion regulation in lifetime depression.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/28197859/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/28197859/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "28197859-Htqs5bEWJnex",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "View-angry > View-neutral",
+     "description": "Analysis 28197859-Htqs5bEWJnex: View-angry > View-neutral\n  Contrast: view-angry > view-neutral [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 120 angry and 20 neutral Caucasian faces from the FACES database, balanced for age and sex; Auditory strategy reminders via headphones; instructions: Attend and rate faces in view; use self-focused reappraisal to increase or decrease emotional experience. Rate emotional state from 1 to 8, with very uncomfortable and very comfortable endpoints.\n  Participants: n = 44; patients and healthy participants; age mean 32.6; 34.5, sd 10.9; 9.9; 18 female, 26 male; DSM-IV; Structured Clinical Interview (SCID); Screened to exclude a presence/history of DSM-IV Axis I disorders and psychiatric/psychotherapeutic treatment.; 4 acute, 18 remitted; BDI-II 13.8 (SD 9.5); onset 27.3 (10.1) years; illness duration 6.0 (5.8) years; previous episodes 2.8 (2.0); time since l...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; comorbid: dysthymic disorder; Mood Disorder; dependent personality disorder; Personality Disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: flexible factorial design; event-related GLM-analysis; terms: group; subject; condition; regulation phase; six head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table 1)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "28197859-ePreKAizHZGM",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "View-neutral > View-angry",
+     "description": "Analysis 28197859-ePreKAizHZGM: View-neutral > View-angry\n  Contrast: view-neutral > view-angry [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 120 angry and 20 neutral Caucasian faces from the FACES database, balanced for age and sex; Auditory strategy reminders via headphones; instructions: Attend and rate faces in view; use self-focused reappraisal to increase or decrease emotional experience. Rate emotional state from 1 to 8, with very uncomfortable and very comfortable endpoints.\n  Participants: n = 44; patients and healthy participants; age mean 32.6; 34.5, sd 10.9; 9.9; 18 female, 26 male; DSM-IV; Structured Clinical Interview (SCID); Screened to exclude a presence/history of DSM-IV Axis I disorders and psychiatric/psychotherapeutic treatment.; 4 acute, 18 remitted; BDI-II 13.8 (SD 9.5); onset 27.3 (10.1) years; illness duration 6.0 (5.8) years; previous episodes 2.8 (2.0); time since l...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; comorbid: dysthymic disorder; Mood Disorder; dependent personality disorder; Personality Disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: flexible factorial design; event-related GLM-analysis; terms: group; subject; condition; regulation phase; six head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 7 (Table 1)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "28197859-grWgTFLpnai3",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Increase > Decrease",
+     "description": "Analysis 28197859-grWgTFLpnai3: Increase > Decrease\n  Contrast: Increase; increase-angry > Decrease; decrease-angry [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 120 angry and 20 neutral Caucasian faces from the FACES database, balanced for age and sex; Auditory strategy reminders via headphones; instructions: Attend and rate faces in view; use self-focused reappraisal to increase or decrease emotional experience. Rate emotional state from 1 to 8, with very uncomfortable and very comfortable endpoints.\n  Participants: n = 44; patients and healthy participants; age mean 32.6; 34.5, sd 10.9; 9.9; 18 female, 26 male; DSM-IV; Structured Clinical Interview (SCID); Screened to exclude a presence/history of DSM-IV Axis I disorders and psychiatric/psychotherapeutic treatment.; 4 acute, 18 remitted; BDI-II 13.8 (SD 9.5); onset 27.3 (10.1) years; illness duration 6.0 (5.8) years; previous episodes 2.8 (2.0); time since l...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; comorbid: dysthymic disorder; Mood Disorder; dependent personality disorder; Personality Disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: flexible factorial design; event-related GLM-analysis; terms: group; subject; condition; regulation phase; six head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 7 (Table 1)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "28197859-jD5UB4C5WgSn",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Decrease > Increase",
+     "description": "Analysis 28197859-jD5UB4C5WgSn: Decrease > Increase\n  Contrast: Decrease; decrease-angry > Increase; increase-angry [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 120 angry and 20 neutral Caucasian faces from the FACES database, balanced for age and sex; Auditory strategy reminders via headphones; instructions: Attend and rate faces in view; use self-focused reappraisal to increase or decrease emotional experience. Rate emotional state from 1 to 8, with very uncomfortable and very comfortable endpoints.\n  Participants: n = 44; patients and healthy participants; age mean 32.6; 34.5, sd 10.9; 9.9; 18 female, 26 male; DSM-IV; Structured Clinical Interview (SCID); Screened to exclude a presence/history of DSM-IV Axis I disorders and psychiatric/psychotherapeutic treatment.; 4 acute, 18 remitted; BDI-II 13.8 (SD 9.5); onset 27.3 (10.1) years; illness duration 6.0 (5.8) years; previous episodes 2.8 (2.0); time since l...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; comorbid: dysthymic disorder; Mood Disorder; dependent personality disorder; Personality Disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: flexible factorial design; event-related GLM-analysis; terms: group; subject; condition; regulation phase; six head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "28197859-A8mu8FK6PA8g",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "HC — Increase > Decrease",
+     "description": "Analysis 28197859-A8mu8FK6PA8g: HC — Increase > Decrease\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table 2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "28197859-gRQ6TrtsfsAN",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "MDD — Increase > Decrease",
+     "description": "Analysis 28197859-gRQ6TrtsfsAN: MDD — Increase > Decrease\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table 2)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "28197859-9gLtqkPw7zif",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "HC > MDD: Neutral",
+     "description": "Analysis 28197859-9gLtqkPw7zif: HC > MDD: Neutral\n  Contrast: HC (healthy participants) > MDD (patients) [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 120 angry and 20 neutral Caucasian faces from the FACES database, balanced for age and sex; Auditory strategy reminders via headphones; instructions: Attend and rate faces in view; use self-focused reappraisal to increase or decrease emotional experience. Rate emotional state from 1 to 8, with very uncomfortable and very comfortable endpoints.\n  Participants: n = 44; patients and healthy participants; age mean 32.6; 34.5, sd 10.9; 9.9; 18 female, 26 male; DSM-IV; Structured Clinical Interview (SCID); Screened to exclude a presence/history of DSM-IV Axis I disorders and psychiatric/psychotherapeutic treatment.; 4 acute, 18 remitted; BDI-II 13.8 (SD 9.5); onset 27.3 (10.1) years; illness duration 6.0 (5.8) years; previous episodes 2.8 (2.0); time since l...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; comorbid: dysthymic disorder; Mood Disorder; dependent personality disorder; Personality Disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: flexible factorial design; event-related GLM-analysis; terms: group; subject; condition; regulation phase; six head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 12 (Table 3)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "28197859-3mrGxLaKDEED",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "HC > MDD: Angry",
+     "description": "Analysis 28197859-3mrGxLaKDEED: HC > MDD: Angry\n  Contrast: HC (healthy participants) > MDD (patients) [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 120 angry and 20 neutral Caucasian faces from the FACES database, balanced for age and sex; Auditory strategy reminders via headphones; instructions: Attend and rate faces in view; use self-focused reappraisal to increase or decrease emotional experience. Rate emotional state from 1 to 8, with very uncomfortable and very comfortable endpoints.\n  Participants: n = 44; patients and healthy participants; age mean 32.6; 34.5, sd 10.9; 9.9; 18 female, 26 male; DSM-IV; Structured Clinical Interview (SCID); Screened to exclude a presence/history of DSM-IV Axis I disorders and psychiatric/psychotherapeutic treatment.; 4 acute, 18 remitted; BDI-II 13.8 (SD 9.5); onset 27.3 (10.1) years; illness duration 6.0 (5.8) years; previous episodes 2.8 (2.0); time since l...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; comorbid: dysthymic disorder; Mood Disorder; dependent personality disorder; Personality Disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: flexible factorial design; event-related GLM-analysis; terms: group; subject; condition; regulation phase; six head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 7 (Table 3)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "28197859-4atNJMDhTvGy",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "MDD > HC: Increase > View-angry",
+     "description": "Analysis 28197859-4atNJMDhTvGy: MDD > HC: Increase > View-angry\n  Contrast: MDD; Increase; increase-angry (patients) > HC; view-angry (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 120 angry and 20 neutral Caucasian faces from the FACES database, balanced for age and sex; Auditory strategy reminders via headphones; instructions: Attend and rate faces in view; use self-focused reappraisal to increase or decrease emotional experience. Rate emotional state from 1 to 8, with very uncomfortable and very comfortable endpoints.\n  Participants: n = 44; patients and healthy participants; age mean 32.6; 34.5, sd 10.9; 9.9; 18 female, 26 male; DSM-IV; Structured Clinical Interview (SCID); Screened to exclude a presence/history of DSM-IV Axis I disorders and psychiatric/psychotherapeutic treatment.; 4 acute, 18 remitted; BDI-II 13.8 (SD 9.5); onset 27.3 (10.1) years; illness duration 6.0 (5.8) years; previous episodes 2.8 (2.0); time since l...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; comorbid: dysthymic disorder; Mood Disorder; dependent personality disorder; Personality Disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: flexible factorial design; event-related GLM-analysis; terms: group; subject; condition; regulation phase; six head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table 3)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "28197859-mkE8Yr3YxpKJ",
+     "table_id": "4",
+     "table_label": "4",
+     "table_caption": "",
+     "name": "View-angry > View-neutral",
+     "description": "Analysis 28197859-mkE8Yr3YxpKJ: View-angry > View-neutral\n  Contrast: view-angry > view-neutral [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: right and left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: mixed; stimuli: 120 angry and 20 neutral Caucasian faces from the FACES database, balanced for age and sex; Auditory strategy reminders via headphones; instructions: Attend and rate faces in view; use self-focused reappraisal to increase or decrease emotional experience. Rate emotional state from 1 to 8, with very uncomfortable and very comfortable endpoints.\n  Participants: n = 44; patients and healthy participants; age mean 32.6; 34.5, sd 10.9; 9.9; 18 female, 26 male; DSM-IV; Structured Clinical Interview (SCID); Screened to exclude a presence/history of DSM-IV Axis I disorders and psychiatric/psychotherapeutic treatment.; 4 acute, 18 remitted; BDI-II 13.8 (SD 9.5); onset 27.3 (10.1) years; illness duration 6.0 (5.8) years; previous episodes 2.8 (2.0); time since l...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; comorbid: dysthymic disorder; Mood Disorder; dependent personality disorder; Personality Disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: flexible factorial design; event-related GLM-analysis; terms: group; subject; condition; regulation phase; six head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 4)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "28197859-w9SAMDxDv4MR",
+     "table_id": "4",
+     "table_label": "4",
+     "table_caption": "",
+     "name": "HC > MDD: View-neutral",
+     "description": "Analysis 28197859-w9SAMDxDv4MR: HC > MDD: View-neutral\n  Contrast: HC (healthy participants) > MDD (patients) [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: right and left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: mixed; stimuli: 120 angry and 20 neutral Caucasian faces from the FACES database, balanced for age and sex; Auditory strategy reminders via headphones; instructions: Attend and rate faces in view; use self-focused reappraisal to increase or decrease emotional experience. Rate emotional state from 1 to 8, with very uncomfortable and very comfortable endpoints.\n  Participants: n = 44; patients and healthy participants; age mean 32.6; 34.5, sd 10.9; 9.9; 18 female, 26 male; DSM-IV; Structured Clinical Interview (SCID); Screened to exclude a presence/history of DSM-IV Axis I disorders and psychiatric/psychotherapeutic treatment.; 4 acute, 18 remitted; BDI-II 13.8 (SD 9.5); onset 27.3 (10.1) years; illness duration 6.0 (5.8) years; previous episodes 2.8 (2.0); time since l...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; comorbid: dysthymic disorder; Mood Disorder; dependent personality disorder; Personality Disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: flexible factorial design; event-related GLM-analysis; terms: group; subject; condition; regulation phase; six head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 4)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "28197859-dt5sMvb2gD6q",
+     "table_id": "4",
+     "table_label": "4",
+     "table_caption": "",
+     "name": "HC > MDD: View-angry",
+     "description": "Analysis 28197859-dt5sMvb2gD6q: HC > MDD: View-angry\n  Contrast: HC (healthy participants) > MDD (patients) [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: right and left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: mixed; stimuli: 120 angry and 20 neutral Caucasian faces from the FACES database, balanced for age and sex; Auditory strategy reminders via headphones; instructions: Attend and rate faces in view; use self-focused reappraisal to increase or decrease emotional experience. Rate emotional state from 1 to 8, with very uncomfortable and very comfortable endpoints.\n  Participants: n = 44; patients and healthy participants; age mean 32.6; 34.5, sd 10.9; 9.9; 18 female, 26 male; DSM-IV; Structured Clinical Interview (SCID); Screened to exclude a presence/history of DSM-IV Axis I disorders and psychiatric/psychotherapeutic treatment.; 4 acute, 18 remitted; BDI-II 13.8 (SD 9.5); onset 27.3 (10.1) years; illness duration 6.0 (5.8) years; previous episodes 2.8 (2.0); time since l...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; comorbid: dysthymic disorder; Mood Disorder; dependent personality disorder; Personality Disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: flexible factorial design; event-related GLM-analysis; terms: group; subject; condition; regulation phase; six head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 4)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "28197859-pM4WaD8ZrNyF",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "View-Angry > Decrease",
+     "description": "Analysis 28197859-pM4WaD8ZrNyF: View-Angry > Decrease\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-001)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "28197859-EbeJTLEA8ypP",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "View-Angry > Increase",
+     "description": "Analysis 28197859-EbeJTLEA8ypP: View-Angry > Increase\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-001)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "28197859-S4LAeNvxxkS5",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Decrease > View-Angry",
+     "description": "Analysis 28197859-S4LAeNvxxkS5: Decrease > View-Angry\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-001)",
+     "n_points": 3
+    }
+   ]
+  },
+  {
+   "pmid": "28262423",
+   "title": "Neurodevelopmental changes across adolescence in viewing and labeling dynamic peer emotions.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/28262423/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/28262423/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "28262423-kdnePgchxWV7",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "View > Blur Positive Connectivity",
+     "description": "Analysis 28262423-kdnePgchxWV7: View > Blur Positive Connectivity\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-001)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "28262423-6Pw6odMqqxyc",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "View > Blur Negative Connectivity",
+     "description": "Analysis 28262423-6Pw6odMqqxyc: View > Blur Negative Connectivity\n  No features were extracted for this analysis.\n  Reported peaks: 21 (Table s1-table-001)",
+     "n_points": 21
+    },
+    {
+     "analysis_id": "28262423-mUUxk2A9PiCd",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Label > Blur Negative Connectivity",
+     "description": "Analysis 28262423-mUUxk2A9PiCd: Label > Blur Negative Connectivity\n  No features were extracted for this analysis.\n  Reported peaks: 18 (Table s1-table-002)",
+     "n_points": 18
+    },
+    {
+     "analysis_id": "28262423-8s8u5acqGiwS",
+     "table_id": "tbl0005",
+     "table_label": "tbl0005",
+     "table_caption": "",
+     "name": "View > Blur",
+     "description": "Analysis 28262423-8s8u5acqGiwS: View > Blur\n  Contrast: View > Blur [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; AFNI 3dClustSim Monte Carlo simulations, AFNI_16.1.06; p < 0.0001; cluster extent 14; cluster-level\n  Task: Facial Emotion Recognition Task; design: event related; stimuli: 60 videos of children and adolescents aged 8–18 making emotional expressions, created from a local theatrical performance camp; Emotion and nonsense-word labels; Blurred videos; Fixation; instructions: Label trials: select the emotion label matching the expression. View trials: press a button if the video becomes blurry.\n  Participants: n = 58; healthy participants; age mean 16.7, sd 3.77, min 10.16, max 22.89; 58 female, 0 male; Healthy sample; participants with a history of neurological or psychological disorders, head trauma, or current psychoactive medication were excluded.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; fixed effects analysis; terms: condition; Six-parameter motion regressors\n  Coordinate space: MNI\n  Reported peaks: 13 (Table tbl0005)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "28262423-sAsdbEeGRyWN",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "Label > Blur",
+     "description": "Analysis 28262423-sAsdbEeGRyWN: Label > Blur\n  Contrast: Label > Blur [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; AFNI 3dClustSim Monte Carlo simulations, AFNI_16.1.06; p < 0.0001; cluster extent 14; cluster-level\n  Task: Facial Emotion Recognition Task; design: event related; stimuli: 60 videos of children and adolescents aged 8–18 making emotional expressions, created from a local theatrical performance camp; Emotion and nonsense-word labels; Blurred videos; Fixation; instructions: Label trials: select the emotion label matching the expression. View trials: press a button if the video becomes blurry.\n  Participants: n = 58; healthy participants; age mean 16.7, sd 3.77, min 10.16, max 22.89; 58 female, 0 male; Healthy sample; participants with a history of neurological or psychological disorders, head trauma, or current psychoactive medication were excluded.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; fixed effects analysis; terms: condition; Six-parameter motion regressors\n  Coordinate space: MNI\n  Reported peaks: 24 (Table tbl0010)",
+     "n_points": 24
+    },
+    {
+     "analysis_id": "28262423-bugpnqq54Hwp",
+     "table_id": "tbl0015",
+     "table_label": "tbl0015",
+     "table_caption": "",
+     "name": "View > Label",
+     "description": "Analysis 28262423-bugpnqq54Hwp: View > Label\n  Contrast: View > Label [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; AFNI 3dClustSim Monte Carlo simulations, AFNI_16.1.06; p < 0.0001; cluster extent 14; cluster-level\n  Task: Facial Emotion Recognition Task; design: event related; stimuli: 60 videos of children and adolescents aged 8–18 making emotional expressions, created from a local theatrical performance camp; Emotion and nonsense-word labels; Blurred videos; Fixation; instructions: Label trials: select the emotion label matching the expression. View trials: press a button if the video becomes blurry.\n  Participants: n = 58; healthy participants; age mean 16.7, sd 3.77, min 10.16, max 22.89; 58 female, 0 male; Healthy sample; participants with a history of neurological or psychological disorders, head trauma, or current psychoactive medication were excluded.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; fixed effects analysis; terms: condition; Six-parameter motion regressors\n  Coordinate space: MNI\n  Reported peaks: 12 (Table tbl0015)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "28262423-Vcu7Jo9RYQ95",
+     "table_id": "tbl0015",
+     "table_label": "tbl0015",
+     "table_caption": "",
+     "name": "Label > View",
+     "description": "Analysis 28262423-Vcu7Jo9RYQ95: Label > View\n  Contrast: Label > View [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; AFNI 3dClustSim Monte Carlo simulations, AFNI_16.1.06; p < 0.0001; cluster extent 14; cluster-level\n  Task: Facial Emotion Recognition Task; design: event related; stimuli: 60 videos of children and adolescents aged 8–18 making emotional expressions, created from a local theatrical performance camp; Emotion and nonsense-word labels; Blurred videos; Fixation; instructions: Label trials: select the emotion label matching the expression. View trials: press a button if the video becomes blurry.\n  Participants: n = 58; healthy participants; age mean 16.7, sd 3.77, min 10.16, max 22.89; 58 female, 0 male; Healthy sample; participants with a history of neurological or psychological disorders, head trauma, or current psychoactive medication were excluded.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; fixed effects analysis; terms: condition; Six-parameter motion regressors\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0015)",
+     "n_points": 5
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "28197859": "b321aa4c4809595b",
+  "28262423": "dfba7a8c755be4dc"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0100.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "28197859": "96beab074cb4fb70",
+  "28262423": "abb68b0624504ada"
+ }
+}

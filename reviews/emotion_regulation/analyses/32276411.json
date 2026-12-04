@@ -1,0 +1,227 @@
+{
+ "pmid": "32276411",
+ "tables": [
+  {
+   "table_id": "brainsci-10-00223-t001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 9,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 9
+  },
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "32276411-rFeCb8vpR8AC",
+   "table_id": "brainsci-10-00223-t001",
+   "table_label": "brainsci-10-00223-t001",
+   "table_caption": "",
+   "name": "Up > Down",
+   "description": "Analysis 32276411-rFeCb8vpR8AC: Up > Down\n  Contrast: up emotion regulation > down emotion regulation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: probabilistic threshold-free cluster enhancement (pTFCE); p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Graduated thermometer displaying changes of BOLD response; Arrow cue for up regulation; Cross hair cue for down regulation; instructions: Modulate the intensity of recalled emotional memories and imagery of personally relevant affective episodes guided by increasing or decreasing thermometer bars. Participants were told the feedback represented an u...\n  Participants: n = 17; healthy participants; age mean 25.13, sd 4.09; 9 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group; blinding Participants were unaware that the feedback represented anterior-insula activity.\n  Model: second-level random effects group analysis; fixed-effects general linear model; terms: emotion regulation condition; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table brainsci-10-00223-t001)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      -8.0,
+      10.0,
+      65.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -66.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -37.0,
+      0.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      5.0,
+      -26.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -10.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      0.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -37.0,
+      20.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      13.0,
+      5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      -19.0,
+      5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.19
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32276411-CxV3gkTghxcK",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "down > up emotion regulation",
+   "description": "Analysis 32276411-CxV3gkTghxcK: down > up emotion regulation\n  Contrast: down emotion regulation > up emotion regulation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: pTFCE; p < 0.005; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Graduated thermometer displaying changes of BOLD response; Arrow cue for up regulation; Cross hair cue for down regulation; instructions: Modulate the intensity of recalled emotional memories and imagery of personally relevant affective episodes guided by increasing or decreasing thermometer bars. Participants were told the feedback represented an u...\n  Participants: n = 17; healthy participants; age mean 25.13, sd 4.09; 9 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group; blinding Participants were unaware that the feedback represented anterior-insula activity.\n  Model: second-level random effects group analysis; fixed-effects general linear model; terms: emotion regulation condition; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -21.0,
+      30.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      -29.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.0
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "f443798cbf542a26",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/32276411.analyses.json",
+  "sha256": "efc9ed7f0bdc664f"
+ }
+}

@@ -1,0 +1,934 @@
+{
+ "neurostore": {
+  "base_study_id": "ywNq5v4YH7h5",
+  "version_id": "cCRg4SPvcRcC",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:10:33.425353+00:00"
+ },
+ "analyses": [
+  {
+   "key": "zgRexVGtJW8T",
+   "name": "placebo > E2",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      18.0,
+      -94.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 34607175-zgRexVGtJW8T: placebo > E2\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "Gk3bygLVLdu9",
+   "name": "drug condition x emotion regulation interaction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -45.0,
+      20.0,
+      35.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 34607175-Gk3bygLVLdu9: drug condition x emotion regulation interaction\n  Contrast: placebo; down-regulation > E2; view [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 100; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 24 highly aversive International Affective Picture System (IAPS) pictures; Downward-facing arrow and equal-sign instructions; Fixation cross; instructions: Down-regulate emotional responses by changing perspective or meaning, or view emotions without changing them; rate emotional state after each picture.\n  Participants: n = 29; healthy participants; age mean 24.42, sd 3.47, min 20.0, max 31.0; 32 female, 0 male; SCID; Nulliparous; no present or past mental, neurological or endocrine disorders.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding double blind\n  Model: flexible factorial analysis; First-level analyses; terms: drug condition; emotion regulation; first-level condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "2nxkwGgXQKQL",
+   "name": "drug condition effect",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      3.0,
+      51.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.02,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34607175-2nxkwGgXQKQL: drug condition effect\n  Contrast: placebo > E2 [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: right medial OFC (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 24 highly aversive International Affective Picture System (IAPS) pictures; Downward-facing arrow and equal-sign instructions; Fixation cross; instructions: Down-regulate emotional responses by changing perspective or meaning, or view emotions without changing them; rate emotional state after each picture.\n  Participants: n = 29; healthy participants; age mean 24.42, sd 3.47, min 20.0, max 31.0; 32 female, 0 male; SCID; Nulliparous; no present or past mental, neurological or endocrine disorders.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding double blind\n  Model: 2 \u00d7 2 rmANOVA; First-level analyses; terms: drug condition; first-level condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "vqRUuRRfKgox",
+   "name": "right lateral OFC ROI",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      39.0,
+      36.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 34607175-vqRUuRRfKgox: right lateral OFC ROI\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "UkYtRewx6Sg7",
+   "name": "left lateral OFC ROI",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -45.0,
+      36.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 34607175-UkYtRewx6Sg7: left lateral OFC ROI\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "Q4AfixCCYoQi",
+   "name": "right hippocampus ROI",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      -9.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 34607175-Q4AfixCCYoQi: right hippocampus ROI\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "Ba45GRwouLBk",
+   "name": "left hippocampus ROI",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -30.0,
+      -30.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.75,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34607175-Ba45GRwouLBk: left hippocampus ROI\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "2Ccr3ynabPRv",
+   "name": "2 \u00d7 2 rmANOVA",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      -6.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -24.0,
+      -3.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 34607175-2Ccr3ynabPRv: 2 \u00d7 2 rmANOVA\n  Contrast: omnibus, within-group\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Bonferroni correction for laterality; region-level\n  Regions: left amygdala (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 24 highly aversive International Affective Picture System (IAPS) pictures; Downward-facing arrow and equal-sign instructions; Fixation cross; instructions: Down-regulate emotional responses by changing perspective or meaning, or view emotions without changing them; rate emotional state after each picture.\n  Participants: n = 29; healthy participants; age mean 24.42, sd 3.47, min 20.0, max 31.0; 32 female, 0 male; SCID; Nulliparous; no present or past mental, neurological or endocrine disorders.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding double blind\n  Model: 2 \u00d7 2 rmANOVA; First-level analyses; terms: drug condition; emotion regulation; first-level condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "k6u8CiKXTm5i",
+   "name": "E2 < Placebo",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      18.0,
+      -94.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 34607175-k6u8CiKXTm5i: E2 < Placebo\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "nT9MkJF7zuiX",
+   "name": "drug condition x regulation interaction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -45.0,
+      20.0,
+      35.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 34607175-nT9MkJF7zuiX: drug condition x regulation interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "UrKuKzopp4ti",
+   "name": "E2 < placebo",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -30.0,
+      -30.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      3.0,
+      51.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 34607175-UrKuKzopp4ti: E2 < placebo\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "kiL9DfxSJt6Z",
+   "name": "down-regulation",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      30.0,
+      47.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 34607175-kiL9DfxSJt6Z: down-regulation\n  Contrast: down-regulation > view [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: right dlPFC (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 24 highly aversive International Affective Picture System (IAPS) pictures; Downward-facing arrow and equal-sign instructions; Fixation cross; instructions: Down-regulate emotional responses by changing perspective or meaning, or view emotions without changing them; rate emotional state after each picture.\n  Participants: n = 29; healthy participants; age mean 24.42, sd 3.47, min 20.0, max 31.0; 32 female, 0 male; SCID; Nulliparous; no present or past mental, neurological or endocrine disorders.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding double blind\n  Model: 2 \u00d7 2 rmANOVA; First-level analyses; terms: emotion regulation; first-level condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "4XFoAJc7trLE",
+   "name": "Down-regulation > view",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      -9.0,
+      17.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.12,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      14.0,
+      53.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.96,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      50.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.9,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -9.0,
+      26.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.86,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -21.0,
+      14.0,
+      65.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.79,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -15.0,
+      47.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.31,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      23.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.63,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      14.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.56,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -27.0,
+      20.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.56,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -47.0,
+      17.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.18,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      21.0,
+      50.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.77,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      47.0,
+      29.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.09,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      15.0,
+      50.0,
+      23.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.79,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34607175-4XFoAJc7trLE: Down-regulation > view\n  No features were extracted for this analysis.\n  Reported peaks: 13 (Table s1-table-001)"
+  },
+  {
+   "key": "qXcUCLZ4YcH3",
+   "name": "Placebo down-regulation > Placebo view",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      -9.0,
+      17.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.12,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      14.0,
+      53.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.96,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      50.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.9,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -9.0,
+      26.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.86,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -21.0,
+      14.0,
+      65.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.76,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -15.0,
+      47.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.31,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      23.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.63,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      14.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.56,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -27.0,
+      20.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.56,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      15.0,
+      17.0,
+      53.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.31,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      17.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.18,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      21.0,
+      50.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.77,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      47.0,
+      29.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.09,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      15.0,
+      50.0,
+      23.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.79,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34607175-qXcUCLZ4YcH3: Placebo down-regulation > Placebo view\n  No features were extracted for this analysis.\n  Reported peaks: 14 (Table s1-table-001)"
+  },
+  {
+   "key": "WfWGkmqf7A9P",
+   "name": "E2 down-regulation < Placebo down-regulation",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      -100.0,
+      -1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.57,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      -97.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.01,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      -85.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.51,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -91.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.92,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34607175-WfWGkmqf7A9P: E2 down-regulation < Placebo down-regulation\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-001)"
+  },
+  {
+   "key": "pSEPZxWL7v5L",
+   "name": "E2 view < Placebo view",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      21.0,
+      -94.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.16,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      51.0,
+      -67.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.95,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      -67.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.91,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      -58.0,
+      -7.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.56,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      45.0,
+      -55.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.56,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -85.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.87,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      -88.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.76,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      27.0,
+      -79.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.56,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      39.0,
+      -61.0,
+      -1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.57,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      15.0,
+      -97.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.57,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -76.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.54,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -100.0,
+      -1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.93,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      -97.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.49,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      -85.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.46,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -91.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.77,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34607175-pSEPZxWL7v5L: E2 view < Placebo view\n  No features were extracted for this analysis.\n  Reported peaks: 15 (Table s1-table-001)"
+  }
+ ]
+}

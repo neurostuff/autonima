@@ -1,0 +1,236 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0180",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0180.out.jsonl",
+ "items": [
+  {
+   "pmid": "37116768",
+   "title": "Heart rate variability covaries with amygdala functional connectivity during voluntary emotion regulation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/37116768/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/37116768/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "37116768-n7bCd74WimFr",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "HRV - (older and younger adults)",
+     "description": "Analysis 37116768-n7bCd74WimFr: HRV - (older and younger adults)\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-001)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "37116768-pvDf3v4AFj4h",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "HRV + (older adults)",
+     "description": "Analysis 37116768-pvDf3v4AFj4h: HRV + (older adults)\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-002)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "37116768-HbxG2RTxdCeG",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "HRV x Age Interaction - (older and younger adults)",
+     "description": "Analysis 37116768-HbxG2RTxdCeG: HRV x Age Interaction - (older and younger adults)\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-003)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "37116768-BrBj7PZphRGt",
+     "table_id": "tbl0002",
+     "table_label": "tbl0002",
+     "table_caption": "",
+     "name": "HRV - (older and younger adults)",
+     "description": "Analysis 37116768-BrBj7PZphRGt: HRV - (older and younger adults)\n  Contrast: cross subject regression, between-group\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory; Z < 3.1; cluster-level\n  Regions: right amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures from the International Affective Picture System (IAPS); Auditory regulation instructions; Negative affective pictures; Neutral pictures; instructions: Suppress, enhance, or maintain the emotional response according to the auditory instruction; rate emotional intensity on a four-point scale from neutral to...\n  Participants: n = 70; patients; age mean 69.34; 26.28, sd 8.08; 4.75, min 55.0; 18.0, max 84.0; 35.0; 34 female, 36 male; 21 older adults reported a cardiovascular health condition: high blood pressure (12), high cholesterol (6), mini-stroke (3).\n  Medical condition: primary: hypertensive disorder; Cardiovascular Disease\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: general linear model; second-level fixed effects analysis; first-level regression; terms: HRV; age; HRV by age interaction; right amygdala mean time series; six standard head-motion parameters; average white matter signal (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 8 (Table tbl0002)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "37116768-vUh6JmvBi8dU",
+     "table_id": "tbl0002",
+     "table_label": "tbl0002",
+     "table_caption": "",
+     "name": "HRV + (older adults)",
+     "description": "Analysis 37116768-vUh6JmvBi8dU: HRV + (older adults)\n  Contrast: cross subject regression, within-group\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory; Z < 3.1; cluster-level\n  Regions: right amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures from the International Affective Picture System (IAPS); Auditory regulation instructions; Negative affective pictures; Neutral pictures; instructions: Suppress, enhance, or maintain the emotional response according to the auditory instruction; rate emotional intensity on a four-point scale from neutral to...\n  Participants: n = 52; patients; age mean 69.34, sd 8.08, min 55.0, max 84.0; 23 female, 29 male; 21 older adults reported a cardiovascular health condition: high blood pressure (12), high cholesterol (6), mini-stroke (3).\n  Medical condition: primary: hypertensive disorder; Cardiovascular Disease\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: general linear model; second-level fixed effects analysis; first-level regression; terms: HRV; right amygdala mean time series; six standard head-motion parameters; average white matter signal; average ventricular (CSF) signal\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tbl0002)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "37116768-euRLGsKJomqx",
+     "table_id": "tbl0002",
+     "table_label": "tbl0002",
+     "table_caption": "",
+     "name": "HRV - (older adults)",
+     "description": "Analysis 37116768-euRLGsKJomqx: HRV - (older adults)\n  Contrast: cross subject regression, within-group\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory; Z < 3.1; cluster-level\n  Regions: right amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures from the International Affective Picture System (IAPS); Auditory regulation instructions; Negative affective pictures; Neutral pictures; instructions: Suppress, enhance, or maintain the emotional response according to the auditory instruction; rate emotional intensity on a four-point scale from neutral to...\n  Participants: n = 52; patients; age mean 69.34, sd 8.08, min 55.0, max 84.0; 23 female, 29 male; 21 older adults reported a cardiovascular health condition: high blood pressure (12), high cholesterol (6), mini-stroke (3).\n  Medical condition: primary: hypertensive disorder; Cardiovascular Disease\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: general linear model; second-level fixed effects analysis; first-level regression; terms: HRV; right amygdala mean time series; six standard head-motion parameters; average white matter signal; average ventricular (CSF) signal\n  Coordinate space: MNI\n  Reported peaks: 9 (Table tbl0002)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "37116768-RfdZ5kZzv4mo",
+     "table_id": "tbl0003",
+     "table_label": "tbl0003",
+     "table_caption": "",
+     "name": "HRV + (older adults)",
+     "description": "Analysis 37116768-RfdZ5kZzv4mo: HRV + (older adults)\n  Contrast: cross subject regression, within-group\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory; Z < 3.1; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures from the International Affective Picture System (IAPS); Auditory regulation instructions; Negative affective pictures; Neutral pictures; instructions: Suppress, enhance, or maintain the emotional response according to the auditory instruction; rate emotional intensity on a four-point scale from neutral to...\n  Participants: n = 52; patients; age mean 69.34, sd 8.08, min 55.0, max 84.0; 23 female, 29 male; 21 older adults reported a cardiovascular health condition: high blood pressure (12), high cholesterol (6), mini-stroke (3).\n  Medical condition: primary: hypertensive disorder; Cardiovascular Disease\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: general linear model; second-level fixed effects analysis; first-level regression; terms: HRV; left amygdala mean time series; six standard head-motion parameters; average white matter signal; average ventricular (CSF) signal\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tbl0003)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "37116768-iZEABwQrqL9F",
+     "table_id": "tbl0003",
+     "table_label": "tbl0003",
+     "table_caption": "",
+     "name": "HRV - (older adults)",
+     "description": "Analysis 37116768-iZEABwQrqL9F: HRV - (older adults)\n  Contrast: cross subject regression, within-group\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory; Z < 3.1; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures from the International Affective Picture System (IAPS); Auditory regulation instructions; Negative affective pictures; Neutral pictures; instructions: Suppress, enhance, or maintain the emotional response according to the auditory instruction; rate emotional intensity on a four-point scale from neutral to...\n  Participants: n = 52; patients; age mean 69.34, sd 8.08, min 55.0, max 84.0; 23 female, 29 male; 21 older adults reported a cardiovascular health condition: high blood pressure (12), high cholesterol (6), mini-stroke (3).\n  Medical condition: primary: hypertensive disorder; Cardiovascular Disease\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: general linear model; second-level fixed effects analysis; first-level regression; terms: HRV; left amygdala mean time series; six standard head-motion parameters; average white matter signal; average ventricular (CSF) signal\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tbl0003)",
+     "n_points": 6
+    }
+   ]
+  },
+  {
+   "pmid": "37221088",
+   "title": "Brain Activation and Functional Connectivity of Reappraisal and Acceptance for Anxious Events.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/37221088/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/37221088/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "37221088-2npCLZYJr4KX",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Reappraisal > acceptance",
+     "description": "Analysis 37221088-2npCLZYJr4KX: Reappraisal > acceptance\n  Contrast: reappraisal > acceptance [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; general linear model; terms: condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "37221088-zT3UFVQNThLV",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Reappraisal > control",
+     "description": "Analysis 37221088-zT3UFVQNThLV: Reappraisal > control\n  Contrast: control > reappraisal [contrast, within-group]\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; ROI-to-voxel analyses; terms: condition; realignment and scrubbing parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "37221088-ounPCvRkisFS",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Acceptance > control",
+     "description": "Analysis 37221088-ounPCvRkisFS: Acceptance > control\n  Contrast: acceptance > control [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; ROI-to-voxel analyses; terms: condition; realignment and scrubbing parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "37221088-ZxhrRYVSCjUi",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Reappraisal > acceptance",
+     "description": "Analysis 37221088-ZxhrRYVSCjUi: Reappraisal > acceptance\n  Contrast: acceptance > reappraisal [contrast, within-group]\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; ROI-to-voxel analyses; terms: condition; realignment and scrubbing parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "37221088-NqtTZgDzzPQh",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Reappraisal > control",
+     "description": "Analysis 37221088-NqtTZgDzzPQh: Reappraisal > control\n  Contrast: control > reappraisal [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Regions: right amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; ROI-to-voxel analyses; terms: condition; realignment and scrubbing parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t3)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "37221088-5N9nxRJ8Sqmu",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Reappraisal > acceptance",
+     "description": "Analysis 37221088-5N9nxRJ8Sqmu: Reappraisal > acceptance\n  Contrast: acceptance > reappraisal [contrast, within-group]\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Regions: right amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; ROI-to-voxel analyses; terms: condition; realignment and scrubbing parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t3)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "37221088-TREv8GrrYrsj",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "Reappraisal > acceptance",
+     "description": "Analysis 37221088-TREv8GrrYrsj: Reappraisal > acceptance\n  Contrast: acceptance > reappraisal [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left ventral anterior insula\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Regions: left ventral anterior insula (defined by prior literature)\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; ROI-to-voxel analyses; terms: condition; realignment and scrubbing parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t4)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "37221088-n84Mr4AFUQ3S",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "Acceptance > control",
+     "description": "Analysis 37221088-n84Mr4AFUQ3S: Acceptance > control\n  Contrast: acceptance > control [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions right ventral anterior insula\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Regions: right ventral anterior insula (defined by prior literature)\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; ROI-to-voxel analyses; terms: condition; realignment and scrubbing parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t5)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "37116768": "97f7665436406fbd",
+  "37221088": "a4dc735607095351"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0180.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "37116768": "2033a35c093fd698",
+  "37221088": "40d2e78930402322"
+ }
+}

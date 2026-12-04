@@ -1,0 +1,219 @@
+{
+ "pmid": "42425188",
+ "tables": [
+  {
+   "table_id": "tbl0001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  },
+  {
+   "table_id": "tbl0002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "42425188-PoHPnGu9Vifk",
+   "table_id": "tbl0001",
+   "table_label": "tbl0001",
+   "table_caption": "",
+   "name": "All",
+   "description": "Analysis 42425188-PoHPnGu9Vifk: All\n  Contrast: All (patients and healthy participants) [simple effect, between-group]\n  Result: multivariate\n  Model fit over: searchlight\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 5e-11; cluster extent 2000; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative-valence pictures from the International Affective Picture System (IAPS), matched for valence and arousal; Fixation crosses; Numerical neurofeedback values and placeholder symbols; instructions: Passively view pictures on view trials; on reappraise trials use flexible, personalized reinterpretation to upregulate target-region acti...\n  Participants: n = 74; patients and healthy participants; age mean 32.3; 34.3, sd 12.8; 12.9; 31 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID-IV); Acute MDD; five patients excluded due to symptom remission and data anomalies.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: decoding performance (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: two-sample t-test with one-sample contrast settings; searchlight MVPC; trial-wise general linear model; terms: group; NF condition; trial regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0001)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -4.0,
+      10.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 13.9
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "42425188-PkJJRKfwZttT",
+   "table_id": "tbl0001",
+   "table_label": "tbl0001",
+   "table_caption": "",
+   "name": "HC",
+   "description": "Analysis 42425188-PkJJRKfwZttT: HC\n  Contrast: HC (healthy participants) [simple effect, within-group]\n  Result: multivariate\n  Model fit over: searchlight\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 1e-06; cluster extent 500; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative-valence pictures from the International Affective Picture System (IAPS), matched for valence and arousal; Fixation crosses; Numerical neurofeedback values and placeholder symbols; instructions: Passively view pictures on view trials; on reappraise trials use flexible, personalized reinterpretation to upregulate target-region acti...\n  Participants: n = 37; healthy participants; age mean 32.3, sd 12.8; 15 female, 0 male\n  Measure: decoding performance (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: two-sample t-test with one-sample contrast settings; searchlight MVPC; trial-wise general linear model; terms: group; NF condition; trial regressors\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl0001)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      10.0,
+      68.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      -70.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      22.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.87
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "42425188-qzWhWJwTFxaJ",
+   "table_id": "tbl0001",
+   "table_label": "tbl0001",
+   "table_caption": "",
+   "name": "MDD",
+   "description": "Analysis 42425188-qzWhWJwTFxaJ: MDD\n  Contrast: MDD (patients) [simple effect, within-group]\n  Result: multivariate\n  Model fit over: searchlight\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 1e-06; cluster extent 500; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative-valence pictures from the International Affective Picture System (IAPS), matched for valence and arousal; Fixation crosses; Numerical neurofeedback values and placeholder symbols; instructions: Passively view pictures on view trials; on reappraise trials use flexible, personalized reinterpretation to upregulate target-region acti...\n  Participants: n = 37; patients; age mean 34.3, sd 12.9; 16 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID-IV); Acute MDD; five patients excluded due to symptom remission and data anomalies.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: decoding performance (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: two-sample t-test with one-sample contrast settings; searchlight MVPC; trial-wise general linear model; terms: group; NF condition; trial regressors\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl0001)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      8.0,
+      72.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      -12.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -26.0,
+      32.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -64.0,
+      -28.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.45
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "42425188-mQCSySejxCHy",
+   "table_id": "tbl0002",
+   "table_label": "tbl0002",
+   "table_caption": "",
+   "name": "Searchlight analysis in native space (HC > MDD)",
+   "description": "Analysis 42425188-mQCSySejxCHy: Searchlight analysis in native space (HC > MDD)\n  Contrast: HC (healthy participants) > MDD (patients) [contrast, between-group]\n  Result: multivariate\n  Model fit over: searchlight\n  Thresholding: none; uncorrected p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative-valence pictures from the International Affective Picture System (IAPS), matched for valence and arousal; Fixation crosses; Numerical neurofeedback values and placeholder symbols; instructions: Passively view pictures on view trials; on reappraise trials use flexible, personalized reinterpretation to upregulate target-region acti...\n  Participants: n = 74; patients and healthy participants; age mean 32.3; 34.3, sd 12.8; 12.9; 31 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID-IV); Acute MDD; five patients excluded due to symptom remission and data anomalies.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: decoding performance (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: two-sample t-test with one-sample contrast settings; searchlight MVPC; trial-wise general linear model; terms: group; NF condition; trial regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0002)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      30.0,
+      -74.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.69
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "592f95c5091625a7",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/42425188.analyses.json",
+  "sha256": "3dd2ba8f127cda72"
+ }
+}

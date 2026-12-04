@@ -1,0 +1,163 @@
+{
+ "pmid": "32065988",
+ "tables": [
+  {
+   "table_id": "tbl0010",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "32065988-dTYhVYyNFeAU",
+   "table_id": "tbl0010",
+   "table_label": "tbl0010",
+   "table_caption": "",
+   "name": "Fear (target, non-target) > Neutral (target, nontarget)",
+   "description": "Analysis 32065988-dTYhVYyNFeAU: Fear (target, non-target) > Neutral (target, nontarget)\n  Contrast: Fear; fearful target; fearful non-target > Neutral; calm target; calm non-target [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.005; cluster-level\n  Task: Go/No-Go Task; design: event related; stimuli: Grayscale images of fearful and calm faces; instructions: Press a button when the target facial expression appears and withhold responding to the other non-target facial expression; respond as quickly as possible to fearful targets.\n  Participants: n = 55; patients and healthy participants; age mean 12.3; 11.4, sd 2.1; 1.9; 30 female, 25 male; Yale-Vermont Adversity in Childhood Scale (Y-VACS); Screen for Child Anxiety Related Emotional Disorders (SCARED); Mood and Feelings Questionnaire (MFQ); Child Behavior Checklist (CBCL); SCARED 30.7 ± 17.0; 9 children (47%) above the SCARED clinical threshold. Y-VACS total adversity 28.8 ± 10.5.; SCARE...\n  Medical condition: History of maltreatment\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Test for the effect of emotion valence; general linear model (GLM) analyses; terms: Emotional expression; Response condition; 6 degrees of freedom realignment parameters; Motion-outlier stick regressors\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0010)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      18.0,
+      -40.0,
+      41.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.08
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      29.0,
+      5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.7
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32065988-GwN96iJF5Eik",
+   "table_id": "tbl0010",
+   "table_label": "tbl0010",
+   "table_caption": "",
+   "name": "Fear target > neutral target, trauma covariate",
+   "description": "Analysis 32065988-GwN96iJF5Eik: Fear target > neutral target, trauma covariate\n  Contrast: Fear target; fearful target; fearful non-target > neutral target; calm target; calm non-target [cross subject regression, between-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.005; cluster-level\n  Task: Go/No-Go Task; design: event related; stimuli: Grayscale images of fearful and calm faces; instructions: Press a button when the target facial expression appears and withhold responding to the other non-target facial expression; respond as quickly as possible to fearful targets.\n  Participants: n = 55; patients and healthy participants; age mean 12.3; 11.4, sd 2.1; 1.9; 30 female, 25 male; Yale-Vermont Adversity in Childhood Scale (Y-VACS); Screen for Child Anxiety Related Emotional Disorders (SCARED); Mood and Feelings Questionnaire (MFQ); Child Behavior Checklist (CBCL); SCARED 30.7 ± 17.0; 9 children (47%) above the SCARED clinical threshold. Y-VACS total adversity 28.8 ± 10.5.; SCARE...\n  Medical condition: History of maltreatment\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Mixed-effects analyses; general linear model (GLM) analyses; terms: Y-VACS total score; biological mother support; age; sex; Emotional expression; Response condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0010)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -21.0,
+      32.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.05
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32065988-6EfDC6CRmkfy",
+   "table_id": "tbl0010",
+   "table_label": "tbl0010",
+   "table_caption": "",
+   "name": "Fear target > neutral target, conjunction of trauma and biological support covariates",
+   "description": "Analysis 32065988-6EfDC6CRmkfy: Fear target > neutral target, conjunction of trauma and biological support covariates\n  Contrast: Fear target; fearful target; fearful non-target > neutral target; calm target; calm non-target [cross subject regression, between-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.005; cluster-level\n  Task: Go/No-Go Task; design: event related; stimuli: Grayscale images of fearful and calm faces; instructions: Press a button when the target facial expression appears and withhold responding to the other non-target facial expression; respond as quickly as possible to fearful targets.\n  Participants: n = 55; patients and healthy participants; age mean 12.3; 11.4, sd 2.1; 1.9; 30 female, 25 male; Yale-Vermont Adversity in Childhood Scale (Y-VACS); Screen for Child Anxiety Related Emotional Disorders (SCARED); Mood and Feelings Questionnaire (MFQ); Child Behavior Checklist (CBCL); SCARED 30.7 ± 17.0; 9 children (47%) above the SCARED clinical threshold. Y-VACS total adversity 28.8 ± 10.5.; SCARE...\n  Medical condition: History of maltreatment\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: global conjunction analysis; general linear model (GLM) analyses; terms: Y-VACS total score; biological mother support; age; sex; Emotional expression; Response condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0010)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      15.0,
+      47.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      2.0,
+      -25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.51
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32065988-E3j8orzm7PRL",
+   "table_id": "tbl0010",
+   "table_label": "tbl0010",
+   "table_caption": "",
+   "name": "Fear target > neutral target, conjunction of trauma and biological support covariates, left amygdala small volume correction (SVC)",
+   "description": "Analysis 32065988-E3j8orzm7PRL: Fear target > neutral target, conjunction of trauma and biological support covariates, left amygdala small volume correction (SVC)\n  Contrast: Fear target; fearful target; fearful non-target > neutral target; calm target; calm non-target [cross subject regression, between-group]\n  Result: association\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; p < 0.005; cluster-level\n  Task: Go/No-Go Task; design: event related; stimuli: Grayscale images of fearful and calm faces; instructions: Press a button when the target facial expression appears and withhold responding to the other non-target facial expression; respond as quickly as possible to fearful targets.\n  Participants: n = 55; patients and healthy participants; age mean 12.3; 11.4, sd 2.1; 1.9; 30 female, 25 male; Yale-Vermont Adversity in Childhood Scale (Y-VACS); Screen for Child Anxiety Related Emotional Disorders (SCARED); Mood and Feelings Questionnaire (MFQ); Child Behavior Checklist (CBCL); SCARED 30.7 ± 17.0; 9 children (47%) above the SCARED clinical threshold. Y-VACS total adversity 28.8 ± 10.5.; SCARE...\n  Medical condition: History of maltreatment\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: global conjunction analysis; general linear model (GLM) analyses; terms: Y-VACS total score; biological mother support; age; sex; Emotional expression; Response condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0010)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -27.0,
+      8.0,
+      -19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.29
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "1d9b5ccde22e0934",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/32065988.analyses.json",
+  "sha256": "a5e906dfa71fd56b"
+ }
+}

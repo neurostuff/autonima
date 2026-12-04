@@ -1,0 +1,126 @@
+{
+ "pmid": "32276238",
+ "tables": [
+  {
+   "table_id": "tbl2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "32276238-AdhGAHJ4gmiA",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Affect Label > Gender Label",
+   "description": "Analysis 32276238-AdhGAHJ4gmiA: Affect Label > Gender Label\n  Contrast: Affect Label; Post > Gender Label; Pre [cross subject regression, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dFWHMx autocorrelation (-acf) function and 3dClustSim; p < 0.005; cluster extent 68; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Images of emotional facial expressions (anger, fear, disgust); Geometric shapes; Instruction cues; Fixation cross; instructions: Choose which of two words matches the facial expression during Affect Label, or which name matches the gender of the face during Gender Label.\n  Participants: n = 23; patients; age mean 26.65, sd 6.12; 11 female, 12 male; Anxiety Disorders Interview Schedule-IV; Mean pre-treatment SAD CSR 5.47 (SD 0.89); mean 6MFU CSR 3.30 (SD 1.72); mean 12MFU CSR 3.87 (SD 1.63).\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: one sample t-test with covariates; Generalized psychophysiological interaction (gPPI); terms: follow-up symptom change score; pre-treatment symptom composite score; condition; scan occasion; motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl2)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      53.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.288
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -40.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      -52.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.039
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32276238-LFmBAFpZJPvo",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Gender Label > Affect Label",
+   "description": "Analysis 32276238-LFmBAFpZJPvo: Gender Label > Affect Label\n  Contrast: Affect Label; Post > Gender Label; Pre [cross subject regression, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dFWHMx autocorrelation (-acf) function and 3dClustSim; p < 0.005; cluster extent 68; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Images of emotional facial expressions (anger, fear, disgust); Geometric shapes; Instruction cues; Fixation cross; instructions: Choose which of two words matches the facial expression during Affect Label, or which name matches the gender of the face during Gender Label.\n  Participants: n = 23; patients; age mean 26.65, sd 6.12; 11 female, 12 male; Anxiety Disorders Interview Schedule-IV; Mean pre-treatment SAD CSR 5.47 (SD 0.89); mean 6MFU CSR 3.30 (SD 1.72); mean 12MFU CSR 3.87 (SD 1.63).\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: one sample t-test with covariates; Generalized psychophysiological interaction (gPPI); terms: follow-up symptom change score; pre-treatment symptom composite score; condition; scan occasion; motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl2)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -33.0,
+      -49.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.473
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -10.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.348
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "31a2badd3ba1de98",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/32276238.analyses.json",
+  "sha256": "5053667458c65b5f"
+ }
+}

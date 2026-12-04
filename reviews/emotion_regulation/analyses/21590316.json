@@ -1,0 +1,603 @@
+{
+ "pmid": "21590316",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 18,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 18
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "21590316-S7isWsAyG9is",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Conflict Monitoring × Emotion Regulation × Scan interaction",
+   "description": "Analysis 21590316-S7isWsAyG9is: Conflict Monitoring × Emotion Regulation × Scan interaction\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AFNI AlphaSim; p < 0.005; cluster extent 5; cluster-level\n  Regions: anterior cingulate cortex (ACC) (defined by atlas)\n  Task: Continuous Performance Task; design: mixed; stimuli: Single letters, with X comprising 65% and other letters 35%; Instruction sentence above the target letters; instructions: Respond as quickly and accurately as possible; classify X versus other letters. Increase, decrease, or maintain natural emotional responses to errors, including during the 10-s blank periods.\n  Participants: n = 16; healthy participants; age mean 24.2, sd 6.4, min 20.0, max 45.0; 8 female, 0 male; SCID-I; Participants reported no health problems and no history of psychiatric problems.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: three-way repeated measures voxel-wise ANOVA; terms: Target Congruency; Emotion Regulation Condition; Scan Within a Trial\n  Coordinate space: Talairach\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      11.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 3.18
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21590316-S4rN95H75erk",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Subsequent Accuracy×Emotion Regulation×Scan interaction",
+   "description": "Analysis 21590316-S4rN95H75erk: Subsequent Accuracy×Emotion Regulation×Scan interaction\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AFNI AlphaSim; p < 0.005; cluster extent 6; cluster-level\n  Regions: anterior cingulate cortex (ACC) (defined by atlas)\n  Task: Continuous Performance Task; design: mixed; stimuli: Single letters, with X comprising 65% and other letters 35%; Instruction sentence above the target letters; instructions: Respond as quickly and accurately as possible; classify X versus other letters. Increase, decrease, or maintain natural emotional responses to errors, including during the 10-s blank periods.\n  Participants: n = 16; healthy participants; age mean 24.2, sd 6.4, min 20.0, max 45.0; 8 female, 0 male; SCID-I; Participants reported no health problems and no history of psychiatric problems.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: three-way repeated measures voxel-wise ANOVA; terms: Subsequent Accuracy; Scan Within a Trial; Emotion Regulation Condition\n  Coordinate space: Talairach\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      9.0,
+      35.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 2.99
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21590316-LYDKHs4MTsqF",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "conjunction of Current Accuracy×Scan and Emotion Regulation×Scan",
+   "description": "Analysis 21590316-LYDKHs4MTsqF: conjunction of Current Accuracy×Scan and Emotion Regulation×Scan\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      2.0,
+      10.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      44.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.54
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21590316-tdUVWHoUNcYN",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "decrease < natural < increase at Scan 3",
+   "description": "Analysis 21590316-tdUVWHoUNcYN: decrease < natural < increase at Scan 3\n  Contrast: increase > decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AFNI AlphaSim; p < 0.005; cluster extent 6; cluster-level\n  Regions: anterior cingulate cortex (ACC) (defined by atlas)\n  Task: Continuous Performance Task; design: mixed; stimuli: Single letters, with X comprising 65% and other letters 35%; Instruction sentence above the target letters; instructions: Respond as quickly and accurately as possible; classify X versus other letters. Increase, decrease, or maintain natural emotional responses to errors, including during the 10-s blank periods.\n  Participants: n = 16; healthy participants; age mean 24.2, sd 6.4, min 20.0, max 45.0; 8 female, 0 male; SCID-I; Participants reported no health problems and no history of psychiatric problems.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: three-way repeated measures voxel-wise ANOVA; terms: Subsequent Accuracy; Scan Within a Trial; Emotion Regulation Condition\n  Coordinate space: Talairach\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      3.0,
+      41.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.65
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21590316-S3UqtNdhM7eV",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Conflict Monitoring",
+   "description": "Analysis 21590316-S3UqtNdhM7eV: Conflict Monitoring\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AFNI AlphaSim; p < 0.005; cluster extent 5; cluster-level\n  Regions: anterior cingulate cortex (ACC) (defined by atlas)\n  Task: Continuous Performance Task; design: mixed; stimuli: Single letters, with X comprising 65% and other letters 35%; Instruction sentence above the target letters; instructions: Respond as quickly and accurately as possible; classify X versus other letters. Increase, decrease, or maintain natural emotional responses to errors, including during the 10-s blank periods.\n  Participants: n = 16; healthy participants; age mean 24.2, sd 6.4, min 20.0, max 45.0; 8 female, 0 male; SCID-I; Participants reported no health problems and no history of psychiatric problems.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: three-way repeated measures voxel-wise ANOVA; terms: Target Congruency; Emotion Regulation Condition; Scan Within a Trial\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table t2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      11.0,
+      -4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 2.86
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21590316-r4RsaezQG6fW",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Error Processing",
+   "description": "Analysis 21590316-r4RsaezQG6fW: Error Processing\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Conjunction of component maps, each with empirically determined contiguity threshold; Huyn–Feldt correction for sphericity; p < 0.05; cluster extent 28; cluster-level\n  Regions: anterior cingulate cortex (ACC) (defined by atlas)\n  Task: Continuous Performance Task; design: mixed; stimuli: Single letters, with X comprising 65% and other letters 35%; Instruction sentence above the target letters; instructions: Respond as quickly and accurately as possible; classify X versus other letters. Increase, decrease, or maintain natural emotional responses to errors, including during the 10-s blank periods.\n  Participants: n = 17; healthy participants; age mean 24.2, sd 6.4, min 20.0, max 45.0; 8 female, 0 male; SCID-I; Participants reported no health problems and no history of psychiatric problems.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: three-way repeated measures voxel-wise ANOVA; terms: Current Accuracy; Scan Within a Trial; Emotion Regulation Condition\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table t2)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      2.0,
+      10.0,
+      34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 3.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      44.0,
+      6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 3.27
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21590316-EczKhgzumBSc",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Error Prevention",
+   "description": "Analysis 21590316-EczKhgzumBSc: Error Prevention\n  Contrast: omnibus, within-group\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AFNI AlphaSim; p < 0.005; cluster extent 6; cluster-level\n  Regions: anterior cingulate cortex (ACC) (defined by atlas)\n  Task: Continuous Performance Task; design: mixed; stimuli: Single letters, with X comprising 65% and other letters 35%; Instruction sentence above the target letters; instructions: Respond as quickly and accurately as possible; classify X versus other letters. Increase, decrease, or maintain natural emotional responses to errors, including during the 10-s blank periods.\n  Participants: n = 16; healthy participants; age mean 24.2, sd 6.4, min 20.0, max 45.0; 8 female, 0 male; SCID-I; Participants reported no health problems and no history of psychiatric problems.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: three-way repeated measures voxel-wise ANOVA; terms: Subsequent Accuracy; Scan Within a Trial; Emotion Regulation Condition\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table t2)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      3.0,
+      41.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 3.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      35.0,
+      0.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 3.16
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21590316-SCXbYbb8im9F",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Error Processing — Error>Correct and Increase>Decrease",
+   "description": "Analysis 21590316-SCXbYbb8im9F: Error Processing — Error>Correct and Increase>Decrease\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table t3)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      -5.0,
+      58.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      6.0,
+      58.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 6.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -76.0,
+      45.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 5.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      52.0,
+      6.0,
+      6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      3.0,
+      5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      3.0,
+      5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 7.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      17.0,
+      5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 12.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      14.0,
+      0.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 5.15
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21590316-opYHNfcpmGVy",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Error Processing — Error : Increase>Natural, Decrease",
+   "description": "Analysis 21590316-opYHNfcpmGVy: Error Processing — Error : Increase>Natural, Decrease\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table t3)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      59.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 4.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      59.0,
+      29.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 3.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -15.0,
+      34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 2.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      -18.0,
+      40.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 2.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -18.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 3.91
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21590316-U5BYhkFtjyHX",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Error Processing — Error : Increase, Natural>Decrease",
+   "description": "Analysis 21590316-U5BYhkFtjyHX: Error Processing — Error : Increase, Natural>Decrease\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      33.0,
+      11.0,
+      50.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 3.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      14.0,
+      48.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 3.33
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21590316-4ZQ7xZ7NgjyS",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Error Prevention — Error<Correct and Increase>Decrease",
+   "description": "Analysis 21590316-4ZQ7xZ7NgjyS: Error Prevention — Error<Correct and Increase>Decrease\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      3.0,
+      41.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 3.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      11.0,
+      50.0,
+      11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 3.27
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21590316-ssEbbZDejYpd",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Error Prevention — Error : Increase>Decrease",
+   "description": "Analysis 21590316-ssEbbZDejYpd: Error Prevention — Error : Increase>Decrease\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      27.0,
+      -3.0,
+      2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 3.22
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "e882542fb20e7ed0",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/21590316.analyses.json",
+  "sha256": "1f9fb462a262978e"
+ }
+}

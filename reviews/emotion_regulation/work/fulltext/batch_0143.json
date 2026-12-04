@@ -1,0 +1,236 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0143",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0143.out.jsonl",
+ "items": [
+  {
+   "pmid": "32394803",
+   "title": "The social regulation of emotion: Inconsistencies suggest no mediation through ventromedial prefrontal cortex.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/32394803/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/32394803/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "32394803-B9EtTByz4PxC",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "partner > stranger",
+     "description": "Analysis 32394803-B9EtTByz4PxC: partner > stranger\n  Contrast: partner > stranger [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions vmPFC\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory; z < 1.96; cluster-level\n  Regions: threat > safety mask; vmPFC (defined by same study analysis; prior literature)\n  Task: Threat-of-Shock / Threat Anticipation; design: event related; stimuli: Red X on black background; Blue O on black background; Fixation cross; Small dot; Electric shocks; instructions: Respond to stimuli using a button box; rate current arousal and valence after each block.\n  Participants: n = 110; age min 23.0, max 26.0; 51 female, 59 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FSL ordinary least squares; first level FEAT analysis; terms: handholding condition; threat cues; vmPFC physiological regressor; vmPFC PPI; all other regressors used in the initial analysis\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32394803-pKC7wZaTWfUv",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "PPI with vmPFC seed: handholding > threat",
+     "description": "Analysis 32394803-pKC7wZaTWfUv: PPI with vmPFC seed: handholding > threat\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32394803-SzC3xFGJf4DM",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "dlPFC Connectivity Partner - Alone",
+     "description": "Analysis 32394803-SzC3xFGJf4DM: dlPFC Connectivity Partner - Alone\n  Contrast: partner > alone [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions dlPFC\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: random field theory; z < 1.96; cluster-level\n  Regions: dlPFC (defined by prior literature)\n  Task: Threat-of-Shock / Threat Anticipation; design: event related; stimuli: Red X on black background; Blue O on black background; Fixation cross; Small dot; Electric shocks; instructions: Respond to stimuli using a button box; rate current arousal and valence after each block.\n  Participants: n = 110; age min 23.0, max 26.0; 51 female, 59 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FSL ordinary least squares; PPI; terms: handholding condition; threat cues; dlPFC physiological regressor; dlPFC PPI; all other regressors used in the initial analysis\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32394803-Wk2kazod2uRN",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "dACC Connectivity Partner - Alone",
+     "description": "Analysis 32394803-Wk2kazod2uRN: dACC Connectivity Partner - Alone\n  Contrast: partner > alone [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions dACC\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: random field theory; z < 1.96; cluster-level\n  Regions: dACC (defined by prior literature)\n  Task: Threat-of-Shock / Threat Anticipation; design: event related; stimuli: Red X on black background; Blue O on black background; Fixation cross; Small dot; Electric shocks; instructions: Respond to stimuli using a button box; rate current arousal and valence after each block.\n  Participants: n = 110; age min 23.0, max 26.0; 51 female, 59 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FSL ordinary least squares; PPI; terms: handholding condition; threat cues; dACC physiological regressor; dACC PPI; all other regressors used in the initial analysis\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32394803-FWsCDqrW7fvW",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "dlPFC Connectivity Stranger - Partner",
+     "description": "Analysis 32394803-FWsCDqrW7fvW: dlPFC Connectivity Stranger - Partner\n  Contrast: stranger > partner [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions dlPFC\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: random field theory; z < 1.96; cluster-level\n  Regions: dlPFC (defined by prior literature)\n  Task: Threat-of-Shock / Threat Anticipation; design: event related; stimuli: Red X on black background; Blue O on black background; Fixation cross; Small dot; Electric shocks; instructions: Respond to stimuli using a button box; rate current arousal and valence after each block.\n  Participants: n = 110; age min 23.0, max 26.0; 51 female, 59 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FSL ordinary least squares; PPI; terms: handholding condition; threat cues; dlPFC physiological regressor; dlPFC PPI; all other regressors used in the initial analysis\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32394803-wjA2z8V4zn3y",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "dACC Connectivity Partner - Stranger",
+     "description": "Analysis 32394803-wjA2z8V4zn3y: dACC Connectivity Partner - Stranger\n  Contrast: partner > stranger [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions dACC\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: random field theory; z < 1.96; cluster-level\n  Regions: dACC (defined by prior literature)\n  Task: Threat-of-Shock / Threat Anticipation; design: event related; stimuli: Red X on black background; Blue O on black background; Fixation cross; Small dot; Electric shocks; instructions: Respond to stimuli using a button box; rate current arousal and valence after each block.\n  Participants: n = 110; age min 23.0, max 26.0; 51 female, 59 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FSL ordinary least squares; PPI; terms: handholding condition; threat cues; dACC physiological regressor; dACC PPI; all other regressors used in the initial analysis\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t2)",
+     "n_points": 3
+    }
+   ]
+  },
+  {
+   "pmid": "32435746",
+   "title": "Cognitive emotion regulation and personality: an analysis of individual differences in the neural and behavioral correlates of successful reappraisal.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/32435746/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/32435746/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "32435746-gVBBNqtTz6nk",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Negative Detach Relaxation > Negative Permit Relaxation",
+     "description": "Analysis 32435746-gVBBNqtTz6nk: Negative Detach Relaxation > Negative Permit Relaxation\n  Contrast: Negative Detach Relaxation > Negative Permit Relaxation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS); Emotional Picture Set (EmoPicS); instructions: Permit: look closely, imagine witnessing the situation, and permit emotions without intensifying, reinterpreting, or distracting. Detach: take the position of a non-involved observer and reduce personal involvement without reinterpreting or distract...\n  Participants: n = 76; healthy participants; age mean 25.0, sd 4.4, min 18.0, max 38.0; 0 female, 36 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level one-sample t-test; general linear model (GLM); terms: experiment; experimental condition; six additional motion regressors of no interest\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "32435746-GuR9qNuz2uES",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Negative Detach Relaxation > Negative Permit Relaxation interaction",
+     "description": "Analysis 32435746-GuR9qNuz2uES: Negative Detach Relaxation > Negative Permit Relaxation interaction\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "32435746-EqDUiBKiVodn",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative permit > neutral permit",
+     "description": "Analysis 32435746-EqDUiBKiVodn: negative permit > neutral permit\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32435746-LJGqLGRA7s3B",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Contrast: Negative Detach Stimulation > Negative Permit Stimulation",
+     "description": "Analysis 32435746-LJGqLGRA7s3B: Contrast: Negative Detach Stimulation > Negative Permit Stimulation\n  No features were extracted for this analysis.\n  Reported peaks: 16 (Table s1-table-002)",
+     "n_points": 16
+    },
+    {
+     "analysis_id": "32435746-H2XeUqW526YQ",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Contrast: Negative Permit Stimulation > Negative Detach Stimulation",
+     "description": "Analysis 32435746-H2XeUqW526YQ: Contrast: Negative Permit Stimulation > Negative Detach Stimulation\n  No features were extracted for this analysis.\n  Reported peaks: 13 (Table s1-table-002)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "32435746-9SyiKAaPQ6LZ",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Contrast: Negative Detach Stimulation > Negative Permit Stimulation",
+     "description": "Analysis 32435746-9SyiKAaPQ6LZ: Contrast: Negative Detach Stimulation > Negative Permit Stimulation\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-003)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "32435746-pWmXCy4qgyn9",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Contrast: Negative Permit Stimulation > Negative Detach Stimulation",
+     "description": "Analysis 32435746-pWmXCy4qgyn9: Contrast: Negative Permit Stimulation > Negative Detach Stimulation\n  No features were extracted for this analysis.\n  Reported peaks: 41 (Table s1-table-003)",
+     "n_points": 41
+    },
+    {
+     "analysis_id": "32435746-HE8vRU9Vrhk6",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Contrast: (Negative Permit Stimulation > Negative Detach Stimulation) > (Negative Detach Relaxation > Negative Permit Relaxation)",
+     "description": "Analysis 32435746-HE8vRU9Vrhk6: Contrast: (Negative Permit Stimulation > Negative Detach Stimulation) > (Negative Detach Relaxation > Negative Permit Relaxation)\n  No features were extracted for this analysis.\n  Reported peaks: 28 (Table s1-table-006)",
+     "n_points": 28
+    },
+    {
+     "analysis_id": "32435746-CBUorLcGCdNX",
+     "table_id": "s1-table-007",
+     "table_label": "s1-table-007",
+     "table_caption": "",
+     "name": "Contrast: (Negative Permit Stimulation > Negative Detach Stimulation) > (Negative Detach Relaxation > Negative Permit Relaxation)",
+     "description": "Analysis 32435746-CBUorLcGCdNX: Contrast: (Negative Permit Stimulation > Negative Detach Stimulation) > (Negative Detach Relaxation > Negative Permit Relaxation)\n  No features were extracted for this analysis.\n  Reported peaks: 10 (Table s1-table-007)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "32435746-tSyUiFKCGrMT",
+     "table_id": "s1-table-008",
+     "table_label": "s1-table-008",
+     "table_caption": "",
+     "name": "Contrast: (Negative Permit Stimulation > Negative Detach Stimulation) > (Negative Detach Relaxation > Negative Permit Relaxation)",
+     "description": "Analysis 32435746-tSyUiFKCGrMT: Contrast: (Negative Permit Stimulation > Negative Detach Stimulation) > (Negative Detach Relaxation > Negative Permit Relaxation)\n  No features were extracted for this analysis.\n  Reported peaks: 27 (Table s1-table-008)",
+     "n_points": 27
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "32394803": "199195cdfe2a7a8a",
+  "32435746": "c620108453854196"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0143.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "32394803": "7829d6cbe706bc29",
+  "32435746": "412d4566dc0ed5fb"
+ }
+}

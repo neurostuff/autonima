@@ -1,0 +1,141 @@
+{
+ "pmid": "41724447",
+ "tables": [
+  {
+   "table_id": "tbl0015",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "41724447-YmBBCjcA5iFZ",
+   "table_id": "tbl0015",
+   "table_label": "tbl0015",
+   "table_caption": "",
+   "name": "Enhanced Activity (BD > HC)",
+   "description": "Analysis 41724447-YmBBCjcA5iFZ: Enhanced Activity (BD > HC)\n  Contrast: BD; sad-Go (patients) > HC; happy-Go (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Task: Go/No-Go Task; design: block; stimuli: Images from the classic expression collection [23]; instructions: Press a key when a target face appears and withhold the response when a non-target face appears.\n  Participants: n = 61; patients and healthy participants; 33 female, 28 male; DSM-5; Kiddie Schedule for Affective Disorders and Schizophrenia Present and Lifetime Version (K-SADS-PL); BP-I/BP-II: 28/15; onset age median 14 years (13, 15). Mood-state subgroup analysis was not possible.\n  Medical condition: primary: bipolar disorder; Bipolar Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: general linear model with age and gender as covariates; general linear model; terms: group; age; gender; task conditions; Head motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0015)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      -54.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.283
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      56.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.186
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "41724447-fpvGpRM6NCxY",
+   "table_id": "tbl0015",
+   "table_label": "tbl0015",
+   "table_caption": "",
+   "name": "Reduced Activity (BD < HC)",
+   "description": "Analysis 41724447-fpvGpRM6NCxY: Reduced Activity (BD < HC)\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table tbl0015)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      64.0,
+      -40.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.472
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      -58.0,
+      -34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -20.0,
+      -82.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.091
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -44.0,
+      2.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.191
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "6669dbf73a69c16a",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/41724447.analyses.json",
+  "sha256": "b8661920a66dd38e"
+ }
+}

@@ -1,0 +1,380 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0141",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0141.out.jsonl",
+ "items": [
+  {
+   "pmid": "32133586",
+   "title": "The neural bases of cognitive emotion regulation: The roles of strategy and intensity.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/32133586/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/32133586/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "32133586-XQPEv2zPEjGJ",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "Viewing Negative vs. Neutral Images at Low Intensity",
+     "description": "Analysis 32133586-XQPEv2zPEjGJ: Viewing Negative vs. Neutral Images at Low Intensity\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table table-1)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "32133586-i6bBKpwMFyxm",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "Viewing Negative vs. Neutral Images at High Intensity",
+     "description": "Analysis 32133586-i6bBKpwMFyxm: Viewing Negative vs. Neutral Images at High Intensity\n  Contrast: Viewing Negative at High Intensity; WH > Neutral Images at High Intensity; VN [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based inference; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures; In-house pictures rated as having similar valence and arousal to the IAPS set; instructions: Attend to each image and either allow any emotional response to arise or control emotions using distraction, reappraisal, or distancing. Treat depicted situations as real. Rate negative emotion...\n  Participants: n = 30; healthy participants; age mean 24.3; 17 female, 13 male; DSM-IV; Structured Clinical Interview for the Diagnostic and Statistical Manual of Mental Disorders IV (DSM-IV); Healthy volunteers screened to exclude current psychiatric diagnoses and current psychoactive medication use.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: group-level mixed-effects models; first-level general linear models; terms: experimental condition; motion parameters\n  Coordinate space: MNI 152 T1 average brain template\n  Reported peaks: 6 (Table table-1)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "32133586-EBpQu2AQQPFh",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Reappraisal LO vs. Watch LO",
+     "description": "Analysis 32133586-EBpQu2AQQPFh: Reappraisal LO vs. Watch LO\n  Contrast: Reappraisal LO; RL > Watch LO; WL [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based inference; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures; In-house pictures rated as having similar valence and arousal to the IAPS set; instructions: Attend to each image and either allow any emotional response to arise or control emotions using distraction, reappraisal, or distancing. Treat depicted situations as real. Rate negative emotion...\n  Participants: n = 30; healthy participants; age mean 24.3; 17 female, 13 male; DSM-IV; Structured Clinical Interview for the Diagnostic and Statistical Manual of Mental Disorders IV (DSM-IV); Healthy volunteers screened to exclude current psychiatric diagnoses and current psychoactive medication use.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: group-level mixed-effects models; first-level general linear models; terms: experimental condition; motion parameters\n  Coordinate space: MNI 152 T1 average brain template\n  Reported peaks: 7 (Table table-2)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "32133586-zNCdXzNohcXj",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Reappraisal HI vs. Watch HI",
+     "description": "Analysis 32133586-zNCdXzNohcXj: Reappraisal HI vs. Watch HI\n  Contrast: Reappraisal HI; RH > Watch HI; WH [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based inference; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures; In-house pictures rated as having similar valence and arousal to the IAPS set; instructions: Attend to each image and either allow any emotional response to arise or control emotions using distraction, reappraisal, or distancing. Treat depicted situations as real. Rate negative emotion...\n  Participants: n = 30; healthy participants; age mean 24.3; 17 female, 13 male; DSM-IV; Structured Clinical Interview for the Diagnostic and Statistical Manual of Mental Disorders IV (DSM-IV); Healthy volunteers screened to exclude current psychiatric diagnoses and current psychoactive medication use.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: group-level mixed-effects models; first-level general linear models; terms: experimental condition; motion parameters\n  Coordinate space: MNI 152 T1 average brain template\n  Reported peaks: 6 (Table table-2)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "32133586-oJVBCCrmpMva",
+     "table_id": "table-3",
+     "table_label": "table-3",
+     "table_caption": "",
+     "name": "Self-distancing HI vs. Watch HI",
+     "description": "Analysis 32133586-oJVBCCrmpMva: Self-distancing HI vs. Watch HI\n  Contrast: Self-distancing HI; SH > Watch HI; WH [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based inference; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures; In-house pictures rated as having similar valence and arousal to the IAPS set; instructions: Attend to each image and either allow any emotional response to arise or control emotions using distraction, reappraisal, or distancing. Treat depicted situations as real. Rate negative emotion...\n  Participants: n = 30; healthy participants; age mean 24.3; 17 female, 13 male; DSM-IV; Structured Clinical Interview for the Diagnostic and Statistical Manual of Mental Disorders IV (DSM-IV); Healthy volunteers screened to exclude current psychiatric diagnoses and current psychoactive medication use.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: group-level mixed-effects models; first-level general linear models; terms: experimental condition; motion parameters\n  Coordinate space: MNI 152 T1 average brain template\n  Reported peaks: 1 (Table table-3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32133586-HRmAKuSeP5L6",
+     "table_id": "table-4",
+     "table_label": "table-4",
+     "table_caption": "",
+     "name": "Distract LO > Watch LO",
+     "description": "Analysis 32133586-HRmAKuSeP5L6: Distract LO > Watch LO\n  Contrast: Distract LO; DL > Watch LO; WL [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based inference; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures; In-house pictures rated as having similar valence and arousal to the IAPS set; instructions: Attend to each image and either allow any emotional response to arise or control emotions using distraction, reappraisal, or distancing. Treat depicted situations as real. Rate negative emotion...\n  Participants: n = 30; healthy participants; age mean 24.3; 17 female, 13 male; DSM-IV; Structured Clinical Interview for the Diagnostic and Statistical Manual of Mental Disorders IV (DSM-IV); Healthy volunteers screened to exclude current psychiatric diagnoses and current psychoactive medication use.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: group-level mixed-effects models; first-level general linear models; terms: experimental condition; motion parameters\n  Coordinate space: MNI 152 T1 average brain template\n  Reported peaks: 4 (Table table-4)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "32133586-WSFLqHsLmMMy",
+     "table_id": "table-4",
+     "table_label": "table-4",
+     "table_caption": "",
+     "name": "Distract HI > Watch HI",
+     "description": "Analysis 32133586-WSFLqHsLmMMy: Distract HI > Watch HI\n  Contrast: Distract HI; DH > Watch HI; WH [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based inference; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures; In-house pictures rated as having similar valence and arousal to the IAPS set; instructions: Attend to each image and either allow any emotional response to arise or control emotions using distraction, reappraisal, or distancing. Treat depicted situations as real. Rate negative emotion...\n  Participants: n = 30; healthy participants; age mean 24.3; 17 female, 13 male; DSM-IV; Structured Clinical Interview for the Diagnostic and Statistical Manual of Mental Disorders IV (DSM-IV); Healthy volunteers screened to exclude current psychiatric diagnoses and current psychoactive medication use.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: group-level mixed-effects models; first-level general linear models; terms: experimental condition; motion parameters\n  Coordinate space: MNI 152 T1 average brain template\n  Reported peaks: 1 (Table table-4)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32133586-JQjwfDtfSMYt",
+     "table_id": "table-5",
+     "table_label": "table-5",
+     "table_caption": "",
+     "name": "Contrast of reappraisal vs. distancing(reappraisal > distancing)",
+     "description": "Analysis 32133586-JQjwfDtfSMYt: Contrast of reappraisal vs. distancing(reappraisal > distancing)\n  Contrast: reappraisal; RL; RH > distancing; SL; SH [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based inference; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures; In-house pictures rated as having similar valence and arousal to the IAPS set; instructions: Attend to each image and either allow any emotional response to arise or control emotions using distraction, reappraisal, or distancing. Treat depicted situations as real. Rate negative emotion...\n  Participants: n = 30; healthy participants; age mean 24.3; 17 female, 13 male; DSM-IV; Structured Clinical Interview for the Diagnostic and Statistical Manual of Mental Disorders IV (DSM-IV); Healthy volunteers screened to exclude current psychiatric diagnoses and current psychoactive medication use.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: group-level mixed-effects models; first-level general linear models; terms: experimental condition; motion parameters\n  Coordinate space: MNI 152 T1 average brain template\n  Reported peaks: 5 (Table table-5)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "32133586-9pPTwr67J4vV",
+     "table_id": "table-6",
+     "table_label": "table-6",
+     "table_caption": "",
+     "name": "Contrast of reappraisal vs. distraction (reappraisal > distraction)",
+     "description": "Analysis 32133586-9pPTwr67J4vV: Contrast of reappraisal vs. distraction (reappraisal > distraction)\n  Contrast: reappraisal; RL; RH > distraction; DL; DH [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based inference; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures; In-house pictures rated as having similar valence and arousal to the IAPS set; instructions: Attend to each image and either allow any emotional response to arise or control emotions using distraction, reappraisal, or distancing. Treat depicted situations as real. Rate negative emotion...\n  Participants: n = 30; healthy participants; age mean 24.3; 17 female, 13 male; DSM-IV; Structured Clinical Interview for the Diagnostic and Statistical Manual of Mental Disorders IV (DSM-IV); Healthy volunteers screened to exclude current psychiatric diagnoses and current psychoactive medication use.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: group-level mixed-effects models; first-level general linear models; terms: experimental condition; motion parameters\n  Coordinate space: MNI 152 T1 average brain template\n  Reported peaks: 3 (Table table-6)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "32133586-VpiCKYiQtEJX",
+     "table_id": "table-6",
+     "table_label": "table-6",
+     "table_caption": "",
+     "name": "Contrast of reappraisal vs. distraction (distraction > reappraisal)",
+     "description": "Analysis 32133586-VpiCKYiQtEJX: Contrast of reappraisal vs. distraction (distraction > reappraisal)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table table-6)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32133586-CsaBZ6RFV6H5",
+     "table_id": "table-6",
+     "table_label": "table-6",
+     "table_caption": "",
+     "name": "Contrast of reappraisal vs. distraction across intensity (reappraisal > distraction) (distraction > reappraisal)",
+     "description": "Analysis 32133586-CsaBZ6RFV6H5: Contrast of reappraisal vs. distraction across intensity (reappraisal > distraction) (distraction > reappraisal)\n  Contrast: reappraise high; RH; distract low; DL > reappraise low; RL; distract high; DH [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based inference; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures; In-house pictures rated as having similar valence and arousal to the IAPS set; instructions: Attend to each image and either allow any emotional response to arise or control emotions using distraction, reappraisal, or distancing. Treat depicted situations as real. Rate negative emotion...\n  Participants: n = 30; healthy participants; age mean 24.3; 17 female, 13 male; DSM-IV; Structured Clinical Interview for the Diagnostic and Statistical Manual of Mental Disorders IV (DSM-IV); Healthy volunteers screened to exclude current psychiatric diagnoses and current psychoactive medication use.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: group-level mixed-effects models; first-level general linear models; terms: experimental condition; motion parameters\n  Coordinate space: MNI 152 T1 average brain template\n  Reported peaks: 2 (Table table-6)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "32133586-WhQrYA3AuL97",
+     "table_id": "table-7",
+     "table_label": "table-7",
+     "table_caption": "",
+     "name": "Contrast of distancing vs. distraction (distancing > distraction)",
+     "description": "Analysis 32133586-WhQrYA3AuL97: Contrast of distancing vs. distraction (distancing > distraction)\n  Contrast: distancing; SL; SH > distraction; DL; DH [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based inference; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures; In-house pictures rated as having similar valence and arousal to the IAPS set; instructions: Attend to each image and either allow any emotional response to arise or control emotions using distraction, reappraisal, or distancing. Treat depicted situations as real. Rate negative emotion...\n  Participants: n = 30; healthy participants; age mean 24.3; 17 female, 13 male; DSM-IV; Structured Clinical Interview for the Diagnostic and Statistical Manual of Mental Disorders IV (DSM-IV); Healthy volunteers screened to exclude current psychiatric diagnoses and current psychoactive medication use.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: group-level mixed-effects models; first-level general linear models; terms: experimental condition; motion parameters\n  Coordinate space: MNI 152 T1 average brain template\n  Reported peaks: 7 (Table table-7)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "32133586-X9cq2tu2ZCFy",
+     "table_id": "table-7",
+     "table_label": "table-7",
+     "table_caption": "",
+     "name": "Contrast of distancing vs. distraction (distraction < distancing)",
+     "description": "Analysis 32133586-X9cq2tu2ZCFy: Contrast of distancing vs. distraction (distraction < distancing)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table table-7)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "32194473",
+   "title": "Dissociable Posterior and Anterior Insula Activations in Processing Negative Stimulus Before and After the Application of Cognitive Reappraisals.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/32194473/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/32194473/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "32194473-dETgd85UvJCE",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "CR3 > CR1",
+     "description": "Analysis 32194473-dETgd85UvJCE: CR3 > CR1\n  Contrast: CR3 > CR1 [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: none; p < 0.05; cluster extent 10; voxel-level\n  Regions: left and right insular cortex (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "32194473-pcjRfYkbunsD",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "CR1 > CR3",
+     "description": "Analysis 32194473-pcjRfYkbunsD: CR1 > CR3\n  Contrast: CR1 > CR3 [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: none; p < 0.05; cluster extent 10; voxel-level\n  Regions: left and right insular cortex (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "32194473-L8uePh7ywUFC",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "OR3 > OR1",
+     "description": "Analysis 32194473-L8uePh7ywUFC: OR3 > OR1\n  Contrast: OR3 > OR1 [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: none; p < 0.05; cluster extent 10; voxel-level\n  Regions: left and right insular cortex (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "32194473-woMiLEQMbACn",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "OR1 > OR3",
+     "description": "Analysis 32194473-woMiLEQMbACn: OR1 > OR3\n  Contrast: OR1 > OR3 [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: none; p < 0.05; cluster extent 10; voxel-level\n  Regions: left and right insular cortex (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "32194473-tNNiWfvRgXj5",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "OD3 > OD1",
+     "description": "Analysis 32194473-tNNiWfvRgXj5: OD3 > OD1\n  Contrast: OD3 > OD1 [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: none; p < 0.05; cluster extent 10; voxel-level\n  Regions: left and right insular cortex (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "32194473-gWipcNKBpHzB",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "OD1 > OD3",
+     "description": "Analysis 32194473-gWipcNKBpHzB: OD1 > OD3\n  Contrast: OD1 > OD3 [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: none; p < 0.05; cluster extent 10; voxel-level\n  Regions: left and right insular cortex (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "32194473-HEbBmvaVBey9",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "CR3 > OD3",
+     "description": "Analysis 32194473-HEbBmvaVBey9: CR3 > OD3\n  Contrast: CR3 > OD3 [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: none; p < 0.05; cluster extent 10; voxel-level\n  Regions: left and right insular cortex (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "32194473-nL64H6rB8MvG",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "OD3 > CR3",
+     "description": "Analysis 32194473-nL64H6rB8MvG: OD3 > CR3\n  Contrast: OD3 > CR3 [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: none; p < 0.05; cluster extent 10; voxel-level\n  Regions: left and right insular cortex (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "32194473-4YvkTo2j3Jup",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "OD3 > OR3",
+     "description": "Analysis 32194473-4YvkTo2j3Jup: OD3 > OR3\n  Contrast: OD3 > OR3 [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: none; p < 0.05; cluster extent 10; voxel-level\n  Regions: left and right insular cortex (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "32194473-hqmds6BMYCED",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "CR3 > CR1",
+     "description": "Analysis 32194473-hqmds6BMYCED: CR3 > CR1\n  Contrast: CR3 > CR1 [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 50; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 14 (Table t2)",
+     "n_points": 14
+    },
+    {
+     "analysis_id": "32194473-ukm3oSc39iss",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "CR1 > CR3",
+     "description": "Analysis 32194473-ukm3oSc39iss: CR1 > CR3\n  Contrast: CR1 > CR3 [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 50; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "32194473-WvStHipBdkdv",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "OR3 > OR1",
+     "description": "Analysis 32194473-WvStHipBdkdv: OR3 > OR1\n  Contrast: OR3 > OR1 [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 50; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 11 (Table t2)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "32194473-R467tC7wLuqU",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "OR1 > OR3",
+     "description": "Analysis 32194473-R467tC7wLuqU: OR1 > OR3\n  Contrast: OR1 > OR3 [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 50; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t2)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "32194473-C4HN65uwwhmC",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "OD3 > OD1",
+     "description": "Analysis 32194473-C4HN65uwwhmC: OD3 > OD1\n  Contrast: OD3 > OD1 [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 50; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t2)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "32194473-UfTXoZEFZvwh",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "OD1 > OD3",
+     "description": "Analysis 32194473-UfTXoZEFZvwh: OD1 > OD3\n  Contrast: OD1 > OD3 [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 50; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t2)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "32194473-JtuMnsCtNeer",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "CR3 > OD3",
+     "description": "Analysis 32194473-JtuMnsCtNeer: CR3 > OD3\n  Contrast: CR3 > OD3 [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 50; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "32194473-35wGKJ9xSJH3",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "OD3 > CR3",
+     "description": "Analysis 32194473-35wGKJ9xSJH3: OD3 > CR3\n  Contrast: OD3 > CR3 [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 50; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 negative IAPS pictures depicting threat and attack scenarios and disgust things and animals; Objective description, ordinary reappraisal, and creative reappraisal sentences; instructions: Passively view the target pictures; attentively read the sentences and understand their meanings and implications for the target picture; indicate emoti...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure within subject\n  Model: random-effects statistical model; general linear modeling (GLM); terms: picture viewing events; picture rating events; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "32194473-caCEJXCxvVn5",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Bilateral anterior insula (AI)",
+     "description": "Analysis 32194473-caCEJXCxvVn5: Bilateral anterior insula (AI)\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "32194473-g9sgz4pysPA4",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Bilateral mid-posterior insula (mid-PI)",
+     "description": "Analysis 32194473-g9sgz4pysPA4: Bilateral mid-posterior insula (mid-PI)\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t3)",
+     "n_points": 4
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "32133586": "1422d45c6aa0b3d4",
+  "32194473": "37363535674fbd53"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0141.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "32133586": "aea4dc117db0040d",
+  "32194473": "c64fc1860f4ace22"
+ }
+}

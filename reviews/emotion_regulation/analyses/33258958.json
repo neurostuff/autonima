@@ -1,0 +1,126 @@
+{
+ "pmid": "33258958",
+ "tables": [
+  {
+   "table_id": "t1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "33258958-dtBCYCRhN84j",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Math reappraisal vs math look trials",
+   "description": "Analysis 33258958-dtBCYCRhN84j: Math reappraisal vs math look trials\n  Contrast: math reappraise; analogy reappraise; reappraise negative; reappraise neutral > math look; analogy look; look negative; look neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FSL cluster correction; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Order-of-operations arithmetic equations; Incomplete analogies; Negative and neutral pictures for young adults; LOOK and REAPPRAISE instruction words; instructions: Judge whether the answer is correct or incorrect. In reappraise blocks, reinterpret stimuli to reduce negative emotion using rethinking or reframing. In look blocks, use one's normal str...\n  Participants: n = 74; age mean 17.49, sd 2.56, min 13.0, max 22.0; 45 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: fixed-effects models; mixed-effects models; terms: ER strategy; stimulus type; other responses during the task\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t1)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -12.0,
+      14.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      24.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      18.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -60.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.73
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33258958-3Ln3bMf4jewJ",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Analogy reappraisal vs analogy look trials",
+   "description": "Analysis 33258958-3Ln3bMf4jewJ: Analogy reappraisal vs analogy look trials\n  Contrast: analogy reappraise; math reappraise; reappraise negative; reappraise neutral > analogy look; math look; look negative; look neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FSL cluster correction; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Order-of-operations arithmetic equations; Incomplete analogies; Negative and neutral pictures for young adults; LOOK and REAPPRAISE instruction words; instructions: Judge whether the answer is correct or incorrect. In reappraise blocks, reinterpret stimuli to reduce negative emotion using rethinking or reframing. In look blocks, use one's normal str...\n  Participants: n = 74; age mean 17.49, sd 2.56, min 13.0, max 22.0; 45 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: fixed-effects models; mixed-effects models; terms: ER strategy; stimulus type; other responses during the task\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -28.0,
+      52.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.27
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "34363914b7336c08",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/33258958.analyses.json",
+  "sha256": "a520ad2b14400483"
+ }
+}

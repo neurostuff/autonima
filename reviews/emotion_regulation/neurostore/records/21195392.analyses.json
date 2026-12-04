@@ -1,0 +1,3007 @@
+{
+ "neurostore": {
+  "base_study_id": "3zCjGKiLZVYR",
+  "version_id": "SbFBMC3yUj8K",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:09:19.524366+00:00"
+ },
+ "analyses": [
+  {
+   "key": "K4yVjE6CkqXM",
+   "name": "negative pictures > neutral pictures",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      22.0,
+      -4.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.6,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-K4yVjE6CkqXM: negative pictures > neutral pictures\n  Contrast: negative; negative-decrease; negative-increase; negative-maintain > neutral; neutral-maintain [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: small volume corrected; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures selected from the International Affective Picture System and supplemented by similar pictures; Single-word MAINTAIN, INCREASE, or DECREASE instructions; instructions: View and understand the picture and let the emotional reaction occur; subsequently MAINTAIN, INCREASE, or DECREASE the emotion using the ins...\n  Participants: n = 30; patients and healthy participants; age mean 24.53; 27.6, sd 2.85; 7.85; 30 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV; International Personality Disorder Examination; Lifetime comorbid diagnoses: PTSD n=7, alcohol abuse n=2, substance abuse n=2, panic disorder with agoraphobia n=1, dysthymia n=1. Current comorbid diagnoses: obsessive-compulsive disorder n=1, agoraphob...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; alcohol abuse; Alcohol Abuse; substance abuse; panic disorder with agoraphobia (+10 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects factorial design; first-level analysis; terms: group; picture valence; experimental condition; onset of the instruction on the screen\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "yfMAsyEvKofN",
+   "name": "valence x group interaction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      -10.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.42,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-yfMAsyEvKofN: valence x group interaction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: right insula (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures selected from the International Affective Picture System and supplemented by similar pictures; Single-word MAINTAIN, INCREASE, or DECREASE instructions; instructions: View and understand the picture and let the emotional reaction occur; subsequently MAINTAIN, INCREASE, or DECREASE the emotion using the ins...\n  Participants: n = 30; patients and healthy participants; age mean 24.53; 27.6, sd 2.85; 7.85; 30 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV; International Personality Disorder Examination; Lifetime comorbid diagnoses: PTSD n=7, alcohol abuse n=2, substance abuse n=2, panic disorder with agoraphobia n=1, dysthymia n=1. Current comorbid diagnoses: obsessive-compulsive disorder n=1, agoraphob...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; alcohol abuse; Alcohol Abuse; substance abuse; panic disorder with agoraphobia (+10 more)\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: two-way analysis of variance; first-level analysis; terms: picture valence; experimental condition; onset of the instruction on the screen\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "rWnMcPqagvep",
+   "name": "healthy control > borderline personality disorder group: decrease of the initial emotional response",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -48.0,
+      28.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.21,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-rWnMcPqagvep: healthy control > borderline personality disorder group: decrease of the initial emotional response\n  Contrast: HC; decrease; negative-decrease (healthy participants) > BPD; maintain; negative-maintain (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: left orbitofrontal cortex (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures selected from the International Affective Picture System and supplemented by similar pictures; Single-word MAINTAIN, INCREASE, or DECREASE instructions; instructions: View and understand the picture and let the emotional reaction occur; subsequently MAINTAIN, INCREASE, or DECREASE the emotion using the ins...\n  Participants: n = 30; patients and healthy participants; age mean 24.53; 27.6, sd 2.85; 7.85; 30 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV; International Personality Disorder Examination; Lifetime comorbid diagnoses: PTSD n=7, alcohol abuse n=2, substance abuse n=2, panic disorder with agoraphobia n=1, dysthymia n=1. Current comorbid diagnoses: obsessive-compulsive disorder n=1, agoraphob...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; alcohol abuse; Alcohol Abuse; substance abuse; panic disorder with agoraphobia (+10 more)\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group comparison of percentage signal change; first-level analysis; terms: picture valence; experimental condition; onset of the instruction on the screen\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "JrpgubfZsgeF",
+   "name": "Contrast: negative > neutral pictures HC",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      -54.0,
+      -66.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -74.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.07,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      -64.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      48.0,
+      -66.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.6,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      -48.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.48,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -58.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.25,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -46.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.82,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -42.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.58,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -48.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.54,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      -56.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.07,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      52.0,
+      -20.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.33,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -48.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.22,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      58.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.14,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      18.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.57,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      22.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.99,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      16.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.48,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      24.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.23,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -36.0,
+      30.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.53,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      -10.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.45,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      30.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.12,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      22.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.76,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      10.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.66,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      22.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.67,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      2.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.49,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -20.0,
+      -2.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.38,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      2.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.1,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      -4.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.15,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-JrpgubfZsgeF: Contrast: negative > neutral pictures HC\n  No features were extracted for this analysis.\n  Reported peaks: 27 (Table s1-table-001)"
+  },
+  {
+   "key": "BRHgg8LS8euS",
+   "name": "Contrast: neutral > negative pictures HC",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      30.0,
+      -42.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.45,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      -54.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.42,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      -58.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.28,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      -44.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.23,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-BRHgg8LS8euS: Contrast: neutral > negative pictures HC\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-001)"
+  },
+  {
+   "key": "4aeRnKDXY8bm",
+   "name": "Contrast: negative > neutral pictures BPD",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      48.0,
+      -66.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      42.0,
+      -52.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.63,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      -64.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.32,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -46.0,
+      -48.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.68,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -72.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.54,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -70.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.5,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      -66.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.17,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      -4.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.09,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      -4.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.9,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      0.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.94,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-4aeRnKDXY8bm: Contrast: negative > neutral pictures BPD\n  No features were extracted for this analysis.\n  Reported peaks: 10 (Table s1-table-001)"
+  },
+  {
+   "key": "KpwP52x8nPpr",
+   "name": "Contrast: neutral > negative pictures BPD",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      -28.0,
+      -42.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.72,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      -62.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.51,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -44.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.46,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      -54.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.06,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-KpwP52x8nPpr: Contrast: neutral > negative pictures BPD\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-001)"
+  },
+  {
+   "key": "hi2WMHD58jTv",
+   "name": "Contrast: decrease > maintain emotions HC",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      -48.0,
+      24.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.51,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -56.0,
+      28.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.1,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      48.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.77,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      14.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.38,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      8.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.04,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      8.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.51,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      -44.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.62,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -14.0,
+      18.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.38,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      50.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.19,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      30.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.65,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      18.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.03,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-hi2WMHD58jTv: Contrast: decrease > maintain emotions HC\n  No features were extracted for this analysis.\n  Reported peaks: 11 (Table s1-table-002)"
+  },
+  {
+   "key": "qFvH5ysKGtq6",
+   "name": "Contrast: maintain > decrease emotions HC",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      34.0,
+      -26.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.84,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-qFvH5ysKGtq6: Contrast: maintain > decrease emotions HC\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-002)"
+  },
+  {
+   "key": "5sFaZgJx4LcX",
+   "name": "Contrast: decrease > maintain emotions BPD",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      -36.0,
+      -48.0,
+      -42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.44,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -54.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.27,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      56.0,
+      22.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.89,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      22.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.39,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      18.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.76,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      20.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.64,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-5sFaZgJx4LcX: Contrast: decrease > maintain emotions BPD\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-002)"
+  },
+  {
+   "key": "wQ2dm4iQbE5c",
+   "name": "Contrast: increase > maintain emotions HC",
+   "description": null,
+   "table_id": "s1-table-003",
+   "points": [
+    {
+     "coordinates": [
+      -2.0,
+      14.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.43,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      16.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.36,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      22.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.38,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      6.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.09,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      16.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.23,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      30.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.87,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      22.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.8,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      16.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.39,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      -42.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.94,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      -62.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.92,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      18.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.65,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      22.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.33,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      -34.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.6,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      18.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.39,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      6.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.33,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      4.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.15,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -20.0,
+      18.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.64,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-wQ2dm4iQbE5c: Contrast: increase > maintain emotions HC\n  No features were extracted for this analysis.\n  Reported peaks: 17 (Table s1-table-003)"
+  },
+  {
+   "key": "SsDWEsny5Dao",
+   "name": "Contrast: maintain > increase emotions HC",
+   "description": null,
+   "table_id": "s1-table-003",
+   "points": [
+    {
+     "coordinates": [
+      46.0,
+      -30.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.41,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-SsDWEsny5Dao: Contrast: maintain > increase emotions HC\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)"
+  },
+  {
+   "key": "zWHX7B4Dytqk",
+   "name": "Contrast: increase > maintain emotions BPD",
+   "description": null,
+   "table_id": "s1-table-003",
+   "points": [
+    {
+     "coordinates": [
+      30.0,
+      -76.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.68,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      14.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.2,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      14.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.98,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      14.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.97,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      16.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.94,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      22.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.23,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      18.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.01,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      20.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.81,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      6.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.12,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      6.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.97,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      56.0,
+      20.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.73,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-zWHX7B4Dytqk: Contrast: increase > maintain emotions BPD\n  No features were extracted for this analysis.\n  Reported peaks: 11 (Table s1-table-003)"
+  },
+  {
+   "key": "wq4vVvUBbRST",
+   "name": "Contrast: Negative > Neutral Pictures",
+   "description": null,
+   "table_id": "tbl2",
+   "points": [
+    {
+     "coordinates": [
+      52.0,
+      -64.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      -52.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      -44.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      -66.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -46.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      -54.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.52,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      -48.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.53,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      -20.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.09,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -62.0,
+      -26.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.89,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      66.0,
+      -20.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.68,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      52.0,
+      -20.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.51,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      16.0,
+      -70.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.6,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -42.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.5,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -36.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.48,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -48.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.46,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      56.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.44,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      56.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.11,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      -80.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.13,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -32.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.03,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      20.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.96,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      -2.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.94,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      2.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.92,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-wq4vVvUBbRST: Contrast: Negative > Neutral Pictures\n  Contrast: negative; negative-decrease; negative-increase; negative-maintain > neutral; neutral-maintain [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures selected from the International Affective Picture System and supplemented by similar pictures; Single-word MAINTAIN, INCREASE, or DECREASE instructions; instructions: View and understand the picture and let the emotional reaction occur; subsequently MAINTAIN, INCREASE, or DECREASE the emotion using the ins...\n  Participants: n = 30; patients and healthy participants; age mean 24.53; 27.6, sd 2.85; 7.85; 30 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV; International Personality Disorder Examination; Lifetime comorbid diagnoses: PTSD n=7, alcohol abuse n=2, substance abuse n=2, panic disorder with agoraphobia n=1, dysthymia n=1. Current comorbid diagnoses: obsessive-compulsive disorder n=1, agoraphob...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; alcohol abuse; Alcohol Abuse; substance abuse; panic disorder with agoraphobia (+10 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects factorial design; first-level analysis; terms: group; picture valence; experimental condition; onset of the instruction on the screen\n  Coordinate space: MNI\n  Reported peaks: 22 (Table tbl2)"
+  },
+  {
+   "key": "fiQpdvi2236Z",
+   "name": "Contrast: HCnegative > neutral > BPDnegative > neutral",
+   "description": null,
+   "table_id": "tbl2",
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      -10.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.44,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      -8.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.32,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      -2.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.98,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      2.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.52,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      -16.0,
+      68.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.96,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -24.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.91,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      -64.0,
+      -40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.79,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      0.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.7,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      56.0,
+      -14.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.69,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      -42.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.63,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -58.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.62,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -52.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.41,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      -6.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.55,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      16.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.54,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -20.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.51,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      4.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.49,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      -42.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.46,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -40.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.44,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      58.0,
+      -46.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.42,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -56.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.4,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-fiQpdvi2236Z: Contrast: HCnegative > neutral > BPDnegative > neutral\n  Contrast: HC; negative; negative-decrease; negative-increase; negative-maintain (healthy participants) > BPD; neutral; neutral-maintain (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; uncorrected p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures selected from the International Affective Picture System and supplemented by similar pictures; Single-word MAINTAIN, INCREASE, or DECREASE instructions; instructions: View and understand the picture and let the emotional reaction occur; subsequently MAINTAIN, INCREASE, or DECREASE the emotion using the ins...\n  Participants: n = 30; patients and healthy participants; age mean 24.53; 27.6, sd 2.85; 7.85; 30 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV; International Personality Disorder Examination; Lifetime comorbid diagnoses: PTSD n=7, alcohol abuse n=2, substance abuse n=2, panic disorder with agoraphobia n=1, dysthymia n=1. Current comorbid diagnoses: obsessive-compulsive disorder n=1, agoraphob...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; alcohol abuse; Alcohol Abuse; substance abuse; panic disorder with agoraphobia (+10 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects factorial design; first-level analysis; terms: group; picture valence; experimental condition; onset of the instruction on the screen\n  Coordinate space: MNI\n  Reported peaks: 20 (Table tbl2)"
+  },
+  {
+   "key": "uTZZwGTf68R9",
+   "name": "Contrast: Decrease > Maintain Emotions",
+   "description": null,
+   "table_id": "tbl3",
+   "points": [
+    {
+     "coordinates": [
+      -52.0,
+      20.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.93,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      14.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.73,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      20.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.23,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      22.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.65,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      8.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.55,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      8.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.36,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      4.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.1,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      -56.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.13,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      20.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.81,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -58.0,
+      -46.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.45,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -56.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.42,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -68.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.37,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -14.0,
+      22.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.34,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      30.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.2,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      36.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.12,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      56.0,
+      20.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.11,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-uTZZwGTf68R9: Contrast: Decrease > Maintain Emotions\n  Contrast: Decrease; negative-decrease > Maintain; negative-maintain [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures selected from the International Affective Picture System and supplemented by similar pictures; Single-word MAINTAIN, INCREASE, or DECREASE instructions; instructions: View and understand the picture and let the emotional reaction occur; subsequently MAINTAIN, INCREASE, or DECREASE the emotion using the ins...\n  Participants: n = 30; patients and healthy participants; age mean 24.53; 27.6, sd 2.85; 7.85; 30 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV; International Personality Disorder Examination; Lifetime comorbid diagnoses: PTSD n=7, alcohol abuse n=2, substance abuse n=2, panic disorder with agoraphobia n=1, dysthymia n=1. Current comorbid diagnoses: obsessive-compulsive disorder n=1, agoraphob...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; alcohol abuse; Alcohol Abuse; substance abuse; panic disorder with agoraphobia (+10 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects factorial design; first-level analysis; terms: group; picture valence; experimental condition; onset of the instruction on the screen\n  Coordinate space: MNI\n  Reported peaks: 16 (Table tbl3)"
+  },
+  {
+   "key": "mTfJy5VXSph9",
+   "name": "Contrast: Increase > Maintain Emotions",
+   "description": null,
+   "table_id": "tbl3",
+   "points": [
+    {
+     "coordinates": [
+      -52.0,
+      16.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      6.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.47,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      26.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.13,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      10.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.71,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      16.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.78,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      22.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.51,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      -44.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.62,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      14.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.37,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      56.0,
+      12.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      -54.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.31,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -76.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.28,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      -62.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.24,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      4.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.92,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      -8.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.73,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      14.0,
+      2.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.18,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      8.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.73,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -60.0,
+      14.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.61,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      -30.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.54,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      -38.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.39,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -10.0,
+      -36.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.32,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      20.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.44,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -42.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.4,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -56.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.38,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-mTfJy5VXSph9: Contrast: Increase > Maintain Emotions\n  Contrast: Increase; negative-increase > Maintain; negative-maintain [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures selected from the International Affective Picture System and supplemented by similar pictures; Single-word MAINTAIN, INCREASE, or DECREASE instructions; instructions: View and understand the picture and let the emotional reaction occur; subsequently MAINTAIN, INCREASE, or DECREASE the emotion using the ins...\n  Participants: n = 30; patients and healthy participants; age mean 24.53; 27.6, sd 2.85; 7.85; 30 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV; International Personality Disorder Examination; Lifetime comorbid diagnoses: PTSD n=7, alcohol abuse n=2, substance abuse n=2, panic disorder with agoraphobia n=1, dysthymia n=1. Current comorbid diagnoses: obsessive-compulsive disorder n=1, agoraphob...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; alcohol abuse; Alcohol Abuse; substance abuse; panic disorder with agoraphobia (+10 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects factorial design; first-level analysis; terms: group; picture valence; experimental condition; onset of the instruction on the screen\n  Coordinate space: MNI\n  Reported peaks: 23 (Table tbl3)"
+  },
+  {
+   "key": "mKGmf2u4oWSr",
+   "name": "Contrast: Maintain > Increase Emotions",
+   "description": null,
+   "table_id": "tbl3",
+   "points": [
+    {
+     "coordinates": [
+      62.0,
+      -44.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.49,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      -48.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.46,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      -34.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.19,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-mKGmf2u4oWSr: Contrast: Maintain > Increase Emotions\n  Contrast: Maintain; negative-maintain > Increase; negative-increase [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures selected from the International Affective Picture System and supplemented by similar pictures; Single-word MAINTAIN, INCREASE, or DECREASE instructions; instructions: View and understand the picture and let the emotional reaction occur; subsequently MAINTAIN, INCREASE, or DECREASE the emotion using the ins...\n  Participants: n = 30; patients and healthy participants; age mean 24.53; 27.6, sd 2.85; 7.85; 30 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV; International Personality Disorder Examination; Lifetime comorbid diagnoses: PTSD n=7, alcohol abuse n=2, substance abuse n=2, panic disorder with agoraphobia n=1, dysthymia n=1. Current comorbid diagnoses: obsessive-compulsive disorder n=1, agoraphob...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; alcohol abuse; Alcohol Abuse; substance abuse; panic disorder with agoraphobia (+10 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects factorial design; first-level analysis; terms: group; picture valence; experimental condition; onset of the instruction on the screen\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl3)"
+  },
+  {
+   "key": "vakHjiToyVsi",
+   "name": "Contrast: HCdecrease > maintain > BPDdecrease > maintain",
+   "description": null,
+   "table_id": "tbl4",
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      0.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.14,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      28.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.82,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      -54.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.68,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -36.0,
+      16.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.59,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -74.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.48,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -46.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.42,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-vakHjiToyVsi: Contrast: HCdecrease > maintain > BPDdecrease > maintain\n  Contrast: HC; decrease; negative-decrease (healthy participants) > BPD; maintain; negative-maintain (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; uncorrected p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures selected from the International Affective Picture System and supplemented by similar pictures; Single-word MAINTAIN, INCREASE, or DECREASE instructions; instructions: View and understand the picture and let the emotional reaction occur; subsequently MAINTAIN, INCREASE, or DECREASE the emotion using the ins...\n  Participants: n = 30; patients and healthy participants; age mean 24.53; 27.6, sd 2.85; 7.85; 30 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV; International Personality Disorder Examination; Lifetime comorbid diagnoses: PTSD n=7, alcohol abuse n=2, substance abuse n=2, panic disorder with agoraphobia n=1, dysthymia n=1. Current comorbid diagnoses: obsessive-compulsive disorder n=1, agoraphob...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; alcohol abuse; Alcohol Abuse; substance abuse; panic disorder with agoraphobia (+10 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects factorial design; first-level analysis; terms: group; picture valence; experimental condition; onset of the instruction on the screen\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tbl4)"
+  },
+  {
+   "key": "gNbgHRzzZ2bx",
+   "name": "Contrast: BPDdecrease > maintain > HCdecrease > maintain",
+   "description": null,
+   "table_id": "tbl4",
+   "points": [
+    {
+     "coordinates": [
+      -28.0,
+      -12.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.27,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      -38.0,
+      -40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.09,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -16.0,
+      68.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.01,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      -24.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.83,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      -78.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.78,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      -22.0,
+      72.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.73,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      16.0,
+      10.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.52,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-gNbgHRzzZ2bx: Contrast: BPDdecrease > maintain > HCdecrease > maintain\n  Contrast: BPD; decrease; negative-decrease (patients) > HC; maintain; negative-maintain (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; uncorrected p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures selected from the International Affective Picture System and supplemented by similar pictures; Single-word MAINTAIN, INCREASE, or DECREASE instructions; instructions: View and understand the picture and let the emotional reaction occur; subsequently MAINTAIN, INCREASE, or DECREASE the emotion using the ins...\n  Participants: n = 30; patients and healthy participants; age mean 24.53; 27.6, sd 2.85; 7.85; 30 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV; International Personality Disorder Examination; Lifetime comorbid diagnoses: PTSD n=7, alcohol abuse n=2, substance abuse n=2, panic disorder with agoraphobia n=1, dysthymia n=1. Current comorbid diagnoses: obsessive-compulsive disorder n=1, agoraphob...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; alcohol abuse; Alcohol Abuse; substance abuse; panic disorder with agoraphobia (+10 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects factorial design; first-level analysis; terms: group; picture valence; experimental condition; onset of the instruction on the screen\n  Coordinate space: MNI\n  Reported peaks: 7 (Table tbl4)"
+  },
+  {
+   "key": "yY9ZuTZMq6kM",
+   "name": "Contrast: HCincrease > maintain > BPDincrease > maintain",
+   "description": null,
+   "table_id": "tbl4",
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      12.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.8,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      -76.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.69,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      -10.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.65,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      -32.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.57,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -10.0,
+      -28.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.47,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-yY9ZuTZMq6kM: Contrast: HCincrease > maintain > BPDincrease > maintain\n  Contrast: HC; increase; negative-increase (healthy participants) > BPD; maintain; negative-maintain (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; uncorrected p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures selected from the International Affective Picture System and supplemented by similar pictures; Single-word MAINTAIN, INCREASE, or DECREASE instructions; instructions: View and understand the picture and let the emotional reaction occur; subsequently MAINTAIN, INCREASE, or DECREASE the emotion using the ins...\n  Participants: n = 30; patients and healthy participants; age mean 24.53; 27.6, sd 2.85; 7.85; 30 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV; International Personality Disorder Examination; Lifetime comorbid diagnoses: PTSD n=7, alcohol abuse n=2, substance abuse n=2, panic disorder with agoraphobia n=1, dysthymia n=1. Current comorbid diagnoses: obsessive-compulsive disorder n=1, agoraphob...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; alcohol abuse; Alcohol Abuse; substance abuse; panic disorder with agoraphobia (+10 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects factorial design; first-level analysis; terms: group; picture valence; experimental condition; onset of the instruction on the screen\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl4)"
+  },
+  {
+   "key": "VSmcRZ58r6Gq",
+   "name": "Contrast: BPDincrease > maintain > HCincrease > maintain",
+   "description": null,
+   "table_id": "tbl4",
+   "points": [
+    {
+     "coordinates": [
+      -50.0,
+      -28.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.77,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      -36.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.58,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      -74.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.74,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -6.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.47,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21195392-VSmcRZ58r6Gq: Contrast: BPDincrease > maintain > HCincrease > maintain\n  Contrast: BPD; increase; negative-increase (patients) > HC; maintain; negative-maintain (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; uncorrected p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 72 negative and 24 neutral pictures selected from the International Affective Picture System and supplemented by similar pictures; Single-word MAINTAIN, INCREASE, or DECREASE instructions; instructions: View and understand the picture and let the emotional reaction occur; subsequently MAINTAIN, INCREASE, or DECREASE the emotion using the ins...\n  Participants: n = 30; patients and healthy participants; age mean 24.53; 27.6, sd 2.85; 7.85; 30 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV; International Personality Disorder Examination; Lifetime comorbid diagnoses: PTSD n=7, alcohol abuse n=2, substance abuse n=2, panic disorder with agoraphobia n=1, dysthymia n=1. Current comorbid diagnoses: obsessive-compulsive disorder n=1, agoraphob...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; alcohol abuse; Alcohol Abuse; substance abuse; panic disorder with agoraphobia (+10 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects factorial design; first-level analysis; terms: group; picture valence; experimental condition; onset of the instruction on the screen\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl4)"
+  }
+ ]
+}

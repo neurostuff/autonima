@@ -1,0 +1,526 @@
+{
+ "pmid": "30459667",
+ "tables": [
+  {
+   "table_id": "t1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  },
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 21,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 21
+  },
+  {
+   "table_id": "t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "30459667-VEGoVqbzWdi8",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Control Group > Reappraisal Group",
+   "description": "Analysis 30459667-VEGoVqbzWdi8: Control Group > Reappraisal Group\n  Contrast: Control Group (healthy participants) > Reappraisal Group (healthy participants) [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 20; voxel with cluster-extent threshold-level\n  Task: reward and value choice; design: event related; stimuli: Fixation cross; Opponent 1 or Opponent 2; White circle; Win/loss feedback; White noise punishment levels 1–8, ranging from 70 to 105 dB in 5-dB increments; instructions: Select a punishment level for the opponent, then press a button as quickly as possible when a white circle appears. Reappraisal participants were additionally instructed to...\n  Participants: healthy participants; age mean 20.0; 20.15, sd 0.75; 0.99; 19 female, 20 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: flexible factorial design; terms: instruction type\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t1)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -45.0,
+      -18.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      51.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -84.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.77
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30459667-g54a2ikC5NnG",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Interaction: provocation × instruction group",
+   "description": "Analysis 30459667-g54a2ikC5NnG: Interaction: provocation × instruction group\n  Contrast: Control Group; provocative condition; Opponent 2 (healthy participants) > Reappraisal Group; non-provocative condition; Opponent 1 (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: non-stationarity (ns); p < 0.001; cluster-level\n  Task: reward and value choice; design: event related; stimuli: Fixation cross; Opponent 1 or Opponent 2; White circle; Win/loss feedback; White noise punishment levels 1–8, ranging from 70 to 105 dB in 5-dB increments; instructions: Select a punishment level for the opponent, then press a button as quickly as possible when a white circle appears. Reappraisal participants were additionally instructed to...\n  Participants: healthy participants; age mean 20.0; 20.15, sd 0.75; 0.99; 19 female, 20 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: flexible factorial design; terms: instruction type\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -18.0,
+      30.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.36
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30459667-mE8ZZ62fZg7Q",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Win > lose",
+   "description": "Analysis 30459667-mE8ZZ62fZg7Q: Win > lose\n  Contrast: win > lose [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: reward and value choice; design: event related; stimuli: Fixation cross; Opponent 1 or Opponent 2; White circle; Win/loss feedback; White noise punishment levels 1–8, ranging from 70 to 105 dB in 5-dB increments; instructions: Select a punishment level for the opponent, then press a button as quickly as possible when a white circle appears. Reappraisal participants were additionally instructed to...\n  Participants: healthy participants; age mean 20.0; 20.15, sd 0.75; 0.99; 19 female, 20 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: First-level General Linear Model for the outcome phase; terms: opponent; outcome; motion regressors\n  Coordinate space: MNI\n  Reported peaks: 11 (Table t2)",
+   "n_points": 11,
+   "points": [
+    {
+     "xyz": [
+      -60.0,
+      -6.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -39.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      63.0,
+      -12.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      -63.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      21.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -60.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -60.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      -54.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -36.0,
+      45.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -21.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -27.0,
+      63.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.28
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30459667-cDTLTv8E9z2E",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Lose > win",
+   "description": "Analysis 30459667-cDTLTv8E9z2E: Lose > win\n  Contrast: lose > win [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: reward and value choice; design: event related; stimuli: Fixation cross; Opponent 1 or Opponent 2; White circle; Win/loss feedback; White noise punishment levels 1–8, ranging from 70 to 105 dB in 5-dB increments; instructions: Select a punishment level for the opponent, then press a button as quickly as possible when a white circle appears. Reappraisal participants were additionally instructed to...\n  Participants: healthy participants; age mean 20.0; 20.15, sd 0.75; 0.99; 19 female, 20 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: First-level General Linear Model for the outcome phase; terms: opponent; outcome; motion regressors\n  Coordinate space: MNI\n  Reported peaks: 10 (Table t2)",
+   "n_points": 10,
+   "points": [
+    {
+     "xyz": [
+      -42.0,
+      -33.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -21.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      -102.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -99.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      15.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      21.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -27.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -3.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      12.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      6.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.18
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30459667-ZmAAAnPDukZH",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Interaction: provocation × group",
+   "description": "Analysis 30459667-ZmAAAnPDukZH: Interaction: provocation × group\n  Contrast: Reappraisal Group; provocative condition; Opponent 2 (healthy participants) > Control Group; non-provocative condition; Opponent 1 (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: non-stationarity (ns); p < 0.001; cluster-level\n  Task: reward and value choice; design: event related; stimuli: Fixation cross; Opponent 1 or Opponent 2; White circle; Win/loss feedback; White noise punishment levels 1–8, ranging from 70 to 105 dB in 5-dB increments; instructions: Select a punishment level for the opponent, then press a button as quickly as possible when a white circle appears. Reappraisal participants were additionally instructed to...\n  Participants: healthy participants; age mean 20.0; 20.15, sd 0.75; 0.99; 19 female, 20 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: flexible factorial design; First-level General Linear Model for the outcome phase; terms: instruction type; provocative condition; opponent; outcome; motion regressors\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t3)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      -18.0,
+      57.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -6.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      48.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.19
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "13cbc5189e5b7409",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/30459667.analyses.json",
+  "sha256": "f2da0ac6c7bec9c6"
+ }
+}

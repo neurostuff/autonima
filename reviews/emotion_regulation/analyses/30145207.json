@@ -1,0 +1,492 @@
+{
+ "pmid": "30145207",
+ "tables": [
+  {
+   "table_id": "s1-table-001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "s1-table-002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "s1-table-003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  },
+  {
+   "table_id": "tbl1a",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "tbl1b",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  },
+  {
+   "table_id": "tbl2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "30145207-RkrVi5dMuf4j",
+   "table_id": "s1-table-001",
+   "table_label": "s1-table-001",
+   "table_caption": "",
+   "name": "Peak-voxel activity",
+   "description": "Analysis 30145207-RkrVi5dMuf4j: Peak-voxel activity\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-001)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -39.0,
+      23.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      23.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.02
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30145207-aAYBmfAYhYgk",
+   "table_id": "s1-table-002",
+   "table_label": "s1-table-002",
+   "table_caption": "",
+   "name": "Peak-voxel activity",
+   "description": "Analysis 30145207-aAYBmfAYhYgk: Peak-voxel activity\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-002)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -30.0,
+      29.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.015
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      2.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      8.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30145207-uuYYPhdPtKbK",
+   "table_id": "s1-table-003",
+   "table_label": "s1-table-003",
+   "table_caption": "",
+   "name": "positive > pos+neg",
+   "description": "Analysis 30145207-uuYYPhdPtKbK: positive > pos+neg\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-003)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -12.0,
+      3.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      39.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.01
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30145207-zkin6b24MZsD",
+   "table_id": "s1-table-003",
+   "table_label": "s1-table-003",
+   "table_caption": "",
+   "name": "negative > pos+neg",
+   "description": "Analysis 30145207-zkin6b24MZsD: negative > pos+neg\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-003)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      21.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.081
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      21.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.05
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30145207-tPMAaUe8xoBF",
+   "table_id": "tbl1a",
+   "table_label": "tbl1a",
+   "table_caption": "",
+   "name": "anticipating ‘high aversive sound > control’",
+   "description": "Analysis 30145207-tPMAaUe8xoBF: anticipating ‘high aversive sound > control’\n  Contrast: high aversive sound > control [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; FWE-corrected p < 0.05; cluster extent 0; peak voxel-level\n  Regions: bilateral insula; bilateral amygdala; bilateral ventral striatum; bilateral posterior cingulate cortex (PCC); vmPFC (defined by atlas; prior literature)\n  Task: emotion; design: event related; stimuli: Five diverse aversive environmental sounds, including baby crying, scratching nails on blackboard, and scratching knife on plates; Five classical musical pieces; Neutral sinus tone; instructions: Rate anticipated fear, distress, pleasure, relief, pleasantness/unpleasantness, uncertainty, and arousal after the outcome on a seven-point Likert scale.\n  Participants: n = 16; healthy participants; age mean 26.1, sd 2.36, min 23.0, max 31.0; 8 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel\n  Model: ROI-based and whole-brain one-sample t-tests; general linear model; terms: anticipation condition; outcome regressors; six motion regressors; inter-trial intervals and ratings\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl1a)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -36.0,
+      23.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      23.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.03
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30145207-hL48NoCGrJWP",
+   "table_id": "tbl1b",
+   "table_label": "tbl1b",
+   "table_caption": "",
+   "name": "anticipating ‘high aversive sound/monetary gain > control’",
+   "description": "Analysis 30145207-hL48NoCGrJWP: anticipating ‘high aversive sound/monetary gain > control’\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table tbl1b)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -30.0,
+      29.0,
+      1.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      29.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      2.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      5.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30145207-keN58KpWwizF",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "positive > negative",
+   "description": "Analysis 30145207-keN58KpWwizF: positive > negative\n  Contrast: anticipate positive > anticipate negative [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; FWE-corrected p < 0.05; cluster extent 0; peak voxel-level\n  Regions: bilateral insula; bilateral amygdala; bilateral ventral striatum; bilateral posterior cingulate cortex (PCC); vmPFC (defined by atlas; prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: Abstract visual instruction cues; Six different aversive sounds; Monetary rewards from 1 cent to 2.5 euro; instructions: Apply the instructed voluntary emotion regulation strategy: focus on the negative sound, only the positive money, or both aspects.\n  Participants: n = 28; healthy participants; age mean 28.0, sd 3.91, min 23.0, max 34.0; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel\n  Model: ROI-based and whole-brain one-sample t-tests; general linear model; terms: anticipation condition; outcome regressors; six motion regressors; rating and inter-trial intervals\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl2)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      9.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      6.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      42.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      -54.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.01
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30145207-tvo36gJrBeyL",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "negative > positive",
+   "description": "Analysis 30145207-tvo36gJrBeyL: negative > positive\n  Contrast: anticipate negative > anticipate positive [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; FWE-corrected p < 0.05; cluster extent 0; peak voxel-level\n  Regions: bilateral insula; bilateral amygdala; bilateral ventral striatum; bilateral posterior cingulate cortex (PCC); vmPFC (defined by atlas; prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: Abstract visual instruction cues; Six different aversive sounds; Monetary rewards from 1 cent to 2.5 euro; instructions: Apply the instructed voluntary emotion regulation strategy: focus on the negative sound, only the positive money, or both aspects.\n  Participants: n = 28; healthy participants; age mean 28.0, sd 3.91, min 23.0, max 34.0; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel\n  Model: ROI-based and whole-brain one-sample t-tests; general linear model; terms: anticipation condition; outcome regressors; six motion regressors; rating and inter-trial intervals\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl2)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -33.0,
+      12.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -9.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      21.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -7.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.04
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "bf89c52f2b5c45e6",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/30145207.analyses.json",
+  "sha256": "8e2e70dfeda59680"
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0098",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0098.out.jsonl",
+ "items": [
+  {
+   "pmid": "28129555",
+   "title": "Treatment for social anxiety disorder alters functional connectivity in emotion regulation neural circuitry.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/28129555/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/28129555/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "28129555-7MDG97UKGEfH",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "affect label vs gender label contrast: SAD participants, post-treatment < pre-treatment",
+     "description": "Analysis 28129555-7MDG97UKGEfH: affect label vs gender label contrast: SAD participants, post-treatment < pre-treatment\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "28129555-souP5dBPuTk7",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "SAD Affect Label > Gender Label",
+     "description": "Analysis 28129555-souP5dBPuTk7: SAD Affect Label > Gender Label\n  No features were extracted for this analysis.\n  Reported peaks: 17 (Table s1-table-001)",
+     "n_points": 17
+    },
+    {
+     "analysis_id": "28129555-SVjcjemUmv4H",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "SAD Gender Label > Affect Label",
+     "description": "Analysis 28129555-SVjcjemUmv4H: SAD Gender Label > Affect Label\n  No features were extracted for this analysis.\n  Reported peaks: 36 (Table s1-table-001)",
+     "n_points": 36
+    },
+    {
+     "analysis_id": "28129555-no9bWaQvVyfm",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "Healthy Control > SAD patients (affect label-gender label)",
+     "description": "Analysis 28129555-no9bWaQvVyfm: Healthy Control > SAD patients (affect label-gender label)\n  Contrast: Healthy Control; affect label (healthy participants) > SAD patients; gender label (patients) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: 3dClustSim, AFNI; p < 0.005; cluster extent 40; cluster-level\n  Regions: right amygdala\n  Task: Emotion Regulation Task; design: block; stimuli: Photographs of emotional facial expressions; Geometric shapes; Words; Fixation crosshair; instructions: Respond via button press to select which of two words best match the affect or gender of the face displayed; match conditions require selection of matching images rather than matching words.\n  Participants: n = 78; patients and healthy participants; age mean 27.47, sd 6.59; 9 female, 7 male; DSM-IV; Anxiety Disorders Interview Schedule-IV (ADIS IV); Mean LSAS score 17.76 (SD 6.21).; Clinical severity rating of 4 or higher. Baseline LSAS-SR means (SD): CBT 79.86 (15.55), ACT 87.69 (19.17), WL 74.77 (20.13).\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: whole brain two-sample t-test; generalized PPI (gPPI); terms: group; scan occasion; task condition; right amygdala seed signal; right-seed task regressor; right amygdala psychophysiological interaction (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t0015)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "28129555-uJUKofETcoZR",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "All Participants (HC and SAD) Baseline correlation with LSAS-SR",
+     "description": "Analysis 28129555-uJUKofETcoZR: All Participants (HC and SAD) Baseline correlation with LSAS-SR\n  Contrast: affect label > gender label [cross subject regression, between-group]\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: 3dClustSim, AFNI; p < 0.005; cluster extent 40; cluster-level\n  Regions: left amygdala\n  Task: Emotion Regulation Task; design: block; stimuli: Photographs of emotional facial expressions; Geometric shapes; Words; Fixation crosshair; instructions: Respond via button press to select which of two words best match the affect or gender of the face displayed; match conditions require selection of matching images rather than matching words.\n  Participants: n = 78; patients and healthy participants; age mean 27.47, sd 6.59; 9 female, 7 male; DSM-IV; Anxiety Disorders Interview Schedule-IV (ADIS IV); Mean LSAS score 17.76 (SD 6.21).; Clinical severity rating of 4 or higher. Baseline LSAS-SR means (SD): CBT 79.86 (15.55), ACT 87.69 (19.17), WL 74.77 (20.13).\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: whole-brain correlation; generalized PPI (gPPI); terms: LSAS-SR; task condition; left amygdala seed signal; left-seed task regressor; left amygdala psychophysiological interaction; left-seed motion parameters\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t0015)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "28129555-HVdijTdSC4z7",
+     "table_id": "t0020",
+     "table_label": "t0020",
+     "table_caption": "",
+     "name": "Pre-Post changes in functional connectivity",
+     "description": "Analysis 28129555-HVdijTdSC4z7: Pre-Post changes in functional connectivity\n  Contrast: Post; affect label > Pre; gender label [interaction, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: 3dClustSim, AFNI; p < 0.005; cluster extent 40; cluster-level\n  Regions: right amygdala\n  Task: Emotion Regulation Task; design: block; stimuli: Photographs of emotional facial expressions; Geometric shapes; Words; Fixation crosshair; instructions: Respond via button press to select which of two words best match the affect or gender of the face displayed; match conditions require selection of matching images rather than matching words.\n  Participants: n = 42; patients; DSM-IV; Anxiety Disorders Interview Schedule-IV (ADIS IV); Clinical severity rating of 4 or higher. Baseline LSAS-SR means (SD): CBT 79.86 (15.55), ACT 87.69 (19.17), WL 74.77 (20.13).\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: pre- to post-treatment changes; generalized PPI (gPPI); terms: scan occasion; task condition; right amygdala seed signal; right-seed task regressor; right amygdala psychophysiological interaction; right-seed motion parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t0020)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "28129555-GEFpzrjH6wzK",
+     "table_id": "t0020",
+     "table_label": "t0020",
+     "table_caption": "",
+     "name": "All groups (Post-Pre) correlation with change in LSAS-SR (Post-Pre)",
+     "description": "Analysis 28129555-GEFpzrjH6wzK: All groups (Post-Pre) correlation with change in LSAS-SR (Post-Pre)\n  Contrast: Post; affect label > Pre; gender label [cross subject regression, within-group]\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: 3dClustSim, AFNI; p < 0.005; cluster extent 40; cluster-level\n  Regions: left amygdala\n  Task: Emotion Regulation Task; design: block; stimuli: Photographs of emotional facial expressions; Geometric shapes; Words; Fixation crosshair; instructions: Respond via button press to select which of two words best match the affect or gender of the face displayed; match conditions require selection of matching images rather than matching words.\n  Participants: n = 42; patients; DSM-IV; Anxiety Disorders Interview Schedule-IV (ADIS IV); Clinical severity rating of 4 or higher. Baseline LSAS-SR means (SD): CBT 79.86 (15.55), ACT 87.69 (19.17), WL 74.77 (20.13).\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: one-way ANOVA with a covariate of interest (LSAS-SR); generalized PPI (gPPI); terms: change in LSAS-SR (Post-Pre); treatment group; left amygdala seed signal; left-seed task regressor; left amygdala psychophysiological interaction; left-seed motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t0020)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "28129555-YcS8XtMvrD5Y",
+     "table_id": "t0020",
+     "table_label": "t0020",
+     "table_caption": "",
+     "name": "All groups (Post-Pre) correlation with change in LSAS-SR (Post-Pre) (inverse)",
+     "description": "Analysis 28129555-YcS8XtMvrD5Y: All groups (Post-Pre) correlation with change in LSAS-SR (Post-Pre) (inverse)\n  Contrast: Post; affect label > Pre; gender label [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: 3dClustSim, AFNI; p < 0.005; cluster extent 40; cluster-level\n  Regions: left amygdala\n  Task: Emotion Regulation Task; design: block; stimuli: Photographs of emotional facial expressions; Geometric shapes; Words; Fixation crosshair; instructions: Respond via button press to select which of two words best match the affect or gender of the face displayed; match conditions require selection of matching images rather than matching words.\n  Participants: n = 42; patients; DSM-IV; Anxiety Disorders Interview Schedule-IV (ADIS IV); Clinical severity rating of 4 or higher. Baseline LSAS-SR means (SD): CBT 79.86 (15.55), ACT 87.69 (19.17), WL 74.77 (20.13).\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: one-way ANOVA with a covariate of interest (LSAS-SR); generalized PPI (gPPI); terms: change in LSAS-SR (Post-Pre); treatment group; left amygdala seed signal; left-seed task regressor; left amygdala psychophysiological interaction; left-seed motion parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0020)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "28129555-Svemoo7bnSu4",
+     "table_id": "t0020",
+     "table_label": "t0020",
+     "table_caption": "",
+     "name": "WL (Post-Pre) > CBT(Post-Pre)",
+     "description": "Analysis 28129555-Svemoo7bnSu4: WL (Post-Pre) > CBT(Post-Pre)\n  Contrast: WL; Post; affect label (patients) > CBT; Pre; gender label (patients) [interaction, between-group]\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: 3dClustSim, AFNI; p < 0.005; cluster extent 40; cluster-level\n  Regions: left amygdala\n  Task: Emotion Regulation Task; design: block; stimuli: Photographs of emotional facial expressions; Geometric shapes; Words; Fixation crosshair; instructions: Respond via button press to select which of two words best match the affect or gender of the face displayed; match conditions require selection of matching images rather than matching words.\n  Participants: n = 26; patients; age mean 26.54; 27.8, sd 6.52; 7.3; 16 female, 22 male; DSM-IV; Anxiety Disorders Interview Schedule-IV (ADIS IV); Baseline LSAS-SR mean 74.77 (SD 20.13); post-treatment mean 71.65 (SD 16.91).; Baseline LSAS-SR mean 79.86 (SD 15.55); post-treatment mean 55.99 (SD 22.80).\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: whole brain two-sample t-test; generalized PPI (gPPI); terms: group; scan occasion; task condition; left amygdala seed signal; left-seed task regressor; left amygdala psychophysiological interaction (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t0020)",
+     "n_points": 2
+    }
+   ]
+  },
+  {
+   "pmid": "28145480",
+   "title": "Attentional deployment impacts neural response to regret.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/28145480/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/28145480/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "28145480-kjuzGPBvqHns",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "(Opt - Nopt) and (GF - MF) contrasts",
+     "description": "Analysis 28145480-kjuzGPBvqHns: (Opt - Nopt) and (GF - MF) contrasts\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table t1)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "28145480-29zmDogGrRfR",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "(Opt-Nopt) contrast exclusively masked by (GF-MF) contrast.",
+     "description": "Analysis 28145480-29zmDogGrRfR: (Opt-Nopt) contrast exclusively masked by (GF-MF) contrast.\n  Contrast: Opt; Opt GF; Opt MF > Nopt; Nopt GF; Nopt MF [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; peak-level\n  Task: Risky Decision-Making Task; design: event related; stimuli: Array of eight boxes containing seven golds and one devil; Red squares highlighting collected gains or missed chances; Text indicating total gains or missed chances; instructions: Open the next box or stop and collect gains acquired so far by key-press; opening the devil ends the trial and loses all gains.\n  Participants: n = 18; age mean 23.94, sd 2.39, min 19.0, max 28.0; 10 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects model (flexible factorial design in SPM12); general linear model; terms: Outcome; Context; decision-making phase; movement-related variance\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t2)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "28145480-DuQAYQ9erSKC",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "(GF - MF) contrast exclusively masked by (Opt - Nopt) contrast.",
+     "description": "Analysis 28145480-DuQAYQ9erSKC: (GF - MF) contrast exclusively masked by (Opt - Nopt) contrast.\n  Contrast: GF; Nopt GF; Opt GF > MF; Nopt MF; Opt MF [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; peak-level\n  Task: Risky Decision-Making Task; design: event related; stimuli: Array of eight boxes containing seven golds and one devil; Red squares highlighting collected gains or missed chances; Text indicating total gains or missed chances; instructions: Open the next box or stop and collect gains acquired so far by key-press; opening the devil ends the trial and loses all gains.\n  Participants: n = 18; age mean 23.94, sd 2.39, min 19.0, max 28.0; 10 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects model (flexible factorial design in SPM12); general linear model; terms: Outcome; Context; decision-making phase; movement-related variance\n  Coordinate space: MNI\n  Reported peaks: 11 (Table t3)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "28145480-YpDBQFS7SiJ2",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "Nopt - Devil",
+     "description": "Analysis 28145480-YpDBQFS7SiJ2: Nopt - Devil\n  Contrast: Nopt; Nopt GF; Nopt MF > Devil [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; peak-level\n  Task: Risky Decision-Making Task; design: event related; stimuli: Array of eight boxes containing seven golds and one devil; Red squares highlighting collected gains or missed chances; Text indicating total gains or missed chances; instructions: Open the next box or stop and collect gains acquired so far by key-press; opening the devil ends the trial and loses all gains.\n  Participants: n = 18; age mean 23.94, sd 2.39, min 19.0, max 28.0; 10 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects model (flexible factorial design in SPM12); general linear model; terms: Outcome; Context; decision-making phase; movement-related variance\n  Coordinate space: MNI\n  Reported peaks: 10 (Table t4)",
+     "n_points": 10
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "28129555": "6b704eacf2802d7b",
+  "28145480": "923f41dcc3076663"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0098.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "28129555": "f8fe2d6054b680bc",
+  "28145480": "b190d786a72ba428"
+ }
+}

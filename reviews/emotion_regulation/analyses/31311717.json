@@ -1,0 +1,383 @@
+{
+ "pmid": "31311717",
+ "tables": [
+  {
+   "table_id": "s1-table-002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "s1-table-003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "tbl3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 9,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 9
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "31311717-P9SvgseitMHp",
+   "table_id": "s1-table-002",
+   "table_label": "s1-table-002",
+   "table_caption": "",
+   "name": "TD: Look Neg > Look Neu",
+   "description": "Analysis 31311717-P9SvgseitMHp: TD: Look Neg > Look Neu\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-002)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      10.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      -78.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      -78.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      10.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.13
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31311717-Bttb5SP9a7rS",
+   "table_id": "s1-table-002",
+   "table_label": "s1-table-002",
+   "table_caption": "",
+   "name": "TD: Look Neg > Look Neu",
+   "description": "Analysis 31311717-Bttb5SP9a7rS: TD: Look Neg > Look Neu\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-002)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      32.0,
+      -80.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.71
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31311717-DsuQh8PueUqe",
+   "table_id": "s1-table-003",
+   "table_label": "s1-table-003",
+   "table_caption": "",
+   "name": "L dIPFC Seed: TD>CD Dec Neg",
+   "description": "Analysis 31311717-DsuQh8PueUqe: L dIPFC Seed: TD>CD Dec Neg\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-003)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      18.0,
+      10.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      34.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -6.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.88
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31311717-kFtab97pB7mN",
+   "table_id": "tbl3",
+   "table_label": "tbl3",
+   "table_caption": "",
+   "name": "TD: Activation by ER (Decrease Neg > Look Neg)",
+   "description": "Analysis 31311717-kFtab97pB7mN: TD: Activation by ER (Decrease Neg > Look Neg)\n  Contrast: Decrease Neg; decrease negative > Look Neg; look negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: small-volume familywise error correction; p < 0.001; peak-level\n  Task: Emotion Regulation Task; design: block; stimuli: Neutral and negative pictures; Instruction cues; In-scanner affect-rating scale; instructions: Look at neutral or negative pictures, or decrease emotions evoked by a negative picture by reinterpreting the situation to experience more positive feelings.\n  Participants: n = 29; healthy participants; age mean 16.74, sd 0.99, min 15.0, max 18.0; 29 female, 0 male; Kiddie Schedule for Affective Disorders and Schizophrenia–Present and Lifetime Version\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects group analysis; 1-sample t test; first-level model; terms: site; IQ; experimental condition; motion and mean signal intensity regressors; artifactual time points\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl3)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -46.0,
+      -56.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      18.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.71
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31311717-GcjBx5CwYUHU",
+   "table_id": "tbl3",
+   "table_label": "tbl3",
+   "table_caption": "",
+   "name": "TD > CD: Activation by ER (Decrease Neg > Look Neg)",
+   "description": "Analysis 31311717-GcjBx5CwYUHU: TD > CD: Activation by ER (Decrease Neg > Look Neg)\n  Contrast: TD; Decrease Neg; decrease negative (healthy participants) > CD; Look Neg; look negative (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: small-volume familywise error correction; p < 0.001; peak-level\n  Task: Emotion Regulation Task; design: block; stimuli: Neutral and negative pictures; Instruction cues; In-scanner affect-rating scale; instructions: Look at neutral or negative pictures, or decrease emotions evoked by a negative picture by reinterpreting the situation to experience more positive feelings.\n  Participants: n = 59; patients and healthy participants; age mean 16.28; 16.74, sd 0.85; 0.99, min 15.0, max 18.0; 59 female, 0 male; DSM-5; Kiddie Schedule for Affective Disorders and Schizophrenia–Present and Lifetime Version; 14 participants had comorbid ODD; 7 ADHD, 5 major depressive disorder, 2 PTSD, 1 alcohol dependence, and 5 substance dependence.\n  Medical condition: primary: conduct disorder; Conduct Disorders; oppositional defiant disorder; Oppositional Defiant Disorder; attention deficit hyperactivity disorder, inattentive type; Attention-Deficit Hyperactivity Disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects group analysis; 2-sample t test; first-level model; terms: group; site; IQ; experimental condition; motion and mean signal intensity regressors; artifactual time points\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl3)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -30.0,
+      18.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      -58.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.55
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31311717-3WTtyDR5p33s",
+   "table_id": "tbl3",
+   "table_label": "tbl3",
+   "table_caption": "",
+   "name": "CD: Modulation by ER (Look Neg > Decrease Neg)",
+   "description": "Analysis 31311717-3WTtyDR5p33s: CD: Modulation by ER (Look Neg > Decrease Neg)\n  Contrast: Look Neg; look negative > Decrease Neg; decrease negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Neutral and negative pictures; Instruction cues; In-scanner affect-rating scale; instructions: Look at neutral or negative pictures, or decrease emotions evoked by a negative picture by reinterpreting the situation to experience more positive feelings.\n  Participants: n = 30; patients; age mean 16.28, sd 0.85, min 15.0, max 18.0; 30 female, 0 male; DSM-5; Kiddie Schedule for Affective Disorders and Schizophrenia–Present and Lifetime Version; 14 participants had comorbid ODD; 7 ADHD, 5 major depressive disorder, 2 PTSD, 1 alcohol dependence, and 5 substance dependence.\n  Medical condition: primary: conduct disorder; Conduct Disorders; oppositional defiant disorder; Oppositional Defiant Disorder; attention deficit hyperactivity disorder, inattentive type; Attention-Deficit Hyperactivity Disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects group analysis; 1-sample t test; first-level model; terms: site; IQ; experimental condition; motion and mean signal intensity regressors; artifactual time points\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl3)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -18.0,
+      30.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -24.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -84.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      -98.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.57
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31311717-xZUr5Jsy2Vcy",
+   "table_id": "tbl3",
+   "table_label": "tbl3",
+   "table_caption": "",
+   "name": "TD > CD: Activation by ER (Decrease Neg > Look Neg)",
+   "description": "Analysis 31311717-xZUr5Jsy2Vcy: TD > CD: Activation by ER (Decrease Neg > Look Neg)\n  Contrast: TD; Decrease Neg; decrease negative (healthy participants) > CD; Look Neg; look negative (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Neutral and negative pictures; Instruction cues; In-scanner affect-rating scale; instructions: Look at neutral or negative pictures, or decrease emotions evoked by a negative picture by reinterpreting the situation to experience more positive feelings.\n  Participants: n = 59; patients and healthy participants; age mean 16.28; 16.74, sd 0.85; 0.99, min 15.0, max 18.0; 59 female, 0 male; DSM-5; Kiddie Schedule for Affective Disorders and Schizophrenia–Present and Lifetime Version; 14 participants had comorbid ODD; 7 ADHD, 5 major depressive disorder, 2 PTSD, 1 alcohol dependence, and 5 substance dependence.\n  Medical condition: primary: conduct disorder; Conduct Disorders; oppositional defiant disorder; Oppositional Defiant Disorder; attention deficit hyperactivity disorder, inattentive type; Attention-Deficit Hyperactivity Disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects group analysis; 2-sample t test; first-level model; terms: group; site; IQ; experimental condition; motion and mean signal intensity regressors; artifactual time points\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -38.0,
+      -58.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.64
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "9af48598abe6752a",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/31311717.analyses.json",
+  "sha256": "f680a3f07dcb841f"
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0005",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0005.out.jsonl",
+ "items": [
+  {
+   "pmid": "16624961",
+   "title": "Amygdala and ventromedial prefrontal cortex are inversely coupled during regulation of negative affect and predict the diurnal pattern of cortisol secretion among older adults.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/16624961/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/16624961/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "16624961-QM4fexh4syyj",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "decrease-attend",
+     "description": "Analysis 16624961-QM4fexh4syyj: decrease-attend\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI Alpha Sim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System digital color photographs: 72 negative and 24 neutral photographs across two sets; Auditory regulation instructions; Fixation cross and tone; instructions: Increase, decrease, or attend to the picture according to the auditory instruction; rate success on a four-point scale when cued.\n  Participants: n = 17; patients; age mean 62.9, sd 0.4, min 62.0, max 64.0; 9 female, 8 male; Cognistat 80.05 ± 2.33; BDI 3.09 ± 4.11; STAI 31.41 ± 7.43. Psychiatric interviews were not conducted.\n  Medical condition: Intact cognitive performance relative to norms for healthy individuals ages 60–64 years; Normal-range depressive and anxious symptomatology on questionnaire measures\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; Single-subject general linear models using full deconvolution; terms: left amygdala decrease-attend signal difference; condition; normative ratings of unpleasantness; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "16624961-C3bKFy9xkZxz",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "inverse across-subjects correlation with the left amygdala",
+     "description": "Analysis 16624961-C3bKFy9xkZxz: inverse across-subjects correlation with the left amygdala\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "16624961-W4bcSAUauxxg",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "Increase > attend and decrease",
+     "description": "Analysis 16624961-W4bcSAUauxxg: Increase > attend and decrease\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI Alpha Sim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System digital color photographs: 72 negative and 24 neutral photographs across two sets; Auditory regulation instructions; Fixation cross and tone; instructions: Increase, decrease, or attend to the picture according to the auditory instruction; rate success on a four-point scale when cued.\n  Participants: n = 17; patients; age mean 62.9, sd 0.4, min 62.0, max 64.0; 9 female, 8 male; Cognistat 80.05 ± 2.33; BDI 3.09 ± 4.11; STAI 31.41 ± 7.43. Psychiatric interviews were not conducted.\n  Medical condition: Intact cognitive performance relative to norms for healthy individuals ages 60–64 years; Normal-range depressive and anxious symptomatology on questionnaire measures\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise repeated-measures ANOVA; Single-subject general linear models using full deconvolution; terms: condition; normative ratings of unpleasantness; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 17 (Table table-1)",
+     "n_points": 17
+    },
+    {
+     "analysis_id": "16624961-nTjW72j5XeQd",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "Increase > attend > decrease",
+     "description": "Analysis 16624961-nTjW72j5XeQd: Increase > attend > decrease\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI Alpha Sim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System digital color photographs: 72 negative and 24 neutral photographs across two sets; Auditory regulation instructions; Fixation cross and tone; instructions: Increase, decrease, or attend to the picture according to the auditory instruction; rate success on a four-point scale when cued.\n  Participants: n = 17; patients; age mean 62.9, sd 0.4, min 62.0, max 64.0; 9 female, 8 male; Cognistat 80.05 ± 2.33; BDI 3.09 ± 4.11; STAI 31.41 ± 7.43. Psychiatric interviews were not conducted.\n  Medical condition: Intact cognitive performance relative to norms for healthy individuals ages 60–64 years; Normal-range depressive and anxious symptomatology on questionnaire measures\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise repeated-measures ANOVA; Single-subject general linear models using full deconvolution; terms: condition; normative ratings of unpleasantness; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table table-1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "16624961-EbG3ERhkHFys",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "Increase and decrease > attend",
+     "description": "Analysis 16624961-EbG3ERhkHFys: Increase and decrease > attend\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI Alpha Sim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System digital color photographs: 72 negative and 24 neutral photographs across two sets; Auditory regulation instructions; Fixation cross and tone; instructions: Increase, decrease, or attend to the picture according to the auditory instruction; rate success on a four-point scale when cued.\n  Participants: n = 17; patients; age mean 62.9, sd 0.4, min 62.0, max 64.0; 9 female, 8 male; Cognistat 80.05 ± 2.33; BDI 3.09 ± 4.11; STAI 31.41 ± 7.43. Psychiatric interviews were not conducted.\n  Medical condition: Intact cognitive performance relative to norms for healthy individuals ages 60–64 years; Normal-range depressive and anxious symptomatology on questionnaire measures\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise repeated-measures ANOVA; Single-subject general linear models using full deconvolution; terms: condition; normative ratings of unpleasantness; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table table-1)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "16764897",
+   "title": "Us versus them: Political attitudes and party affiliation influence neural response to faces of presidential candidates.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/16764897/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/16764897/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "16764897-RCnpGcs8egTn",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Opposing candidate's face minus own candidate's face.",
+     "description": "Analysis 16764897-RCnpGcs8egTn: Opposing candidate's face minus own candidate's face.\n  Contrast: Democrats; Bush > Republicans; Kerry [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Corrected cluster significance; z < 2.3; cluster-level\n  Task: emotion; design: event related; stimuli: Twenty-five digital pictures of each of George Bush, John Kerry, and Ralph Nader, gathered from the news media and presented in color in central vision; Central fixation cross; instructions: Simply look at the pictures; no overt response was required.\n  Participants: n = 20; age mean 35.7; 35.6, sd 6.34; 9.29; 10 female, 10 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FMRIB's Local Analysis of Mixed Effects (FLAME); general linear model; terms: group; candidate; temporal derivatives\n  Coordinate space: MNI\n  Reported peaks: 18 (Table tbl2)",
+     "n_points": 18
+    },
+    {
+     "analysis_id": "16764897-yMbxxftuxWeP",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Negative Bush ratings correlate with Bush minus Kerry activity",
+     "description": "Analysis 16764897-yMbxxftuxWeP: Negative Bush ratings correlate with Bush minus Kerry activity\n  Contrast: Bush > Kerry [cross subject regression, between-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: Corrected cluster significance; z < 2.3; cluster-level\n  Task: emotion; design: event related; stimuli: Twenty-five digital pictures of each of George Bush, John Kerry, and Ralph Nader, gathered from the news media and presented in color in central vision; Central fixation cross; instructions: Simply look at the pictures; no overt response was required.\n  Participants: n = 20; age mean 35.7; 35.6, sd 6.34; 9.29; 10 female, 10 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level analysis with positive and negative composite ratings as covariates; general linear model; terms: Negative Bush ratings; Positive Bush ratings; Positive Kerry ratings; candidate; temporal derivatives\n  Coordinate space: MNI\n  Reported peaks: 10 (Table tbl3)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "16764897-a8uLb78jRSFx",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Positive Bush ratings correlate with Kerry minus Bush activity",
+     "description": "Analysis 16764897-a8uLb78jRSFx: Positive Bush ratings correlate with Kerry minus Bush activity\n  Contrast: Kerry > Bush [cross subject regression, between-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: Corrected cluster significance; z < 2.3; cluster-level\n  Task: emotion; design: event related; stimuli: Twenty-five digital pictures of each of George Bush, John Kerry, and Ralph Nader, gathered from the news media and presented in color in central vision; Central fixation cross; instructions: Simply look at the pictures; no overt response was required.\n  Participants: n = 20; age mean 35.7; 35.6, sd 6.34; 9.29; 10 female, 10 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level analysis with positive and negative composite ratings as covariates; general linear model; terms: Negative Bush ratings; Positive Bush ratings; Positive Kerry ratings; candidate; temporal derivatives\n  Coordinate space: MNI\n  Reported peaks: 15 (Table tbl3)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "16764897-HjFv7zNAEFNy",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Positive Kerry ratings correlate with Bush minus Kerry activity",
+     "description": "Analysis 16764897-HjFv7zNAEFNy: Positive Kerry ratings correlate with Bush minus Kerry activity\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table tbl3)",
+     "n_points": 3
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "16624961": "1a493b3f379f676b",
+  "16764897": "e8da0ce89adc211f"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0005.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "16624961": "a3da50484dae2d75",
+  "16764897": "75289468f48edaeb"
+ }
+}

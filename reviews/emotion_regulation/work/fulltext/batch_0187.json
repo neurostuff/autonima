@@ -1,0 +1,173 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0187",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0187.out.jsonl",
+ "items": [
+  {
+   "pmid": "38450743",
+   "title": "The pill you don't have to take that is still effective: neural correlates of imaginary placebo intake for regulating disgust.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/38450743/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/38450743/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "38450743-uiYsqkyft9FZ",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Passive Viewing—Imaginary pill",
+     "description": "Analysis 38450743-uiYsqkyft9FZ: Passive Viewing—Imaginary pill\n  Contrast: Passive Viewing; Disgust (healthy participants) > Imaginary pill; Neutral (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; uncorrected p < 0.05; voxel-level\n  Regions: ventrolateral prefrontal cortex (VLPFC); insula; pallidum; amygdala; dorsolateral prefrontal cortex (DLPFC) (defined by atlas)\n  Task: emotion; design: event related; stimuli: 30 disgusting images from the International Affective Picture System and a previous placebo study; 30 neutral images consisting of pixelated versions of the disgust images; instructions: OLP pill: remember that the placebo can help reduce negative emotional reactions. Imaginary pill: remember that the imaginary placebo can help reduce negative emotional rea...\n  Participants: n = 66; healthy participants; age mean 24.15; 21.45, sd 7.39; 3.08; 66 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding open label\n  Model: Second-level analysis; First-level analysis; terms: Group; image category; rating scales; six motion parameters; first derivative of motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "38450743-7PAvqz3H2GmW",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "OLP pill—Imaginary pill",
+     "description": "Analysis 38450743-7PAvqz3H2GmW: OLP pill—Imaginary pill\n  Contrast: OLP pill; Disgust (healthy participants) > Imaginary pill; Neutral (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; uncorrected p < 0.05; voxel-level\n  Regions: ventrolateral prefrontal cortex (VLPFC); insula; pallidum; amygdala; dorsolateral prefrontal cortex (DLPFC) (defined by atlas)\n  Task: emotion; design: event related; stimuli: 30 disgusting images from the International Affective Picture System and a previous placebo study; 30 neutral images consisting of pixelated versions of the disgust images; instructions: OLP pill: remember that the placebo can help reduce negative emotional reactions. Imaginary pill: remember that the imaginary placebo can help reduce negative emotional rea...\n  Participants: n = 66; healthy participants; age mean 23.85; 21.45, sd 6.97; 3.08; 66 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding open label\n  Model: Second-level analysis; First-level analysis; terms: Group; image category; rating scales; six motion parameters; first derivative of motion parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t2)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "38453467",
+   "title": "Integration of Prior Expectations and Suppression of Prediction Errors During Expectancy-Induced Pain Modulation: The Influence of Anxiety and Pleasantness.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/38453467/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/38453467/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "38453467-CmNpY9Cu9VMV",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HM > MM",
+     "description": "Analysis 38453467-CmNpY9Cu9VMV: HM > MM\n  Contrast: HM > MM [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; voxel-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: Blue, green, or yellow circle cues; Electrical stimulation calibrated to individual low, medium, and high pain intensities; instructions: Attend: think of predicted pain intensity without regulating emotions. Regulate: imagine a calming thing corresponding to the cue color. Rate perceived pain after each stimulus.\n  Participants: n = 28; healthy participants; age mean 22.6, sd 3.0, min 20.0, max 31.0; 16 female, 15 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding Participants were unaware of incorrectly signaled trials\n  Model: second-level GLM; first-level GLM; terms: trial type; instruction; instruction period; cue period; delay interval; rating period (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "38453467-4XaF4fsyVLYd",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "LM > MM",
+     "description": "Analysis 38453467-4XaF4fsyVLYd: LM > MM\n  Contrast: LM > MM [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; voxel-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: Blue, green, or yellow circle cues; Electrical stimulation calibrated to individual low, medium, and high pain intensities; instructions: Attend: think of predicted pain intensity without regulating emotions. Regulate: imagine a calming thing corresponding to the cue color. Rate perceived pain after each stimulus.\n  Participants: n = 31; healthy participants; age mean 22.6, sd 3.0, min 20.0, max 31.0; 16 female, 15 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding Participants were unaware of incorrectly signaled trials\n  Model: second-level GLM; first-level GLM; terms: trial type; instruction; instruction period; cue period; delay interval; rating period (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "38453467-ZKgHLnxZ5cr4",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Attend (HM>MM)>Regulate (HM>MM)",
+     "description": "Analysis 38453467-ZKgHLnxZ5cr4: Attend (HM>MM)>Regulate (HM>MM)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "38453467-26XsUvP4r2Z5",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Attend (LM>MM)>Regulate (LM>MM)",
+     "description": "Analysis 38453467-26XsUvP4r2Z5: Attend (LM>MM)>Regulate (LM>MM)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "38453467-ZZ6XUAV3xpRt",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "functional connectivity between left amygdala and ACC: negative expectations, HM condition, emotion integration model (Eq. 11), contrast “Attend HM”",
+     "description": "Analysis 38453467-ZZ6XUAV3xpRt: functional connectivity between left amygdala and ACC: negative expectations, HM condition, emotion integration model (Eq. 11), contrast “Attend HM”\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "38453467-jXmc4K8Kyiuj",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "functional connectivity from mOFC to aHPC: positive expectations, LM condition, pleasantness-associated posterior, Eq. 11, contrast “Attend LM”",
+     "description": "Analysis 38453467-jXmc4K8Kyiuj: functional connectivity from mOFC to aHPC: positive expectations, LM condition, pleasantness-associated posterior, Eq. 11, contrast “Attend LM”\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "38453467-g72AwzYXHcuf",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Regulate (HM > MM)",
+     "description": "Analysis 38453467-g72AwzYXHcuf: Regulate (HM > MM)\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; voxel-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: Blue, green, or yellow circle cues; Electrical stimulation calibrated to individual low, medium, and high pain intensities; instructions: Attend: think of predicted pain intensity without regulating emotions. Regulate: imagine a calming thing corresponding to the cue color. Rate perceived pain after each stimulus.\n  Participants: n = 28; healthy participants; age mean 22.6, sd 3.0, min 20.0, max 31.0; 16 female, 15 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding Participants were unaware of incorrectly signaled trials\n  Model: second-level GLM with prediction error covariate; first-level GLM; terms: pain prediction error; trial type; instruction; instruction period; cue period; delay interval (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "38450743": "b89f128999e8504c",
+  "38453467": "7693c02ab8589517"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0187.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "38450743": "c59734ecb3235c6b",
+  "38453467": "e463de7acf8caa22"
+ }
+}

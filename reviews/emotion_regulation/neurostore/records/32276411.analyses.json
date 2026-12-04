@@ -1,0 +1,182 @@
+{
+ "neurostore": {
+  "base_study_id": "zMiDaXLLxmXb",
+  "version_id": "yb5yKicJcjhP",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:47:40.911102+00:00"
+ },
+ "analyses": [
+  {
+   "key": "rFeCb8vpR8AC",
+   "name": "Up > Down",
+   "description": null,
+   "table_id": "brainsci-10-00223-t001",
+   "points": [
+    {
+     "coordinates": [
+      -8.0,
+      10.0,
+      65.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.88,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      45.0,
+      -66.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.62,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -37.0,
+      0.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.28,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      5.0,
+      -26.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.14,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      -10.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.03,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      0.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.98,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -37.0,
+      20.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.87,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      13.0,
+      5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.7,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      -19.0,
+      5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.19,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32276411-rFeCb8vpR8AC: Up > Down\n  Contrast: up emotion regulation > down emotion regulation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: probabilistic threshold-free cluster enhancement (pTFCE); p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Graduated thermometer displaying changes of BOLD response; Arrow cue for up regulation; Cross hair cue for down regulation; instructions: Modulate the intensity of recalled emotional memories and imagery of personally relevant affective episodes guided by increasing or decreasing thermometer bars. Participants were told the feedback represented an u...\n  Participants: n = 17; healthy participants; age mean 25.13, sd 4.09; 9 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group; blinding Participants were unaware that the feedback represented anterior-insula activity.\n  Model: second-level random effects group analysis; fixed-effects general linear model; terms: emotion regulation condition; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table brainsci-10-00223-t001)"
+  },
+  {
+   "key": "CxV3gkTghxcK",
+   "name": "down > up emotion regulation",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -21.0,
+      30.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.06,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      -29.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.0,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32276411-CxV3gkTghxcK: down > up emotion regulation\n  Contrast: down emotion regulation > up emotion regulation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: pTFCE; p < 0.005; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Graduated thermometer displaying changes of BOLD response; Arrow cue for up regulation; Cross hair cue for down regulation; instructions: Modulate the intensity of recalled emotional memories and imagery of personally relevant affective episodes guided by increasing or decreasing thermometer bars. Participants were told the feedback represented an u...\n  Participants: n = 17; healthy participants; age mean 25.13, sd 4.09; 9 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group; blinding Participants were unaware that the feedback represented anterior-insula activity.\n  Model: second-level random effects group analysis; fixed-effects general linear model; terms: emotion regulation condition; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2"
+  }
+ ]
+}

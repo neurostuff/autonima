@@ -1,0 +1,410 @@
+{
+ "neurostore": {
+  "base_study_id": "3xDaDbbwMqgA",
+  "version_id": "QSQ6fdbSSdha",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:47:09.051512+00:00"
+ },
+ "analyses": [
+  {
+   "key": "rDKUFyNvxd6k",
+   "name": "Main effect of neurofeedback",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      -44.0,
+      64.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 36.21,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -46.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 31.13,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      -54.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 30.77,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      14.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 26.16,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      -20.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 25.74,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      56.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 22.13,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 33395974-rDKUFyNvxd6k: Main effect of neurofeedback\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-002)"
+  },
+  {
+   "key": "jcdGeKtSJYv3",
+   "name": "All (reappraise > view)",
+   "description": null,
+   "table_id": "t0010",
+   "points": [
+    {
+     "coordinates": [
+      -44.0,
+      30.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.95,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      6.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.38,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -14.0,
+      -6.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.6,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -68.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.52,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -46.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.06,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      -64.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.52,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      24.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.8,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      -30.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.77,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 33395974-jcdGeKtSJYv3: All (reappraise > view)\n  Contrast: reappraise > view [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random field theory (RFT), family wise error rate (FWE); p < 0.001; cluster-level\n  Task: Visual Category Localizer; stimuli: International Affective Picture System (IAPS) pictures; instructions: Either view or reappraise negative scenes without receiving feedback on BOLD activation.\n  Participants: n = 41; patients and healthy participants; age mean 45.5; 44.1, sd 12.2; 10.9; 19 female, 0 male; DSM-IV-TR; German version of the Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); diagnostic screening; Traffic accident n=7, interpersonal violence n=12, death of a close relative n=1. Baseline ETI-PTSD 25.8 \u00b1 9.6, described as partial PTSD; ETI total including dissociatio...\n  Medical condition: PTSD\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one sample t-test; whole-brain GLM; terms: localizer condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t0010)"
+  },
+  {
+   "key": "TRdjnG5sCEZ5",
+   "name": "Controls (reappraise > view)",
+   "description": null,
+   "table_id": "t0010",
+   "points": [
+    {
+     "coordinates": [
+      -46.0,
+      26.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.65,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      -66.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.33,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -46.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.11,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      6.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.95,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      -60.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.82,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -10.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.53,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      8.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.15,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      22.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.91,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 33395974-TRdjnG5sCEZ5: Controls (reappraise > view)\n  Contrast: reappraise > view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random field theory (RFT), family wise error rate (FWE); p < 0.001; cluster-level\n  Task: Visual Category Localizer; stimuli: International Affective Picture System (IAPS) pictures; instructions: Either view or reappraise negative scenes without receiving feedback on BOLD activation.\n  Participants: n = 21; healthy participants; age mean 44.1, sd 10.9; 9 female, 0 male; diagnostic screening; HADS scores were unsuspicious.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one sample t-test; whole-brain GLM; terms: localizer condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t0010)"
+  },
+  {
+   "key": "q65wWpwo3XoV",
+   "name": "PTSD (reappraise > view)",
+   "description": null,
+   "table_id": "t0010",
+   "points": [
+    {
+     "coordinates": [
+      -42.0,
+      4.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.47,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      30.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.39,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      -84.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.0,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      16.0,
+      72.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.98,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 33395974-q65wWpwo3XoV: PTSD (reappraise > view)\n  Contrast: reappraise > view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random field theory (RFT), family wise error rate (FWE); p < 0.001; cluster-level\n  Task: Visual Category Localizer; stimuli: International Affective Picture System (IAPS) pictures; instructions: Either view or reappraise negative scenes without receiving feedback on BOLD activation.\n  Participants: n = 20; patients; age mean 45.5, sd 12.2; 10 female, 0 male; DSM-IV-TR; German version of the Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Traffic accident n=7, interpersonal violence n=12, death of a close relative n=1. Baseline ETI-PTSD 25.8 \u00b1 9.6, described as partial PTSD; ETI total including dissociation 29.3 \u00b1 12.2. Mildly elevated anxiety and depression.\n  Medical condition: PTSD\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one sample t-test; whole-brain GLM; terms: localizer condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t0010)"
+  }
+ ]
+}

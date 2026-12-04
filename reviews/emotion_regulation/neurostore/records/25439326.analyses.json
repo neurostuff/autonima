@@ -1,0 +1,167 @@
+{
+ "neurostore": {
+  "base_study_id": "3LMemDNAqW3G",
+  "version_id": "HwxLubBAwG2v",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:46:00.416751+00:00"
+ },
+ "analyses": [
+  {
+   "key": "xxpQ48UHMXCM",
+   "name": "Active regulation, Regulation/negative > Reactivity/negative correlated with age",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      9.0,
+      -51.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.49,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -15.0,
+      -63.0,
+      -36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.61,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25439326-xxpQ48UHMXCM: Active regulation, Regulation/negative > Reactivity/negative correlated with age\n  Contrast: regulation; regulation/negative > reactivity; reactivity/negative [cross subject regression, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim; p < 0.005; cluster-level\n  Regions: left amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Similar pictures previously used with participants in this age range; Half social scenes and half non-social scenes; instructions: Close trials: imagine standing close and experience emotions. Far trials: imagine standing further away and focus on facts. Participants were not explicitly told to reduce...\n  Participants: n = 56; healthy participants; age mean 16.45, sd 3.84, min 10.5, max 22.92; 31 female, 25 male; IQ within the normal range: mean 111.58, SD 14.67, range 83\u2013136.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: psychophysiological interaction (PPI); First-level GLM; terms: age; task; strategy; valence; motion, temporal filter and global signal regressors\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t1)"
+  },
+  {
+   "key": "AucYNz4T6LaZ",
+   "name": "Active regulation, Regulation/negative > Reactivity/negative correlated with age (inverse)",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      45.0,
+      51.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.5,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      51.0,
+      -33.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.57,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25439326-AucYNz4T6LaZ: Active regulation, Regulation/negative > Reactivity/negative correlated with age (inverse)\n  Contrast: regulation; regulation/negative > reactivity; reactivity/negative [cross subject regression, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim; p < 0.005; cluster-level\n  Regions: left amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Similar pictures previously used with participants in this age range; Half social scenes and half non-social scenes; instructions: Close trials: imagine standing close and experience emotions. Far trials: imagine standing further away and focus on facts. Participants were not explicitly told to reduce...\n  Participants: n = 56; healthy participants; age mean 16.45, sd 3.84, min 10.5, max 22.92; 31 female, 25 male; IQ within the normal range: mean 111.58, SD 14.67, range 83\u2013136.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: psychophysiological interaction (PPI); First-level GLM; terms: age; task; strategy; valence; motion, temporal filter and global signal regressors\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t1)"
+  },
+  {
+   "key": "vr8v3ebSJjPV",
+   "name": "Passive re-presentation, Regulation/negative > Reactivity/negative t-test",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      18.0,
+      30.0,
+      51.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -3.9,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25439326-vr8v3ebSJjPV: Passive re-presentation, Regulation/negative > Reactivity/negative t-test\n  Contrast: regulation; regulation/negative > reactivity; reactivity/negative [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim; p < 0.005; cluster-level\n  Regions: left amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Similar pictures previously used with participants in this age range; Half social scenes and half non-social scenes; instructions: Close trials: imagine standing close and experience emotions. Far trials: imagine standing further away and focus on facts. Participants were not explicitly told to reduce...\n  Participants: n = 56; healthy participants; age mean 16.45, sd 3.84, min 10.5, max 22.92; 31 female, 25 male; IQ within the normal range: mean 111.58, SD 14.67, range 83\u2013136.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: psychophysiological interaction (PPI); First-level GLM; terms: age; task; strategy; motion, temporal filter and global signal regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t1)"
+  },
+  {
+   "key": "U4JiXHa2aNP8",
+   "name": "Active regulation, Regulation/negative > Reactivity/negative",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      21.0,
+      -3.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -0.61,
+       "kind": "correlation"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25439326-U4JiXHa2aNP8: Active regulation, Regulation/negative > Reactivity/negative\n  Contrast: regulation; regulation/negative; regulation/neutral > reactivity; reactivity/negative; reactivity/neutral [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Similar pictures previously used with participants in this age range; Half social scenes and half non-social scenes; instructions: Close trials: imagine standing close and experience emotions. Far trials: imagine standing further away and focus on facts. Participants were not explicitly told to reduce...\n  Participants: n = 56; healthy participants; age mean 16.45, sd 3.84, min 10.5, max 22.92; 31 female, 25 male; IQ within the normal range: mean 111.58, SD 14.67, range 83\u2013136.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: robust correlation; First-level GLM; terms: reappraisal-related amygdala decrease; reactivity/negative response; strategy; valence; motion, temporal filter and global signal regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t2)"
+  },
+  {
+   "key": "izPd6F8k2orB",
+   "name": "Passive re-presentation, Regulation/negative > Reactivity/negative",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      30.0,
+      66.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.52,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      51.0,
+      -45.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.47,
+       "kind": "correlation"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25439326-izPd6F8k2orB: Passive re-presentation, Regulation/negative > Reactivity/negative\n  Contrast: regulation; regulation/negative > reactivity; reactivity/negative [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Similar pictures previously used with participants in this age range; Half social scenes and half non-social scenes; instructions: Close trials: imagine standing close and experience emotions. Far trials: imagine standing further away and focus on facts. Participants were not explicitly told to reduce...\n  Participants: n = 56; healthy participants; age mean 16.45, sd 3.84, min 10.5, max 22.92; 31 female, 25 male; IQ within the normal range: mean 111.58, SD 14.67, range 83\u2013136.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: robust correlation; First-level GLM; terms: reappraisal-related amygdala decrease; reactivity/negative response; strategy; motion, temporal filter and global signal regressors\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t2)"
+  }
+ ]
+}

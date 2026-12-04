@@ -1,0 +1,33 @@
+{
+ "neurostore": {
+  "base_study_id": "xzkJcaT7sU6v",
+  "version_id": "ESNHdB3oNWSp",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:35:41.203338+00:00"
+ },
+ "analyses": [
+  {
+   "key": "e3zBgWvcXyLP",
+   "name": "Significant effect of time on Reappraise-Maintain contrast.",
+   "description": null,
+   "table_id": "tbl0002",
+   "points": [
+    {
+     "coordinates": [
+      26.0,
+      -52.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": -3.2,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32479318-e3zBgWvcXyLP: Significant effect of time on Reappraise-Maintain contrast.\n  Contrast: pre-treatment; Reappraise > post-treatment; Maintain [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim simulations; p < 0.005; cluster extent 17; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Scrambled images; Negative images from the International Affective Picture System; instructions: Keep Up Emotion in maintain trials; Reduce Emotion in reappraise trials. Rate distress from 1 (not at all negative) to 4 (very negative).\n  Participants: n = 30; patients; age mean 36.6, sd 10.4; 22 female, 0 male; DSM-IV; Comorbidity with other non-exclusionary disorders was permitted. Baseline OASIS mean 8.50 (SD 3.40); baseline QIDS mean 7.63 (SD 4.63).\n  Medical condition: primary: panic disorder; Panic Disorder; generalized anxiety disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: AFNI's R-based 3dLME; 3dDeconvolve; terms: Time; Task condition; Emotion rating periods; Post-rating viewing period; Residual motion; Baseline (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table tbl0002)"
+  }
+ ]
+}

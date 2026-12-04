@@ -1,0 +1,227 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0008",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0008.out.jsonl",
+ "items": [
+  {
+   "pmid": "17133391",
+   "title": "Regulation of emotional responses elicited by threat-related stimuli.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/17133391/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/17133391/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "17133391-vGVgwR2HGjZw",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative picture set > neutral picture set, 2.5-s induction phase",
+     "description": "Analysis 17133391-vGVgwR2HGjZw: negative picture set > neutral picture set, 2.5-s induction phase\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "17133391-GWAAjPGDgrwj",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with success ratings in the increase condition",
+     "description": "Analysis 17133391-GWAAjPGDgrwj: positive correlation with success ratings in the increase condition\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory small-volume correction; p < 0.05; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: trial-by-trial correlation analyses; General Linear Model; terms: in-scan success ratings in the increase condition; picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "17133391-4wUzXRMD3Zza",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with success ratings in the decrease condition",
+     "description": "Analysis 17133391-4wUzXRMD3Zza: positive correlation with success ratings in the decrease condition\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory small-volume correction; p < 0.05; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: trial-by-trial correlation analyses; General Linear Model; terms: in-scan success ratings in the decrease condition; picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "17133391-y388e3ChsbFH",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative correlation with post-scan success ratings in the decrease condition",
+     "description": "Analysis 17133391-y388e3ChsbFH: negative correlation with post-scan success ratings in the decrease condition\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory small-volume correction; p < 0.05; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: correlation analysis across subjects; random-effects analysis; General Linear Model; terms: post-scan success ratings in the decrease condition; picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "17133391-bcA4GhH9VmMw",
+     "table_id": "table-ii",
+     "table_label": "table-ii",
+     "table_caption": "",
+     "name": "Contrast: decrease-minus-view",
+     "description": "Analysis 17133391-bcA4GhH9VmMw: Contrast: decrease-minus-view\n  Contrast: decrease; negative-decrease > view; neutral-view; negative-view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: random field theory; p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects analysis; General Linear Model; terms: picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 3 (Table table-ii)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "17133391-7iEojuQD9g9X",
+     "table_id": "table-ii",
+     "table_label": "table-ii",
+     "table_caption": "",
+     "name": "Contrast: increase-minus-view",
+     "description": "Analysis 17133391-7iEojuQD9g9X: Contrast: increase-minus-view\n  Contrast: increase; negative-increase > view; neutral-view; negative-view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: random field theory; p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects analysis; General Linear Model; terms: picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 12 (Table table-ii)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "17133391-t3mrG5HhZEYa",
+     "table_id": "table-iii",
+     "table_label": "table-iii",
+     "table_caption": "",
+     "name": "Contrast: view-minus-decrease",
+     "description": "Analysis 17133391-t3mrG5HhZEYa: Contrast: view-minus-decrease\n  Contrast: view; neutral-view; negative-view > decrease; negative-decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory small-volume correction; p < 0.05; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects analysis; General Linear Model; terms: picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 1 (Table table-iii)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "17133391-xsHuv5qgZNm6",
+     "table_id": "table-iii",
+     "table_label": "table-iii",
+     "table_caption": "",
+     "name": "Contrast: decrease-minus-view",
+     "description": "Analysis 17133391-xsHuv5qgZNm6: Contrast: decrease-minus-view\n  Contrast: decrease; negative-decrease > view; neutral-view; negative-view [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory small-volume correction; p < 0.05; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects analysis; General Linear Model; terms: picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 7 (Table table-iii)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "17133391-w2EfrB4QWivm",
+     "table_id": "table-iii",
+     "table_label": "table-iii",
+     "table_caption": "",
+     "name": "Contrast: increase-minus-view",
+     "description": "Analysis 17133391-w2EfrB4QWivm: Contrast: increase-minus-view\n  No features were extracted for this analysis.\n  Reported peaks: 14 (Table table-iii)",
+     "n_points": 14
+    },
+    {
+     "analysis_id": "17133391-BZKbdHikZJhs",
+     "table_id": "table-iv",
+     "table_label": "table-iv",
+     "table_caption": "",
+     "name": "Conjunction: [(increase-minus-view) (decrease-minus-view)]",
+     "description": "Analysis 17133391-BZKbdHikZJhs: Conjunction: [(increase-minus-view) (decrease-minus-view)]\n  Contrast: increase; negative-increase; decrease; negative-decrease > view; neutral-view; negative-view [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory small-volume correction; p < 0.05; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects analysis; General Linear Model; terms: picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 6 (Table table-iv)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "17133391-NkpjYDmkzEHg",
+     "table_id": "table-iv",
+     "table_label": "table-iv",
+     "table_caption": "",
+     "name": "Increase-minus-decrease masked inclusively by increase-minus-view",
+     "description": "Analysis 17133391-NkpjYDmkzEHg: Increase-minus-decrease masked inclusively by increase-minus-view\n  Contrast: increase; negative-increase > decrease; negative-decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory small-volume correction; p < 0.05; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects analysis; General Linear Model; terms: picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 7 (Table table-iv)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "17133391-gcrh5o7NzW8V",
+     "table_id": "table-iv",
+     "table_label": "table-iv",
+     "table_caption": "",
+     "name": "Decrease-minus-increase masked inclusively by decrease-minus-view*",
+     "description": "Analysis 17133391-gcrh5o7NzW8V: Decrease-minus-increase masked inclusively by decrease-minus-view*\n  Contrast: decrease; negative-decrease > increase; negative-increase [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects analysis; General Linear Model; terms: picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 2 (Table table-iv)",
+     "n_points": 2
+    }
+   ]
+  },
+  {
+   "pmid": "17188577",
+   "title": "Retrieving autobiographical memories of painful events activates the anterior cingulate cortex and inferior frontal gyrus.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/17188577/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/17188577/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "17188577-ATWksT7d8BFi",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "retrieval of pain-related memories > non-pain memories",
+     "description": "Analysis 17188577-ATWksT7d8BFi: retrieval of pain-related memories > non-pain memories\n  Contrast: P; pain-related > N; non-pain [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: corrected for multiple comparisons; Z < 1.8; cluster-level\n  Task: Autobiographical Memory Task; design: block; stimuli: 24 pain-related words; 24 non-pain words; REST; instructions: Generate an explicit memory to each word including visual mental images, feelings, and an activity; use first- or third-person reference. Free think about the words, and provide specific examples of retrieved episodes after scanning. During REST, relax, clear the mind, and disengage...\n  Participants: n = 14; healthy participants; age mean 23.7, min 20.0, max 32.0; 9 female, 5 male; Healthy, pain-free participants free from neurological or systemic disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding Participants were naive as to the purpose of the experiment.\n  Model: Mixed-effects group analysis (also known as random effects); FILM (FMRIB’s Improved Linear Model); terms: experimental condition\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "17188577-H96nWkyMrpEJ",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Regions Preferentially Activated During Autobiographical Memory Retrieval Versus Rest",
+     "description": "Analysis 17188577-H96nWkyMrpEJ: Regions Preferentially Activated During Autobiographical Memory Retrieval Versus Rest\n  Contrast: P; pain-related; N; non-pain [simple effect, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: corrected for multiple comparisons; Z < 1.8; cluster-level\n  Task: Autobiographical Memory Task; design: block; stimuli: 24 pain-related words; 24 non-pain words; REST; instructions: Generate an explicit memory to each word including visual mental images, feelings, and an activity; use first- or third-person reference. Free think about the words, and provide specific examples of retrieved episodes after scanning. During REST, relax, clear the mind, and disengage...\n  Participants: n = 14; healthy participants; age mean 23.7, min 20.0, max 32.0; 9 female, 5 male; Healthy, pain-free participants free from neurological or systemic disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding Participants were naive as to the purpose of the experiment.\n  Model: Mixed-effects group analysis (also known as random effects); FILM (FMRIB’s Improved Linear Model); terms: experimental condition\n  Coordinate space: MNI\n  Reported peaks: 12 (Table tbl2)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "17188577-kTz5TRGZ5X7z",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Regions Preferentially Activated During the Contrast of Non-Pain Memory Retrieval Versus Pain-Related Memory Retrieval",
+     "description": "Analysis 17188577-kTz5TRGZ5X7z: Regions Preferentially Activated During the Contrast of Non-Pain Memory Retrieval Versus Pain-Related Memory Retrieval\n  Contrast: N; non-pain > P; pain-related [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: corrected for multiple comparisons; Z < 1.8; cluster-level\n  Task: Autobiographical Memory Task; design: block; stimuli: 24 pain-related words; 24 non-pain words; REST; instructions: Generate an explicit memory to each word including visual mental images, feelings, and an activity; use first- or third-person reference. Free think about the words, and provide specific examples of retrieved episodes after scanning. During REST, relax, clear the mind, and disengage...\n  Participants: n = 14; healthy participants; age mean 23.7, min 20.0, max 32.0; 9 female, 5 male; Healthy, pain-free participants free from neurological or systemic disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding Participants were naive as to the purpose of the experiment.\n  Model: Mixed-effects group analysis (also known as random effects); FILM (FMRIB’s Improved Linear Model); terms: experimental condition\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tbl3)",
+     "n_points": 6
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "17133391": "4e9b5cb4f824611e",
+  "17188577": "a9d73b1e254efdd5"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0008.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "17133391": "84cf33d9d3f9b32a",
+  "17188577": "b935c1f4cdd91e7e"
+ }
+}

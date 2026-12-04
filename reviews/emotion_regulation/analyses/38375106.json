@@ -1,0 +1,1354 @@
+{
+ "pmid": "38375106",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "t5",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 23,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 23
+  },
+  {
+   "table_id": "t6",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 29,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 29
+  },
+  {
+   "table_id": "t7",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 10,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 10
+  },
+  {
+   "table_id": "t8",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "t9",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 12,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 12
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "38375106-zvujaykNr88N",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "ACS: T1 vs T2 (OCD-related pictures vs neutral pictures)",
+   "description": "Analysis 38375106-zvujaykNr88N: ACS: T1 vs T2 (OCD-related pictures vs neutral pictures)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      50.0,
+      -5.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "38375106-JoDymiB8qCMH",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "ACS > INS, OCD-related pictures vs neutral pictures, T2",
+   "description": "Analysis 38375106-JoDymiB8qCMH: ACS > INS, OCD-related pictures vs neutral pictures, T2\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -3.0,
+      -15.0,
+      1.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "38375106-Sx7DMNeVTCYJ",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "ACS > neutral",
+   "description": "Analysis 38375106-Sx7DMNeVTCYJ: ACS > neutral\n  Contrast: ACS; OCD-related pictures > INS; neutral pictures [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Bonferroni; cluster extent 4; voxel-level\n  Task: emotion; design: block; stimuli: 32 individual symptom-triggering images; 32 neutral images from the International Affective Picture System (IAPS); instructions: Acceptance: I accept all of my current sensations, feelings, and thoughts. I am able to endure my condition. There is no need to change or control my feelings and thoughts. It's okay to react emotionally like I do right now. Intensificati...\n  Participants: n = 21; patients; age mean 34.7, sd 10.87; 16 female, 7 male; DSM-IV; ICD10: F42.1/F42.2; German version of the Structured Clinical Interview for DSM-IV; Six patients had comorbid anxiety disorder, seven comorbid depression, and one another comorbid diagnosis. Inpatient stay lasted 2–3 months.\n  Medical condition: comorbid: anxiety disorder; depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: general linear model (GLM); terms: strategy; pictures; measurement occasion\n  Coordinate space: Talairach\n  Reported peaks: 18 (Table t5)",
+   "n_points": 18,
+   "points": [
+    {
+     "xyz": [
+      48.0,
+      16.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -29.0,
+      -3.0,
+      50.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      16.0,
+      27.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.4
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      4.0,
+      55.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      20.0,
+      55.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -19.0,
+      8.0,
+      6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -37.0,
+      18.0,
+      6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -1.0,
+      -30.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -11.0,
+      -57.0,
+      12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -61.0,
+      42.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -55.0,
+      -25.0,
+      21.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.38
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -67.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      31.0,
+      -80.0,
+      9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -29.0,
+      -76.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      -77.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      -54.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      -60.0,
+      -24.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -54.0,
+      -28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.88
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "38375106-5SD2hF7qjUV3",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "ACS<neutral",
+   "description": "Analysis 38375106-5SD2hF7qjUV3: ACS<neutral\n  Contrast: ACS; neutral pictures > INS; OCD-related pictures [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Bonferroni; cluster extent 4; voxel-level\n  Task: emotion; design: block; stimuli: 32 individual symptom-triggering images; 32 neutral images from the International Affective Picture System (IAPS); instructions: Acceptance: I accept all of my current sensations, feelings, and thoughts. I am able to endure my condition. There is no need to change or control my feelings and thoughts. It's okay to react emotionally like I do right now. Intensificati...\n  Participants: n = 21; patients; age mean 34.7, sd 10.87; 16 female, 7 male; DSM-IV; ICD10: F42.1/F42.2; German version of the Structured Clinical Interview for DSM-IV; Six patients had comorbid anxiety disorder, seven comorbid depression, and one another comorbid diagnosis. Inpatient stay lasted 2–3 months.\n  Medical condition: comorbid: anxiety disorder; depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: general linear model (GLM); terms: strategy; pictures; measurement occasion\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table t5)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      53.0,
+      -10.0,
+      9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -5.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      52.0,
+      -55.0,
+      27.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -6.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -6.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -6.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      35.0,
+      -20.0,
+      15.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -6.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -83.0,
+      0.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -13.04
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "38375106-9KT6MHqaU5RU",
+   "table_id": "t6",
+   "table_label": "t6",
+   "table_caption": "",
+   "name": "INS > neutral",
+   "description": "Analysis 38375106-9KT6MHqaU5RU: INS > neutral\n  Contrast: ACS; OCD-related pictures > INS; neutral pictures [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Bonferroni; cluster extent 4; voxel-level\n  Task: emotion; design: block; stimuli: 32 individual symptom-triggering images; 32 neutral images from the International Affective Picture System (IAPS); instructions: Acceptance: I accept all of my current sensations, feelings, and thoughts. I am able to endure my condition. There is no need to change or control my feelings and thoughts. It's okay to react emotionally like I do right now. Intensificati...\n  Participants: n = 21; patients; age mean 34.7, sd 10.87; 16 female, 7 male; DSM-IV; ICD10: F42.1/F42.2; German version of the Structured Clinical Interview for DSM-IV; Six patients had comorbid anxiety disorder, seven comorbid depression, and one another comorbid diagnosis. Inpatient stay lasted 2–3 months.\n  Medical condition: comorbid: anxiety disorder; depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: general linear model (GLM); terms: strategy; pictures; measurement occasion\n  Coordinate space: Talairach\n  Reported peaks: 25 (Table t6)",
+   "n_points": 25,
+   "points": [
+    {
+     "xyz": [
+      50.0,
+      5.0,
+      23.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -29.0,
+      25.0,
+      -22.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      3.0,
+      27.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      19.0,
+      25.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -26.0,
+      -6.0,
+      50.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      28.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -1.0,
+      9.0,
+      45.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      29.0,
+      30.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      13.0,
+      -56.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -1.0,
+      -35.0,
+      24.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      -53.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      -52.0,
+      42.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 13.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -74.0,
+      30.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 12.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -68.0,
+      42.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      37.0,
+      15.0,
+      9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      17.0,
+      5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      -41.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -81.0,
+      13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      -84.0,
+      0.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      -65.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -41.0,
+      -59.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      29.0,
+      -60.0,
+      -26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -42.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      10.0,
+      -70.0,
+      -26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -13.0,
+      -71.0,
+      -26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.01
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "38375106-PNvWwcwNibL3",
+   "table_id": "t6",
+   "table_label": "t6",
+   "table_caption": "",
+   "name": "INS<neutral",
+   "description": "Analysis 38375106-PNvWwcwNibL3: INS<neutral\n  Contrast: ACS; neutral pictures > INS; OCD-related pictures [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Bonferroni; cluster extent 4; voxel-level\n  Task: emotion; design: block; stimuli: 32 individual symptom-triggering images; 32 neutral images from the International Affective Picture System (IAPS); instructions: Acceptance: I accept all of my current sensations, feelings, and thoughts. I am able to endure my condition. There is no need to change or control my feelings and thoughts. It's okay to react emotionally like I do right now. Intensificati...\n  Participants: n = 21; patients; age mean 34.7, sd 10.87; 16 female, 7 male; DSM-IV; ICD10: F42.1/F42.2; German version of the Structured Clinical Interview for DSM-IV; Six patients had comorbid anxiety disorder, seven comorbid depression, and one another comorbid diagnosis. Inpatient stay lasted 2–3 months.\n  Medical condition: comorbid: anxiety disorder; depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: general linear model (GLM); terms: strategy; pictures; measurement occasion\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t6)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      47.0,
+      -57.0,
+      35.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -6.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      29.0,
+      63.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -7.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      5.0,
+      -81.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -12.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      -85.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -6.11
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "38375106-nzgbYD2Qerg5",
+   "table_id": "t7",
+   "table_label": "t7",
+   "table_caption": "",
+   "name": "T2 > T1",
+   "description": "Analysis 38375106-nzgbYD2Qerg5: T2 > T1\n  Contrast: ACS; OCD-related pictures; T2 > INS; neutral pictures; T1 [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Bonferroni; cluster extent 4; voxel-level\n  Task: emotion; design: block; stimuli: 32 individual symptom-triggering images; 32 neutral images from the International Affective Picture System (IAPS); instructions: Acceptance: I accept all of my current sensations, feelings, and thoughts. I am able to endure my condition. There is no need to change or control my feelings and thoughts. It's okay to react emotionally like I do right now. Intensificati...\n  Participants: n = 14; patients; age mean 34.7, sd 10.87; 16 female, 7 male; DSM-IV; ICD10: F42.1/F42.2; German version of the Structured Clinical Interview for DSM-IV; Six patients had comorbid anxiety disorder, seven comorbid depression, and one another comorbid diagnosis. Inpatient stay lasted 2–3 months.\n  Medical condition: comorbid: anxiety disorder; depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: general linear model (GLM); terms: strategy; pictures; measurement occasion\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table t7)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      3.0,
+      36.0,
+      37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      21.0,
+      41.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -37.0,
+      31.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -56.0,
+      -11.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      -4.0,
+      14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -19.0,
+      12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      49.0,
+      -55.0,
+      38.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      25.0,
+      -84.0,
+      30.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.86
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "38375106-m5jkMZmVhR6v",
+   "table_id": "t7",
+   "table_label": "t7",
+   "table_caption": "",
+   "name": "T1 > T2",
+   "description": "Analysis 38375106-m5jkMZmVhR6v: T1 > T2\n  Contrast: ACS; OCD-related pictures; T1 > INS; neutral pictures; T2 [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Bonferroni; cluster extent 4; voxel-level\n  Task: emotion; design: block; stimuli: 32 individual symptom-triggering images; 32 neutral images from the International Affective Picture System (IAPS); instructions: Acceptance: I accept all of my current sensations, feelings, and thoughts. I am able to endure my condition. There is no need to change or control my feelings and thoughts. It's okay to react emotionally like I do right now. Intensificati...\n  Participants: n = 14; patients; age mean 34.7, sd 10.87; 16 female, 7 male; DSM-IV; ICD10: F42.1/F42.2; German version of the Structured Clinical Interview for DSM-IV; Six patients had comorbid anxiety disorder, seven comorbid depression, and one another comorbid diagnosis. Inpatient stay lasted 2–3 months.\n  Medical condition: comorbid: anxiety disorder; depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: general linear model (GLM); terms: strategy; pictures; measurement occasion\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table t7)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -31.0,
+      21.0,
+      14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      12.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.2
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "38375106-j8T7kffKM2cD",
+   "table_id": "t8",
+   "table_label": "t8",
+   "table_caption": "",
+   "name": "T2 > T1",
+   "description": "Analysis 38375106-j8T7kffKM2cD: T2 > T1\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t8)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      -65.0,
+      -5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      22.0,
+      15.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.72
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "38375106-A2zHfmhnUzKZ",
+   "table_id": "t9",
+   "table_label": "t9",
+   "table_caption": "",
+   "name": "T2: ACS > INS",
+   "description": "Analysis 38375106-A2zHfmhnUzKZ: T2: ACS > INS\n  Contrast: ACS; OCD-related pictures > INS; neutral pictures [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: FDR; cluster extent 7; voxel-level\n  Task: emotion; design: block; stimuli: 32 individual symptom-triggering images; 32 neutral images from the International Affective Picture System (IAPS); instructions: Acceptance: I accept all of my current sensations, feelings, and thoughts. I am able to endure my condition. There is no need to change or control my feelings and thoughts. It's okay to react emotionally like I do right now. Intensificati...\n  Participants: n = 14; patients; age mean 34.7, sd 10.87; 16 female, 7 male; DSM-IV; ICD10: F42.1/F42.2; German version of the Structured Clinical Interview for DSM-IV; Six patients had comorbid anxiety disorder, seven comorbid depression, and one another comorbid diagnosis. Inpatient stay lasted 2–3 months.\n  Medical condition: comorbid: anxiety disorder; depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: general linear model (GLM); terms: strategy; pictures; measurement occasion\n  Coordinate space: Talairach\n  Reported peaks: 12 (Table t9)",
+   "n_points": 12,
+   "points": [
+    {
+     "xyz": [
+      -34.0,
+      33.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -49.0,
+      26.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -41.0,
+      5.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      13.0,
+      40.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      -30.0,
+      52.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -43.0,
+      -20.0,
+      44.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      48.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -1.0,
+      -52.0,
+      21.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      -18.0,
+      -16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -31.0,
+      3.0,
+      -28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      -4.0,
+      14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -16.0,
+      -26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.19
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "0759552bd424e385",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/38375106.analyses.json",
+  "sha256": "1707e1714e1036df"
+ }
+}

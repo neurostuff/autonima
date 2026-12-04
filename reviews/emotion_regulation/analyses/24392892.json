@@ -1,0 +1,1020 @@
+{
+ "pmid": "24392892",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "t1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 15,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 15
+  },
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 32,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 32
+  },
+  {
+   "table_id": "t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 9,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 9
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "24392892-3W6TKzgDKk6V",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "negative correlation with BMI: RC > LC",
+   "description": "Analysis 24392892-3W6TKzgDKk6V: negative correlation with BMI: RC > LC\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      6.0,
+      20.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      23.0,
+      37.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.28
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24392892-6Whk5D5y87oJ",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Regulate (Craved + Not Craved) > Look (Craved + Not Craved)",
+   "description": "Analysis 24392892-6Whk5D5y87oJ: Regulate (Craved + Not Craved) > Look (Craved + Not Craved)\n  Contrast: RC; Regulate Craved; RNC; Regulate Not Craved > LC; Look Craved; LNC; Look Not Craved [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim Monte Carlo simulations; p < 0.001; cluster extent 25; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures of low-energy density foods: carrots, cauliflower, celery, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 40 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; ins...\n  Participants: n = 50; patients; age mean 21.77, sd 2.36; 0 female, 17 male; BMI mean 21.71, SD 2.8, range 17.48–31.63.\n  Medical condition: Healthy-weight individuals\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analyses; fixed effects analysis; terms: condition; instruction periods; rating periods\n  Coordinate space: MNI\n  Reported peaks: 12 (Table t1)",
+   "n_points": 12,
+   "points": [
+    {
+     "xyz": [
+      -51.0,
+      11.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      20.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      5.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      -49.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      -55.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      11.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -61.0,
+      -35.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -31.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -7.0,
+      13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -31.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      -22.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      47.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.74
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24392892-GZCogqY26tAm",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Look (Craved + Not Craved) > Regulate (Craved + Not Craved)",
+   "description": "Analysis 24392892-GZCogqY26tAm: Look (Craved + Not Craved) > Regulate (Craved + Not Craved)\n  Contrast: LC; Look Craved; LNC; Look Not Craved > RC; Regulate Craved; RNC; Regulate Not Craved [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim Monte Carlo simulations; p < 0.001; cluster extent 25; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures of low-energy density foods: carrots, cauliflower, celery, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 40 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; ins...\n  Participants: n = 50; patients; age mean 21.77, sd 2.36; 0 female, 17 male; BMI mean 21.71, SD 2.8, range 17.48–31.63.\n  Medical condition: Healthy-weight individuals\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analyses; fixed effects analysis; terms: condition; instruction periods; rating periods\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t1)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      -88.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -94.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -16.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.24
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24392892-73bBMWBSH7wB",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Stimulus × Instruction",
+   "description": "Analysis 24392892-73bBMWBSH7wB: Stimulus × Instruction\n  Contrast: RC; Regulate Craved; LNC; Look Not Craved > LC; Look Craved; RNC; Regulate Not Craved [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim Monte Carlo simulations; p < 0.001; cluster extent 25; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures of low-energy density foods: carrots, cauliflower, celery, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 40 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; ins...\n  Participants: n = 50; patients; age mean 21.77, sd 2.36; 0 female, 17 male; BMI mean 21.71, SD 2.8, range 17.48–31.63.\n  Medical condition: Healthy-weight individuals\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analyses; fixed effects analysis; terms: condition; instruction periods; rating periods\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t2)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      6.0,
+      29.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      20.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      -52.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -4.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -67.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      5.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.4
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24392892-kbT2wB5scpYK",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Regulate Craved > Look Craved",
+   "description": "Analysis 24392892-kbT2wB5scpYK: Regulate Craved > Look Craved\n  Contrast: RC; Regulate Craved > LC; Look Craved [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim Monte Carlo simulations; p < 0.001; cluster extent 25; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures of low-energy density foods: carrots, cauliflower, celery, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 40 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; ins...\n  Participants: n = 50; patients; age mean 21.77, sd 2.36; 0 female, 17 male; BMI mean 21.71, SD 2.8, range 17.48–31.63.\n  Medical condition: Healthy-weight individuals\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analyses; fixed effects analysis; terms: condition; instruction periods; rating periods\n  Coordinate space: MNI\n  Reported peaks: 15 (Table t2)",
+   "n_points": 15,
+   "points": [
+    {
+     "xyz": [
+      -3.0,
+      14.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      17.0,
+      61.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      23.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      2.0,
+      49.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      -55.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -52.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      11.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      20.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -58.0,
+      -35.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -60.0,
+      -34.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      17.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      -52.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -37.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -4.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -22.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.36
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24392892-t6cvJJ4yiXKa",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Regulate Craved > Regulate Not Craved",
+   "description": "Analysis 24392892-t6cvJJ4yiXKa: Regulate Craved > Regulate Not Craved\n  Contrast: RC; Regulate Craved > RNC; Regulate Not Craved [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim Monte Carlo simulations; p < 0.001; cluster extent 25; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures of low-energy density foods: carrots, cauliflower, celery, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 40 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; ins...\n  Participants: n = 50; patients; age mean 21.77, sd 2.36; 0 female, 17 male; BMI mean 21.71, SD 2.8, range 17.48–31.63.\n  Medical condition: Healthy-weight individuals\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analyses; fixed effects analysis; terms: condition; instruction periods; rating periods\n  Coordinate space: MNI\n  Reported peaks: 11 (Table t2)",
+   "n_points": 11,
+   "points": [
+    {
+     "xyz": [
+      39.0,
+      -43.0,
+      49.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      29.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      20.0,
+      1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      14.0,
+      7.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      20.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -4.0,
+      49.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      17.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      20.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      50.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -22.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -49.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.16
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24392892-HENW5qWvmaMe",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Look Craved > Look Neutral",
+   "description": "Analysis 24392892-HENW5qWvmaMe: Look Craved > Look Neutral\n  Contrast: LC; Look Craved > LN; Look Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim Monte Carlo simulations; p < 0.001; cluster extent 25; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures of low-energy density foods: carrots, cauliflower, celery, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 40 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; ins...\n  Participants: n = 50; patients; age mean 21.77, sd 2.36; 0 female, 17 male; BMI mean 21.71, SD 2.8, range 17.48–31.63.\n  Medical condition: Healthy-weight individuals\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analyses; fixed effects analysis; terms: condition; instruction periods; rating periods\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t3)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      15.0,
+      -94.0,
+      7.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -64.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -76.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -46.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24392892-CfaW99cVgDna",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Look Craved > Look Not Craved",
+   "description": "Analysis 24392892-CfaW99cVgDna: Look Craved > Look Not Craved\n  Contrast: LC; Look Craved > LNC; Look Not Craved [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim Monte Carlo simulations; p < 0.001; cluster extent 25; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures of low-energy density foods: carrots, cauliflower, celery, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 40 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; ins...\n  Participants: n = 50; patients; age mean 21.77, sd 2.36; 0 female, 17 male; BMI mean 21.71, SD 2.8, range 17.48–31.63.\n  Medical condition: Healthy-weight individuals\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analyses; fixed effects analysis; terms: condition; instruction periods; rating periods\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t3)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      54.0,
+      -37.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -70.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      11.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -22.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -4.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.06
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "488f00a095efcd92",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/24392892.analyses.json",
+  "sha256": "06a957e9b89821ff"
+ }
+}

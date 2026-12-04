@@ -1,0 +1,403 @@
+{
+ "neurostore": {
+  "base_study_id": "JSkPaQtsZQDH",
+  "version_id": "PPf9Lv6Tzkct",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:04:22.708974+00:00"
+ },
+ "analyses": [
+  {
+   "key": "jBHdABzK3Pzr",
+   "name": "aversive > neutral stimuli",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -15.0,
+      0.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.18,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      21.0,
+      -6.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.74,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27379614-jBHdABzK3Pzr: aversive > neutral stimuli\n  Contrast: immerse/aversive > immerse/neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Small volume correction using local smoothness and Bonferroni correction over 73 resels; p < 0.0003; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System photographs depicting people; immerse and distance cue words; fixation cross; arrows; instructions: Immerse: imagine standing close to the scene and allow the emotions evoked. Distance: imagine standing further away and focus on the facts rather than emotional details.\n  Participants: n = 60; patients; age mean 28.55, sd 8.97; 60 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID), parts I and II; Zanarini Rating Scale for BPD mean 15.88 (SD 5.65); Hamilton Depression mean 25.65 (SD 9.66); Hamilton Anxiety mean 14.95 (SD 5.70); Global Assessment of Functioning mean 49.88 (SD 6.78).\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; comorbid: bipolar II disorder; Bipolar Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain robust t-test; First-level GLM analyses; terms: trial type; Strategy cue; rating period; active baseline; Motion parameters; high-pass temporal filter parameters\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "o8wZw9v2QaAs",
+   "name": "distance/immerse < immerse/aversive",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -15.0,
+      0.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.74,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27379614-o8wZw9v2QaAs: distance/immerse < immerse/aversive\n  Contrast: distance/aversive > immerse/aversive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Small volume correction using local smoothness and Bonferroni correction over 73 resels; p < 0.0003; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System photographs depicting people; immerse and distance cue words; fixation cross; arrows; instructions: Immerse: imagine standing close to the scene and allow the emotions evoked. Distance: imagine standing further away and focus on the facts rather than emotional details.\n  Participants: n = 60; patients; age mean 28.55, sd 8.97; 60 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID), parts I and II; Zanarini Rating Scale for BPD mean 15.88 (SD 5.65); Hamilton Depression mean 25.65 (SD 9.66); Hamilton Anxiety mean 14.95 (SD 5.70); Global Assessment of Functioning mean 49.88 (SD 6.78).\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; comorbid: bipolar II disorder; Bipolar Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain robust t-test; First-level GLM analyses; terms: trial type; Strategy cue; rating period; active baseline; Motion parameters; high-pass temporal filter parameters\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "cxFaCLxwfujs",
+   "name": "positive correlation with affective lability (ALS) for immerse/aversive > immerse/neutral",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -18.0,
+      0.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.53,
+       "kind": "correlation"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27379614-cxFaCLxwfujs: positive correlation with affective lability (ALS) for immerse/aversive > immerse/neutral\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "i4zKvoLkujLe",
+   "name": "ALS correlation with immerse/aversive > immerse/neutral",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -18.0,
+      0.0,
+      -27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.47,
+       "kind": "correlation"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27379614-i4zKvoLkujLe: ALS correlation with immerse/aversive > immerse/neutral\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "kBLJvf35B4Gu",
+   "name": "positive association with DERS in immerse/aversive > immerse/neutral",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      15.0,
+      0.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.47,
+       "kind": "correlation"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27379614-kBLJvf35B4Gu: positive association with DERS in immerse/aversive > immerse/neutral\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "XeXs4jozdzRh",
+   "name": "negative correlation with DERS scores: distance/aversive > immerse/aversive",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -39.0,
+      51.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -0.49,
+       "kind": "correlation"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27379614-XeXs4jozdzRh: negative correlation with DERS scores: distance/aversive > immerse/aversive\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "VFnHomBtcukd",
+   "name": "correlation with DERS scores, covarying for Beck Depression Inventory, Hamilton Anxiety scores, and ALS scores",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -42.0,
+      48.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 27379614-VFnHomBtcukd: correlation with DERS scores, covarying for Beck Depression Inventory, Hamilton Anxiety scores, and ALS scores\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "LB3jKk3jc9w3",
+   "name": "Immerse/aversive > immerse/neutral",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      -45.0,
+      0.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.96,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      54.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.95,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      45.0,
+      6.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.79,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -9.0,
+      -30.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.38,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -27.0,
+      -54.0,
+      45.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.99,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      -66.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.35,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27379614-LB3jKk3jc9w3: Immerse/aversive > immerse/neutral\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-001)"
+  },
+  {
+   "key": "tvFAwr7WyBHW",
+   "name": "Immerse/neutral > immerse/aversive",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      45.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -5.1,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      -18.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -6.6,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -36.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.82,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      -36.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.57,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -27.0,
+      -45.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -8.93,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -42.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -10.19,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -66.0,
+      -36.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -6.34,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27379614-tvFAwr7WyBHW: Immerse/neutral > immerse/aversive\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-001)"
+  },
+  {
+   "key": "tfb5huKCun65",
+   "name": "Distance/aversive > immerse/aversive",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      51.0,
+      -54.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.12,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27379614-tfb5huKCun65: Distance/aversive > immerse/aversive\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-002)"
+  }
+ ]
+}

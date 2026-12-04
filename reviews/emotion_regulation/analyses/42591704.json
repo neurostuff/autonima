@@ -1,0 +1,141 @@
+{
+ "pmid": "42591704",
+ "tables": [
+  {
+   "table_id": "tab3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "42591704-DSPnxUUxQutU",
+   "table_id": "tab3",
+   "table_label": "tab3",
+   "table_caption": "",
+   "name": "Post < baseline for EN",
+   "description": "Analysis 42591704-DSPnxUUxQutU: Post < baseline for EN\n  Contrast: baseline > post [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Dual-Task / Divided Attention Paradigm; design: block; stimuli: Auditory instructions, decision prompts, and contextual descriptions of the clinical scenarios; instructions: Listen carefully, imagine themselves in the described scenario, and provide verbal responses.\n  Participants: n = 19; age mean 38.21, sd 4.8, min 30.0, max 50.0; 17 female, 2 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: voxel-by-voxel multiple regression analysis; general linear model (GLM); terms: total distancing scores; age; sex; JART scores; session; auditory fMRI task periods (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tab3)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      54.0,
+      -52.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      -46.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -16.0,
+      -62.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      -70.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      -62.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.85
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "42591704-R8ghzhQfca6e",
+   "table_id": "tab3",
+   "table_label": "tab3",
+   "table_caption": "",
+   "name": "Post > baseline for NS",
+   "description": "Analysis 42591704-R8ghzhQfca6e: Post > baseline for NS\n  Contrast: post > baseline [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Dual-Task / Divided Attention Paradigm; design: block; stimuli: Auditory instructions, decision prompts, and contextual descriptions of the clinical scenarios; instructions: Listen carefully, imagine themselves in the described scenario, and provide verbal responses.\n  Participants: n = 14; age mean 21.36, sd 0.5, min 21.0, max 22.0; 13 female, 1 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: voxel-by-voxel multiple regression analysis; general linear model (GLM); terms: total distancing scores; age; sex; JART scores; session; auditory fMRI task periods (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      26.0,
+      -80.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.14
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "90c8184593e942c0",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/42591704.analyses.json",
+  "sha256": "1db5cfb985c46b68"
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "pmid": "38775085",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "38775085-TqxUvMVHh92C",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Slope × Arm interaction",
+   "description": "Analysis 38775085-TqxUvMVHh92C: Slope × Arm interaction\n  Contrast: CBT [interaction, between-group]\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: 3dClustSim simulation using the autocorrelation function estimated with 3dFWHMx; p < 0.005; cluster extent 271; cluster-level\n  Regions: a priori fronto-temporal mask (defined by prior literature)\n  Task: Emotion Regulation Task; design: block; stimuli: Neutral or negative images from the International Affective Picture System (IAPS); Fixation cross; instructions: Look Neutral, Look Negative, or Reappraise Negative; reappraisal training used thinking about the image in more positive terms or rationalizing its content.\n  Participants: n = 45; patients; DSM-5; Structured Clinical Interview for DSM-5; Other diagnostic comorbidity was allowed; comorbid SAD was excluded.; Other diagnostic comorbidity was allowed; comorbid MDD was excluded.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding assessor blind\n  Model: full factorial analyses; terms: diagnosis-specific symptom slope; Arm; Slope × Arm; age; ethnicity; baseline diagnosis-specific symptoms\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      40.0,
+      12.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      20.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.42
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "38775085-7bMPz9t2p8Gm",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "main effect of reappraisal slope on baseline activation",
+   "description": "Analysis 38775085-7bMPz9t2p8Gm: main effect of reappraisal slope on baseline activation\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -42.0,
+      40.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.92
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "522a198cab45c1f7",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/38775085.analyses.json",
+  "sha256": "9a8fc14ccbf7f2b4"
+ }
+}

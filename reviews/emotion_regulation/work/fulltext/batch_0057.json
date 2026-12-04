@@ -1,0 +1,245 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0057",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0057.out.jsonl",
+ "items": [
+  {
+   "pmid": "24241476",
+   "title": "Real-time neurofeedback using functional MRI could improve down-regulation of amygdala activity during emotional stimulation: a proof-of-concept study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24241476/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24241476/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24241476-fyCZfahUUoWt",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "01",
+     "description": "Analysis 24241476-fyCZfahUUoWt: 01\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24241476-NNQ8BMyjUrtq",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "02",
+     "description": "Analysis 24241476-NNQ8BMyjUrtq: 02\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24241476-GCumKRXeKGXy",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "03",
+     "description": "Analysis 24241476-GCumKRXeKGXy: 03\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24241476-YmBBviCbQwbo",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "04",
+     "description": "Analysis 24241476-YmBBviCbQwbo: 04\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24241476-gaeV95jpMnoN",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "05",
+     "description": "Analysis 24241476-gaeV95jpMnoN: 05\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24241476-vtYcr2WnT4Dz",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "06",
+     "description": "Analysis 24241476-vtYcr2WnT4Dz: 06\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24241476-L6m4cEgeH7kb",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "01",
+     "description": "Analysis 24241476-L6m4cEgeH7kb: 01\n  Contrast: view > regulate [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; voxel-level\n  Regions: right amygdala (defined by same study analysis)\n  Task: emotion; design: block; stimuli: Negative emotional faces: angry and fearful expressions; Written view and regulate instructions; Color feedback blocks on both sides of the pictures; instructions: Apply cognitive control by reality checking such as “these are pictures, these are actors, this is an experiment”; focus on the centers of the faces.\n  Participants: n = 1; healthy participants; age mean 26.0, sd 3.8; 4 female, 2 male; abbreviated version of the mini neuropsychiatric interview (MINI); Healthy, assessed with semi-structured interviews and checklists by an experienced psychiatrist.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: Standard GLM analysis; terms: condition; head movement regressors\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24241476-UcQagdxCGUYL",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "02",
+     "description": "Analysis 24241476-UcQagdxCGUYL: 02\n  Contrast: view > regulate [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; voxel-level\n  Regions: right amygdala (defined by same study analysis)\n  Task: emotion; design: block; stimuli: Negative emotional faces: angry and fearful expressions; Written view and regulate instructions; Color feedback blocks on both sides of the pictures; instructions: Apply cognitive control by reality checking such as “these are pictures, these are actors, this is an experiment”; focus on the centers of the faces.\n  Participants: n = 1; healthy participants; age mean 26.0, sd 3.8; 4 female, 2 male; abbreviated version of the mini neuropsychiatric interview (MINI); Healthy, assessed with semi-structured interviews and checklists by an experienced psychiatrist.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: Standard GLM analysis; terms: condition; head movement regressors\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24241476-ACYT4Q6CKGQn",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "03",
+     "description": "Analysis 24241476-ACYT4Q6CKGQn: 03\n  Contrast: view > regulate [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; voxel-level\n  Regions: right amygdala (defined by same study analysis)\n  Task: emotion; design: block; stimuli: Negative emotional faces: angry and fearful expressions; Written view and regulate instructions; Color feedback blocks on both sides of the pictures; instructions: Apply cognitive control by reality checking such as “these are pictures, these are actors, this is an experiment”; focus on the centers of the faces.\n  Participants: n = 1; healthy participants; age mean 26.0, sd 3.8; 4 female, 2 male; abbreviated version of the mini neuropsychiatric interview (MINI); Healthy, assessed with semi-structured interviews and checklists by an experienced psychiatrist.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: Standard GLM analysis; terms: condition; head movement regressors\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24241476-yxUT788oByqP",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "04",
+     "description": "Analysis 24241476-yxUT788oByqP: 04\n  Contrast: view > regulate [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; voxel-level\n  Regions: right amygdala (defined by same study analysis)\n  Task: emotion; design: block; stimuli: Negative emotional faces: angry and fearful expressions; Written view and regulate instructions; Color feedback blocks on both sides of the pictures; instructions: Apply cognitive control by reality checking such as “these are pictures, these are actors, this is an experiment”; focus on the centers of the faces.\n  Participants: n = 1; healthy participants; age mean 26.0, sd 3.8; 4 female, 2 male; abbreviated version of the mini neuropsychiatric interview (MINI); Healthy, assessed with semi-structured interviews and checklists by an experienced psychiatrist.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: Standard GLM analysis; terms: condition; head movement regressors\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24241476-cr7m6PwHakkb",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "05",
+     "description": "Analysis 24241476-cr7m6PwHakkb: 05\n  Contrast: view > regulate [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; voxel-level\n  Regions: right amygdala (defined by same study analysis)\n  Task: emotion; design: block; stimuli: Negative emotional faces: angry and fearful expressions; Written view and regulate instructions; Color feedback blocks on both sides of the pictures; instructions: Apply cognitive control by reality checking such as “these are pictures, these are actors, this is an experiment”; focus on the centers of the faces.\n  Participants: n = 1; healthy participants; age mean 26.0, sd 3.8; 4 female, 2 male; abbreviated version of the mini neuropsychiatric interview (MINI); Healthy, assessed with semi-structured interviews and checklists by an experienced psychiatrist.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: Standard GLM analysis; terms: condition; head movement regressors\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24241476-9ZcoHXEc38ES",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "06",
+     "description": "Analysis 24241476-9ZcoHXEc38ES: 06\n  Contrast: view > regulate [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; voxel-level\n  Regions: right amygdala (defined by same study analysis)\n  Task: emotion; design: block; stimuli: Negative emotional faces: angry and fearful expressions; Written view and regulate instructions; Color feedback blocks on both sides of the pictures; instructions: Apply cognitive control by reality checking such as “these are pictures, these are actors, this is an experiment”; focus on the centers of the faces.\n  Participants: n = 1; healthy participants; age mean 26.0, sd 3.8; 4 female, 2 male; abbreviated version of the mini neuropsychiatric interview (MINI); Healthy, assessed with semi-structured interviews and checklists by an experienced psychiatrist.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: Standard GLM analysis; terms: condition; head movement regressors\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24241476-Z9ySKVGUCbgk",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Regulate condition",
+     "description": "Analysis 24241476-Z9ySKVGUCbgk: Regulate condition\n  Contrast: omnibus, within-group\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: left amygdala (defined by anatomical a priori)\n  Task: emotion; design: block; stimuli: Negative emotional faces: angry and fearful expressions; Written view and regulate instructions; Color feedback blocks on both sides of the pictures; instructions: Apply cognitive control by reality checking such as “these are pictures, these are actors, this is an experiment”; focus on the centers of the faces.\n  Participants: n = 6; healthy participants; age mean 26.0, sd 3.8; 4 female, 2 male; abbreviated version of the mini neuropsychiatric interview (MINI); Healthy, assessed with semi-structured interviews and checklists by an experienced psychiatrist.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: repeated measures GLM; Standard GLM analysis; terms: session; condition; head movement regressors\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table t3)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "24241476-zd8FvoCzGkhA",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "View condition",
+     "description": "Analysis 24241476-zd8FvoCzGkhA: View condition\n  Contrast: omnibus, within-group\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: left amygdala (defined by anatomical a priori)\n  Task: emotion; design: block; stimuli: Negative emotional faces: angry and fearful expressions; Written view and regulate instructions; Color feedback blocks on both sides of the pictures; instructions: Apply cognitive control by reality checking such as “these are pictures, these are actors, this is an experiment”; focus on the centers of the faces.\n  Participants: n = 6; healthy participants; age mean 26.0, sd 3.8; 4 female, 2 male; abbreviated version of the mini neuropsychiatric interview (MINI); Healthy, assessed with semi-structured interviews and checklists by an experienced psychiatrist.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: repeated measures GLM; Standard GLM analysis; terms: session; condition; head movement regressors\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table t3)",
+     "n_points": 8
+    }
+   ]
+  },
+  {
+   "pmid": "24246489",
+   "title": "Volitional regulation of emotions produces distributed alterations in connectivity between visual, attention control, and default networks.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24246489/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24246489/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24246489-fUBjHaZCabPq",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "(Reappraise>Maintain)",
+     "description": "Analysis 24246489-fUBjHaZCabPq: (Reappraise>Maintain)\n  Contrast: Reappraise > Maintain [contrast, within-group]\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions PCC\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 25; voxel-level\n  Regions: PCC (defined by prior literature)\n  Task: Emotion Regulation Task; design: block; stimuli: 32 highly aversive and arousing International Affective Picture System pictures; 16 neutral International Affective Picture System pictures; Fixation cross; Look, Maintain, and Reappraise instructions; Five-point negative-affect rating scale; instructions: Maintain natural emotional responses, reappraise to reduce negative affect, or simply look at...\n  Participants: n = 49; healthy participants; age mean 23.63, sd 1.3, min 20.0, max 27.0; 0 female, 26 male; DSM-IV; Structured Clinical Interview for DSM-IV; No prior or current treatment for any psychiatric disorder and no history of neurological injury.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: SPM8 random effects model with paired sample t-tests; terms: condition; age nine income-to-needs; current income-to-needs\n  Coordinate space: MNI\n  Reported peaks: 48 (Table t0010)",
+     "n_points": 48
+    },
+    {
+     "analysis_id": "24246489-x2BnhQ5tUQ9y",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "Reappraise>Maintain",
+     "description": "Analysis 24246489-x2BnhQ5tUQ9y: Reappraise>Maintain\n  Contrast: Reappraise > Maintain [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 25; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 32 highly aversive and arousing International Affective Picture System pictures; 16 neutral International Affective Picture System pictures; Fixation cross; Look, Maintain, and Reappraise instructions; Five-point negative-affect rating scale; instructions: Maintain natural emotional responses, reappraise to reduce negative affect, or simply look at...\n  Participants: n = 49; healthy participants; age mean 23.63, sd 1.3, min 20.0, max 27.0; 0 female, 26 male; DSM-IV; Structured Clinical Interview for DSM-IV; No prior or current treatment for any psychiatric disorder and no history of neurological injury.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: SPM8 random effects model with paired sample t-tests; terms: condition; age nine income-to-needs; current income-to-needs\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t0015)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "24246489-TTS4TpLUFhMU",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "Maintain>Reappraise",
+     "description": "Analysis 24246489-TTS4TpLUFhMU: Maintain>Reappraise\n  Contrast: Maintain > Reappraise [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 25; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 32 highly aversive and arousing International Affective Picture System pictures; 16 neutral International Affective Picture System pictures; Fixation cross; Look, Maintain, and Reappraise instructions; Five-point negative-affect rating scale; instructions: Maintain natural emotional responses, reappraise to reduce negative affect, or simply look at...\n  Participants: n = 49; healthy participants; age mean 23.63, sd 1.3, min 20.0, max 27.0; 0 female, 26 male; DSM-IV; Structured Clinical Interview for DSM-IV; No prior or current treatment for any psychiatric disorder and no history of neurological injury.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: SPM8 random effects model with paired sample t-tests; terms: condition; age nine income-to-needs; current income-to-needs\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t0015)",
+     "n_points": 4
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "24241476": "01e93457b1e9da84",
+  "24246489": "ad4975603e14ca30"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0057.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "24241476": "6d45486ec11a2df9",
+  "24246489": "51267bfbcea88625"
+ }
+}

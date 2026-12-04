@@ -1,0 +1,155 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0087",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0087.out.jsonl",
+ "items": [
+  {
+   "pmid": "26958462",
+   "title": "Correlation between amygdala BOLD activity and frontal EEG asymmetry during real-time fMRI neurofeedback training in patients with depression.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/26958462/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/26958462/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "26958462-b68dhqJLkWGr",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative PPI interaction with upper alpha EEG power over the left prefrontal cortex during the rtfMRI-nf task",
+     "description": "Analysis 26958462-b68dhqJLkWGr: negative PPI interaction with upper alpha EEG power over the left prefrontal cortex during the rtfMRI-nf task\n  Contrast: Happy − Count; Happy Memories [interaction, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE, Monte Carlo simulations using AFNI AlphaSim; uncorrected p < 0.01; cluster extent 75; cluster-level\n  Task: rtfMRI-nf training; design: block; stimuli: Variable-height red rtfMRI-nf bar and fixed-height blue target bar; Happy autobiographical memories; instructions: Evoking and contemplating happy autobiographical memories while attempting to simultaneously raise the level of the red rtfMRI-nf bar toward the fixed level of the blue target bar; mentally count back from 300 during Count conditions; relax...\n  Participants: n = 13; patients; age mean 41.0, sd 9.0; 9 female, 0 male; DSM-IV-TR; Current major depressive episode; unmedicated.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure parallel; blinding participant blind\n  Model: Group t-tests with respect to zero level; post hoc PPI analysis; terms: EEG-power-based PPI interaction; EEG-power-based PPI correlation; Happy Memories block-stimulus regressor; Count block-stimulus regressor; fMRI motion parameters; bilateral ventricle CSF time course (+4 more)\n  Coordinate space: Talairach\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "26958462-h2kmkjJRNFc6",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Group statistical data for the psychophysiological interaction (PPI) effect for frontal EEG asymmetry",
+     "description": "Analysis 26958462-h2kmkjJRNFc6: Group statistical data for the psychophysiological interaction (PPI) effect for frontal EEG asymmetry\n  No features were extracted for this analysis.\n  Reported peaks: 23 (Table t0010)",
+     "n_points": 23
+    },
+    {
+     "analysis_id": "26958462-yepQLjPzNfed",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "Group statistical data for the psychophysiological interaction (PPI) effect for left frontal upper alpha EEG power",
+     "description": "Analysis 26958462-yepQLjPzNfed: Group statistical data for the psychophysiological interaction (PPI) effect for left frontal upper alpha EEG power\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table t0015)",
+     "n_points": 6
+    }
+   ]
+  },
+  {
+   "pmid": "26998482",
+   "title": "Altered Resting-State Amygdala Functional Connectivity after Real-Time fMRI Emotion Self-Regulation Training.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/26998482/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/26998482/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "26998482-jMDz2B4DRMEd",
+     "table_id": "tab1",
+     "table_label": "tab1",
+     "table_caption": "",
+     "name": "Seed: L BLA (Post > Pre)",
+     "description": "Analysis 26998482-jMDz2B4DRMEd: Seed: L BLA (Post > Pre)\n  Contrast: Post > Pre [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left BLA\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim; t < 2.26; cluster extent 228; cluster-level\n  Regions: left BLA (defined by atlas)\n  Task: Rest Task; design: continuous; stimuli: Display screen; instructions: Fixate at the display screen, not to think of anything in particular, and to remain as motionless as possible.\n  Participants: n = 10; healthy participants; age mean 23.8, sd 1.4; 5 female, 7 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: paired t-test; terms: training occasion\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tab1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "26998482-DT3RphTPkRH5",
+     "table_id": "tab1",
+     "table_label": "tab1",
+     "table_caption": "",
+     "name": "Seed: R BLA (Post > Pre)",
+     "description": "Analysis 26998482-DT3RphTPkRH5: Seed: R BLA (Post > Pre)\n  Contrast: Post > Pre [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions right BLA\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim; t < 2.26; cluster extent 228; cluster-level\n  Regions: right BLA (defined by atlas)\n  Task: Rest Task; design: continuous; stimuli: Display screen; instructions: Fixate at the display screen, not to think of anything in particular, and to remain as motionless as possible.\n  Participants: n = 10; healthy participants; age mean 23.8, sd 1.4; 5 female, 7 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: paired t-test; terms: training occasion\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tab1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "26998482-2bsT4yHxhu3f",
+     "table_id": "tab1",
+     "table_label": "tab1",
+     "table_caption": "",
+     "name": "Seed: L CMA (Post > Pre)",
+     "description": "Analysis 26998482-2bsT4yHxhu3f: Seed: L CMA (Post > Pre)\n  Contrast: Post > Pre [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left CMA\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim; t < 2.26; cluster extent 228; cluster-level\n  Regions: left CMA (defined by atlas)\n  Task: Rest Task; design: continuous; stimuli: Display screen; instructions: Fixate at the display screen, not to think of anything in particular, and to remain as motionless as possible.\n  Participants: n = 10; healthy participants; age mean 23.8, sd 1.4; 5 female, 7 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: paired t-test; terms: training occasion\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tab1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "26998482-JgcS5pZyNRT6",
+     "table_id": "tab1",
+     "table_label": "tab1",
+     "table_caption": "",
+     "name": "Seed: R CMA (Post > Pre)",
+     "description": "Analysis 26998482-JgcS5pZyNRT6: Seed: R CMA (Post > Pre)\n  Contrast: Post > Pre [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions right CMA\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim; t < 2.26; cluster extent 228; cluster-level\n  Regions: right CMA (defined by atlas)\n  Task: Rest Task; design: continuous; stimuli: Display screen; instructions: Fixate at the display screen, not to think of anything in particular, and to remain as motionless as possible.\n  Participants: n = 10; healthy participants; age mean 23.8, sd 1.4; 5 female, 7 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: paired t-test; terms: training occasion\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tab1)",
+     "n_points": 5
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "26958462": "29eab3dd61a32e6a",
+  "26998482": "c7cffb62890c635a"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0087.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "26958462": "1a575822c4c1c6e7",
+  "26998482": "2bc07af2a08c9eae"
+ }
+}

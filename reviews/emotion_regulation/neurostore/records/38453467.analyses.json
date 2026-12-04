@@ -1,0 +1,171 @@
+{
+ "neurostore": {
+  "base_study_id": "U3wmofz35HjY",
+  "version_id": "TbZ6DQzyDEmZ",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:03:50.195690+00:00"
+ },
+ "analyses": [
+  {
+   "key": "CmNpY9Cu9VMV",
+   "name": "HM > MM",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      4.0,
+      38.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.25,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 38453467-CmNpY9Cu9VMV: HM > MM\n  Contrast: HM > MM [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; voxel-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: Blue, green, or yellow circle cues; Electrical stimulation calibrated to individual low, medium, and high pain intensities; instructions: Attend: think of predicted pain intensity without regulating emotions. Regulate: imagine a calming thing corresponding to the cue color. Rate perceived pain after each stimulus.\n  Participants: n = 28; healthy participants; age mean 22.6, sd 3.0, min 20.0, max 31.0; 16 female, 15 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding Participants were unaware of incorrectly signaled trials\n  Model: second-level GLM; first-level GLM; terms: trial type; instruction; instruction period; cue period; delay interval; rating period (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "4XaF4fsyVLYd",
+   "name": "LM > MM",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      26.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.76,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 38453467-4XaF4fsyVLYd: LM > MM\n  Contrast: LM > MM [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; voxel-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: Blue, green, or yellow circle cues; Electrical stimulation calibrated to individual low, medium, and high pain intensities; instructions: Attend: think of predicted pain intensity without regulating emotions. Regulate: imagine a calming thing corresponding to the cue color. Rate perceived pain after each stimulus.\n  Participants: n = 31; healthy participants; age mean 22.6, sd 3.0, min 20.0, max 31.0; 16 female, 15 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding Participants were unaware of incorrectly signaled trials\n  Model: second-level GLM; first-level GLM; terms: trial type; instruction; instruction period; cue period; delay interval; rating period (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "ZKgHLnxZ5cr4",
+   "name": "Attend (HM>MM)>Regulate (HM>MM)",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -22.0,
+      -4.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.52,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 38453467-ZKgHLnxZ5cr4: Attend (HM>MM)>Regulate (HM>MM)\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "26XsUvP4r2Z5",
+   "name": "Attend (LM>MM)>Regulate (LM>MM)",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      12.0,
+      48.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.79,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 38453467-26XsUvP4r2Z5: Attend (LM>MM)>Regulate (LM>MM)\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "ZZ6XUAV3xpRt",
+   "name": "functional connectivity between left amygdala and ACC: negative expectations, HM condition, emotion integration model (Eq. 11), contrast \u201cAttend HM\u201d",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -4.0,
+      36.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.59,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 38453467-ZZ6XUAV3xpRt: functional connectivity between left amygdala and ACC: negative expectations, HM condition, emotion integration model (Eq. 11), contrast \u201cAttend HM\u201d\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "jXmc4K8Kyiuj",
+   "name": "functional connectivity from mOFC to aHPC: positive expectations, LM condition, pleasantness-associated posterior, Eq. 11, contrast \u201cAttend LM\u201d",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      -6.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.46,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 38453467-jXmc4K8Kyiuj: functional connectivity from mOFC to aHPC: positive expectations, LM condition, pleasantness-associated posterior, Eq. 11, contrast \u201cAttend LM\u201d\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "g72AwzYXHcuf",
+   "name": "Regulate (HM > MM)",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      36.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.18,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 38453467-g72AwzYXHcuf: Regulate (HM > MM)\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; voxel-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: Blue, green, or yellow circle cues; Electrical stimulation calibrated to individual low, medium, and high pain intensities; instructions: Attend: think of predicted pain intensity without regulating emotions. Regulate: imagine a calming thing corresponding to the cue color. Rate perceived pain after each stimulus.\n  Participants: n = 28; healthy participants; age mean 22.6, sd 3.0, min 20.0, max 31.0; 16 female, 15 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding Participants were unaware of incorrectly signaled trials\n  Model: second-level GLM with prediction error covariate; first-level GLM; terms: pain prediction error; trial type; instruction; instruction period; cue period; delay interval (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1"
+  }
+ ]
+}

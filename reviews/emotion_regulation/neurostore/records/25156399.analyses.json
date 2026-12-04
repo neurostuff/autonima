@@ -1,0 +1,172 @@
+{
+ "neurostore": {
+  "base_study_id": "gyu8WVnkvieh",
+  "version_id": "mR67uxq97kpL",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:11:18.063673+00:00"
+ },
+ "analyses": [
+  {
+   "key": "RW9xk7E24bMv",
+   "name": "images > baseline",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      36.0,
+      -86.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.79,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      48.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.81,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      -54.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.13,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25156399-RW9xk7E24bMv: images > baseline\n  No features were extracted for this analysis.\n  Reported peaks: 3"
+  },
+  {
+   "key": "Px8KJcHYtu2j",
+   "name": "Reappraisal > Maintain",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -6.0,
+      32.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.48,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      8.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.74,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      8.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.63,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25156399-Px8KJcHYtu2j: Reappraisal > Maintain\n  Contrast: Reappraisal; Reappraise > Maintain [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: multiple-comparison corrections; z < 2.3; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 40 negatively valenced coloured IAPS images picturing panic-related catastrophic expectations, such as accidents, hospital treatments, or funerals; MAINTAIN or REAPPRAISE instruction words; Grey fixation baseline; 4-point negative-affect rating scale; instructions: Maintain the evoked emotional state or down-regulate negative affect using cognitive...\n  Participants: n = 14; patients; age mean 37.2, sd 11.1; 10 female, 4 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I Disorders SCID-CV; Panic disorder was the primary diagnosis. Baseline PDSS-SR 10.5 \u00b1 6.3; HADS-anxiety 13.4 \u00b1 3.7; HADS-depression 9.1 \u00b1 3.7; ACQ 2.3 \u00b1 0.6.\n  Medical condition: primary: panic disorder; Panic Disorder; comorbid: agoraphobia; Phobia; specific phobia; social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: second-level general linear model random-effects analysis; general linear model; terms: condition; instruction/rating periods\n  Coordinate space: MNI\n  Reported peaks: 3"
+  },
+  {
+   "key": "HHMpze8aVVGF",
+   "name": "correlation with PDSS-SR improvement",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -36.0,
+      10.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.19,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      52.0,
+      10.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.35,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25156399-HHMpze8aVVGF: correlation with PDSS-SR improvement\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "mbo8USEchF9v",
+   "name": "correlation with ACQ reduction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -36.0,
+      54.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.58,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25156399-mbo8USEchF9v: correlation with ACQ reduction\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  }
+ ]
+}

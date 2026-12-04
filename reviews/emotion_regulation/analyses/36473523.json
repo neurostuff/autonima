@@ -1,0 +1,644 @@
+{
+ "pmid": "36473523",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "tbl0005",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 23,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 23
+  },
+  {
+   "table_id": "tbl0010",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "36473523-9JxTzxnkX2YG",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "AL_R < R",
+   "description": "Analysis 36473523-9JxTzxnkX2YG: AL_R < R\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      32.0,
+      0.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.52
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36473523-XPs9tWs2xsiT",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "AL_R < C",
+   "description": "Analysis 36473523-XPs9tWs2xsiT: AL_R < C\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      32.0,
+      -2.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.75
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36473523-NQ65U7wh3DHK",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "AL_R > R",
+   "description": "Analysis 36473523-NQ65U7wh3DHK: AL_R > R\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      32.0,
+      0.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36473523-aRoREvcGmovF",
+   "table_id": "tbl0005",
+   "table_label": "tbl0005",
+   "table_caption": "",
+   "name": "AL_R>C",
+   "description": "Analysis 36473523-aRoREvcGmovF: AL_R>C\n  Contrast: AL R > C [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Uncorrected peak voxel p < .001 and cluster-level p < .05; Neurosynth emotion-regulation mask used as an including mask.; uncorrected p < 0.001; peak voxel and cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 60 negative images from The Nencki Affective Picture System (NAPS); 20 neutral images from NAPS; Affective labels: sad, anger, fear, disgust; Four xxx placeholders in R; instructions: Select the closest affective label in AL_R, press any button once in R, and observe passively in C and N. In AL_R and R, reinterpret the image to reduce its emotional...\n  Participants: n = 21; healthy participants; age mean 25.0, min 20.0, max 35.0; 10 female, 11 male; Healthy individuals with no current mental or neurological disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level paired t-test, random-effects analyses; whole-brain voxel-by-voxel multiple linear regression model; terms: condition; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 13 (Table tbl0005)",
+   "n_points": 13,
+   "points": [
+    {
+     "xyz": [
+      -48.0,
+      28.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      12.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      14.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      -16.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      22.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      -50.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -56.0,
+      -38.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      8.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -28.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      2.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.38
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      -48.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      42.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -16.0,
+      2.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.67
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36473523-JgRzVZS5sz24",
+   "table_id": "tbl0005",
+   "table_label": "tbl0005",
+   "table_caption": "",
+   "name": "AL_R>R",
+   "description": "Analysis 36473523-JgRzVZS5sz24: AL_R>R\n  Contrast: AL R > R [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Uncorrected peak voxel p < .001 and cluster-level p < .05; Neurosynth emotion-regulation mask used as an including mask.; uncorrected p < 0.001; peak voxel and cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 60 negative images from The Nencki Affective Picture System (NAPS); 20 neutral images from NAPS; Affective labels: sad, anger, fear, disgust; Four xxx placeholders in R; instructions: Select the closest affective label in AL_R, press any button once in R, and observe passively in C and N. In AL_R and R, reinterpret the image to reduce its emotional...\n  Participants: n = 21; healthy participants; age mean 25.0, min 20.0, max 35.0; 10 female, 11 male; Healthy individuals with no current mental or neurological disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level paired t-test, random-effects analyses; whole-brain voxel-by-voxel multiple linear regression model; terms: condition; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl0005)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -32.0,
+      22.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      20.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      22.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      22.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.99
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36473523-jBMHGjGM3YqA",
+   "table_id": "tbl0005",
+   "table_label": "tbl0005",
+   "table_caption": "",
+   "name": "R>C",
+   "description": "Analysis 36473523-jBMHGjGM3YqA: R>C\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table tbl0005)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      -38.0,
+      2.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      26.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      -34.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -62.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.47
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      14.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.38
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      -18.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.98
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36473523-WNNR94HKFsc3",
+   "table_id": "tbl0010",
+   "table_label": "tbl0010",
+   "table_caption": "",
+   "name": "AL_R>C",
+   "description": "Analysis 36473523-WNNR94HKFsc3: AL_R>C\n  Contrast: AL R > C [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Thresholding: FWE; uncorrected p < 0.001; peak and cluster-level\n  Regions: right amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: 60 negative images from The Nencki Affective Picture System (NAPS); 20 neutral images from NAPS; Affective labels: sad, anger, fear, disgust; Four xxx placeholders in R; instructions: Select the closest affective label in AL_R, press any button once in R, and observe passively in C and N. In AL_R and R, reinterpret the image to reduce its emotional...\n  Participants: n = 21; healthy participants; age mean 25.0, min 20.0, max 35.0; 10 female, 11 male; Healthy individuals with no current mental or neurological disorders.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: generalized psycho-physiological interaction (gPPI) analysis; terms: Task condition of interest; right amygdala seed signal\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl0010)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      50.0,
+      -50.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      18.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -60.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.66
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36473523-8hqQNdWfkDjQ",
+   "table_id": "tbl0010",
+   "table_label": "tbl0010",
+   "table_caption": "",
+   "name": "C>AL_R",
+   "description": "Analysis 36473523-8hqQNdWfkDjQ: C>AL_R\n  Contrast: C > AL R [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Thresholding: FWE; uncorrected p < 0.001; peak and cluster-level\n  Regions: right amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: 60 negative images from The Nencki Affective Picture System (NAPS); 20 neutral images from NAPS; Affective labels: sad, anger, fear, disgust; Four xxx placeholders in R; instructions: Select the closest affective label in AL_R, press any button once in R, and observe passively in C and N. In AL_R and R, reinterpret the image to reduce its emotional...\n  Participants: n = 21; healthy participants; age mean 25.0, min 20.0, max 35.0; 10 female, 11 male; Healthy individuals with no current mental or neurological disorders.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: generalized psycho-physiological interaction (gPPI) analysis; terms: Task condition of interest; right amygdala seed signal\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0010)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -44.0,
+      -44.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      -48.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      -70.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.47
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      -54.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      26.0,
+      -72.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.86
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "cdee0e8a726140d3",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/36473523.analyses.json",
+  "sha256": "3a11c93c21267537"
+ }
+}

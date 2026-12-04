@@ -1,0 +1,204 @@
+{
+ "neurostore": {
+  "base_study_id": "AxppAdvdYGWV",
+  "version_id": "XwFxJcPnwaGP",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:03:53.086938+00:00"
+ },
+ "analyses": [
+  {
+   "key": "xaQzUQR56gjK",
+   "name": "AA task contrast",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      50.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -24.0,
+      52.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 32034069-xaQzUQR56gjK: AA task contrast\n  Contrast: incongruent; approach angry; avoid happy > congruent; approach happy; avoid angry [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster correction; z < 2.3; cluster-level\n  Task: Approach-Avoidance Task; design: block; stimuli: Equiluminant happy or angry faces; Fixation cross; instructions: Move the joystick toward you/away from you for happy/angry faces in congruent blocks, and toward you/away from you for angry/happy faces in incongruent blocks.\n  Participants: n = 40; healthy participants; age mean 23.5, sd 2.8, min 18.0, max 33.0; 0 female, 40 male; Normal or corrected-to-normal vision; screened for MRI contraindications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FLAME 1; first-level AA model; terms: congruency; emotion; movement; task condition; six motion regressors and their temporal derivatives; white matter and CSF signal fluctuations\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "zg9QTNZQoi9o",
+   "name": "incongruent > congruent",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      34.0,
+      26.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      40.0,
+      6.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      30.0,
+      50.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      16.0,
+      -78.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 32034069-zg9QTNZQoi9o: incongruent > congruent\n  No features were extracted for this analysis.\n  Reported peaks: 4"
+  },
+  {
+   "key": "7AgpcRPfiKwU",
+   "name": "happy > angry",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      4.0,
+      -62.0,
+      -50.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      8.0,
+      -48.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -2.0,
+      40.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      30.0,
+      -84.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 32034069-7AgpcRPfiKwU: happy > angry\n  Contrast: happy; approach happy; avoid happy > angry; approach angry; avoid angry [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster correction; z < 2.3; cluster-level\n  Task: Approach-Avoidance Task; design: block; stimuli: Equiluminant happy or angry faces; Fixation cross; instructions: Move the joystick toward you/away from you for happy/angry faces in congruent blocks, and toward you/away from you for angry/happy faces in incongruent blocks.\n  Participants: n = 40; healthy participants; age mean 23.5, sd 2.8, min 18.0, max 33.0; 0 female, 40 male; Normal or corrected-to-normal vision; screened for MRI contraindications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FLAME 1; first-level AA model; terms: congruency; emotion; movement; task condition; six motion regressors and their temporal derivatives; white matter and CSF signal fluctuations\n  Coordinate space: MNI\n  Reported peaks: 4"
+  },
+  {
+   "key": "bXKvBhbk6f8t",
+   "name": "avoid > approach",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      44.0,
+      20.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      32.0,
+      -66.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 32034069-bXKvBhbk6f8t: avoid > approach\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "KRXuGTxddSKE",
+   "name": "aPFC clusters showing a congruency effect",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      50.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -24.0,
+      52.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 32034069-KRXuGTxddSKE: aPFC clusters showing a congruency effect\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "QqX8mV3xGqN9",
+   "name": "negative correlation between tract strength and amygdala-FPl functional connectivity during the task",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -32.0,
+      50.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.019,
+       "kind": "p-value"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32034069-QqX8mV3xGqN9: negative correlation between tract strength and amygdala-FPl functional connectivity during the task\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  }
+ ]
+}

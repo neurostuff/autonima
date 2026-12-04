@@ -1,0 +1,734 @@
+{
+ "pmid": "28039553",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  },
+  {
+   "table_id": "tab2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 28,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 28
+  },
+  {
+   "table_id": "tab3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "28039553-ZXbr2kEwARLZ",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "BPD patients < NPC patients at baseline",
+   "description": "Analysis 28039553-ZXbr2kEwARLZ: BPD patients < NPC patients at baseline\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      11.0,
+      46.0,
+      0.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.89
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "28039553-udmV4tHfn3H5",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "positive association between BPDSI and the magnitude of change in the amygdala rsFC",
+   "description": "Analysis 28039553-udmV4tHfn3H5: positive association between BPDSI and the magnitude of change in the amygdala rsFC\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -25.0,
+      43.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": 0.45
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "28039553-owBZKoNottnC",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "negative association of ITEC with the magnitude of change in the amygdala rsFC",
+   "description": "Analysis 28039553-owBZKoNottnC: negative association of ITEC with the magnitude of change in the amygdala rsFC\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -34.0,
+      -2.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.52
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "28039553-nycjvrmtY355",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "time x group interaction",
+   "description": "Analysis 28039553-nycjvrmtY355: time x group interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -4.0,
+      43.0,
+      -3.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "28039553-nUd9eS4dkjGr",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "NPC",
+   "description": "Analysis 28039553-nUd9eS4dkjGr: NPC\n  Contrast: after > before [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions bilateral amygdalae\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster-level\n  Regions: bilateral amygdalae (defined by prior literature)\n  Task: Rest Task; design: continuous; instructions: Lie still, relax, and keep their eyes open.\n  Participants: n = 39; patients; age mean 28.67, sd 10.7; 39 female, 0 male; Non-patient comparison cohort; Table 1 nevertheless reports Axis I and Axis II disorders, including 13 major depressive disorder cases and 15 avoidant PD cases.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; generalized anxiety disorder; panic disorder (+11 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: two-tailed paired t test; regression analysis to estimate the effect of site on the amygdala rsFC; amygdala seed-based whole-brain correlation approach; terms: time; site; amygdala seed time course\n  Coordinate space: Talairach\n  Reported peaks: 14 (Table tab2)",
+   "n_points": 14,
+   "points": [
+    {
+     "xyz": [
+      11.0,
+      7.0,
+      0.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      19.0,
+      39.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      58.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      29.0,
+      -50.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      10.0,
+      45.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      37.0,
+      24.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      5.0,
+      -35.0,
+      39.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -1.0,
+      -92.0,
+      -6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      -50.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -25.0,
+      -86.0,
+      33.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.4
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -37.0,
+      43.0,
+      21.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -37.0,
+      10.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -25.0,
+      16.0,
+      39.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -43.0,
+      -65.0,
+      9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "28039553-NazHKyVqjiFc",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "BPD",
+   "description": "Analysis 28039553-NazHKyVqjiFc: BPD\n  Contrast: after > before [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions bilateral amygdalae\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster-level\n  Regions: bilateral amygdalae (defined by prior literature)\n  Task: Rest Task; design: continuous; instructions: Lie still, relax, and keep their eyes open.\n  Participants: n = 48; patients; age mean 30.79, sd 9.21; 48 female, 0 male; Heterogeneous clinical sample with prominent depression and substance abuse; comorbid Axis I disorders were not excluded.\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder (+15 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: two-tailed paired t test; regression analysis to estimate the effect of site on the amygdala rsFC; amygdala seed-based whole-brain correlation approach; terms: time; site; amygdala seed time course\n  Coordinate space: Talairach\n  Reported peaks: 12 (Table tab2)",
+   "n_points": 12,
+   "points": [
+    {
+     "xyz": [
+      44.0,
+      -26.0,
+      -6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      47.0,
+      -62.0,
+      0.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      49.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      35.0,
+      4.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -20.0,
+      -14.0,
+      21.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      -8.0,
+      48.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -31.0,
+      10.0,
+      12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -19.0,
+      -56.0,
+      60.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -25.0,
+      -2.0,
+      57.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -31.0,
+      46.0,
+      21.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      -32.0,
+      36.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -61.0,
+      -20.0,
+      24.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.89
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "28039553-PtPneuBUvwTK",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "Conjunction",
+   "description": "Analysis 28039553-PtPneuBUvwTK: Conjunction\n  Contrast: after > before [contrast, between-group]\n  Result: connectivity\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster-level\n  Task: Rest Task; design: continuous; instructions: Lie still, relax, and keep their eyes open.\n  Participants: n = 87; patients; age mean 30.79; 28.67, sd 9.21; 10.7; 87 female, 0 male; Heterogeneous clinical sample with prominent depression and substance abuse; comorbid Axis I disorders were not excluded.; Non-patient comparison cohort; Table 1 nevertheless reports Axis I and Axis II disorders, including 13 major depressive disorder cases and 15 avoidant PD cases.\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder (+15 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: conjunction analysis of the two t-maps; regression analysis to estimate the effect of site on the amygdala rsFC; amygdala seed-based whole-brain correlation approach; terms: time; site; amygdala seed time course\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table tab2)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -34.0,
+      46.0,
+      21.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      7.0,
+      6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.48
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "28039553-p8TnwSU2BPwA",
+   "table_id": "tab3",
+   "table_label": "tab3",
+   "table_caption": "",
+   "name": "Differential changes in the functional connectivity between BPD and NPC after the emotion regulation task",
+   "description": "Analysis 28039553-p8TnwSU2BPwA: Differential changes in the functional connectivity between BPD and NPC after the emotion regulation task\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions bilateral amygdalae\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster-level\n  Regions: bilateral amygdalae (defined by prior literature)\n  Task: Rest Task; design: continuous; instructions: Lie still, relax, and keep their eyes open.\n  Participants: n = 87; patients; age mean 30.79; 28.67, sd 9.21; 10.7; 87 female, 0 male; Heterogeneous clinical sample with prominent depression and substance abuse; comorbid Axis I disorders were not excluded.; Non-patient comparison cohort; Table 1 nevertheless reports Axis I and Axis II disorders, including 13 major depressive disorder cases and 15 avoidant PD cases.\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder (+15 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: two-way mixed ANOVA; regression analysis to estimate the effect of site on the amygdala rsFC; amygdala seed-based whole-brain correlation approach; terms: group; time; site; amygdala seed time course\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table tab3)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      17.0,
+      22.0,
+      60.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 11.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -83.0,
+      30.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 10.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -1.0,
+      -32.0,
+      39.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 14.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      49.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 14.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -16.0,
+      -56.0,
+      63.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 15.08
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -58.0,
+      13.0,
+      21.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 11.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -67.0,
+      -13.0,
+      9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 12.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -61.0,
+      -23.0,
+      -24.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 12.97
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "08f4c5466c730621",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/28039553.analyses.json",
+  "sha256": "c02fdc3e6a182ded"
+ }
+}

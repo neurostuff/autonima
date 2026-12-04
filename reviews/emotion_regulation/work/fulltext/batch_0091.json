@@ -1,0 +1,308 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0091",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0091.out.jsonl",
+ "items": [
+  {
+   "pmid": "27341851",
+   "title": "vlPFC-vmPFC-Amygdala Interactions Underlie Age-Related Differences in Cognitive Regulation of Emotion.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/27341851/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/27341851/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "27341851-zZQY4f7BtmAY",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Neutral > Negative",
+     "description": "Analysis 27341851-zZQY4f7BtmAY: Neutral > Negative\n  Contrast: Neutral; Reactivity/Neutral; Reappraisal/Neutral; Look/Neutral > Negative; Reactivity/Negative; Reappraisal/Negative; Look/Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: NeuroElf AlphaSim joint voxel and extent threshold; p < 0.005; cluster extent 78; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-way ANOVA; robust first-level GLM; terms: mean-centered age; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27341851-zWk56xT5jvR5",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Negative > Neutral",
+     "description": "Analysis 27341851-zWk56xT5jvR5: Negative > Neutral\n  Contrast: Negative; Reactivity/Negative; Reappraisal/Negative; Look/Negative > Neutral; Reactivity/Neutral; Reappraisal/Neutral; Look/Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: NeuroElf AlphaSim joint voxel and extent threshold; p < 0.005; cluster extent 78; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-way ANOVA; robust first-level GLM; terms: mean-centered age; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "27341851-BDtWeESpa6E4",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Neutral > Negative",
+     "description": "Analysis 27341851-BDtWeESpa6E4: Neutral > Negative\n  Contrast: Neutral; Reactivity/Neutral; Reappraisal/Neutral; Look/Neutral > Negative; Reactivity/Negative; Reappraisal/Negative; Look/Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: NeuroElf AlphaSim joint voxel and extent threshold; p < 0.005; cluster extent 78; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-way ANOVA; robust first-level GLM; terms: mean-centered age; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table 1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "27341851-q8gEgbYLMc3z",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "More activation during regulation",
+     "description": "Analysis 27341851-q8gEgbYLMc3z: More activation during regulation\n  Contrast: regulation; Reappraisal/Negative; Reappraisal/Neutral > Reactivity; Reactivity/Negative; Reactivity/Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: NeuroElf AlphaSim joint voxel and extent threshold; p < 0.005; cluster extent 78; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-way ANOVA; robust first-level GLM; terms: mean-centered age; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table 2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "27341851-do8ek7JcC9VW",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "Less activation during regulation",
+     "description": "Analysis 27341851-do8ek7JcC9VW: Less activation during regulation\n  Contrast: Reactivity; Reactivity/Negative; Reactivity/Neutral > regulation; Reappraisal/Negative; Reappraisal/Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: NeuroElf AlphaSim joint voxel and extent threshold; p < 0.005; cluster extent 78; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-way ANOVA; robust first-level GLM; terms: mean-centered age; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "27341851-TMJFDbqTcLyr",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Age predicts less recruitment during reappraisal of negative emotion",
+     "description": "Analysis 27341851-TMJFDbqTcLyr: Age predicts less recruitment during reappraisal of negative emotion\n  Contrast: Reappraisal; Reappraisal/Negative; Reappraisal/Neutral; Negative; Reactivity/Negative; Look/Negative > Reactivity; Reactivity/Negative; Reactivity/Neutral; Neutral; Reappraisal/Neutral; Look/Neutral [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: NeuroElf AlphaSim joint voxel and extent threshold; p < 0.005; cluster extent 78; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-way ANOVA; robust first-level GLM; terms: mean-centered age; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "27341851-3o5ZtqGRMvw3",
+     "table_id": "4",
+     "table_label": "4",
+     "table_caption": "",
+     "name": "Reappraisal/Negative > Reactivity/Negative",
+     "description": "Analysis 27341851-3o5ZtqGRMvw3: Reappraisal/Negative > Reactivity/Negative\n  No features were extracted for this analysis.\n  Reported peaks: 10 (Table 4)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "27341851-oPAWKRTxxEbC",
+     "table_id": "5",
+     "table_label": "5",
+     "table_caption": "",
+     "name": "Amygdala connectivity correlates negatively with age",
+     "description": "Analysis 27341851-oPAWKRTxxEbC: Amygdala connectivity correlates negatively with age\n  Contrast: Reappraisal/Negative > Reactivity/Negative [cross subject regression, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: combined height and extent threshold; p < 0.001; cluster extent 8; cluster-level\n  Regions: left amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: PPI analysis; terms: PPI condition; left amygdala seed signal; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters; age\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 5)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "27341851-QjyrDoFV4npN",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "age x strategy x stimulus valence interaction",
+     "description": "Analysis 27341851-QjyrDoFV4npN: age x strategy x stimulus valence interaction\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: left amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: follow-up correlational analyses; robust first-level GLM; terms: age; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27341851-ZXP9jbN9qMBh",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Reappraisal/Negative > Reactivity/Negative, effect of age on connectivity",
+     "description": "Analysis 27341851-ZXP9jbN9qMBh: Reappraisal/Negative > Reactivity/Negative, effect of age on connectivity\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27341851-4A3JvcqHXZV3",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "PPI with vmPFC seed: Reappraisal/Negative > Reactivity/Negative, effect of age",
+     "description": "Analysis 27341851-4A3JvcqHXZV3: PPI with vmPFC seed: Reappraisal/Negative > Reactivity/Negative, effect of age\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27341851-HbeJY5k4HoRT",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "effect of age on amygdala connectivity during reappraisal of negative stimuli (Reappraisal/Negative > Reactivity/Negative)",
+     "description": "Analysis 27341851-HbeJY5k4HoRT: effect of age on amygdala connectivity during reappraisal of negative stimuli (Reappraisal/Negative > Reactivity/Negative)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27341851-sgLoegAkevGB",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with reappraisal success",
+     "description": "Analysis 27341851-sgLoegAkevGB: positive correlation with reappraisal success\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: whole brain\n  Thresholding: family wise error correction\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain correlational analysis; robust first-level GLM; terms: reappraisal success; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27341851-G2dhMbQREaYU",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with reappraisal success, controlling for age",
+     "description": "Analysis 27341851-G2dhMbQREaYU: positive correlation with reappraisal success, controlling for age\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "27379614",
+   "title": "Affective lability and difficulties with regulation are differentially associated with amygdala and prefrontal response in women with Borderline Personality Disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/27379614/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/27379614/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "27379614-jBHdABzK3Pzr",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "aversive > neutral stimuli",
+     "description": "Analysis 27379614-jBHdABzK3Pzr: aversive > neutral stimuli\n  Contrast: immerse/aversive > immerse/neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Small volume correction using local smoothness and Bonferroni correction over 73 resels; p < 0.0003; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System photographs depicting people; immerse and distance cue words; fixation cross; arrows; instructions: Immerse: imagine standing close to the scene and allow the emotions evoked. Distance: imagine standing further away and focus on the facts rather than emotional details.\n  Participants: n = 60; patients; age mean 28.55, sd 8.97; 60 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID), parts I and II; Zanarini Rating Scale for BPD mean 15.88 (SD 5.65); Hamilton Depression mean 25.65 (SD 9.66); Hamilton Anxiety mean 14.95 (SD 5.70); Global Assessment of Functioning mean 49.88 (SD 6.78).\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; comorbid: bipolar II disorder; Bipolar Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain robust t-test; First-level GLM analyses; terms: trial type; Strategy cue; rating period; active baseline; Motion parameters; high-pass temporal filter parameters\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "27379614-o8wZw9v2QaAs",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "distance/immerse < immerse/aversive",
+     "description": "Analysis 27379614-o8wZw9v2QaAs: distance/immerse < immerse/aversive\n  Contrast: distance/aversive > immerse/aversive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Small volume correction using local smoothness and Bonferroni correction over 73 resels; p < 0.0003; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System photographs depicting people; immerse and distance cue words; fixation cross; arrows; instructions: Immerse: imagine standing close to the scene and allow the emotions evoked. Distance: imagine standing further away and focus on the facts rather than emotional details.\n  Participants: n = 60; patients; age mean 28.55, sd 8.97; 60 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID), parts I and II; Zanarini Rating Scale for BPD mean 15.88 (SD 5.65); Hamilton Depression mean 25.65 (SD 9.66); Hamilton Anxiety mean 14.95 (SD 5.70); Global Assessment of Functioning mean 49.88 (SD 6.78).\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; comorbid: bipolar II disorder; Bipolar Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain robust t-test; First-level GLM analyses; terms: trial type; Strategy cue; rating period; active baseline; Motion parameters; high-pass temporal filter parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27379614-cxFaCLxwfujs",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with affective lability (ALS) for immerse/aversive > immerse/neutral",
+     "description": "Analysis 27379614-cxFaCLxwfujs: positive correlation with affective lability (ALS) for immerse/aversive > immerse/neutral\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27379614-i4zKvoLkujLe",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "ALS correlation with immerse/aversive > immerse/neutral",
+     "description": "Analysis 27379614-i4zKvoLkujLe: ALS correlation with immerse/aversive > immerse/neutral\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27379614-kBLJvf35B4Gu",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive association with DERS in immerse/aversive > immerse/neutral",
+     "description": "Analysis 27379614-kBLJvf35B4Gu: positive association with DERS in immerse/aversive > immerse/neutral\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27379614-XeXs4jozdzRh",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative correlation with DERS scores: distance/aversive > immerse/aversive",
+     "description": "Analysis 27379614-XeXs4jozdzRh: negative correlation with DERS scores: distance/aversive > immerse/aversive\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27379614-VFnHomBtcukd",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "correlation with DERS scores, covarying for Beck Depression Inventory, Hamilton Anxiety scores, and ALS scores",
+     "description": "Analysis 27379614-VFnHomBtcukd: correlation with DERS scores, covarying for Beck Depression Inventory, Hamilton Anxiety scores, and ALS scores\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27379614-LB3jKk3jc9w3",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Immerse/aversive > immerse/neutral",
+     "description": "Analysis 27379614-LB3jKk3jc9w3: Immerse/aversive > immerse/neutral\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-001)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "27379614-tvFAwr7WyBHW",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Immerse/neutral > immerse/aversive",
+     "description": "Analysis 27379614-tvFAwr7WyBHW: Immerse/neutral > immerse/aversive\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-001)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "27379614-tfb5huKCun65",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Distance/aversive > immerse/aversive",
+     "description": "Analysis 27379614-tfb5huKCun65: Distance/aversive > immerse/aversive\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-002)",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "27341851": "3a0657ee133c8692",
+  "27379614": "c50748cb5113d6d1"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0091.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "27341851": "b398f8aa370f9c1e",
+  "27379614": "257699c9a67731ce"
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0140",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0140.out.jsonl",
+ "items": [
+  {
+   "pmid": "32111579",
+   "title": "Transcranial Direct Current Stimulation Over the Prefrontal Cortex in Depression Modulates Cortical Excitability in Emotion Regulation Regions as Measured by Concurrent Functional Magnetic Resonance Imaging: An Exploratory Study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/32111579/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/32111579/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "32111579-Ug9yG8ybRBwf",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "Negative Decrease > Negative Look",
+     "description": "Analysis 32111579-Ug9yG8ybRBwf: Negative Decrease > Negative Look\n  Contrast: negative decrease > negative look [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 64 positive, 64 negative, and 20 neutral photographs from the International Affective Picture System; instructions: Half of positive and negative pictures required cognitive reappraisal to decrease emotional responses; the other half required looking and fully experiencing emotional responses. Neutral pictures required looking only. Decrease...\n  Participants: n = 40; patients and healthy participants; age mean 24.2; 24.0, sd 6.31; 4.38; 28 female, 12 male; DSM-IV; Beck Depression Inventory II; Structural Clinical Interview for DSM-IV II; BDI-II mean 35.40, SD 9.73; moderate to severe MDD.; BDI-II mean 2.20, SD 3.62.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxelwise multiple linear regression; terms: condition; instructions; null events; six motion parameters and their derivatives; eroded cerebrospinal fluid mask signal\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table tbl1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "32111579-DuNDVfLpdZFD",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "Negative Look > Negative Decrease",
+     "description": "Analysis 32111579-DuNDVfLpdZFD: Negative Look > Negative Decrease\n  Contrast: negative look > negative decrease [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 64 positive, 64 negative, and 20 neutral photographs from the International Affective Picture System; instructions: Half of positive and negative pictures required cognitive reappraisal to decrease emotional responses; the other half required looking and fully experiencing emotional responses. Neutral pictures required looking only. Decrease...\n  Participants: n = 40; patients and healthy participants; age mean 24.2; 24.0, sd 6.31; 4.38; 28 female, 12 male; DSM-IV; Beck Depression Inventory II; Structural Clinical Interview for DSM-IV II; BDI-II mean 35.40, SD 9.73; moderate to severe MDD.; BDI-II mean 2.20, SD 3.62.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxelwise multiple linear regression; terms: condition; instructions; null events; six motion parameters and their derivatives; eroded cerebrospinal fluid mask signal\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table tbl1)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "32111579-PFcXvzkzWCo8",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Negative Decrease > Negative Look (Control Subjects)",
+     "description": "Analysis 32111579-PFcXvzkzWCo8: Negative Decrease > Negative Look (Control Subjects)\n  Contrast: negative decrease > negative look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 64 positive, 64 negative, and 20 neutral photographs from the International Affective Picture System; instructions: Half of positive and negative pictures required cognitive reappraisal to decrease emotional responses; the other half required looking and fully experiencing emotional responses. Neutral pictures required looking only. Decrease...\n  Participants: n = 20; healthy participants; age mean 24.0, sd 4.38; 14 female, 6 male; Beck Depression Inventory II; Structural Clinical Interview for DSM-IV II; BDI-II mean 2.20, SD 3.62.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxelwise multiple linear regression; terms: condition; instructions; null events; six motion parameters and their derivatives; eroded cerebrospinal fluid mask signal\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table tbl2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "32111579-bM58voZsQJDy",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Negative Look > Negative Decrease (Control Subjects)",
+     "description": "Analysis 32111579-bM58voZsQJDy: Negative Look > Negative Decrease (Control Subjects)\n  Contrast: negative look > negative decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 64 positive, 64 negative, and 20 neutral photographs from the International Affective Picture System; instructions: Half of positive and negative pictures required cognitive reappraisal to decrease emotional responses; the other half required looking and fully experiencing emotional responses. Neutral pictures required looking only. Decrease...\n  Participants: n = 20; healthy participants; age mean 24.0, sd 4.38; 14 female, 6 male; Beck Depression Inventory II; Structural Clinical Interview for DSM-IV II; BDI-II mean 2.20, SD 3.62.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxelwise multiple linear regression; terms: condition; instructions; null events; six motion parameters and their derivatives; eroded cerebrospinal fluid mask signal\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table tbl2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "32111579-5GnEVwB6eEs2",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Negative Decrease > Negative Look (Patients With MDD)",
+     "description": "Analysis 32111579-5GnEVwB6eEs2: Negative Decrease > Negative Look (Patients With MDD)\n  Contrast: negative decrease > negative look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 64 positive, 64 negative, and 20 neutral photographs from the International Affective Picture System; instructions: Half of positive and negative pictures required cognitive reappraisal to decrease emotional responses; the other half required looking and fully experiencing emotional responses. Neutral pictures required looking only. Decrease...\n  Participants: n = 20; patients; age mean 24.2, sd 6.31; 14 female, 6 male; DSM-IV; Beck Depression Inventory II; Structural Clinical Interview for DSM-IV II; BDI-II mean 35.40, SD 9.73; moderate to severe MDD.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxelwise multiple linear regression; terms: condition; instructions; null events; six motion parameters and their derivatives; eroded cerebrospinal fluid mask signal\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table tbl2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "32111579-fBvX4hRaMiPs",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Negative Look > Negative Decrease (Patients With MDD)",
+     "description": "Analysis 32111579-fBvX4hRaMiPs: Negative Look > Negative Decrease (Patients With MDD)\n  Contrast: negative look > negative decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 64 positive, 64 negative, and 20 neutral photographs from the International Affective Picture System; instructions: Half of positive and negative pictures required cognitive reappraisal to decrease emotional responses; the other half required looking and fully experiencing emotional responses. Neutral pictures required looking only. Decrease...\n  Participants: n = 20; patients; age mean 24.2, sd 6.31; 14 female, 6 male; DSM-IV; Beck Depression Inventory II; Structural Clinical Interview for DSM-IV II; BDI-II mean 35.40, SD 9.73; moderate to severe MDD.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxelwise multiple linear regression; terms: condition; instructions; null events; six motion parameters and their derivatives; eroded cerebrospinal fluid mask signal\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table tbl2)",
+     "n_points": 5
+    }
+   ]
+  },
+  {
+   "pmid": "32116608",
+   "title": "TEAMwork: Testing Emotional Attunement and Mutuality During Parent-Adolescent fMRI.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/32116608/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/32116608/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "32116608-Fkqnrk9MHvDR",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with positive parenting practices (APQ-Pos scale)",
+     "description": "Analysis 32116608-Fkqnrk9MHvDR: positive correlation with positive parenting practices (APQ-Pos scale)\n  Contrast: costly error > both correct [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: AFNI 3dClustSim with -acf; spherical autocorrelation parameters from 3dFWHMx with non-Gaussian filtering; p < 0.005; cluster-level\n  Task: Continuous Performance Task; design: event related; stimuli: Patterns of colored arrows; Feedback messages about both dyad members’ performance; Random 20-letter strings; White screen with black fixation mark; instructions: Complete the task cooperatively with the other dyad member; reconstruct the arrow sequence from memory. Participants were told that an incorrect response by either member would...\n  Participants: n = 25; healthy participants; age mean 42.92, sd 5.73, min 30.0, max 53.0; 23 female, 0 male; Mini International Neuropsychiatric Interview MINI 7.0\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Spearman correlations; general linear regression model; terms: APQ-Pos scores; feedback condition; s-detection trials; pattern display; response period; each run’s signal mean (+2 more)\n  Coordinate space: Talairach\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32116608-kRegD4mjSiRJ",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with positive parenting",
+     "description": "Analysis 32116608-kRegD4mjSiRJ: positive correlation with positive parenting\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32116608-BynrSfbX5hgB",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "adolescents > parents: partner making a costly error",
+     "description": "Analysis 32116608-BynrSfbX5hgB: adolescents > parents: partner making a costly error\n  Contrast: Adolescents; costly error (healthy participants) > Parents; both correct (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: AFNI 3dClustSim with -acf; spherical autocorrelation parameters from 3dFWHMx with non-Gaussian filtering; p < 0.005; cluster-level\n  Task: Continuous Performance Task; design: event related; stimuli: Patterns of colored arrows; Feedback messages about both dyad members’ performance; Random 20-letter strings; White screen with black fixation mark; instructions: Complete the task cooperatively with the other dyad member; reconstruct the arrow sequence from memory. Participants were told that an incorrect response by either member would...\n  Participants: n = 52; healthy participants; age mean 42.92; 14.89, sd 5.73; 0.89, min 30.0; 14.0, max 53.0; 16.0; 38 female, 0 male; Mini International Neuropsychiatric Interview MINI 7.0; MINI KID 7.0\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group comparison; general linear regression model; terms: group; feedback condition; s-detection trials; pattern display; response period; each run’s signal mean (+2 more)\n  Coordinate space: Talairach\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32116608-6GVrJNivnERj",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "males > females: partner making a costly error",
+     "description": "Analysis 32116608-6GVrJNivnERj: males > females: partner making a costly error\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32116608-ZoqCe9CJtQGe",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "correlation between parents and adolescents during costly error trials (with “both correct” trials as a baseline)",
+     "description": "Analysis 32116608-ZoqCe9CJtQGe: correlation between parents and adolescents during costly error trials (with “both correct” trials as a baseline)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "32116608-NjXdqVNEjoUa",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Parents",
+     "description": "Analysis 32116608-NjXdqVNEjoUa: Parents\n  Contrast: costly error > both correct [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim with -acf; spherical autocorrelation parameters from 3dFWHMx with non-Gaussian filtering; p < 0.005; cluster-level\n  Task: Continuous Performance Task; design: event related; stimuli: Patterns of colored arrows; Feedback messages about both dyad members’ performance; Random 20-letter strings; White screen with black fixation mark; instructions: Complete the task cooperatively with the other dyad member; reconstruct the arrow sequence from memory. Participants were told that an incorrect response by either member would...\n  Participants: n = 25; healthy participants; age mean 42.92, sd 5.73, min 30.0, max 53.0; 23 female, 0 male; Mini International Neuropsychiatric Interview MINI 7.0\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Within-group task effects in parents; general linear regression model; terms: feedback condition; s-detection trials; pattern display; response period; each run’s signal mean; linear, quadratic, and cubic signal trends (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 7 (Table t2)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "32116608-u6kyASPhVDje",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Parents (inverse)",
+     "description": "Analysis 32116608-u6kyASPhVDje: Parents (inverse)\n  Contrast: both correct > costly error [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim with -acf; spherical autocorrelation parameters from 3dFWHMx with non-Gaussian filtering; p < 0.005; cluster-level\n  Task: Continuous Performance Task; design: event related; stimuli: Patterns of colored arrows; Feedback messages about both dyad members’ performance; Random 20-letter strings; White screen with black fixation mark; instructions: Complete the task cooperatively with the other dyad member; reconstruct the arrow sequence from memory. Participants were told that an incorrect response by either member would...\n  Participants: n = 25; healthy participants; age mean 42.92, sd 5.73, min 30.0, max 53.0; 23 female, 0 male; Mini International Neuropsychiatric Interview MINI 7.0\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Within-group task effects in parents; general linear regression model; terms: feedback condition; s-detection trials; pattern display; response period; each run’s signal mean; linear, quadratic, and cubic signal trends (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table t2)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "32116608-W69VSbawhXie",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Adolescents",
+     "description": "Analysis 32116608-W69VSbawhXie: Adolescents\n  Contrast: costly error > both correct [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim with -acf; spherical autocorrelation parameters from 3dFWHMx with non-Gaussian filtering; p < 0.005; cluster-level\n  Task: Continuous Performance Task; design: event related; stimuli: Patterns of colored arrows; Feedback messages about both dyad members’ performance; Random 20-letter strings; White screen with black fixation mark; instructions: Complete the task cooperatively with the other dyad member; reconstruct the arrow sequence from memory. Participants were told that an incorrect response by either member would...\n  Participants: n = 27; healthy participants; age mean 14.89, sd 0.89, min 14.0, max 16.0; 15 female, 0 male; MINI KID 7.0\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Within-group task effects in adolescents; general linear regression model; terms: feedback condition; s-detection trials; pattern display; response period; each run’s signal mean; linear, quadratic, and cubic signal trends (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 7 (Table t2)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "32116608-ajXHqTLzFcd2",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Adolescents (inverse)",
+     "description": "Analysis 32116608-ajXHqTLzFcd2: Adolescents (inverse)\n  Contrast: both correct > costly error [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim with -acf; spherical autocorrelation parameters from 3dFWHMx with non-Gaussian filtering; p < 0.005; cluster-level\n  Task: Continuous Performance Task; design: event related; stimuli: Patterns of colored arrows; Feedback messages about both dyad members’ performance; Random 20-letter strings; White screen with black fixation mark; instructions: Complete the task cooperatively with the other dyad member; reconstruct the arrow sequence from memory. Participants were told that an incorrect response by either member would...\n  Participants: n = 27; healthy participants; age mean 14.89, sd 0.89, min 14.0, max 16.0; 15 female, 0 male; MINI KID 7.0\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Within-group task effects in adolescents; general linear regression model; terms: feedback condition; s-detection trials; pattern display; response period; each run’s signal mean; linear, quadratic, and cubic signal trends (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table t2)",
+     "n_points": 6
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "32111579": "e86aa23ace693fee",
+  "32116608": "4559c951cfa433e5"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0140.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "32111579": "862e3cfe2c4086b9",
+  "32116608": "46b0d5fcdd854be0"
+ }
+}

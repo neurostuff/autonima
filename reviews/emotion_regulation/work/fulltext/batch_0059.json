@@ -1,0 +1,254 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0059",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0059.out.jsonl",
+ "items": [
+  {
+   "pmid": "24430617",
+   "title": "Functional overlap of top-down emotion regulation and generation: an fMRI study identifying common neural substrates between cognitive reappraisal and cognitively generated emotions.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24430617/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24430617/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24430617-MNrjCxCTXH5X",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "A. Reappraise > look for only bottom-up trials during the instruction portion of the task",
+     "description": "Analysis 24430617-MNrjCxCTXH5X: A. Reappraise > look for only bottom-up trials during the instruction portion of the task\n  Contrast: reappraise > look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim joint voxel and extent thresholds; p < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Top-down negative sentences; Bottom-up fearful faces; Scrambled faces and sentences; Neutral faces (Tottenham et al., 2009); Colored frame surrounding the neutral face; Fixation cross; instructions: Consider the background information while viewing the neutral face. Respond naturally for the look frame color, or use reappraisal to decrease n...\n  Participants: n = 26; healthy participants; age mean 24.88, sd 5.58, min 18.0, max 35.0; 26 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM (3dDeconvolve); terms: emotion generation; emotion generation/regulation; task part\n  Coordinate space: TAL\n  Reported peaks: 20 (Table table-1)",
+     "n_points": 20
+    },
+    {
+     "analysis_id": "24430617-ZnnbhmEigKJP",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "B. Look > reappraise for only bottom-up trials during the instruction portion of the task",
+     "description": "Analysis 24430617-ZnnbhmEigKJP: B. Look > reappraise for only bottom-up trials during the instruction portion of the task\n  Contrast: look > reappraise [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim joint voxel and extent thresholds; p < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Top-down negative sentences; Bottom-up fearful faces; Scrambled faces and sentences; Neutral faces (Tottenham et al., 2009); Colored frame surrounding the neutral face; Fixation cross; instructions: Consider the background information while viewing the neutral face. Respond naturally for the look frame color, or use reappraisal to decrease n...\n  Participants: n = 26; healthy participants; age mean 24.88, sd 5.58, min 18.0, max 35.0; 26 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM (3dDeconvolve); terms: emotion generation; emotion generation/regulation; task part\n  Coordinate space: TAL\n  Reported peaks: 8 (Table table-1)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "24430617-vDytTiVatSUf",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "A. Top-down > bottom-up for only look trials during the instruction portion of the task",
+     "description": "Analysis 24430617-vDytTiVatSUf: A. Top-down > bottom-up for only look trials during the instruction portion of the task\n  No features were extracted for this analysis.\n  Reported peaks: 23 (Table table-2)",
+     "n_points": 23
+    },
+    {
+     "analysis_id": "24430617-VSBwnYbjfuKb",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "B. Bottom-up > top-down for only look trials during the instruction portion of the task",
+     "description": "Analysis 24430617-VSBwnYbjfuKb: B. Bottom-up > top-down for only look trials during the instruction portion of the task\n  Contrast: bottom-up > top-down [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim joint voxel and extent thresholds; p < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Top-down negative sentences; Bottom-up fearful faces; Scrambled faces and sentences; Neutral faces (Tottenham et al., 2009); Colored frame surrounding the neutral face; Fixation cross; instructions: Consider the background information while viewing the neutral face. Respond naturally for the look frame color, or use reappraisal to decrease n...\n  Participants: n = 26; healthy participants; age mean 24.88, sd 5.58, min 18.0, max 35.0; 26 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM (3dDeconvolve); terms: emotion generation; emotion generation/regulation; task part\n  Coordinate space: TAL\n  Reported peaks: 9 (Table table-2)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "24430617-HAGPfMBM2WJL",
+     "table_id": "table-3",
+     "table_label": "table-3",
+     "table_caption": "",
+     "name": "Table 3 Activations for conjunction of reappraise > look and top-down > bottom-up contrasts during instruction",
+     "description": "Analysis 24430617-HAGPfMBM2WJL: Table 3 Activations for conjunction of reappraise > look and top-down > bottom-up contrasts during instruction\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table table-3)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "24430617-AVezSwZG4VZa",
+     "table_id": "table-4",
+     "table_label": "table-4",
+     "table_caption": "",
+     "name": "Top-down > bottom-up during the background portion of the task, masked with reappraise > look during the instruction portion of the task",
+     "description": "Analysis 24430617-AVezSwZG4VZa: Top-down > bottom-up during the background portion of the task, masked with reappraise > look during the instruction portion of the task\n  No features were extracted for this analysis.\n  Reported peaks: 13 (Table table-4)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "24430617-9MUpkukkJemD",
+     "table_id": "table-5",
+     "table_label": "table-5",
+     "table_caption": "",
+     "name": "reappraise > look and top-down > bottom-up",
+     "description": "Analysis 24430617-9MUpkukkJemD: reappraise > look and top-down > bottom-up\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table table-5)",
+     "n_points": 6
+    }
+   ]
+  },
+  {
+   "pmid": "24468022",
+   "title": "Behavioral and emotional dysregulation trajectories marked by prefrontal-amygdala function in symptomatic youth.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24468022/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24468022/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24468022-ZfmVWMhrYGxr",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "main effect of group",
+     "description": "Analysis 24468022-ZfmVWMhrYGxr: main effect of group\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim; p < 0.01; cluster-level\n  Regions: single large ROI mask (defined by atlas)\n  Task: N-Back Task; design: event related; stimuli: Emotionally salient distracting faces: fearful, happy, and neutral\n  Participants: n = 85; patients and healthy participants; age mean 14.34; 13.71, sd 1.87; 2.02; 39 female, 0 male; Baseline PGBI-10M 8.57 (5.39); nearest-to-scan PGBI-10M 3.00 (3.63); scan-day KDRS 3.92 (5.05), KMRS 2.87 (5.29), SCARED 9.84 (10.07).; Baseline PGBI-10M 18.36 (5.41); nearest-to-scan PGBI-10M 10.55 (6.92); scan-day KDRS 4.86 (4.25), KMRS 7.96 (9.65), SCARED 11.48 (10.31).; The prose reports HC mean...\n  Medical condition: Behavioral and emotional dysregulation\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full-factorial 3-groups × 2-cognitive loads × 3-emotional conditions ANOVA; terms: groups; cognitive loads; emotional conditions\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24468022-Ty36G8ktfsXx",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "main effect of group on functional connectivity between bilateral amygdala and left VLPFC",
+     "description": "Analysis 24468022-Ty36G8ktfsXx: main effect of group on functional connectivity between bilateral amygdala and left VLPFC\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24468022-Fj6sL8A8ZRF4",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "main effect of group on functional connectivity between bilateral amygdala and bilateral dACC",
+     "description": "Analysis 24468022-Fj6sL8A8ZRF4: main effect of group on functional connectivity between bilateral amygdala and bilateral dACC\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "24468022-YMt6dhrkD6d6",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "main effect of group on neural activity across all emotional distracters",
+     "description": "Analysis 24468022-YMt6dhrkD6d6: main effect of group on neural activity across all emotional distracters\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24468022-69dqX5GHPgYc",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Main effect of Group",
+     "description": "Analysis 24468022-69dqX5GHPgYc: Main effect of Group\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim; p < 0.01; cluster-level\n  Regions: single large ROI mask (defined by atlas)\n  Task: N-Back Task; design: event related; stimuli: Emotionally salient distracting faces: fearful, happy, and neutral\n  Participants: n = 85; patients and healthy participants; age mean 14.34; 13.71, sd 1.87; 2.02; 39 female, 0 male; Baseline PGBI-10M 8.57 (5.39); nearest-to-scan PGBI-10M 3.00 (3.63); scan-day KDRS 3.92 (5.05), KMRS 2.87 (5.29), SCARED 9.84 (10.07).; Baseline PGBI-10M 18.36 (5.41); nearest-to-scan PGBI-10M 10.55 (6.92); scan-day KDRS 4.86 (4.25), KMRS 7.96 (9.65), SCARED 11.48 (10.31).; The prose reports HC mean...\n  Medical condition: Behavioral and emotional dysregulation\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-Group × 3-Conditions ANOVA; mixed model; terms: Group; Conditions; age; sex; IQ; scanning site (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24468022-y9nLz4vqTgRp",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "LowD >HighD",
+     "description": "Analysis 24468022-y9nLz4vqTgRp: LowD >HighD\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24468022-fHGEAwgyjjGp",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "LowD>HC",
+     "description": "Analysis 24468022-fHGEAwgyjjGp: LowD>HC\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "24468022-armjghqQCy72",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Main effect of Group",
+     "description": "Analysis 24468022-armjghqQCy72: Main effect of Group\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24468022-s5eC8npjdvck",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "LowD>HighD",
+     "description": "Analysis 24468022-s5eC8npjdvck: LowD>HighD\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24468022-G2HM4VWcpu4g",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Main effect of emotion",
+     "description": "Analysis 24468022-G2HM4VWcpu4g: Main effect of emotion\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions amygdala seed region; target regions bilateral ROI target mask\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim; p < 0.01; cluster-level\n  Regions: bilateral ROI target mask; amygdala seed region (defined by atlas)\n  Task: N-Back Task; design: event related; stimuli: Emotionally salient distracting faces: fearful, happy, and neutral\n  Participants: n = 85; patients and healthy participants; age mean 14.34; 13.71, sd 1.87; 2.02; 39 female, 0 male; Baseline PGBI-10M 8.57 (5.39); nearest-to-scan PGBI-10M 3.00 (3.63); scan-day KDRS 3.92 (5.05), KMRS 2.87 (5.29), SCARED 9.84 (10.07).; Baseline PGBI-10M 18.36 (5.41); nearest-to-scan PGBI-10M 10.55 (6.92); scan-day KDRS 4.86 (4.25), KMRS 7.96 (9.65), SCARED 11.48 (10.31).; The prose reports HC mean...\n  Medical condition: Behavioral and emotional dysregulation\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-Group × 3-PPI full-factorial model; Single subject first level PPI analyses; terms: Group; PPI Conditions; age; sex; IQ; site (+3 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "24468022-svszCeDSAZmo",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Fear>Neutral",
+     "description": "Analysis 24468022-svszCeDSAZmo: Fear>Neutral\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "24430617": "caab028bba574e4b",
+  "24468022": "7dce986d18e60853"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0059.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "24430617": "c068ebc8c1738d26",
+  "24468022": "72dc3930b851f52a"
+ }
+}

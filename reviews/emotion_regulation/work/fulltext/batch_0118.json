@@ -1,0 +1,191 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0118",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0118.out.jsonl",
+ "items": [
+  {
+   "pmid": "30287300",
+   "title": "Training emotion regulation through real-time fMRI neurofeedback of amygdala activity.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/30287300/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/30287300/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "30287300-ta42V9ipyo6z",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Session 1",
+     "description": "Analysis 30287300-ta42V9ipyo6z: Session 1\n  Contrast: Control; regulate (healthy participants) > Feedback; view (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo simulations; p < 0.05; cluster-level\n  Task: Affective Picture Viewing Task; design: block; stimuli: Negative International Affective Pictures System (IAPS) pictures; Color-changing feedback blocks; Fixation cross; Negative emotional pictures; instructions: View the pictures or apply reality checking to regulate emotions. Feedback participants were informed of a 5–6-second delay; Control participants were told the changing color blocks were...\n  Participants: n = 26; healthy participants; age mean 26.67; 27.6, sd 4.8; 7.3, min 21.0; 19.0, max 38.0; 42.0; 13 female, 13 male; Mini Neuropsychiatric Interview (MINI)\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding single-blind\n  Model: random effects group GLM; general linear models; terms: group; session; condition; instruction period and first 10 s of feedback; six head movement regressors\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table tbl2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30287300-hwyWv69p87TN",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Session 4",
+     "description": "Analysis 30287300-hwyWv69p87TN: Session 4\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table tbl2)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "30287300-T2mvfgFNDKwC",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "a) Feedback group — Session 4",
+     "description": "Analysis 30287300-T2mvfgFNDKwC: a) Feedback group — Session 4\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table tbl3)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "30287300-oBcSX2JANSAY",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "a) Feedback group — Session 4 > Session 1",
+     "description": "Analysis 30287300-oBcSX2JANSAY: a) Feedback group — Session 4 > Session 1\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table tbl3)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "30287300-3TPKWyUZ8Uto",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "b) Control group — Session 1",
+     "description": "Analysis 30287300-3TPKWyUZ8Uto: b) Control group — Session 1\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table tbl3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "30287300-Eo7W6BEZjfcv",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "b) Control group — Session 4",
+     "description": "Analysis 30287300-Eo7W6BEZjfcv: b) Control group — Session 4\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table tbl3)",
+     "n_points": 2
+    }
+   ]
+  },
+  {
+   "pmid": "30321093",
+   "title": "Emotion Reactivity and Regulation in Adolescent Girls Following an Interpersonal Rejection.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/30321093/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/30321093/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "30321093-rC8Bmp5xtewR",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "All Reactivity Trials",
+     "description": "Analysis 30321093-rC8Bmp5xtewR: All Reactivity Trials\n  Contrast: All Reactivity Trials; look negative > look neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-level correction in FSL, in combination with FLAME; z < 2.3; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Normed sample of images for youth; instructions: Look at images and allow emotions to unfold naturally on look trials; on decrease trials, imagine the scene as further away, not involving oneself, or involving actors. Choose a strategy before scanning and rate emotional intensity after each stimulus.\n  Participants: n = 31; healthy participants; age mean 12.47, sd 2.2, min 9.0, max 16.0; 33 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding Participants were unaware that the social evaluation and emotion regulation tasks were linked.\n  Model: FLAME stage 1; general linear model (GLM); terms: trial type; instructional cue; rating periods; 6 rigid-body motion regressors; single point outlier regressors\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t1)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "30321093-syV6u67gYRdm",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "All Regulation Trials",
+     "description": "Analysis 30321093-syV6u67gYRdm: All Regulation Trials\n  Contrast: All Regulation Trials; decrease negative > look negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-level correction in FSL, in combination with FLAME; z < 2.3; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Normed sample of images for youth; instructions: Look at images and allow emotions to unfold naturally on look trials; on decrease trials, imagine the scene as further away, not involving oneself, or involving actors. Choose a strategy before scanning and rate emotional intensity after each stimulus.\n  Participants: n = 31; healthy participants; age mean 12.47, sd 2.2, min 9.0, max 16.0; 33 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding Participants were unaware that the social evaluation and emotion regulation tasks were linked.\n  Model: FLAME stage 1; general linear model (GLM); terms: trial type; instructional cue; rating periods; 6 rigid-body motion regressors; single point outlier regressors\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t1)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "30321093-ZADBpbzBQoan",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Reactivity Trials — Run 4 > Run 3",
+     "description": "Analysis 30321093-ZADBpbzBQoan: Reactivity Trials — Run 4 > Run 3\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30321093-CTHUw4ybktnM",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Regulation Trials — Run 4 > Run 3",
+     "description": "Analysis 30321093-CTHUw4ybktnM: Regulation Trials — Run 4 > Run 3\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table t1)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "30321093-BXoXxFjWFEum",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Connectivity During Regulation Trials — Run 4 > Run 3",
+     "description": "Analysis 30321093-BXoXxFjWFEum: Connectivity During Regulation Trials — Run 4 > Run 3\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table t1)",
+     "n_points": 5
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "30287300": "b92d18fc57d33b80",
+  "30321093": "eed93ccf6ce5265c"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0118.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "30287300": "50dffde35472d747",
+  "30321093": "9186bc3d11b4dbb9"
+ }
+}

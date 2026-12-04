@@ -1,0 +1,209 @@
+{
+ "neurostore": {
+  "base_study_id": "4rZSG2nzwFtB",
+  "version_id": "6o8v949Fa4Zr",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:56:22.864827+00:00"
+ },
+ "analyses": [
+  {
+   "key": "gMkYCuKiJQdT",
+   "name": "negative correlation with suppression scores during cognitive reappraisal (reduce vs. maintain)",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      21.0,
+      60.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 26435254-gMkYCuKiJQdT: negative correlation with suppression scores during cognitive reappraisal (reduce vs. maintain)\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "MduX3eKAh9TW",
+   "name": "conjunction of cognitive reappraisal and negative correlation with suppression scores",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      21.0,
+      60.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -0.41,
+       "kind": "correlation"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 26435254-MduX3eKAh9TW: conjunction of cognitive reappraisal and negative correlation with suppression scores\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "StekrxczZvGp",
+   "name": "reduce vs. maintain contrast",
+   "description": null,
+   "table_id": "tbl0005",
+   "points": [
+    {
+     "coordinates": [
+      12.0,
+      54.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.99,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -15.0,
+      45.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.76,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      39.0,
+      12.0,
+      45.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.31,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      18.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.74,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -39.0,
+      27.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.01,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -87.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.63,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      45.0,
+      -63.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.72,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -48.0,
+      63.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.98,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 26435254-StekrxczZvGp: reduce vs. maintain contrast\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table tbl0005)"
+  },
+  {
+   "key": "8bjwEdg2yLXz",
+   "name": "Suppression scores correlated to brain regions recruited by cognitive reappraisal.",
+   "description": null,
+   "table_id": "tbl0010",
+   "points": [
+    {
+     "coordinates": [
+      21.0,
+      16.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -6.22,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      54.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -6.83,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 26435254-8bjwEdg2yLXz: Suppression scores correlated to brain regions recruited by cognitive reappraisal.\n  Contrast: reduce > maintain [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; FDR-corrected p < 0.05; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Thirty pictures from the Native Chinese Affective Picture System (CAPS), selected for valence 2\u20133.5 and arousal 5\u20137; Ten practice images; Reduce and maintain cues; instructions: Reduce negative affect by reappraising the picture or maintain emotional responses without changing them; rate current negative affect after each picture.\n  Participants: n = 29; healthy participants; age mean 22.62, sd 1.59; 15 female, 14 male; Trait anxiety 45.10 \u00b1 8.90; depression 4.45 \u00b1 2.81; ERQ suppression 3.37 \u00b1 1.00; ERQ reappraisal 4.88 \u00b1 0.84.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects analysis; general linear model; terms: ERQ suppression scores; gender; trait anxiety; depression; reappraisal; condition (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0010)"
+  }
+ ]
+}

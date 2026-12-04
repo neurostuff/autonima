@@ -1,0 +1,299 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0126",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0126.out.jsonl",
+ "items": [
+  {
+   "pmid": "31032025",
+   "title": "Sleep restriction caused impaired emotional regulation without detectable brain activation changes-a functional magnetic resonance imaging study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/31032025/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/31032025/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "31032025-7jQgLhJEn9Ho",
+     "table_id": "rsos181704tb2",
+     "table_label": "rsos181704tb2",
+     "table_caption": "",
+     "name": "(a) full stimulus duration",
+     "description": "Analysis 31032025-7jQgLhJEn9Ho: (a) full stimulus duration\n  Contrast: negative; maintain negative > neutral; maintain neutral [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 20; peak-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 negative and 15 neutral pictures selected from IAPS; Instruction arrows; instructions: Always look at the picture. An upward arrow means increase the emotional response, a downward arrow means decrease it, and a rightward arrow means maintain the spontaneous reaction. Rate success after each picture.\n  Participants: n = 81; healthy participants; age min 20.0; 65.0, max 30.0; 75.0; 41 female, 0 male; HADS depression 1.1 ± 1.4; anxiety 2.8 ± 2.4; insomnia severity index 3.6 ± 2.1.; HADS depression 1.2 ± 1.0; anxiety 1.5 ± 1.5; insomnia severity index 2.3 ± 1.6.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding assessor blind\n  Model: one sample t-tests; fixed effects model at first level (one per session); terms: stimulus type; instruction type; Rating events; button presses; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 29 (Table rsos181704tb2)",
+     "n_points": 29
+    },
+    {
+     "analysis_id": "31032025-57PSNt9Je2EN",
+     "table_id": "rsos181704tb2",
+     "table_label": "rsos181704tb2",
+     "table_caption": "",
+     "name": "(b) stimulus modelled with 0 s duration",
+     "description": "Analysis 31032025-57PSNt9Je2EN: (b) stimulus modelled with 0 s duration\n  Contrast: negative; maintain negative > neutral; maintain neutral [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 20; peak-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 negative and 15 neutral pictures selected from IAPS; Instruction arrows; instructions: Always look at the picture. An upward arrow means increase the emotional response, a downward arrow means decrease it, and a rightward arrow means maintain the spontaneous reaction. Rate success after each picture.\n  Participants: n = 81; healthy participants; age min 20.0; 65.0, max 30.0; 75.0; 41 female, 0 male; HADS depression 1.1 ± 1.4; anxiety 2.8 ± 2.4; insomnia severity index 3.6 ± 2.1.; HADS depression 1.2 ± 1.0; anxiety 1.5 ± 1.5; insomnia severity index 2.3 ± 1.6.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding assessor blind\n  Model: one sample t-tests; second model with stimulus events modelled with a duration of 0 s; terms: stimulus type; instruction type; Rating events; button presses; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 30 (Table rsos181704tb2)",
+     "n_points": 30
+    },
+    {
+     "analysis_id": "31032025-THDs88hjvgzP",
+     "table_id": "rsos181704tb3",
+     "table_label": "rsos181704tb3",
+     "table_caption": "",
+     "name": "(a) young",
+     "description": "Analysis 31032025-THDs88hjvgzP: (a) young\n  Contrast: negative; maintain negative > neutral; maintain neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 20; peak-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 negative and 15 neutral pictures selected from IAPS; Instruction arrows; instructions: Always look at the picture. An upward arrow means increase the emotional response, a downward arrow means decrease it, and a rightward arrow means maintain the spontaneous reaction. Rate success after each picture.\n  Participants: n = 47; healthy participants; age min 20.0, max 30.0; 24 female, 0 male; HADS depression 1.1 ± 1.4; anxiety 2.8 ± 2.4; insomnia severity index 3.6 ± 2.1.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding assessor blind\n  Model: one sample t-tests; fixed effects model at first level (one per session); terms: stimulus type; instruction type; Rating events; button presses; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 27 (Table rsos181704tb3)",
+     "n_points": 27
+    },
+    {
+     "analysis_id": "31032025-cz3hoA77cBrp",
+     "table_id": "rsos181704tb3",
+     "table_label": "rsos181704tb3",
+     "table_caption": "",
+     "name": "(b) old",
+     "description": "Analysis 31032025-cz3hoA77cBrp: (b) old\n  Contrast: negative; maintain negative > neutral; maintain neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 20; peak-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 negative and 15 neutral pictures selected from IAPS; Instruction arrows; instructions: Always look at the picture. An upward arrow means increase the emotional response, a downward arrow means decrease it, and a rightward arrow means maintain the spontaneous reaction. Rate success after each picture.\n  Participants: n = 34; healthy participants; age min 65.0, max 75.0; 17 female, 0 male; HADS depression 1.2 ± 1.0; anxiety 1.5 ± 1.5; insomnia severity index 2.3 ± 1.6.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding assessor blind\n  Model: one sample t-tests; fixed effects model at first level (one per session); terms: stimulus type; instruction type; Rating events; button presses; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 29 (Table rsos181704tb3)",
+     "n_points": 29
+    },
+    {
+     "analysis_id": "31032025-avx9q9r8WcBL",
+     "table_id": "rsos181704tb4",
+     "table_label": "rsos181704tb4",
+     "table_caption": "",
+     "name": "Downregulate > maintain (negative), all.",
+     "description": "Analysis 31032025-avx9q9r8WcBL: Downregulate > maintain (negative), all.\n  Contrast: Downregulate; downregulate negative > maintain (negative); maintain negative [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 20; peak-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 negative and 15 neutral pictures selected from IAPS; Instruction arrows; instructions: Always look at the picture. An upward arrow means increase the emotional response, a downward arrow means decrease it, and a rightward arrow means maintain the spontaneous reaction. Rate success after each picture.\n  Participants: n = 72; healthy participants; age min 20.0; 65.0, max 30.0; 75.0; 41 female, 0 male; HADS depression 1.1 ± 1.4; anxiety 2.8 ± 2.4; insomnia severity index 3.6 ± 2.1.; HADS depression 1.2 ± 1.0; anxiety 1.5 ± 1.5; insomnia severity index 2.3 ± 1.6.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding assessor blind\n  Model: one sample t-tests; fixed effects model at first level (one per session); terms: stimulus type; instruction type; Rating events; button presses; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 36 (Table rsos181704tb4)",
+     "n_points": 36
+    },
+    {
+     "analysis_id": "31032025-TDZ36aKiaV79",
+     "table_id": "rsos181704tb5",
+     "table_label": "rsos181704tb5",
+     "table_caption": "",
+     "name": "(a) young",
+     "description": "Analysis 31032025-TDZ36aKiaV79: (a) young\n  Contrast: Downregulate; downregulate negative > maintain; maintain negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 20; peak-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 negative and 15 neutral pictures selected from IAPS; Instruction arrows; instructions: Always look at the picture. An upward arrow means increase the emotional response, a downward arrow means decrease it, and a rightward arrow means maintain the spontaneous reaction. Rate success after each picture.\n  Participants: n = 42; healthy participants; age min 20.0, max 30.0; 24 female, 0 male; HADS depression 1.1 ± 1.4; anxiety 2.8 ± 2.4; insomnia severity index 3.6 ± 2.1.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding assessor blind\n  Model: one sample t-tests; fixed effects model at first level (one per session); terms: stimulus type; instruction type; Rating events; button presses; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 36 (Table rsos181704tb5)",
+     "n_points": 36
+    },
+    {
+     "analysis_id": "31032025-dVMQFbZ2g3bW",
+     "table_id": "rsos181704tb5",
+     "table_label": "rsos181704tb5",
+     "table_caption": "",
+     "name": "(b) old",
+     "description": "Analysis 31032025-dVMQFbZ2g3bW: (b) old\n  Contrast: Downregulate; downregulate negative > maintain; maintain negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 20; peak-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 negative and 15 neutral pictures selected from IAPS; Instruction arrows; instructions: Always look at the picture. An upward arrow means increase the emotional response, a downward arrow means decrease it, and a rightward arrow means maintain the spontaneous reaction. Rate success after each picture.\n  Participants: n = 30; healthy participants; age min 65.0, max 75.0; 17 female, 0 male; HADS depression 1.2 ± 1.0; anxiety 1.5 ± 1.5; insomnia severity index 2.3 ± 1.6.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding assessor blind\n  Model: one sample t-tests; fixed effects model at first level (one per session); terms: stimulus type; instruction type; Rating events; button presses; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table rsos181704tb5)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "31032025-hjXGJwoGUrrg",
+     "table_id": "rsos181704tb6",
+     "table_label": "rsos181704tb6",
+     "table_caption": "",
+     "name": "(a) All",
+     "description": "Analysis 31032025-hjXGJwoGUrrg: (a) All\n  Contrast: Upregulate; upregulate negative > maintain; maintain negative [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 20; peak-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 negative and 15 neutral pictures selected from IAPS; Instruction arrows; instructions: Always look at the picture. An upward arrow means increase the emotional response, a downward arrow means decrease it, and a rightward arrow means maintain the spontaneous reaction. Rate success after each picture.\n  Participants: n = 72; healthy participants; age min 20.0; 65.0, max 30.0; 75.0; 41 female, 0 male; HADS depression 1.1 ± 1.4; anxiety 2.8 ± 2.4; insomnia severity index 3.6 ± 2.1.; HADS depression 1.2 ± 1.0; anxiety 1.5 ± 1.5; insomnia severity index 2.3 ± 1.6.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding assessor blind\n  Model: one sample t-tests; fixed effects model at first level (one per session); terms: stimulus type; instruction type; Rating events; button presses; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table rsos181704tb6)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "31032025-3cKJvZ7ydKeA",
+     "table_id": "rsos181704tb6",
+     "table_label": "rsos181704tb6",
+     "table_caption": "",
+     "name": "(b) Young",
+     "description": "Analysis 31032025-3cKJvZ7ydKeA: (b) Young\n  No features were extracted for this analysis.\n  Reported peaks: 27 (Table rsos181704tb6)",
+     "n_points": 27
+    },
+    {
+     "analysis_id": "31032025-tKcqv9n9QUJj",
+     "table_id": "rsos181704tb6",
+     "table_label": "rsos181704tb6",
+     "table_caption": "",
+     "name": "(c) Older",
+     "description": "Analysis 31032025-tKcqv9n9QUJj: (c) Older\n  Contrast: Upregulate; upregulate negative > maintain; maintain negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 20; peak-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 negative and 15 neutral pictures selected from IAPS; Instruction arrows; instructions: Always look at the picture. An upward arrow means increase the emotional response, a downward arrow means decrease it, and a rightward arrow means maintain the spontaneous reaction. Rate success after each picture.\n  Participants: n = 30; healthy participants; age min 65.0, max 75.0; 17 female, 0 male; HADS depression 1.2 ± 1.0; anxiety 1.5 ± 1.5; insomnia severity index 2.3 ± 1.6.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding assessor blind\n  Model: one sample t-tests; fixed effects model at first level (one per session); terms: stimulus type; instruction type; Rating events; button presses; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table rsos181704tb6)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "31032025-kHqbauCDCDsB",
+     "table_id": "rsos181704tb7",
+     "table_label": "rsos181704tb7",
+     "table_caption": "",
+     "name": "A. Negative > neutral, left amygdala",
+     "description": "Analysis 31032025-kHqbauCDCDsB: A. Negative > neutral, left amygdala\n  Contrast: Negative; maintain negative > neutral; maintain neutral [contrast, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 20; peak-level\n  Regions: left amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 negative and 15 neutral pictures selected from IAPS; Instruction arrows; instructions: Always look at the picture. An upward arrow means increase the emotional response, a downward arrow means decrease it, and a rightward arrow means maintain the spontaneous reaction. Rate success after each picture.\n  Participants: n = 81; healthy participants; age min 20.0; 65.0, max 30.0; 75.0; 41 female, 0 male; HADS depression 1.1 ± 1.4; anxiety 2.8 ± 2.4; insomnia severity index 3.6 ± 2.1.; HADS depression 1.2 ± 1.0; anxiety 1.5 ± 1.5; insomnia severity index 2.3 ± 1.6.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure crossover; blinding assessor blind\n  Model: second GLM analysis; terms: left amygdala PPI contrast; left amygdala BOLD signal; left amygdala respective contrast\n  Coordinate space: MNI\n  Reported peaks: 7 (Table rsos181704tb7)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "31032025-82nrZfTTEnuP",
+     "table_id": "rsos181704tb7",
+     "table_label": "rsos181704tb7",
+     "table_caption": "",
+     "name": "B. Negative > neutral, right amygdala",
+     "description": "Analysis 31032025-82nrZfTTEnuP: B. Negative > neutral, right amygdala\n  Contrast: Negative; maintain negative > neutral; maintain neutral [contrast, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 20; peak-level\n  Regions: right amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 negative and 15 neutral pictures selected from IAPS; Instruction arrows; instructions: Always look at the picture. An upward arrow means increase the emotional response, a downward arrow means decrease it, and a rightward arrow means maintain the spontaneous reaction. Rate success after each picture.\n  Participants: n = 81; healthy participants; age min 20.0; 65.0, max 30.0; 75.0; 41 female, 0 male; HADS depression 1.1 ± 1.4; anxiety 2.8 ± 2.4; insomnia severity index 3.6 ± 2.1.; HADS depression 1.2 ± 1.0; anxiety 1.5 ± 1.5; insomnia severity index 2.3 ± 1.6.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure crossover; blinding assessor blind\n  Model: second GLM analysis; terms: right amygdala PPI contrast; right amygdala BOLD signal; right amygdala respective contrast\n  Coordinate space: MNI\n  Reported peaks: 9 (Table rsos181704tb7)",
+     "n_points": 9
+    }
+   ]
+  },
+  {
+   "pmid": "31057439",
+   "title": "Emotion Processing, Reappraisal, and Craving in Alcohol Dependence: A Functional Magnetic Resonance Imaging Study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/31057439/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/31057439/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "31057439-bt5z27CE6NiS",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Brain Area (attend emotion > neutral)",
+     "description": "Analysis 31057439-bt5z27CE6NiS: Brain Area (attend emotion > neutral)\n  No features were extracted for this analysis.\n  Reported peaks: 12 (Table s1-table-001)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "31057439-zXc5icvRDsHP",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Reappraise > attend",
+     "description": "Analysis 31057439-zXc5icvRDsHP: Reappraise > attend\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-002)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "31057439-EzCX9nJu5uxG",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Attend > reappraise",
+     "description": "Analysis 31057439-EzCX9nJu5uxG: Attend > reappraise\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-002)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31057439-bRA49ZwTyRus",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Pos<alc=neg",
+     "description": "Analysis 31057439-bRA49ZwTyRus: Pos<alc=neg\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31057439-5eSwQYJeJN5R",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Alc<pos=neg",
+     "description": "Analysis 31057439-5eSwQYJeJN5R: Alc<pos=neg\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31057439-tkW4Rf7Lwrdm",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Pos<alc=neg",
+     "description": "Analysis 31057439-tkW4Rf7Lwrdm: Pos<alc=neg\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31057439-bLaV6SF7M2Ho",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Pos>alc=neg",
+     "description": "Analysis 31057439-bLaV6SF7M2Ho: Pos>alc=neg\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-003)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31057439-XKemrJHQLJi7",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Alc<pos<neg",
+     "description": "Analysis 31057439-XKemrJHQLJi7: Alc<pos<neg\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31057439-JeGozEZtuZgo",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Pos > (alc=neu) > Neg",
+     "description": "Analysis 31057439-JeGozEZtuZgo: Pos > (alc=neu) > Neg\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-004)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31057439-n4T5bsMoCaGZ",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Alc < (Neu = neg) < Pos",
+     "description": "Analysis 31057439-n4T5bsMoCaGZ: Alc < (Neu = neg) < Pos\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-004)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31057439-hScQkhVh9GcJ",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "HC > ADP",
+     "description": "Analysis 31057439-hScQkhVh9GcJ: HC > ADP\n  Contrast: HC; alcohol; attend alcohol; positive; attend positive; negative (+1 more) (healthy participants) > ADP; neutral; attend neutral (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 18 negative IAPS images; 18 positive IAPS images; 18 neutral IAPS images; 18 alcohol-related images from Vollstädt-Klein et al. and popular Dutch alcoholic beverages; Visual analogue scale with self-assessment manikins; instructions: Attend: view and identify with the situation in the image. Reappraise: reduce negative feelings by imagining a less n...\n  Participants: n = 75; patients and healthy participants; age mean 41.64; 44.05, sd 8.63; 10.52; 30 female, 48 male; Composite International Diagnostic Interview (CIDI); In treatment for alcohol dependence; sober for at least 3 weeks, confirmed by urine testing on test days.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 × 3 ANOVA; first-level, single-subject, fixed-effects analysis; terms: group; emotion; image condition; Instruction; VAS scoring\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t2)",
+     "n_points": 5
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "31032025": "b6093546d08ed088",
+  "31057439": "eebbe55528b83ee7"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0126.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "31032025": "35de2574d6b5d1fa",
+  "31057439": "299319a4c538e921"
+ }
+}

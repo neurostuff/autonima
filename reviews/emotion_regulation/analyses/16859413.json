@@ -1,0 +1,189 @@
+{
+ "pmid": "16859413",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "t1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "16859413-FjoHaMVX9JCp",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "anticipation/self-distraction < anticipation/no self-distraction",
+   "description": "Analysis 16859413-FjoHaMVX9JCp: anticipation/self-distraction < anticipation/no self-distraction\n  Contrast: anticipation/no self-distraction > anticipation/self-distraction [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 6; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double beeps; Spoken Suppress and Think anything instructions; Electrical painful stimulation to the back of the left or right hand; instructions: Suppress any thought or feeling of anxiety or about the shock; whenever an anxious thought or feeling comes up, quickly think of something else. In the control condition,...\n  Participants: n = 15; healthy participants; age mean 26.0, min 22.0, max 38.0; 8 female, 0 male; Trait and state anxiety scores were 31.8 ± 1.4 and 34.5 ± 1.6 (mean ± SEM), respectively; social desirability scores were 16.9 ± 1.0. All deviated less than one standard deviation from the relevant population norms.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random effects analysis using the general linear model; terms: experimental condition; Anticipation; Self-distraction; temporal profile; Receipt of pain; boxcar regressors (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      6.0,
+      -52.0,
+      76.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.25
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16859413-mS36qqxQxBKP",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "main effect of Anticipation",
+   "description": "Analysis 16859413-mS36qqxQxBKP: main effect of Anticipation\n  Contrast: Anticipation; anticipation/no self-distraction; anticipation/self-distraction > No anticipation; no anticipation/no self-distraction; no anticipation/self-distraction [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 6; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double beeps; Spoken Suppress and Think anything instructions; Electrical painful stimulation to the back of the left or right hand; instructions: Suppress any thought or feeling of anxiety or about the shock; whenever an anxious thought or feeling comes up, quickly think of something else. In the control condition,...\n  Participants: n = 15; healthy participants; age mean 26.0, min 22.0, max 38.0; 8 female, 0 male; Trait and state anxiety scores were 31.8 ± 1.4 and 34.5 ± 1.6 (mean ± SEM), respectively; social desirability scores were 16.9 ± 1.0. All deviated less than one standard deviation from the relevant population norms.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random effects analysis using the general linear model; terms: experimental condition; Anticipation; Self-distraction; temporal profile; Receipt of pain; boxcar regressors (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 4",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      2.0,
+      40.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      14.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      30.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      38.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16859413-aoXvrwYznZm7",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Tonic response Left LPFC",
+   "description": "Analysis 16859413-aoXvrwYznZm7: Tonic response Left LPFC\n  Contrast: Self-distraction; no anticipation/self-distraction; anticipation/self-distraction > No self-distraction; no anticipation/no self-distraction; anticipation/no self-distraction [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 6; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double beeps; Spoken Suppress and Think anything instructions; Electrical painful stimulation to the back of the left or right hand; instructions: Suppress any thought or feeling of anxiety or about the shock; whenever an anxious thought or feeling comes up, quickly think of something else. In the control condition,...\n  Participants: n = 15; healthy participants; age mean 26.0, min 22.0, max 38.0; 8 female, 0 male; Trait and state anxiety scores were 31.8 ± 1.4 and 34.5 ± 1.6 (mean ± SEM), respectively; social desirability scores were 16.9 ± 1.0. All deviated less than one standard deviation from the relevant population norms.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random effects analysis using the general linear model; terms: experimental condition; Anticipation; Self-distraction; temporal profile; Receipt of pain; boxcar regressors (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -56.0,
+      30.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.46
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16859413-FE2tK3NscCct",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Linearly decreasing response",
+   "description": "Analysis 16859413-FE2tK3NscCct: Linearly decreasing response\n  Contrast: Self-distraction; no anticipation/self-distraction; anticipation/self-distraction > No self-distraction; no anticipation/no self-distraction; anticipation/no self-distraction [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 6; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double beeps; Spoken Suppress and Think anything instructions; Electrical painful stimulation to the back of the left or right hand; instructions: Suppress any thought or feeling of anxiety or about the shock; whenever an anxious thought or feeling comes up, quickly think of something else. In the control condition,...\n  Participants: n = 15; healthy participants; age mean 26.0, min 22.0, max 38.0; 8 female, 0 male; Trait and state anxiety scores were 31.8 ± 1.4 and 34.5 ± 1.6 (mean ± SEM), respectively; social desirability scores were 16.9 ± 1.0. All deviated less than one standard deviation from the relevant population norms.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random effects analysis using the general linear model; terms: experimental condition; Anticipation; Self-distraction; temporal profile; Receipt of pain; boxcar regressors (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t1)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      26.0,
+      -26.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      26.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.27
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "ec8def3e5c9fe1f5",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/16859413.analyses.json",
+  "sha256": "e89a7f3ccc2956da"
+ }
+}

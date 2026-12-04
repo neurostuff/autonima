@@ -1,0 +1,128 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0097",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0097.out.jsonl",
+ "items": [
+  {
+   "pmid": "28100219",
+   "title": "Increased amygdala reactivity following early life stress: a potential resilience enhancer role.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/28100219/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/28100219/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "28100219-DcMuen46VyV6",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "sad > neutral mood",
+     "description": "Analysis 28100219-DcMuen46VyV6: sad > neutral mood\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "28100219-oDQwvTuT7SDh",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Left amygdala functional connectivity in early life stress group during sad memory recall",
+     "description": "Analysis 28100219-oDQwvTuT7SDh: Left amygdala functional connectivity in early life stress group during sad memory recall\n  Contrast: sad mood recall > neutral mood recall [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo cluster correction; uncorrected p < 0.005; cluster extent 290; cluster-level\n  Regions: left amygdala (defined by same study analysis)\n  Task: Mood / Emotion Induction; design: block; stimuli: Four autobiographical scripts: two very sad personal experiences and two specific unemotional days; Russia under the Mongolian Yoke, played at half speed; Adagio for Strings; Peer Gynt - The Death of Ase; Adagio in G Minor; Venus, the Bringer of Peace (+1 more); instructions: Read and attempt to re-experience the sadness of the autobiographical eve...\n  Participants: n = 7; healthy participants; DSM-IV; MINI International Neuropsychiatric Interview; Child Abuse and Trauma Scale (CATS); Low levels of ELS; CATS scores in the mild to moderate range.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: generalized psychophysiological interaction (gPPI); terms: task regressor\n  Coordinate space: OTHER\n  Reported peaks: 6 (Table tab2)",
+     "n_points": 6
+    }
+   ]
+  },
+  {
+   "pmid": "28105532",
+   "title": "Machiavellian emotion regulation in a cognitive reappraisal task: An fMRI study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/28105532/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/28105532/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "28105532-7BJm6SSHS4yk",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Group comparison (HM > LM) Down-regulatory reappraisal",
+     "description": "Analysis 28105532-7BJm6SSHS4yk: Group comparison (HM > LM) Down-regulatory reappraisal\n  Contrast: HM; after reappraisal; IAPS2 (healthy participants) > LM; before reappraisal; IAPS1 (healthy participants) [interaction, between-group]\n  Result: contrast\n  Thresholding: Small Volume Correction, pFWE\n  Task: Emotion Regulation Task; design: block; stimuli: 15 IAPS pictures depicting social situations, selected from the Hungarian standardized database; Two titles per picture, selected from the most frequent pilot-study interpretations; Scrambled pictures and meaningless letter strings; instructions: Interpret each picture on the basis of the title, imagining it as a real-life situation, empathizing wit...\n  Participants: n = 38; healthy participants; 21 female, 17 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: independent-sample t tests; first-level, subject-wise analysis using a general linear model; terms: Group; condition\n  Coordinate space: MNI\n  Reported peaks: 3 (Table table-2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "28105532-vYgonvmCxXex",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Group comparison (HM > LM) Up-regulatory reappraisal",
+     "description": "Analysis 28105532-vYgonvmCxXex: Group comparison (HM > LM) Up-regulatory reappraisal\n  Contrast: HM; after reappraisal; IAPS2 (healthy participants) > LM; before reappraisal; IAPS1 (healthy participants) [interaction, between-group]\n  Result: contrast\n  Thresholding: Small Volume Correction, pFWE\n  Task: Emotion Regulation Task; design: block; stimuli: 15 IAPS pictures depicting social situations, selected from the Hungarian standardized database; Two titles per picture, selected from the most frequent pilot-study interpretations; Scrambled pictures and meaningless letter strings; instructions: Interpret each picture on the basis of the title, imagining it as a real-life situation, empathizing wit...\n  Participants: n = 38; healthy participants; 21 female, 17 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: independent-sample t tests; first-level, subject-wise analysis using a general linear model; terms: Group; condition\n  Coordinate space: MNI\n  Reported peaks: 10 (Table table-2)",
+     "n_points": 10
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "28100219": "53bb2f1855a92e9e",
+  "28105532": "c0703bb06fc93358"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0097.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "28100219": "3493cd88c92737ea",
+  "28105532": "5c39a8b597eba9be"
+ }
+}

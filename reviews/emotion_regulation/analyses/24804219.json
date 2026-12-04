@@ -1,0 +1,592 @@
+{
+ "pmid": "24804219",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 17,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 17
+  },
+  {
+   "table_id": "tab2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 11,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 11
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "24804219-7A8WZsdFb4Fb",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "group × reappraisal interaction",
+   "description": "Analysis 24804219-7A8WZsdFb4Fb: group × reappraisal interaction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Extent threshold incorporated into P value to achieve equivalent correction for multiple comparisons.; p < 0.05; cluster extent 5; voxel with extent threshold-level\n  Regions: left inferior frontal gyrus (IFG); bilateral amygdala (defined by same study analysis; atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures System (IAPS); instructions: Attend without altering emotion, immerse by imagining oneself or a loved one in the scene, or detach by viewing the situation as fake or unreal. Keep eyes open and on the pictures; relax during breaks.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV; structured clinical interview; beck depression inventory; self-rating depression scale; Mild to moderate depression; BDI 26.17 (12.65), SDS 64.08 (12.60), HAMD 25.23 (4.97).; BDI 4.27 (4.23), SDS 36.54 (5.74).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design ANOVA; first level analysis; terms: group; reappraisal; emotion; condition; six head motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -48.0,
+      20.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -20.0,
+      -2.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.42
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24804219-EynxgTm8YQvZ",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "attend/positive > detach/positive in control group",
+   "description": "Analysis 24804219-EynxgTm8YQvZ: attend/positive > detach/positive in control group\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -18.0,
+      -4.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.17
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24804219-bVjszP9yaNNm",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "attend/negative > detach/negative in control group",
+   "description": "Analysis 24804219-bVjszP9yaNNm: attend/negative > detach/negative in control group\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -20.0,
+      -10.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.57
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24804219-G5cqwELcNsm5",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "immerse/positive > attend/positive in control group",
+   "description": "Analysis 24804219-G5cqwELcNsm5: immerse/positive > attend/positive in control group\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      22.0,
+      -6.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.56
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24804219-iQauovpWiQ52",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "immerse/negative > attend/negative in control group",
+   "description": "Analysis 24804219-iQauovpWiQ52: immerse/negative > attend/negative in control group\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -18.0,
+      -4.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -4.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.57
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24804219-BnuT5JYgjyPd",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "patients > controls: detach/positive > attend/positive",
+   "description": "Analysis 24804219-BnuT5JYgjyPd: patients > controls: detach/positive > attend/positive\n  Contrast: patients; detach/positive (patients) > controls; attend/positive (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Extent threshold incorporated into P value to achieve equivalent correction for multiple comparisons.; p < 0.05; cluster extent 5; voxel with extent threshold-level\n  Regions: vmPFC; bilateral dlPFC (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures System (IAPS); instructions: Attend without altering emotion, immerse by imagining oneself or a loved one in the scene, or detach by viewing the situation as fake or unreal. Keep eyes open and on the pictures; relax during breaks.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV; structured clinical interview; beck depression inventory; self-rating depression scale; Mild to moderate depression; BDI 26.17 (12.65), SDS 64.08 (12.60), HAMD 25.23 (4.97).; BDI 4.27 (4.23), SDS 36.54 (5.74).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design ANOVA; first level analysis; terms: group; reappraisal; emotion; condition; six head motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -4.0,
+      54.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.61
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24804219-KqDBApVhguti",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "patients > controls: detach/negative > attend/negative",
+   "description": "Analysis 24804219-KqDBApVhguti: patients > controls: detach/negative > attend/negative\n  Contrast: patients; detach/negative (patients) > controls; attend/negative (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Extent threshold incorporated into P value to achieve equivalent correction for multiple comparisons.; p < 0.05; cluster extent 5; voxel with extent threshold-level\n  Regions: vmPFC; bilateral dlPFC (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures System (IAPS); instructions: Attend without altering emotion, immerse by imagining oneself or a loved one in the scene, or detach by viewing the situation as fake or unreal. Keep eyes open and on the pictures; relax during breaks.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV; structured clinical interview; beck depression inventory; self-rating depression scale; Mild to moderate depression; BDI 26.17 (12.65), SDS 64.08 (12.60), HAMD 25.23 (4.97).; BDI 4.27 (4.23), SDS 36.54 (5.74).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design ANOVA; first level analysis; terms: group; reappraisal; emotion; condition; six head motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 4",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      14.0,
+      40.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 1.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      34.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      52.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      10.0,
+      34.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.22
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24804219-fcAJ6JPyEAAT",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "patients > controls: immerse/positive > attend/positive",
+   "description": "Analysis 24804219-fcAJ6JPyEAAT: patients > controls: immerse/positive > attend/positive\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -4.0,
+      56.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.23
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24804219-2mqLXrGGQwif",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "controls > patients: immerse/positive > attend/positive",
+   "description": "Analysis 24804219-2mqLXrGGQwif: controls > patients: immerse/positive > attend/positive\n  Contrast: controls; immerse/positive (healthy participants) > patients; attend/positive (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Extent threshold incorporated into P value to achieve equivalent correction for multiple comparisons.; p < 0.05; cluster extent 5; voxel with extent threshold-level\n  Regions: vmPFC; bilateral dlPFC (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures System (IAPS); instructions: Attend without altering emotion, immerse by imagining oneself or a loved one in the scene, or detach by viewing the situation as fake or unreal. Keep eyes open and on the pictures; relax during breaks.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV; structured clinical interview; beck depression inventory; self-rating depression scale; Mild to moderate depression; BDI 26.17 (12.65), SDS 64.08 (12.60), HAMD 25.23 (4.97).; BDI 4.27 (4.23), SDS 36.54 (5.74).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design ANOVA; first level analysis; terms: group; reappraisal; emotion; condition; six head motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      34.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.02
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24804219-ZDFAxg2jbu8e",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "patients > controls: immerse/negative > attend/negative",
+   "description": "Analysis 24804219-ZDFAxg2jbu8e: patients > controls: immerse/negative > attend/negative\n  Contrast: patients; immerse/negative (patients) > controls; attend/negative (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Extent threshold incorporated into P value to achieve equivalent correction for multiple comparisons.; p < 0.05; cluster extent 5; voxel with extent threshold-level\n  Regions: vmPFC; bilateral dlPFC (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures System (IAPS); instructions: Attend without altering emotion, immerse by imagining oneself or a loved one in the scene, or detach by viewing the situation as fake or unreal. Keep eyes open and on the pictures; relax during breaks.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV; structured clinical interview; beck depression inventory; self-rating depression scale; Mild to moderate depression; BDI 26.17 (12.65), SDS 64.08 (12.60), HAMD 25.23 (4.97).; BDI 4.27 (4.23), SDS 36.54 (5.74).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design ANOVA; first level analysis; terms: group; reappraisal; emotion; condition; six head motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 3",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      40.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      46.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 1.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      10.0,
+      38.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.52
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24804219-JbxSQBVtjGud",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "Control > MDD",
+   "description": "Analysis 24804219-JbxSQBVtjGud: Control > MDD\n  Contrast: Control (healthy participants) > MDD (patients) [contrast, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala seed\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Regions: left amygdala seed (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures System (IAPS); instructions: Attend without altering emotion, immerse by imagining oneself or a loved one in the scene, or detach by viewing the situation as fake or unreal. Keep eyes open and on the pictures; relax during breaks.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV; structured clinical interview; beck depression inventory; self-rating depression scale; Mild to moderate depression; BDI 26.17 (12.65), SDS 64.08 (12.60), HAMD 25.23 (4.97).; BDI 4.27 (4.23), SDS 36.54 (5.74).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level group random-effects analysis; two-sample t test; Psychophysiological Interaction Analysis; terms: group; physiological variable; psychological variable (condition parameter); psychophysiological interaction\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table tab2)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -52.0,
+      -70.0,
+      30.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -18.0,
+      -24.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      18.0,
+      -34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      56.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.89
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24804219-L22o6t3gv5by",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "Control < MDD",
+   "description": "Analysis 24804219-L22o6t3gv5by: Control < MDD\n  Contrast: MDD (patients) > Control (healthy participants) [contrast, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala seed\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Regions: left amygdala seed (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures System (IAPS); instructions: Attend without altering emotion, immerse by imagining oneself or a loved one in the scene, or detach by viewing the situation as fake or unreal. Keep eyes open and on the pictures; relax during breaks.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV; structured clinical interview; beck depression inventory; self-rating depression scale; Mild to moderate depression; BDI 26.17 (12.65), SDS 64.08 (12.60), HAMD 25.23 (4.97).; BDI 4.27 (4.23), SDS 36.54 (5.74).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level group random-effects analysis; two-sample t test; Psychophysiological Interaction Analysis; terms: group; physiological variable; psychological variable (condition parameter); psychophysiological interaction\n  Coordinate space: Talairach\n  Reported peaks: 7 (Table tab2)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      -40.0,
+      -10.0,
+      6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      42.0,
+      32.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      26.0,
+      54.0,
+      32.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      -32.0,
+      62.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -36.0,
+      58.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      10.0,
+      36.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -44.0,
+      50.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 1.97
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "356c94daabac23df",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/24804219.analyses.json",
+  "sha256": "7c34489b7b51f80d"
+ }
+}

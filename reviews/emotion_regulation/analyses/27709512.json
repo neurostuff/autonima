@@ -1,0 +1,644 @@
+{
+ "pmid": "27709512",
+ "tables": [
+  {
+   "table_id": "1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 9,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 9
+  },
+  {
+   "table_id": "2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "s1-table-001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 16,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 16
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "27709512-EvguiXpKnvNA",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "Look aversive minus look neutral: Positive correlation with negative feelings (look aversive minus look neutral)",
+   "description": "Analysis 27709512-EvguiXpKnvNA: Look aversive minus look neutral: Positive correlation with negative feelings (look aversive minus look neutral)\n  Contrast: look aversive > look neutral [cross subject regression, within-group]\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; FWE-corrected p < 0.05; voxel-level\n  Regions: left amygdala; right amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 16 aversive and four neutral pictures on day 1; International Affective Picture System (IAPS) and Internet pictures; German instruction words: increase, decrease, distract, look; instructions: Watch attentively; increase or decrease negative feelings by reappraising the picture, distract by recalling the questionnaire situation, or look natu...\n  Participants: n = 27; healthy participants; age mean 21.59, sd 2.58, min 18.0, max 27.0; 27 female, 0 male; Normal or corrected-to-normal vision; self-reported neurological disorders, mental disorders, and severe medical diseases were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: simple regression analysis; general linear model; terms: day 1 condition; negative feelings (look aversive minus look neutral); instruction on day 1; ratings on day 1; six movement parameters on day 1\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 1)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -27.0,
+      -10.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -1.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.3
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27709512-rksMZQMYxBKi",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "Down-regulation minus look aversive: Positive correlation with negative feelings (down-regulation minus look aversive)",
+   "description": "Analysis 27709512-rksMZQMYxBKi: Down-regulation minus look aversive: Positive correlation with negative feelings (down-regulation minus look aversive)\n  Contrast: down-regulation > look aversive [cross subject regression, within-group]\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; FWE-corrected p < 0.05; voxel-level\n  Regions: left amygdala; right amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 16 aversive and four neutral pictures on day 1; International Affective Picture System (IAPS) and Internet pictures; German instruction words: increase, decrease, distract, look; instructions: Watch attentively; increase or decrease negative feelings by reappraising the picture, distract by recalling the questionnaire situation, or look natu...\n  Participants: n = 27; healthy participants; age mean 21.59, sd 2.58, min 18.0, max 27.0; 27 female, 0 male; Normal or corrected-to-normal vision; self-reported neurological disorders, mental disorders, and severe medical diseases were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: simple regression analysis; general linear model; terms: day 1 condition; negative feelings (look aversive minus down-regulation); instruction on day 1; ratings on day 1; six movement parameters on day 1\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      18.0,
+      -1.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.51
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27709512-q5qkEDmFsxPA",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "Distraction minus look aversive: Positive correlation with negative feelings (distraction minus look aversive)",
+   "description": "Analysis 27709512-q5qkEDmFsxPA: Distraction minus look aversive: Positive correlation with negative feelings (distraction minus look aversive)\n  Contrast: distraction > look aversive [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 16 aversive and four neutral pictures on day 1; International Affective Picture System (IAPS) and Internet pictures; German instruction words: increase, decrease, distract, look; instructions: Watch attentively; increase or decrease negative feelings by reappraising the picture, distract by recalling the questionnaire situation, or look natu...\n  Participants: n = 27; healthy participants; age mean 21.59, sd 2.58, min 18.0, max 27.0; 27 female, 0 male; Normal or corrected-to-normal vision; self-reported neurological disorders, mental disorders, and severe medical diseases were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: simple regression analysis; general linear model; terms: day 1 condition; negative feelings (look aversive minus distraction); instruction on day 1; ratings on day 1; six movement parameters on day 1\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 1)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -3.0,
+      -31.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -1.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.0
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27709512-X4EudXsnSF6M",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "Up-regulation minus look aversive: Positive correlation with negative feelings (up-regulation minus look aversive)",
+   "description": "Analysis 27709512-X4EudXsnSF6M: Up-regulation minus look aversive: Positive correlation with negative feelings (up-regulation minus look aversive)\n  Contrast: up-regulation > look aversive [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 16 aversive and four neutral pictures on day 1; International Affective Picture System (IAPS) and Internet pictures; German instruction words: increase, decrease, distract, look; instructions: Watch attentively; increase or decrease negative feelings by reappraising the picture, distract by recalling the questionnaire situation, or look natu...\n  Participants: n = 27; healthy participants; age mean 21.59, sd 2.58, min 18.0, max 27.0; 27 female, 0 male; Normal or corrected-to-normal vision; self-reported neurological disorders, mental disorders, and severe medical diseases were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: simple regression analysis; general linear model; terms: day 1 condition; negative feelings (up-regulation minus look aversive); instruction on day 1; ratings on day 1; six movement parameters on day 1\n  Coordinate space: MNI\n  Reported peaks: 4 (Table 1)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -30.0,
+      11.0,
+      -23.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      -79.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -1.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -1.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.67
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27709512-sK8hPfJ4FmrS",
+   "table_id": "2",
+   "table_label": "2",
+   "table_caption": "",
+   "name": "Previous down-regulation minus previous distraction",
+   "description": "Analysis 27709512-sK8hPfJ4FmrS: Previous down-regulation minus previous distraction\n  Contrast: previous down-regulation > previous distraction [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; FWE-corrected p < 0.05; voxel-level\n  Regions: left dorsolateral prefrontal cortex (dlPFC); right dorsolateral prefrontal cortex (dlPFC); left ventrolateral prefrontal cortex (vlPFC); right ventrolateral prefrontal cortex (vlPFC) (defined by anatomical a priori)\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures from day 1: 16 aversive and four neutral; Four new aversive and four new neutral pictures; International Affective Picture System (IAPS) and Internet pictures; instructions: Attentively look at the pictures without any specific regulation task.\n  Participants: n = 27; healthy participants; age mean 21.59, sd 2.58, min 18.0, max 27.0; 27 female, 0 male; Normal or corrected-to-normal vision; self-reported neurological disorders, mental disorders, and severe medical diseases were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: day 2 condition; ratings on day 2; six movement parameters on day 2\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 2)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      36.0,
+      59.0,
+      1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -60.0,
+      14.0,
+      7.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.26
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27709512-8hqRSfwEBu9P",
+   "table_id": "3",
+   "table_label": "3",
+   "table_caption": "",
+   "name": "Previous down-regulation minus previous look aversive: Negative correlation with negative feelings (previous down-regulation minus previous look aversive)",
+   "description": "Analysis 27709512-8hqRSfwEBu9P: Previous down-regulation minus previous look aversive: Negative correlation with negative feelings (previous down-regulation minus previous look aversive)\n  Contrast: previous down-regulation > previous look aversive [cross subject regression, within-group]\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; FWE-corrected p < 0.05; voxel-level\n  Regions: vmPFC (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures from day 1: 16 aversive and four neutral; Four new aversive and four new neutral pictures; International Affective Picture System (IAPS) and Internet pictures; instructions: Attentively look at the pictures without any specific regulation task.\n  Participants: n = 27; healthy participants; age mean 21.59, sd 2.58, min 18.0, max 27.0; 27 female, 0 male; Normal or corrected-to-normal vision; self-reported neurological disorders, mental disorders, and severe medical diseases were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: simple regression analysis; general linear model; terms: day 2 condition; negative feelings (previous look aversive minus previous down-regulation); ratings on day 2; six movement parameters on day 2\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      32.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.27
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27709512-eSayEmAftEDy",
+   "table_id": "3",
+   "table_label": "3",
+   "table_caption": "",
+   "name": "Previous distraction minus previous look aversive: Positive correlation with negative feelings (previous distraction minus previous look aversive)",
+   "description": "Analysis 27709512-eSayEmAftEDy: Previous distraction minus previous look aversive: Positive correlation with negative feelings (previous distraction minus previous look aversive)\n  Contrast: previous distraction > previous look aversive [cross subject regression, within-group]\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; FWE-corrected p < 0.05; voxel-level\n  Regions: left amygdala; right amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures from day 1: 16 aversive and four neutral; Four new aversive and four new neutral pictures; International Affective Picture System (IAPS) and Internet pictures; instructions: Attentively look at the pictures without any specific regulation task.\n  Participants: n = 27; healthy participants; age mean 21.59, sd 2.58, min 18.0, max 27.0; 27 female, 0 male; Normal or corrected-to-normal vision; self-reported neurological disorders, mental disorders, and severe medical diseases were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: simple regression analysis; general linear model; terms: day 2 condition; negative feelings (previous look aversive minus previous distraction); ratings on day 2; six movement parameters on day 2\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 3)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -24.0,
+      -1.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      2.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.08
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27709512-EycAW9PjH5iw",
+   "table_id": "s1-table-001",
+   "table_label": "s1-table-001",
+   "table_caption": "",
+   "name": "Look aversive minus look neutral",
+   "description": "Analysis 27709512-EycAW9PjH5iw: Look aversive minus look neutral\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-001)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      -82.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -94.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -46.0,
+      49.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.59
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27709512-czxLLHTXrX3C",
+   "table_id": "s1-table-001",
+   "table_label": "s1-table-001",
+   "table_caption": "",
+   "name": "Distraction minus look aversive",
+   "description": "Analysis 27709512-czxLLHTXrX3C: Distraction minus look aversive\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-001)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      15.0,
+      5.0,
+      67.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.65
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27709512-THmDeBAzEfx6",
+   "table_id": "s1-table-001",
+   "table_label": "s1-table-001",
+   "table_caption": "",
+   "name": "Look aversive minus distraction",
+   "description": "Analysis 27709512-THmDeBAzEfx6: Look aversive minus distraction\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-001)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      30.0,
+      -40.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -58.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -85.0,
+      7.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -10.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.47
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -7.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.12
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27709512-Z65sunNZVpar",
+   "table_id": "s1-table-001",
+   "table_label": "s1-table-001",
+   "table_caption": "",
+   "name": "Down-regulation minus distraction",
+   "description": "Analysis 27709512-Z65sunNZVpar: Down-regulation minus distraction\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-001)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      48.0,
+      -64.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -76.0,
+      13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      17.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -7.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -7.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.04
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27709512-9K2KWfMaZUnw",
+   "table_id": "s1-table-001",
+   "table_label": "s1-table-001",
+   "table_caption": "",
+   "name": "Distraction minus down-regulation",
+   "description": "Analysis 27709512-9K2KWfMaZUnw: Distraction minus down-regulation\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-001)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      63.0,
+      -46.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      41.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.0
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "9af75d233453c6ed",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/27709512.analyses.json",
+  "sha256": "fb6082dd39392dd3"
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0207",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0207.out.jsonl",
+ "items": [
+  {
+   "pmid": "41456358",
+   "title": "Dysregulated emotional interference processing in affective and cognitive control brain regions in insomnia disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/41456358/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/41456358/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "41456358-K79atSgvdVX5",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Group × Attention",
+     "description": "Analysis 41456358-K79atSgvdVX5: Group × Attention\n  No features were extracted for this analysis.\n  Reported peaks: 23 (Table s1-table-001)",
+     "n_points": 23
+    },
+    {
+     "analysis_id": "41456358-V4GP5oh8mhT5",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Group × Emotion",
+     "description": "Analysis 41456358-V4GP5oh8mhT5: Group × Emotion\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-001)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "41456358-MHdvcXyG8nLf",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Attention × Emotion",
+     "description": "Analysis 41456358-MHdvcXyG8nLf: Attention × Emotion\n  No features were extracted for this analysis.\n  Reported peaks: 21 (Table s1-table-001)",
+     "n_points": 21
+    },
+    {
+     "analysis_id": "41456358-9nFv8K66K8SD",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Attention × Emotion × Group",
+     "description": "Analysis 41456358-9nFv8K66K8SD: Attention × Emotion × Group\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-002)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "41456358-teXjFQ3QVGqy",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Main effect of group",
+     "description": "Analysis 41456358-teXjFQ3QVGqy: Main effect of group\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-002)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "41456358-XEVXAQLh2gwV",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Main effect of attention",
+     "description": "Analysis 41456358-XEVXAQLh2gwV: Main effect of attention\n  No features were extracted for this analysis.\n  Reported peaks: 11 (Table s1-table-002)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "41456358-7jbVDc4YwwgT",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Main effect of emotion",
+     "description": "Analysis 41456358-7jbVDc4YwwgT: Main effect of emotion\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-002)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "41456358-DEp4UNLGeF2y",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Attention × Emotion × Group",
+     "description": "Analysis 41456358-DEp4UNLGeF2y: Attention × Emotion × Group\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory (GRF); p < 0.005; cluster-level\n  Task: Conflict/Interference (unspecified); design: event related; stimuli: Grayscale photographs of houses and neutral or fearful faces; Central fixation cross; instructions: Maintain fixation on the central cross and selectively attend to the horizontal or vertical axis according to block instructions; judge whether the two stimuli on the attended axis are identical or different and respond via button...\n  Participants: n = 86; patients and healthy participants; age mean 31.17; 27.19, sd 12.89; 4.24; 62 female, 0 male; International Classification of Sleep Disorders, Third Edition (ICSD-3); PSQI 11.45 ± 2.98; ISI 16.35 ± 4.31; DBAS 100.40 ± 23.66; PSAS_S 17.97 ± 4.73; PSAS_C 26.54 ± 6.14; STAI-T 49.98 ± 7.31; STAI-C 42.56 ± 9.29; SDS 53.52 ± 8.47.; PSQI 3.26 ± 1.58; ISI 3.23 ± 2.02; DBAS 70.40 ± 26.61; PSAS_S 12....\n  Medical condition: primary: insomnia; Sleep Disturbances\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain 2 × 2 × 2 full-factorial analysis of variance (ANOVA); general linear model (GLM); terms: group; attention; emotion; trait anxiety; task-related condition; Six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "41456358-RWmj9vCzeDC4",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Main effect of group",
+     "description": "Analysis 41456358-RWmj9vCzeDC4: Main effect of group\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory (GRF); p < 0.005; cluster-level\n  Task: Conflict/Interference (unspecified); design: event related; stimuli: Grayscale photographs of houses and neutral or fearful faces; Central fixation cross; instructions: Maintain fixation on the central cross and selectively attend to the horizontal or vertical axis according to block instructions; judge whether the two stimuli on the attended axis are identical or different and respond via button...\n  Participants: n = 86; patients and healthy participants; age mean 31.17; 27.19, sd 12.89; 4.24; 62 female, 0 male; International Classification of Sleep Disorders, Third Edition (ICSD-3); PSQI 11.45 ± 2.98; ISI 16.35 ± 4.31; DBAS 100.40 ± 23.66; PSAS_S 17.97 ± 4.73; PSAS_C 26.54 ± 6.14; STAI-T 49.98 ± 7.31; STAI-C 42.56 ± 9.29; SDS 53.52 ± 8.47.; PSQI 3.26 ± 1.58; ISI 3.23 ± 2.02; DBAS 70.40 ± 26.61; PSAS_S 12....\n  Medical condition: primary: insomnia; Sleep Disturbances\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain 2 × 2 × 2 full-factorial analysis of variance (ANOVA); general linear model (GLM); terms: group; attention; emotion; trait anxiety; task-related condition; Six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tbl2)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "41456358-NcetaMAxWgCz",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Main effect of attention",
+     "description": "Analysis 41456358-NcetaMAxWgCz: Main effect of attention\n  Contrast: ignore; ignore-fear; ignore-neutral > attend; attend-fear; attend-neutral [contrast, between-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory (GRF); p < 0.005; cluster-level\n  Task: Conflict/Interference (unspecified); design: event related; stimuli: Grayscale photographs of houses and neutral or fearful faces; Central fixation cross; instructions: Maintain fixation on the central cross and selectively attend to the horizontal or vertical axis according to block instructions; judge whether the two stimuli on the attended axis are identical or different and respond via button...\n  Participants: n = 86; patients and healthy participants; age mean 31.17; 27.19, sd 12.89; 4.24; 62 female, 0 male; International Classification of Sleep Disorders, Third Edition (ICSD-3); PSQI 11.45 ± 2.98; ISI 16.35 ± 4.31; DBAS 100.40 ± 23.66; PSAS_S 17.97 ± 4.73; PSAS_C 26.54 ± 6.14; STAI-T 49.98 ± 7.31; STAI-C 42.56 ± 9.29; SDS 53.52 ± 8.47.; PSQI 3.26 ± 1.58; ISI 3.23 ± 2.02; DBAS 70.40 ± 26.61; PSAS_S 12....\n  Medical condition: primary: insomnia; Sleep Disturbances\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain 2 × 2 × 2 full-factorial analysis of variance (ANOVA); general linear model (GLM); terms: group; attention; emotion; trait anxiety; task-related condition; Six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 11 (Table tbl2)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "41456358-5dUcFRWYsmgu",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Main effect of emotion",
+     "description": "Analysis 41456358-5dUcFRWYsmgu: Main effect of emotion\n  Contrast: neutral; attend-neutral; ignore-neutral > fearful; attend-fear; ignore-fear [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory (GRF); p < 0.005; cluster-level\n  Task: Conflict/Interference (unspecified); design: event related; stimuli: Grayscale photographs of houses and neutral or fearful faces; Central fixation cross; instructions: Maintain fixation on the central cross and selectively attend to the horizontal or vertical axis according to block instructions; judge whether the two stimuli on the attended axis are identical or different and respond via button...\n  Participants: n = 86; patients and healthy participants; age mean 31.17; 27.19, sd 12.89; 4.24; 62 female, 0 male; International Classification of Sleep Disorders, Third Edition (ICSD-3); PSQI 11.45 ± 2.98; ISI 16.35 ± 4.31; DBAS 100.40 ± 23.66; PSAS_S 17.97 ± 4.73; PSAS_C 26.54 ± 6.14; STAI-T 49.98 ± 7.31; STAI-C 42.56 ± 9.29; SDS 53.52 ± 8.47.; PSQI 3.26 ± 1.58; ISI 3.23 ± 2.02; DBAS 70.40 ± 26.61; PSAS_S 12....\n  Medical condition: primary: insomnia; Sleep Disturbances\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain 2 × 2 × 2 full-factorial analysis of variance (ANOVA); general linear model (GLM); terms: group; attention; emotion; trait anxiety; task-related condition; Six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl2)",
+     "n_points": 3
+    }
+   ]
+  },
+  {
+   "pmid": "41556979",
+   "title": "Connectome-based predictive modelling of problematic gaming in youth from the ABCD study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/41556979/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/41556979/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "41556979-XzGbwaU2TgsZ",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive network",
+     "description": "Analysis 41556979-XzGbwaU2TgsZ: positive network\n  Contrast: cross subject regression, within-group\n  Model fit over: whole brain\n  Thresholding: permutation testing; model prediction-level\n  Task: Monetary Incentive Delay Task; stimuli: monetary rewards and losses\n  Participants: n = 1036; age mean 11.95, sd 0.63, min 10.75, max 13.33; 407 female, 629 male; Mean VGAQ score 11.65 (SD 5.76), range 6–36; severity was predicted continuously rather than used to establish a clinical diagnosis.\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: CPM, positive network only; terms: VGAQ scores; age; sex; race/ethnicity; parental marital status; parental education (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "41556979-3wj7D3AdcoGf",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative network",
+     "description": "Analysis 41556979-3wj7D3AdcoGf: negative network\n  Contrast: cross subject regression, within-group\n  Model fit over: whole brain\n  Thresholding: permutation testing; model prediction-level\n  Task: Monetary Incentive Delay Task; stimuli: monetary rewards and losses\n  Participants: n = 1036; age mean 11.95, sd 0.63, min 10.75, max 13.33; 407 female, 629 male; Mean VGAQ score 11.65 (SD 5.76), range 6–36; severity was predicted continuously rather than used to establish a clinical diagnosis.\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: CPM, negative network only; terms: VGAQ scores; age; sex; race/ethnicity; parental marital status; parental education (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "41456358": "37f4ab55e0f47b3c",
+  "41556979": "dc3d6ee7c6f3538f"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0207.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "41456358": "ddf693cc92119b05",
+  "41556979": "891ff71759fd4148"
+ }
+}

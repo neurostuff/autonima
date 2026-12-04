@@ -1,0 +1,264 @@
+{
+ "pmid": "42347783",
+ "tables": [
+  {
+   "table_id": "t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 7,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 7
+  },
+  {
+   "table_id": "t4",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "42347783-tfbGkTqqazEY",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Decrease Negative > Look Negative",
+   "description": "Analysis 42347783-tfbGkTqqazEY: Decrease Negative > Look Negative\n  Contrast: Decrease Negative > Look Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-level correction in FSL; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Similar images normed for children and adolescents; instructions: Look means allow feelings, thoughts, and emotions without trying to change them; Decrease means try to decrease or reduce the emotion. Example reappraisal strategies are provided in the Supplemental Materials.\n  Participants: n = 125; age mean 12.77, sd 1.94, min 9.0, max 17.0; 115 female, 4 male; Recruitment required mental health concerns in the past two years or caregiver-reported prior life stress; these were eligibility criteria, not a uniform diagnosis.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level mixed-effects model; general linear model; terms: threat exposure; deprivation exposure; task condition; 12 motion parameters; High-motion volumes\n  Coordinate space: Montreal Neurological Institute\n  Reported peaks: 6 (Table t3)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      -86.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 8.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      28.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      22.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      58.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      -8.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -10.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.74
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "42347783-6nPnuV9jxPGJ",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Threat",
+   "description": "Analysis 42347783-6nPnuV9jxPGJ: Threat\n  Contrast: Decrease Negative > Look Negative [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-level correction in FSL; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Similar images normed for children and adolescents; instructions: Look means allow feelings, thoughts, and emotions without trying to change them; Decrease means try to decrease or reduce the emotion. Example reappraisal strategies are provided in the Supplemental Materials.\n  Participants: n = 125; age mean 12.77, sd 1.94, min 9.0, max 17.0; 115 female, 4 male; Recruitment required mental health concerns in the past two years or caregiver-reported prior life stress; these were eligibility criteria, not a uniform diagnosis.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level mixed-effects model; general linear model; terms: threat exposure; deprivation exposure; task condition; 12 motion parameters; High-motion volumes\n  Coordinate space: Montreal Neurological Institute\n  Reported peaks: 1 (Table t3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      58.0,
+      -54.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.33
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "42347783-tzGNJ3QqXVLj",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "(Amygdala x Decrease Negative) > (Amygdala x Look Negative) — Emotional awareness",
+   "description": "Analysis 42347783-tzGNJ3QqXVLj: (Amygdala x Decrease Negative) > (Amygdala x Look Negative) — Emotional awareness\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t4)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -14.0,
+      -34.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      54.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      60.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.18
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "42347783-6KBLR9oH4otj",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "(Amygdala x Decrease Negative) > (Amygdala x Look Negative) — Emotional awareness x threat, controlling for deprivation",
+   "description": "Analysis 42347783-6KBLR9oH4otj: (Amygdala x Decrease Negative) > (Amygdala x Look Negative) — Emotional awareness x threat, controlling for deprivation\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t4)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -32.0,
+      44.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      58.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.97
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "162231cc50da9629",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/42347783.analyses.json",
+  "sha256": "f614b586cfb1192d"
+ }
+}

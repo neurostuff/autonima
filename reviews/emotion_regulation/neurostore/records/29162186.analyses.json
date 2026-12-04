@@ -1,0 +1,107 @@
+{
+ "neurostore": {
+  "base_study_id": "sHeq9GFC79Hh",
+  "version_id": "dssdhUmyGk8Q",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:25:55.804858+00:00"
+ },
+ "analyses": [
+  {
+   "key": "YucgWSZmuhEb",
+   "name": "negative correlation with ELS severity, controlling for chronological age",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      18.0,
+      -72.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.95,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29162186-YucgWSZmuhEb: negative correlation with ELS severity, controlling for chronological age\n  Contrast: positive/label; negative/label > positive/match; negative/match [cross subject regression, between-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based correction (Worsley, 2001); Z < 2.3; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: NimStim facial displays from ten actors, five female and five male; Positive displays: happy, excited, surprised, calm; Negative displays: sad, angry, fearful; Shapes; instructions: For label conditions, indicate whether the appropriate label is at the bottom left or bottom right; for match conditions, indicate whether the top target is more similar...\n  Participants: n = 137; age mean 12.018; 11.146, sd 0.925; 1.033; 78 female, 59 male; ELS severity 6.864 (SD 5.265); YSR Internalizing Problems 11.220 (SD 8.413).; ELS severity 5.987 (SD 4.768); YSR Internalizing Problems 13.150 (SD 10.276).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding assessor blind\n  Model: whole-brain correlational analyses; fixed-effects model; voxel-wise general linear model; terms: ELS severity; chronological age; block condition; temporal derivatives; Twelve motion correction parameters; excessive motion indicator\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "85nhesAyUujG",
+   "name": "males > females, controlling for chronological age",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      -70.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.38,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29162186-85nhesAyUujG: males > females, controlling for chronological age\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "8eykEMYXnZyb",
+   "name": "ELS x sex interaction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -36.0,
+      48.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.8,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      44.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.1,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      -72.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.18,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29162186-8eykEMYXnZyb: ELS x sex interaction\n  Contrast: positive/label; negative/label > positive/match; negative/match [interaction, between-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based correction (Worsley, 2001); Z < 2.3; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: NimStim facial displays from ten actors, five female and five male; Positive displays: happy, excited, surprised, calm; Negative displays: sad, angry, fearful; Shapes; instructions: For label conditions, indicate whether the appropriate label is at the bottom left or bottom right; for match conditions, indicate whether the top target is more similar...\n  Participants: n = 137; age mean 12.018; 11.146, sd 0.925; 1.033; 78 female, 59 male; ELS severity 6.864 (SD 5.265); YSR Internalizing Problems 11.220 (SD 8.413).; ELS severity 5.987 (SD 4.768); YSR Internalizing Problems 13.150 (SD 10.276).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding assessor blind\n  Model: whole brain interaction model; fixed-effects model; voxel-wise general linear model; terms: ELS severity; sex; ELS severity \u00d7 sex; chronological age; block condition; temporal derivatives (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 3"
+  }
+ ]
+}

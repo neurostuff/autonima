@@ -1,0 +1,204 @@
+{
+ "neurostore": {
+  "base_study_id": "VLwMSKVNc6Fo",
+  "version_id": "tmBcDyVkJDuK",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:55:29.776484+00:00"
+ },
+ "analyses": [
+  {
+   "key": "kHbjn9aXfyNq",
+   "name": "AttendNegative > AttendNeutral, placebo-treated > ABM-treated",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -16.0,
+      36.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.86,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31397551-kHbjn9aXfyNq: AttendNegative > AttendNeutral, placebo-treated > ABM-treated\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "m623kaHAafc4",
+   "name": "ABM < placebo: AttendNegative > AttendNeutral",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -18.0,
+      -6.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.89,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      0.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.55,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31397551-m623kaHAafc4: ABM < placebo: AttendNegative > AttendNeutral\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "HE48RpL5ozmW",
+   "name": "RegulateNegative > AttendNegative",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -30.0,
+      -2.0,
+      -54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.5,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      60.0,
+      26.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.48,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31397551-HE48RpL5ozmW: RegulateNegative > AttendNegative\n  Contrast: RegulateNegative > AttendNegative [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: small volume correction (SVC); z < 2.3; cluster-level\n  Regions: predefined emotion regulation circuitry (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Emotional Picture Set; instructions: Attend or Regulate; downregulate emotional responses using reappraisal or allow attention to the pictures without trying to influence emotional reactions. Rate emotional intensity after each image.\n  Participants: n = 134; patients; age mean 39.09; 39.65, sd 12.8; 13.54; 91 female, 0 male; DSM 296.30\u2013296.36 recurrent/ICD-10 F33.x; Mini International Neuropsychiatric Interview (MINI 6.0.0); Mean 4.79 \u00b1 7.56 major depressive episodes; baseline HAM-D 9.56 \u00b1 6.38 and BDI-II 17.12 \u00b1 11.62.; Mean 4.48 \u00b1 5.30 major depressive episodes; baseline HAM-D 7.53 \u00b1 4.69 and BDI-II 12.09 \u00b1 8.66.\n  Medical condition: Recurrent major depressive disorder, previously treated, with residual symptoms\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding assessor blind\n  Model: second-level analysis; intermediate fixed-effect model; time-series statistical analysis using FILM; terms: intervention; baseline HAM-D; experimental condition; physiologic noise from pulse and respiration\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "eS5QRYuy7RyS",
+   "name": "AttendNegative > RegulateNegative",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -18.0,
+      0.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.93,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      -2.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.05,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31397551-eS5QRYuy7RyS: AttendNegative > RegulateNegative\n  Contrast: AttendNegative > RegulateNegative [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: small volume correction (SVC); z < 2.3; cluster-level\n  Regions: predefined emotion regulation circuitry (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Emotional Picture Set; instructions: Attend or Regulate; downregulate emotional responses using reappraisal or allow attention to the pictures without trying to influence emotional reactions. Rate emotional intensity after each image.\n  Participants: n = 134; patients; age mean 39.09; 39.65, sd 12.8; 13.54; 91 female, 0 male; DSM 296.30\u2013296.36 recurrent/ICD-10 F33.x; Mini International Neuropsychiatric Interview (MINI 6.0.0); Mean 4.79 \u00b1 7.56 major depressive episodes; baseline HAM-D 9.56 \u00b1 6.38 and BDI-II 17.12 \u00b1 11.62.; Mean 4.48 \u00b1 5.30 major depressive episodes; baseline HAM-D 7.53 \u00b1 4.69 and BDI-II 12.09 \u00b1 8.66.\n  Medical condition: Recurrent major depressive disorder, previously treated, with residual symptoms\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding assessor blind\n  Model: second-level analysis; intermediate fixed-effect model; time-series statistical analysis using FILM; terms: intervention; baseline HAM-D; experimental condition; physiologic noise from pulse and respiration\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "PkJbNq6ZEu7G",
+   "name": "interaction between passive viewing of negative images (AttendNegative > AttendNeutral), the intervention and the degree of attentional bias change",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      54.0,
+      -24.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.05,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      0.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.44,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31397551-PkJbNq6ZEu7G: interaction between passive viewing of negative images (AttendNegative > AttendNeutral), the intervention and the degree of attentional bias change\n  Contrast: AttendNegative > ABM; AttendNeutral [interaction, between-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster significance; z < 2.3; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Emotional Picture Set; instructions: Attend or Regulate; downregulate emotional responses using reappraisal or allow attention to the pictures without trying to influence emotional reactions. Rate emotional intensity after each image.\n  Participants: n = 134; patients; age mean 39.09; 39.65, sd 12.8; 13.54; 91 female, 0 male; DSM 296.30\u2013296.36 recurrent/ICD-10 F33.x; Mini International Neuropsychiatric Interview (MINI 6.0.0); Mean 4.79 \u00b1 7.56 major depressive episodes; baseline HAM-D 9.56 \u00b1 6.38 and BDI-II 17.12 \u00b1 11.62.; Mean 4.48 \u00b1 5.30 major depressive episodes; baseline HAM-D 7.53 \u00b1 4.69 and BDI-II 12.09 \u00b1 8.66.\n  Medical condition: Recurrent major depressive disorder, previously treated, with residual symptoms\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding assessor blind\n  Model: interaction analysis; intermediate fixed-effect model; time-series statistical analysis using FILM; terms: intervention; degree of attentional bias change; attentional bias change \u00d7 intervention; experimental condition; physiologic noise from pulse and respiration\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "3hRHcSU9iaRT",
+   "name": "interaction between passive viewing (AttendNegative > AttendNeutral), the intervention and the degree of symptom change (HAM-D)",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      50.0,
+      -10.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.28,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31397551-3hRHcSU9iaRT: interaction between passive viewing (AttendNegative > AttendNeutral), the intervention and the degree of symptom change (HAM-D)\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  }
+ ]
+}

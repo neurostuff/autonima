@@ -1,0 +1,1253 @@
+{
+ "pmid": "27091455",
+ "tables": [
+  {
+   "table_id": "html-table-3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 7,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 7
+  },
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  },
+  {
+   "table_id": "s1-table-007",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 67,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 67
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "27091455-bUiGxx4AeRZm",
+   "table_id": "html-table-3",
+   "table_label": "html-table-3",
+   "table_caption": "",
+   "name": "BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] masked by BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] > BPD-C [t 1 (MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)]",
+   "description": "Analysis 27091455-bUiGxx4AeRZm: BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] masked by BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] > BPD-C [t 1 (MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)]\n  Contrast: BPD + DBT; t1; memorize; MEMORIZE-NEGATIVE; MEMORIZE-NEUTRAL; negative (+1 more) (patients) > BPD-C; t2; view; VIEW-NEGATIVE; VIEW-NEUTRAL; neutral (+1 more) (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: Five consonants, e.g. XZKVT; International Affective Picture System; Emotional Picture Set; Probe letters and O response cue; instructions: Look at or memorize five consonants; in MEMORIZE indicate whether the probe letter appeared in the preceding string, and in VIEW press the indicated button as fast as possible.\n  Participants: n = 46; patients; age mean 28.17; 25.73, sd 7.47; 5.9; 46 female, 0 male; DSM-IV; International Personality Disorder Examination (IPDE); Mean number of Axis I comorbidities 1.68 (SD 1.12).; Mean number of Axis I comorbidities 1.93 (SD 0.96).\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: full factorial model; general linear model (GLM) per time point; terms: Group; Time; Task; Valence; experimental condition; probe types (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table html-table-3)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      51.0,
+      -55.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      63.0,
+      -52.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -60.0,
+      -55.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.45
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27091455-pqXLsQVgmpqi",
+   "table_id": "html-table-3",
+   "table_label": "html-table-3",
+   "table_caption": "",
+   "name": "BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] masked by BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] > HC [t 1 (MEMORIZE-VIEW) - t 2 (MEMORIZE-VIEW)]",
+   "description": "Analysis 27091455-pqXLsQVgmpqi: BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] masked by BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] > HC [t 1 (MEMORIZE-VIEW) - t 2 (MEMORIZE-VIEW)]\n  Contrast: BPD + DBT; t1; memorize; MEMORIZE-NEGATIVE; MEMORIZE-NEUTRAL; negative (+1 more) (patients) > HC; t2; view; VIEW-NEGATIVE; VIEW-NEUTRAL; neutral (+1 more) (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: Five consonants, e.g. XZKVT; International Affective Picture System; Emotional Picture Set; Probe letters and O response cue; instructions: Look at or memorize five consonants; in MEMORIZE indicate whether the probe letter appeared in the preceding string, and in VIEW press the indicated button as fast as possible.\n  Participants: n = 53; patients and healthy participants; age mean 28.17; 27.95, sd 7.47; 8.34; 53 female, 0 male; DSM-IV; International Personality Disorder Examination (IPDE); Structured Clinical Interview for DSM-IV (SCID-I); Mean number of Axis I comorbidities 1.68 (SD 1.12).\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: full factorial model; general linear model (GLM) per time point; terms: Group; Time; Task; Valence; experimental condition; probe types (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table html-table-3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      63.0,
+      -52.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.74
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27091455-529nmx5xXCBd",
+   "table_id": "html-table-3",
+   "table_label": "html-table-3",
+   "table_caption": "",
+   "name": "DBT responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)] masked by DBT responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)] > DBT non-responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)]",
+   "description": "Analysis 27091455-529nmx5xXCBd: DBT responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)] masked by DBT responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)] > DBT non-responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)]\n  Contrast: DBT responders; t2; memorize; MEMORIZE-NEGATIVE; MEMORIZE-NEUTRAL; negative (+1 more) (patients) > DBT non-responders; t1; view; VIEW-NEGATIVE; VIEW-NEUTRAL; neutral (+1 more) (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: Five consonants, e.g. XZKVT; International Affective Picture System; Emotional Picture Set; Probe letters and O response cue; instructions: Look at or memorize five consonants; in MEMORIZE indicate whether the probe letter appeared in the preceding string, and in VIEW press the indicated button as fast as possible.\n  Participants: n = 31; patients; DSM-IV; International Personality Disorder Examination (IPDE); Zanarini Rating Scale for borderline personality disorder (ZAN-BPD); ΔZAN-BPD = -12.00 ± 5.72 SD.; ΔZAN-BPD = -1.13 ± 2.97 SD.\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: Responder analysis; general linear model (GLM) per time point; terms: DBT response group; Time; Task; Valence; experimental condition; probe types (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table html-table-3)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      6.0,
+      -58.0,
+      -38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      35.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      23.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.25
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27091455-Qw2UYu4zDH2J",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "correlation with symptom severity (BSL, ZAN-BPD, DERS)",
+   "description": "Analysis 27091455-Qw2UYu4zDH2J: correlation with symptom severity (BSL, ZAN-BPD, DERS)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      63.0,
+      -52.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": 0.412
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27091455-cXEUxY4QsfgT",
+   "table_id": "s1-table-007",
+   "table_label": "s1-table-007",
+   "table_caption": "",
+   "name": "VIEW negative > VIEW neutral",
+   "description": "Analysis 27091455-cXEUxY4QsfgT: VIEW negative > VIEW neutral\n  No features were extracted for this analysis.\n  Reported peaks: 14 (Table s1-table-007)",
+   "n_points": 14,
+   "points": [
+    {
+     "xyz": [
+      54.0,
+      -73.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 7.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -67.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 7.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      -52.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 7.4
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      50.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      62.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      56.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      62.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      17.0,
+      67.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      17.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      38.0,
+      55.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      66.0,
+      -25.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      63.0,
+      -25.0,
+      49.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -63.0,
+      -28.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -60.0,
+      -28.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.24
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27091455-LFc3AoeCNSSa",
+   "table_id": "s1-table-007",
+   "table_label": "s1-table-007",
+   "table_caption": "",
+   "name": "MEMORIZE negative > VIEW negative",
+   "description": "Analysis 27091455-LFc3AoeCNSSa: MEMORIZE negative > VIEW negative\n  No features were extracted for this analysis.\n  Reported peaks: 22 (Table s1-table-007)",
+   "n_points": 22,
+   "points": [
+    {
+     "xyz": [
+      -9.0,
+      5.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      11.0,
+      13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      17.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -43.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -55.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -61.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -46.0,
+      49.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      -55.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -55.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -28.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      -19.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -67.0,
+      -50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      35.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      44.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      56.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      26.0,
+      1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -58.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -40.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      -64.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -64.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      50.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      2.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.35
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27091455-hJo63GnRMuNq",
+   "table_id": "s1-table-007",
+   "table_label": "s1-table-007",
+   "table_caption": "",
+   "name": "VIEW negative > MEMORIZE negative",
+   "description": "Analysis 27091455-hJo63GnRMuNq: VIEW negative > MEMORIZE negative\n  No features were extracted for this analysis.\n  Reported peaks: 31 (Table s1-table-007)",
+   "n_points": 31,
+   "points": [
+    {
+     "xyz": [
+      57.0,
+      -61.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -82.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -40.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      47.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      53.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      35.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -34.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.38
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -79.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -46.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      62.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      38.0,
+      55.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      65.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -82.0,
+      -35.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -73.0,
+      -44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      69.0,
+      -25.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      5.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -4.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      20.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -43.0,
+      -44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      35.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      32.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -55.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -52.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -49.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -79.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -46.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -55.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -40.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      38.0,
+      55.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      29.0,
+      61.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      35.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.47
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "0d117e76ba90b9da",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/27091455.analyses.json",
+  "sha256": "d2827419915ddec4"
+ }
+}

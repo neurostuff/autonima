@@ -1,0 +1,324 @@
+{
+ "pmid": "26639452",
+ "tables": [
+  {
+   "table_id": "t0015",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  },
+  {
+   "table_id": "t0020",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 12,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 12
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "26639452-eQVCTP9E7Uid",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "F>R (NG)",
+   "description": "Analysis 26639452-eQVCTP9E7Uid: F>R (NG)\n  Contrast: depressed group; F-NG; Forget-Negative (F-NG) (patients) > control group; R-NG; Remember-Negative (R-NG) (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: topological FDR; cluster-level\n  Task: Directed Forgetting Task; design: event related; stimuli: 120 negative and 120 neutral two-character Chinese adjective words; Remember and forget memory cues; Ready prompt and fixation; instructions: Remember or forget the previously presented word according to the memory cue. During the test, press one button for previously presented words irrespective of F or R instruction, and another for new w...\n  Participants: n = 32; patients and healthy participants; age mean 32.0; 30.0, sd 8.24; 8.98; 19 female, 13 male; Diagnostic and Statistical Manual of Mental Disorder-IV; Acute episode; HRSD 21.3±5.4; BDI 16.8±8.7.; HRSD 2.6±1.4; BDI 5.5±4.1.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random-effect analysis; General Linear Model; terms: group; instruction × valence; six head motion parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t0015)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      66.0,
+      -33.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      -66.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.47
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      21.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      42.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      24.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.45
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26639452-6BKEW5aJK969",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "TBF-F>TBR-F (NG)",
+   "description": "Analysis 26639452-6BKEW5aJK969: TBF-F>TBR-F (NG)\n  Contrast: depressed group; TBF-F (patients) > control group; TBR-F (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 20; voxel-level\n  Task: Directed Forgetting Task; design: event related; stimuli: 120 negative and 120 neutral two-character Chinese adjective words; Remember and forget memory cues; Ready prompt and fixation; instructions: Remember or forget the previously presented word according to the memory cue. During the test, press one button for previously presented words irrespective of F or R instruction, and another for new w...\n  Participants: n = 32; patients and healthy participants; age mean 32.0; 30.0, sd 8.24; 8.98; 19 female, 13 male; Diagnostic and Statistical Manual of Mental Disorder-IV; Acute episode; HRSD 21.3±5.4; BDI 16.8±8.7.; HRSD 2.6±1.4; BDI 5.5±4.1.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Two-sample T-test; subsequent memory scoring; terms: group; subsequent memory for negative words; subsequent memory for neutral words\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t0015)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -60.0,
+      24.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      30.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -84.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.0
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26639452-r27UkRwm8HZq",
+   "table_id": "t0020",
+   "table_label": "t0020",
+   "table_caption": "",
+   "name": "Control>depressed patient",
+   "description": "Analysis 26639452-r27UkRwm8HZq: Control>depressed patient\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table t0020)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -57.0,
+      -48.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      27.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      9.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -78.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      -57.0,
+      45.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26639452-Hdsk85dcDAxM",
+   "table_id": "t0020",
+   "table_label": "t0020",
+   "table_caption": "",
+   "name": "Depressed patient>control",
+   "description": "Analysis 26639452-Hdsk85dcDAxM: Depressed patient>control\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table t0020)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      -33.0,
+      24.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      63.0,
+      -36.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      -12.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      30.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      36.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      12.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -72.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "e227c120a8ad7980",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/26639452.analyses.json",
+  "sha256": "a865e5b88eb0e562"
+ }
+}

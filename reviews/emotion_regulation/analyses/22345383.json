@@ -1,0 +1,428 @@
+{
+ "pmid": "22345383",
+ "tables": [
+  {
+   "table_id": "1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 7,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 7
+  },
+  {
+   "table_id": "2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "4",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "22345383-sqYixZ8nApLs",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "L′/L′>S′/S′",
+   "description": "Analysis 22345383-sqYixZ8nApLs: L′/L′>S′/S′\n  Contrast: L′/L′; negative look (healthy participants) > S′/S′; neutral look (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using the cluster threshold estimator plug-in for Brain Voyager QX; p < 0.01; cluster extent 9; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 108 high-arousing, negatively valenced photos from the International Affective Picture Database (IAPS); 36 neutral photos from the International Affective Picture Database (IAPS); instructions: Use cognitive reappraisal to down- or upregulate emotional responses to negative pictures, or passively view negative or neutral pictures without reappraisal...\n  Participants: n = 30; healthy participants; age mean 20.0; 20.9, sd 1.6; 1.5; BDI mean 4.4 (SD 4.1).; BDI mean 3.1 (SD 2.6).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain, voxel-wise random effects (RFX) ANOVA; GLM; terms: Genotype; Condition\n  Coordinate space: Talairach, RAI (x=right, y=anterior, z=inferior)\n  Reported peaks: 6 (Table 1)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      10.0,
+      24.0,
+      38.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -20.0,
+      26.0,
+      38.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      47.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      3.0,
+      -21.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -25.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      -65.0,
+      -37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.89
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "22345383-eamBRZGESnHo",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "S′/S′>L′/L′",
+   "description": "Analysis 22345383-eamBRZGESnHo: S′/S′>L′/L′\n  Contrast: S′/S′; negative look (healthy participants) > L′/L′; neutral look (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using the cluster threshold estimator plug-in for Brain Voyager QX; p < 0.01; cluster extent 9; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 108 high-arousing, negatively valenced photos from the International Affective Picture Database (IAPS); 36 neutral photos from the International Affective Picture Database (IAPS); instructions: Use cognitive reappraisal to down- or upregulate emotional responses to negative pictures, or passively view negative or neutral pictures without reappraisal...\n  Participants: n = 30; healthy participants; age mean 20.0; 20.9, sd 1.6; 1.5; BDI mean 4.4 (SD 4.1).; BDI mean 3.1 (SD 2.6).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain, voxel-wise random effects (RFX) ANOVA; GLM; terms: Genotype; Condition\n  Coordinate space: Talairach, RAI (x=right, y=anterior, z=inferior)\n  Reported peaks: 1 (Table 1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      23.0,
+      -31.0,
+      -45.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.07
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "22345383-CoSTttntQLGU",
+   "table_id": "2",
+   "table_label": "2",
+   "table_caption": "",
+   "name": "Negative look>neutral look",
+   "description": "Analysis 22345383-CoSTttntQLGU: Negative look>neutral look\n  Contrast: negative look > neutral look [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 6; cluster-level\n  Regions: amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: 108 high-arousing, negatively valenced photos from the International Affective Picture Database (IAPS); 36 neutral photos from the International Affective Picture Database (IAPS); instructions: Use cognitive reappraisal to down- or upregulate emotional responses to negative pictures, or passively view negative or neutral pictures without reappraisal...\n  Participants: n = 30; healthy participants; age mean 20.0; 20.9, sd 1.6; 1.5; BDI mean 4.4 (SD 4.1).; BDI mean 3.1 (SD 2.6).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain, voxel-wise random effects (RFX) ANOVA; GLM; terms: Genotype; Condition\n  Coordinate space: Talairach, RAI (x=right, y=anterior, z=inferior)\n  Reported peaks: 1 (Table 2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      18.0,
+      -8.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.78
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "22345383-vEgTTAurFTuA",
+   "table_id": "2",
+   "table_label": "2",
+   "table_caption": "",
+   "name": "Upregulate>negative look",
+   "description": "Analysis 22345383-vEgTTAurFTuA: Upregulate>negative look\n  Contrast: upregulate > negative look [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 6; cluster-level\n  Regions: amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: 108 high-arousing, negatively valenced photos from the International Affective Picture Database (IAPS); 36 neutral photos from the International Affective Picture Database (IAPS); instructions: Use cognitive reappraisal to down- or upregulate emotional responses to negative pictures, or passively view negative or neutral pictures without reappraisal...\n  Participants: n = 30; healthy participants; age mean 20.0; 20.9, sd 1.6; 1.5; BDI mean 4.4 (SD 4.1).; BDI mean 3.1 (SD 2.6).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain, voxel-wise random effects (RFX) ANOVA; GLM; terms: Genotype; Condition\n  Coordinate space: Talairach, RAI (x=right, y=anterior, z=inferior)\n  Reported peaks: 2 (Table 2)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      26.0,
+      -8.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -11.0,
+      -9.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.35
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "22345383-2fGkM9tMTKQ5",
+   "table_id": "3",
+   "table_label": "3",
+   "table_caption": "",
+   "name": "S′/S′>L′/L′",
+   "description": "Analysis 22345383-2fGkM9tMTKQ5: S′/S′>L′/L′\n  Contrast: S′/S′; downregulate (healthy participants) > L′/L′; negative look (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using the cluster threshold estimator plug-in for Brain Voyager QX; p < 0.01; cluster extent 9; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 108 high-arousing, negatively valenced photos from the International Affective Picture Database (IAPS); 36 neutral photos from the International Affective Picture Database (IAPS); instructions: Use cognitive reappraisal to down- or upregulate emotional responses to negative pictures, or passively view negative or neutral pictures without reappraisal...\n  Participants: n = 30; healthy participants; age mean 20.0; 20.9, sd 1.6; 1.5; BDI mean 4.4 (SD 4.1).; BDI mean 3.1 (SD 2.6).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain, voxel-wise random effects (RFX) ANOVA; GLM; terms: Genotype; Condition\n  Coordinate space: Talairach, RAI (x=right, y=anterior, z=inferior)\n  Reported peaks: 2 (Table 3)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -31.0,
+      51.0,
+      28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      2.0,
+      2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.93
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "22345383-mEZttsYmPpDc",
+   "table_id": "4",
+   "table_label": "4",
+   "table_caption": "",
+   "name": "S′/S′>L′/L′",
+   "description": "Analysis 22345383-mEZttsYmPpDc: S′/S′>L′/L′\n  Contrast: S′/S′; upregulate (healthy participants) > L′/L′; negative look (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using the cluster threshold estimator plug-in for Brain Voyager QX; p < 0.01; cluster extent 9; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 108 high-arousing, negatively valenced photos from the International Affective Picture Database (IAPS); 36 neutral photos from the International Affective Picture Database (IAPS); instructions: Use cognitive reappraisal to down- or upregulate emotional responses to negative pictures, or passively view negative or neutral pictures without reappraisal...\n  Participants: n = 30; healthy participants; age mean 20.0; 20.9, sd 1.6; 1.5; BDI mean 4.4 (SD 4.1).; BDI mean 3.1 (SD 2.6).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain, voxel-wise random effects (RFX) ANOVA; GLM; terms: Genotype; Condition\n  Coordinate space: Talairach, RAI (x=right, y=anterior, z=inferior)\n  Reported peaks: 8 (Table 4)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      -22.0,
+      28.0,
+      34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      31.0,
+      42.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -13.0,
+      9.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      50.0,
+      25.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      16.0,
+      -15.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      32.0,
+      -5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      0.0,
+      -7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      7.0,
+      -4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.97
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "5b2f6f26457abec4",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/22345383.analyses.json",
+  "sha256": "11c6b5b8498828d5"
+ }
+}

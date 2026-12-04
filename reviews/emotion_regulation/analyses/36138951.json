@@ -1,0 +1,641 @@
+{
+ "pmid": "36138951",
+ "tables": [
+  {
+   "table_id": "brainsci-12-01215-t002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "brainsci-12-01215-t003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  },
+  {
+   "table_id": "brainsci-12-01215-t004",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 15,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 15
+  },
+  {
+   "table_id": "brainsci-12-01215-t005",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "36138951-avKJdXaJ5VCZ",
+   "table_id": "brainsci-12-01215-t002",
+   "table_label": "brainsci-12-01215-t002",
+   "table_caption": "",
+   "name": "Positive activation for the rating response across all the conditions",
+   "description": "Analysis 36138951-avKJdXaJ5VCZ: Positive activation for the rating response across all the conditions\n  Contrast: rating response [simple effect, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 79; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one-sample t-test; General Linear Model; terms: experimental condition; rating response; six-movement parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table brainsci-12-01215-t002)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      14.0,
+      -90.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -70.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      2.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -16.0,
+      -92.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      -56.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.3
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36138951-aULrcAJ3DCUM",
+   "table_id": "brainsci-12-01215-t003",
+   "table_label": "brainsci-12-01215-t003",
+   "table_caption": "",
+   "name": "Watch Negative Versus Watch Neutral",
+   "description": "Analysis 36138951-aULrcAJ3DCUM: Watch Negative Versus Watch Neutral\n  Contrast: watch negative > watch neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 67; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one-sample t-test; General Linear Model; terms: experimental condition; rating response; six-movement parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table brainsci-12-01215-t003)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      20.0,
+      -28.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      -42.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -26.0,
+      -22.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      26.0,
+      -2.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      -8.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.25
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36138951-vQWKG2DQzZiw",
+   "table_id": "brainsci-12-01215-t003",
+   "table_label": "brainsci-12-01215-t003",
+   "table_caption": "",
+   "name": "Watch Neutral Versus Watch Negative",
+   "description": "Analysis 36138951-vQWKG2DQzZiw: Watch Neutral Versus Watch Negative\n  Contrast: watch neutral > watch negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 67; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one-sample t-test; General Linear Model; terms: experimental condition; rating response; six-movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table brainsci-12-01215-t003)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      62.0,
+      -52.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      31.0,
+      -74.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      -62.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.65
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36138951-NwtLS2DHqkcz",
+   "table_id": "brainsci-12-01215-t004",
+   "table_label": "brainsci-12-01215-t004",
+   "table_caption": "",
+   "name": "Experiential Emotion Regulation versus Watch Negative",
+   "description": "Analysis 36138951-NwtLS2DHqkcz: Experiential Emotion Regulation versus Watch Negative\n  Contrast: experiential emotion regulation > watch negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 67; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one-sample t-test; General Linear Model; terms: experimental condition; rating response; six-movement parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table brainsci-12-01215-t004)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      20.0,
+      -82.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -50.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      20.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -46.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -58.0,
+      -18.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      18.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      30.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -72.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -26.0,
+      -74.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.28
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36138951-JCJ6SvMhDBNn",
+   "table_id": "brainsci-12-01215-t004",
+   "table_label": "brainsci-12-01215-t004",
+   "table_caption": "",
+   "name": "Cognitive Defusion versus Watch Negative",
+   "description": "Analysis 36138951-JCJ6SvMhDBNn: Cognitive Defusion versus Watch Negative\n  Contrast: cognitive defusion > watch negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 67; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one-sample t-test; General Linear Model; terms: experimental condition; rating response; six-movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table brainsci-12-01215-t004)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      36.0,
+      -48.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -94.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.0
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36138951-pWow9CJy9Emm",
+   "table_id": "brainsci-12-01215-t004",
+   "table_label": "brainsci-12-01215-t004",
+   "table_caption": "",
+   "name": "Watch Negative versus Cognitive Defusion",
+   "description": "Analysis 36138951-pWow9CJy9Emm: Watch Negative versus Cognitive Defusion\n  Contrast: watch negative > cognitive defusion [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 67; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one-sample t-test; General Linear Model; terms: experimental condition; rating response; six-movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table brainsci-12-01215-t004)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -28.0,
+      -22.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      -27.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      5.0,
+      -7.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.85
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36138951-cd6VEnsSq9Kw",
+   "table_id": "brainsci-12-01215-t004",
+   "table_label": "brainsci-12-01215-t004",
+   "table_caption": "",
+   "name": "Experiential Emotion Regulation versus Cognitive Defusion",
+   "description": "Analysis 36138951-cd6VEnsSq9Kw: Experiential Emotion Regulation versus Cognitive Defusion\n  Contrast: experiential emotion regulation > cognitive defusion [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 67; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one-sample t-test; General Linear Model; terms: experimental condition; rating response; six-movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table brainsci-12-01215-t004)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -53.0,
+      -51.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.28
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36138951-Xk4VALLRtGWm",
+   "table_id": "brainsci-12-01215-t005",
+   "table_label": "brainsci-12-01215-t005",
+   "table_caption": "",
+   "name": "gPPI for experiential emotion regulation with the left amygdala as the seed region",
+   "description": "Analysis 36138951-Xk4VALLRtGWm: gPPI for experiential emotion regulation with the left amygdala as the seed region\n  Contrast: experiential emotion regulation [simple effect, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 46; cluster-level\n  Regions: left amygdala (defined by prior literature)\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: second-level random-effects model; generalized psychophysiological interactions (gPPIs); terms: gPPI experimental condition; left amygdala BOLD signal; aCompCor and individual-level nuisance regressors\n  Coordinate space: MNI\n  Reported peaks: 3 (Table brainsci-12-01215-t005)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -38.0,
+      44.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      29.0,
+      17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      8.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.74
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36138951-G2ZCEbbxMwLk",
+   "table_id": "brainsci-12-01215-t005",
+   "table_label": "brainsci-12-01215-t005",
+   "table_caption": "",
+   "name": "gPPI for cognitive defusion with left amygdala as the seed region",
+   "description": "Analysis 36138951-G2ZCEbbxMwLk: gPPI for cognitive defusion with left amygdala as the seed region\n  Contrast: cognitive defusion [simple effect, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 46; cluster-level\n  Regions: left amygdala (defined by prior literature)\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: second-level random-effects model; generalized psychophysiological interactions (gPPIs); terms: gPPI experimental condition; left amygdala BOLD signal; aCompCor and individual-level nuisance regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table brainsci-12-01215-t005)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -30.0,
+      -86.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.11
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "00b65571f64d3b77",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/36138951.analyses.json",
+  "sha256": "c8564451af9c61a6"
+ }
+}

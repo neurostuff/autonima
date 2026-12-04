@@ -1,0 +1,289 @@
+{
+ "neurostore": {
+  "base_study_id": "iYjY7rvHFqbk",
+  "version_id": "vP7oDpk2HmnG",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:24:24.547391+00:00"
+ },
+ "analyses": [
+  {
+   "key": "vmPEvnvLxMLG",
+   "name": "High > Low",
+   "description": null,
+   "table_id": "tbl0010",
+   "points": [
+    {
+     "coordinates": [
+      -24.0,
+      48.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.66,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      45.0,
+      51.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.16,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      45.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.25,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      3.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.77,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37419330-vmPEvnvLxMLG: High > Low\n  Contrast: High; Negative-Look (healthy participants) > Low; Neutral-Look (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Alphasim; p < 0.01; cluster extent 62; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 28 neutral pictures and 56 negative pictures from the Chinese Emotion Pictures Library; 28 negative pictures assigned to viewing and 28 to regulating; Fixation point and viewing/regulating cues; instructions: View pictures or regulate emotions according to the cue; choose the best personal emotion-regulation strategy; rate current emotional...\n  Participants: n = 35; healthy participants; 24 female, 11 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group analysis; terms: self-control group; condition\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl0010)"
+  },
+  {
+   "key": "Fkzwb2NjQ3md",
+   "name": "Low > High",
+   "description": null,
+   "table_id": "tbl0015",
+   "points": [
+    {
+     "coordinates": [
+      30.0,
+      45.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.31,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -36.0,
+      48.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.9,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      39.0,
+      15.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.7,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -39.0,
+      15.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.11,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      -57.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.82,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      -48.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.67,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      -21.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.78,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      9.0,
+      -72.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.86,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      60.0,
+      -39.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.47,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -66.0,
+      -24.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.95,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -33.0,
+      -51.0,
+      -33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.83,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37419330-Fkzwb2NjQ3md: Low > High\n  Contrast: Low (healthy participants) > High (healthy participants) [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Alphasim; p < 0.01; cluster extent 62; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 28 neutral pictures and 56 negative pictures from the Chinese Emotion Pictures Library; 28 negative pictures assigned to viewing and 28 to regulating; Fixation point and viewing/regulating cues; instructions: View pictures or regulate emotions according to the cue; choose the best personal emotion-regulation strategy; rate current emotional...\n  Participants: n = 35; healthy participants; 24 female, 11 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group analysis; terms: self-control group\n  Coordinate space: MNI\n  Reported peaks: 11 (Table tbl0015)"
+  },
+  {
+   "key": "MHnDzQCY7AFR",
+   "name": "High > Low",
+   "description": null,
+   "table_id": "tbl0015",
+   "points": [
+    {
+     "coordinates": [
+      27.0,
+      -87.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.41,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      -99.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.13,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -39.0,
+      -24.0,
+      63.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.78,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37419330-MHnDzQCY7AFR: High > Low\n  Contrast: High (healthy participants) > Low (healthy participants) [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Alphasim; p < 0.01; cluster extent 62; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 28 neutral pictures and 56 negative pictures from the Chinese Emotion Pictures Library; 28 negative pictures assigned to viewing and 28 to regulating; Fixation point and viewing/regulating cues; instructions: View pictures or regulate emotions according to the cue; choose the best personal emotion-regulation strategy; rate current emotional...\n  Participants: n = 35; healthy participants; 24 female, 11 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group analysis; terms: self-control group\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl0015)"
+  }
+ ]
+}

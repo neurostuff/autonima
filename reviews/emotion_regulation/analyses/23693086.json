@@ -1,0 +1,101 @@
+{
+ "pmid": "23693086",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "23693086-RotMwgUDqphA",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "positive emotion main effect (negative > neutral)",
+   "description": "Analysis 23693086-RotMwgUDqphA: positive emotion main effect (negative > neutral)\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      21.9,
+      5.1,
+      -9.2
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -23.9,
+      6.1,
+      -9.7
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23693086-ho8WuCE7SXWj",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "negative emotion main effect (neutral > negative)",
+   "description": "Analysis 23693086-ho8WuCE7SXWj: negative emotion main effect (neutral > negative)\n  Contrast: neutral; Neutral_0-back (Nu0); Neutral_1-back (Nu1) > negative; Negative_0-back (Ng0); Negative_1-back (Ng1) [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.001; cluster-level\n  Task: N-Back Task; design: block; stimuli: Sequentially presented letter pairs; Fixation crosses; Emotionally neutral and negative pictures from the International Affective Picture System; instructions: Only focus on the memory task and ignore all the distracting pictures.\n  Participants: n = 46; age mean 14.64; 14.61, sd 2.0; 2.3; 26 female, 30 male; Prenatal cocaine exposure; maternal substance use was confirmed using medical records, postpartum self-report and EMIT urine screens.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (high and low memory load) × 2 (neutral and negative emotion) repeated measures analysis of variance; multiple regression; terms: memory load; emotion; experimental condition; linear signal drifts; head motion\n  Coordinate space: Talairach\n  Reported peaks: 3",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      18.2,
+      -38.3,
+      -9.2
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.4,
+      -55.1,
+      -1.3
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.3,
+      -54.2,
+      -3.5
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "ac09c3d61fe9f981",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/23693086.analyses.json",
+  "sha256": "67fac6f9568d89ee"
+ }
+}

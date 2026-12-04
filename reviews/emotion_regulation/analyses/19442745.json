@@ -1,0 +1,389 @@
+{
+ "pmid": "19442745",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 17,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 17
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "19442745-JJ3F7PStQqxa",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "expecting €0.50 > expecting €0.10 during the permit condition",
+   "description": "Analysis 19442745-JJ3F7PStQqxa: expecting €0.50 > expecting €0.10 during the permit condition\n  Contrast: €0.50; permit/expect €0.50; distance/expect €0.50; permit/expect €0.50/win; permit/expect €0.50/omission; distance/expect €0.50/win (+1 more) > €0.10; permit/expect €0.10; distance/expect €0.10; permit/expect €0.10/win; permit/expect €0.10/omission; distance/expect €0.10/win (+1 more) [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: left VST; right VST (defined by prior literature)\n  Task: Monetary Incentive Delay Task; design: event related; stimuli: Abstract reward cues with counterbalanced colors; Square and triangle targets; Monetary feedback displays; Strategy instruction displays; Rating slider; Fixation cross; instructions: Permit: allow reward-related feelings to arise and be perceived. Distance: avoid reward-related feelings by adopting the position of a neutral observer an...\n  Participants: n = 16; healthy participants; age mean 23.1, sd 3.1; 8 female, 8 male; standardized questionnaire; No history of medical or neurological illness or regular intake of medicaments.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: within-subject ANOVA for repeated measures with nonsphericity correction; general linear model; terms: strategy; EV; outcome valence; error trials; pushing of the button; rating (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      6.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.01
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "19442745-4eurTH5TzbyF",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "EV × strategy interaction (€0.50 > €0.10 permit and €0.50 < €0.10 distance)",
+   "description": "Analysis 19442745-4eurTH5TzbyF: EV × strategy interaction (€0.50 > €0.10 permit and €0.50 < €0.10 distance)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      14.0,
+      4.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.78
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "19442745-DKksAMpTfkxx",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "EV (€0.50 > €0.10) during the permit condition",
+   "description": "Analysis 19442745-DKksAMpTfkxx: EV (€0.50 > €0.10) during the permit condition\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      6.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.01
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "19442745-LV5koeKtqe86",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "EV × strategy interaction",
+   "description": "Analysis 19442745-LV5koeKtqe86: EV × strategy interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      14.0,
+      4.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.78
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "19442745-kdAiBnP36MHV",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "permit parametric regressor",
+   "description": "Analysis 19442745-kdAiBnP36MHV: permit parametric regressor\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: left VST; right VST (defined by prior literature)\n  Task: Monetary Incentive Delay Task; design: event related; stimuli: Abstract reward cues with counterbalanced colors; Square and triangle targets; Monetary feedback displays; Strategy instruction displays; Rating slider; Fixation cross; instructions: Permit: allow reward-related feelings to arise and be perceived. Distance: avoid reward-related feelings by adopting the position of a neutral observer an...\n  Participants: n = 16; healthy participants; age mean 23.1, sd 3.1; 8 female, 8 male; standardized questionnaire; No history of medical or neurological illness or regular intake of medicaments.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: one-sample t-tests and paired t-tests; second single-subject model; terms: permit first-order PE predictor; distance first-order PE predictor; PE strategy; outcome onsets\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      10.0,
+      18.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      18.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.35
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "19442745-UasyyJPg8ZQf",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "PE linearpermit > PE lineardistance",
+   "description": "Analysis 19442745-UasyyJPg8ZQf: PE linearpermit > PE lineardistance\n  Contrast: permit; permit/expect €0.10/win; permit/expect €0.10/omission; permit/expect €0.50/win; permit/expect €0.50/omission > distance; distance/expect €0.10/win; distance/expect €0.10/omission; distance/expect €0.50/win; distance/expect €0.50/omission [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: left VST; right VST (defined by prior literature)\n  Task: Monetary Incentive Delay Task; design: event related; stimuli: Abstract reward cues with counterbalanced colors; Square and triangle targets; Monetary feedback displays; Strategy instruction displays; Rating slider; Fixation cross; instructions: Permit: allow reward-related feelings to arise and be perceived. Distance: avoid reward-related feelings by adopting the position of a neutral observer an...\n  Participants: n = 16; healthy participants; age mean 23.1, sd 3.1; 8 female, 8 male; standardized questionnaire; No history of medical or neurological illness or regular intake of medicaments.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: one-sample t-tests and paired t-tests; second single-subject model; terms: permit first-order PE predictor; distance first-order PE predictor; PE strategy; outcome onsets\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -10.0,
+      16.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      16.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.35
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "19442745-Vqg63ah6q4y3",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "linear encoding of PE in the permit condition",
+   "description": "Analysis 19442745-Vqg63ah6q4y3: linear encoding of PE in the permit condition\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -10.0,
+      16.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "19442745-jqL4donF4hMT",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Distance vs. Permit regressors",
+   "description": "Analysis 19442745-jqL4donF4hMT: Distance vs. Permit regressors\n  No features were extracted for this analysis.\n  Reported peaks: 4",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      4.0,
+      26.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      38.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      16.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      -60.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.68
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "19442745-sG7L4LAaSMjZ",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "positive correlation with self-reported reappraisal success (Permit - Distance rating scores)",
+   "description": "Analysis 19442745-sG7L4LAaSMjZ: positive correlation with self-reported reappraisal success (Permit - Distance rating scores)\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      10.0,
+      34.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      36.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.22
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "19442745-iPt9DxQmBmDT",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "positive correlation with individual reappraisal success",
+   "description": "Analysis 19442745-iPt9DxQmBmDT: positive correlation with individual reappraisal success\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      10.0,
+      34.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      36.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.22
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "1e8d4021d62cc8df",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/19442745.analyses.json",
+  "sha256": "43c747eaedf1036c"
+ }
+}

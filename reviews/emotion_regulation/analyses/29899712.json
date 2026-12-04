@@ -1,0 +1,615 @@
+{
+ "pmid": "29899712",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  },
+  {
+   "table_id": "t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 25,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 25
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "29899712-du9YxRsDRize",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "regulation vs baseline condition (counting) across all days",
+   "description": "Analysis 29899712-du9YxRsDRize: regulation vs baseline condition (counting) across all days\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -4.0,
+      44.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.8
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29899712-8RijoM37AEfY",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "regulation vs baseline condition (counting) across all days in controls",
+   "description": "Analysis 29899712-8RijoM37AEfY: regulation vs baseline condition (counting) across all days in controls\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -2.0,
+      42.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.84
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29899712-8GqUiVLmgUoz",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "regulation vs baseline condition (counting) across all days in PTSD patients",
+   "description": "Analysis 29899712-8GqUiVLmgUoz: regulation vs baseline condition (counting) across all days in PTSD patients\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      8.0,
+      16.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.97
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29899712-C9QFoaXQ5Jpk",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "learning of control in controls",
+   "description": "Analysis 29899712-C9QFoaXQ5Jpk: learning of control in controls\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      22.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.11
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29899712-2eLQgxLpAjEM",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "learning of control in PTSD",
+   "description": "Analysis 29899712-2eLQgxLpAjEM: learning of control in PTSD\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      18.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.23
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29899712-EMUUWnTn97NZ",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "regulation without feedback signal (transfer task), group differences",
+   "description": "Analysis 29899712-EMUUWnTn97NZ: regulation without feedback signal (transfer task), group differences\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      22.0,
+      26.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.2
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29899712-2LivV2As2PDS",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "NF > Baseline",
+   "description": "Analysis 29899712-2LivV2As2PDS: NF > Baseline\n  Contrast: NF; regulation > baseline [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: Computer-generated male avatar with black or fair hair, created with Poser Pro; 100 discrete facial-expression frames from neutral to a wide smile; Static avatar for baseline; instructions: Relax, avoid movement, breathe evenly, and make the avatar smile during regulation. Suggested strategies were recalling positive autobiographic memories, imaginin...\n  Participants: n = 18; patients and healthy participants; age mean 42.3; 41.3, sd 14.1; 13.1; 16 female, 2 male; ICD-10; Single trauma: armed robberies n=4, knife attacks n=2, car accident n=1, hostage-taking n=1, physical violence n=1. IES-R sum score 3.6 ± 1.8 at baseline and 2.3 ± 2.3 after NF.\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: second-level group analysis; general linear model (GLM); terms: neurofeedback condition\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t3)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -56.0,
+      20.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 24.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -40.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 22.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -36.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 22.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      -52.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.17
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29899712-ixQGFJJpS9iJ",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "HC > PTSD",
+   "description": "Analysis 29899712-ixQGFJJpS9iJ: HC > PTSD\n  Contrast: HC; NF; regulation (healthy participants) > PTSD; baseline (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: Computer-generated male avatar with black or fair hair, created with Poser Pro; 100 discrete facial-expression frames from neutral to a wide smile; Static avatar for baseline; instructions: Relax, avoid movement, breathe evenly, and make the avatar smile during regulation. Suggested strategies were recalling positive autobiographic memories, imaginin...\n  Participants: n = 18; patients and healthy participants; age mean 42.3; 41.3, sd 14.1; 13.1; 16 female, 2 male; ICD-10; Single trauma: armed robberies n=4, knife attacks n=2, car accident n=1, hostage-taking n=1, physical violence n=1. IES-R sum score 3.6 ± 1.8 at baseline and 2.3 ± 2.3 after NF.\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: second-level group analysis; general linear model (GLM); terms: group; neurofeedback condition\n  Coordinate space: MNI\n  Reported peaks: 12 (Table t3)",
+   "n_points": 12,
+   "points": [
+    {
+     "xyz": [
+      20.0,
+      -80.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -86.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      -78.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      42.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      14.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      24.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -64.0,
+      -34.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      -40.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      -34.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      62.0,
+      -28.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -72.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      -58.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.46
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29899712-BrJsghzR5AP5",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "PTSD > HC",
+   "description": "Analysis 29899712-BrJsghzR5AP5: PTSD > HC\n  Contrast: PTSD; NF; regulation (patients) > HC; baseline (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: Computer-generated male avatar with black or fair hair, created with Poser Pro; 100 discrete facial-expression frames from neutral to a wide smile; Static avatar for baseline; instructions: Relax, avoid movement, breathe evenly, and make the avatar smile during regulation. Suggested strategies were recalling positive autobiographic memories, imaginin...\n  Participants: n = 18; patients and healthy participants; age mean 42.3; 41.3, sd 14.1; 13.1; 16 female, 2 male; ICD-10; Single trauma: armed robberies n=4, knife attacks n=2, car accident n=1, hostage-taking n=1, physical violence n=1. IES-R sum score 3.6 ± 1.8 at baseline and 2.3 ± 2.3 after NF.\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: second-level group analysis; general linear model (GLM); terms: group; neurofeedback condition\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -14.0,
+      66.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.09
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29899712-UKmAresUBKkx",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "LINEAR REGRESSION (HC > PTSD)",
+   "description": "Analysis 29899712-UKmAresUBKkx: LINEAR REGRESSION (HC > PTSD)\n  Contrast: HC; Day 3; NF; regulation (healthy participants) > PTSD; Day 1; baseline (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: Computer-generated male avatar with black or fair hair, created with Poser Pro; 100 discrete facial-expression frames from neutral to a wide smile; Static avatar for baseline; instructions: Relax, avoid movement, breathe evenly, and make the avatar smile during regulation. Suggested strategies were recalling positive autobiographic memories, imaginin...\n  Participants: n = 18; patients and healthy participants; age mean 42.3; 41.3, sd 14.1; 13.1; 16 female, 2 male; ICD-10; Single trauma: armed robberies n=4, knife attacks n=2, car accident n=1, hostage-taking n=1, physical violence n=1. IES-R sum score 3.6 ± 1.8 at baseline and 2.3 ± 2.3 after NF.\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: group comparison; linear regression model; general linear model (GLM); terms: group; session number; neurofeedback condition\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t3)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      18.0,
+      42.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      40.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      44.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      36.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      50.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      48.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      46.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      44.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.78
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "5ec7a5a676edd334",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/29899712.analyses.json",
+  "sha256": "eb15153bdfb12292"
+ }
+}

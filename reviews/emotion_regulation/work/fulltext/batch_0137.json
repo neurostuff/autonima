@@ -1,0 +1,218 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0137",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0137.out.jsonl",
+ "items": [
+  {
+   "pmid": "31989171",
+   "title": "Let it be: mindful acceptance down-regulates pain and negative emotion.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/31989171/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/31989171/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "31989171-dcsffcKSZNyF",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Accept (Hot>Warm Temperatures) > REACT (Hot>Warm Temperatures)",
+     "description": "Analysis 31989171-dcsffcKSZNyF: Accept (Hot>Warm Temperatures) > REACT (Hot>Warm Temperatures)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31989171-8NspP85Xa26h",
+     "table_id": "tb1",
+     "table_label": "tb1",
+     "table_caption": "",
+     "name": "A. Negative images > neutral images",
+     "description": "Analysis 31989171-8NspP85Xa26h: A. Negative images > neutral images\n  Contrast: Negative; REACT-negative images; ACCEPT-negative images > Neutral; REACT-neutral images; ACCEPT-neutral images [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim, implemented within NeuroElf; smoothness estimated from residual maps and Monte Carlo simulation used to estimate cluster size and intensity thresholds.; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 30 neutral and 30 negative images from the International Affective Picture System; 30 warm and 30 painfully hot thermal stimulations delivered to the non-dominant forearm using a Medoc TSA 2001; Individualized warm temperatures 40.5–44°C and hot temperatures 45–48°C; instructions: REACT: react naturally, whatever your response might be. ACCEPT: atte...\n  Participants: n = 16; age mean 31.75, sd 5.18, min 18.0, max 45.0; 5 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level random effects analysis; first-level statistical analysis using outlier-resistant robust regression; terms: instruction; image intensity; temperature intensity; six motion parameters; high-pass filter; global white matter signal\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tb1)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "31989171-hk75QPhJFaon",
+     "table_id": "tb1",
+     "table_label": "tb1",
+     "table_caption": "",
+     "name": "A. neutral images > Negative images",
+     "description": "Analysis 31989171-hk75QPhJFaon: A. neutral images > Negative images\n  Contrast: Neutral; REACT-neutral images; ACCEPT-neutral images > Negative; REACT-negative images; ACCEPT-negative images [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim, implemented within NeuroElf; smoothness estimated from residual maps and Monte Carlo simulation used to estimate cluster size and intensity thresholds.; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 30 neutral and 30 negative images from the International Affective Picture System; 30 warm and 30 painfully hot thermal stimulations delivered to the non-dominant forearm using a Medoc TSA 2001; Individualized warm temperatures 40.5–44°C and hot temperatures 45–48°C; instructions: REACT: react naturally, whatever your response might be. ACCEPT: atte...\n  Participants: n = 16; age mean 31.75, sd 5.18, min 18.0, max 45.0; 5 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level random effects analysis; first-level statistical analysis using outlier-resistant robust regression; terms: instruction; image intensity; temperature intensity; six motion parameters; high-pass filter; global white matter signal\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tb1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "31989171-qnXQDMP9SJPc",
+     "table_id": "tb1",
+     "table_label": "tb1",
+     "table_caption": "",
+     "name": "B. Accept > react for negative images",
+     "description": "Analysis 31989171-qnXQDMP9SJPc: B. Accept > react for negative images\n  Contrast: REACT; REACT-neutral images; REACT-negative images; REACT-warm; REACT-hot > ACCEPT; ACCEPT-neutral images; ACCEPT-negative images; ACCEPT-warm; ACCEPT-hot [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim, implemented within NeuroElf; smoothness estimated from residual maps and Monte Carlo simulation used to estimate cluster size and intensity thresholds.; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 30 neutral and 30 negative images from the International Affective Picture System; 30 warm and 30 painfully hot thermal stimulations delivered to the non-dominant forearm using a Medoc TSA 2001; Individualized warm temperatures 40.5–44°C and hot temperatures 45–48°C; instructions: REACT: react naturally, whatever your response might be. ACCEPT: atte...\n  Participants: n = 16; age mean 31.75, sd 5.18, min 18.0, max 45.0; 5 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level random effects analysis; first-level statistical analysis using outlier-resistant robust regression; terms: instruction; image intensity; temperature intensity; six motion parameters; high-pass filter; global white matter signal\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tb1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "31989171-qmX3RHkfKnvF",
+     "table_id": "tb1",
+     "table_label": "tb1",
+     "table_caption": "",
+     "name": "C. Painfully hot > warm temperatures",
+     "description": "Analysis 31989171-qmX3RHkfKnvF: C. Painfully hot > warm temperatures\n  Contrast: Painfully hot; REACT-hot; ACCEPT-hot > Warm; REACT-warm; ACCEPT-warm [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim, implemented within NeuroElf; smoothness estimated from residual maps and Monte Carlo simulation used to estimate cluster size and intensity thresholds.; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 30 neutral and 30 negative images from the International Affective Picture System; 30 warm and 30 painfully hot thermal stimulations delivered to the non-dominant forearm using a Medoc TSA 2001; Individualized warm temperatures 40.5–44°C and hot temperatures 45–48°C; instructions: REACT: react naturally, whatever your response might be. ACCEPT: atte...\n  Participants: n = 16; age mean 31.75, sd 5.18, min 18.0, max 45.0; 5 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level random effects analysis; first-level statistical analysis using outlier-resistant robust regression; terms: instruction; image intensity; temperature intensity; six motion parameters; high-pass filter; global white matter signal\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tb1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "31989171-SkzHDNRfUANS",
+     "table_id": "tb1",
+     "table_label": "tb1",
+     "table_caption": "",
+     "name": "D. Accept > react for painful heat",
+     "description": "Analysis 31989171-SkzHDNRfUANS: D. Accept > react for painful heat\n  Contrast: REACT; REACT-neutral images; REACT-negative images; REACT-warm; REACT-hot > ACCEPT; ACCEPT-neutral images; ACCEPT-negative images; ACCEPT-warm; ACCEPT-hot [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim, implemented within NeuroElf; smoothness estimated from residual maps and Monte Carlo simulation used to estimate cluster size and intensity thresholds.; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 30 neutral and 30 negative images from the International Affective Picture System; 30 warm and 30 painfully hot thermal stimulations delivered to the non-dominant forearm using a Medoc TSA 2001; Individualized warm temperatures 40.5–44°C and hot temperatures 45–48°C; instructions: REACT: react naturally, whatever your response might be. ACCEPT: atte...\n  Participants: n = 16; age mean 31.75, sd 5.18, min 18.0, max 45.0; 5 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level random effects analysis; first-level statistical analysis using outlier-resistant robust regression; terms: instruction; image intensity; temperature intensity; six motion parameters; high-pass filter; global white matter signal\n  Coordinate space: MNI\n  Reported peaks: 9 (Table tb1)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "31989171-cDeayrdXtWTH",
+     "table_id": "tb1",
+     "table_label": "tb1",
+     "table_caption": "",
+     "name": "E. Conjunction: (A. negative images > neutral images) and (B. accept > react for negative images)",
+     "description": "Analysis 31989171-cDeayrdXtWTH: E. Conjunction: (A. negative images > neutral images) and (B. accept > react for negative images)\n  Contrast: Negative; REACT-negative images; ACCEPT-negative images; REACT; REACT-neutral images; REACT-warm (+1 more) > Neutral; REACT-neutral images; ACCEPT-neutral images; ACCEPT; ACCEPT-negative images; ACCEPT-warm (+1 more) [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim, implemented within NeuroElf; smoothness estimated from residual maps and Monte Carlo simulation used to estimate cluster size and intensity thresholds.; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 30 neutral and 30 negative images from the International Affective Picture System; 30 warm and 30 painfully hot thermal stimulations delivered to the non-dominant forearm using a Medoc TSA 2001; Individualized warm temperatures 40.5–44°C and hot temperatures 45–48°C; instructions: REACT: react naturally, whatever your response might be. ACCEPT: atte...\n  Participants: n = 16; age mean 31.75, sd 5.18, min 18.0, max 45.0; 5 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level random effects analysis; first-level statistical analysis using outlier-resistant robust regression; terms: instruction; image intensity; temperature intensity; six motion parameters; high-pass filter; global white matter signal\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tb1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31989171-9xyLLtYL2JLM",
+     "table_id": "tb1",
+     "table_label": "tb1",
+     "table_caption": "",
+     "name": "F. Conjunction: (C. painfully hot > warm temperatures) and (D. accept > react for painful heat)",
+     "description": "Analysis 31989171-9xyLLtYL2JLM: F. Conjunction: (C. painfully hot > warm temperatures) and (D. accept > react for painful heat)\n  Contrast: painfully hot; REACT-hot; ACCEPT-hot; REACT; REACT-neutral images; REACT-negative images (+1 more) > Warm; REACT-warm; ACCEPT-warm; ACCEPT; ACCEPT-neutral images; ACCEPT-negative images (+1 more) [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim, implemented within NeuroElf; smoothness estimated from residual maps and Monte Carlo simulation used to estimate cluster size and intensity thresholds.; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 30 neutral and 30 negative images from the International Affective Picture System; 30 warm and 30 painfully hot thermal stimulations delivered to the non-dominant forearm using a Medoc TSA 2001; Individualized warm temperatures 40.5–44°C and hot temperatures 45–48°C; instructions: REACT: react naturally, whatever your response might be. ACCEPT: atte...\n  Participants: n = 16; age mean 31.75, sd 5.18, min 18.0, max 45.0; 5 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level random effects analysis; first-level statistical analysis using outlier-resistant robust regression; terms: instruction; image intensity; temperature intensity; six motion parameters; high-pass filter; global white matter signal\n  Coordinate space: MNI\n  Reported peaks: 8 (Table tb1)",
+     "n_points": 8
+    }
+   ]
+  },
+  {
+   "pmid": "32034069",
+   "title": "Human Lateral Frontal Pole Contributes to Control over Emotional Approach-Avoidance Actions.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/32034069/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/32034069/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "32034069-xaQzUQR56gjK",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "AA task contrast",
+     "description": "Analysis 32034069-xaQzUQR56gjK: AA task contrast\n  Contrast: incongruent; approach angry; avoid happy > congruent; approach happy; avoid angry [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster correction; z < 2.3; cluster-level\n  Task: Approach-Avoidance Task; design: block; stimuli: Equiluminant happy or angry faces; Fixation cross; instructions: Move the joystick toward you/away from you for happy/angry faces in congruent blocks, and toward you/away from you for angry/happy faces in incongruent blocks.\n  Participants: n = 40; healthy participants; age mean 23.5, sd 2.8, min 18.0, max 33.0; 0 female, 40 male; Normal or corrected-to-normal vision; screened for MRI contraindications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FLAME 1; first-level AA model; terms: congruency; emotion; movement; task condition; six motion regressors and their temporal derivatives; white matter and CSF signal fluctuations\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "32034069-zg9QTNZQoi9o",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "incongruent > congruent",
+     "description": "Analysis 32034069-zg9QTNZQoi9o: incongruent > congruent\n  No features were extracted for this analysis.\n  Reported peaks: 4",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "32034069-7AgpcRPfiKwU",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "happy > angry",
+     "description": "Analysis 32034069-7AgpcRPfiKwU: happy > angry\n  Contrast: happy; approach happy; avoid happy > angry; approach angry; avoid angry [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster correction; z < 2.3; cluster-level\n  Task: Approach-Avoidance Task; design: block; stimuli: Equiluminant happy or angry faces; Fixation cross; instructions: Move the joystick toward you/away from you for happy/angry faces in congruent blocks, and toward you/away from you for angry/happy faces in incongruent blocks.\n  Participants: n = 40; healthy participants; age mean 23.5, sd 2.8, min 18.0, max 33.0; 0 female, 40 male; Normal or corrected-to-normal vision; screened for MRI contraindications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FLAME 1; first-level AA model; terms: congruency; emotion; movement; task condition; six motion regressors and their temporal derivatives; white matter and CSF signal fluctuations\n  Coordinate space: MNI\n  Reported peaks: 4",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "32034069-bXKvBhbk6f8t",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "avoid > approach",
+     "description": "Analysis 32034069-bXKvBhbk6f8t: avoid > approach\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "32034069-KRXuGTxddSKE",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "aPFC clusters showing a congruency effect",
+     "description": "Analysis 32034069-KRXuGTxddSKE: aPFC clusters showing a congruency effect\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "32034069-QqX8mV3xGqN9",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative correlation between tract strength and amygdala-FPl functional connectivity during the task",
+     "description": "Analysis 32034069-QqX8mV3xGqN9: negative correlation between tract strength and amygdala-FPl functional connectivity during the task\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "31989171": "4ac0d560d9f9d3b6",
+  "32034069": "2c8cb514f9d74cf1"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0137.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "31989171": "63813a0a560bd679",
+  "32034069": "b14b87933e2e61a3"
+ }
+}

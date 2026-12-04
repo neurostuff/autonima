@@ -1,0 +1,299 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0205",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0205.out.jsonl",
+ "items": [
+  {
+   "pmid": "41188758",
+   "title": "Autonomic regulation during cognitive reappraisal in major depressive disorder: a study of fMRI correlates.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/41188758/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/41188758/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "41188758-2bxEkiwoKiW2",
+     "table_id": "tab3",
+     "table_label": "tab3",
+     "table_caption": "",
+     "name": "Healthy controls (reappraise > view)",
+     "description": "Analysis 41188758-2bxEkiwoKiW2: Healthy controls (reappraise > view)\n  Contrast: reappraise > view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 24; healthy participants; age mean 34.33, sd 13.94; 11 female, 0 male; HADS anxiety mean 4.0 (SD 4.27); HADS depression mean 2.21 (SD 3.05).\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "41188758-MzBbhryV3Mbt",
+     "table_id": "tab3",
+     "table_label": "tab3",
+     "table_caption": "",
+     "name": "MDD (reappraise > view)",
+     "description": "Analysis 41188758-MzBbhryV3Mbt: MDD (reappraise > view)\n  Contrast: reappraise > view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 24; patients; age mean 35.5, sd 14.38; 13 female, 0 male; HADS anxiety mean 10.85 (SD 3.16); HADS depression mean 11.39 (SD 4.47).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "41188758-tGqeSFSv9Uow",
+     "table_id": "tab3",
+     "table_label": "tab3",
+     "table_caption": "",
+     "name": "MDD > Healthy controls (reappraise > view)",
+     "description": "Analysis 41188758-tGqeSFSv9Uow: MDD > Healthy controls (reappraise > view)\n  Contrast: MDD; reappraise (patients) > Healthy controls; view (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 48; patients and healthy participants; age mean 35.5; 34.33, sd 14.38; 13.94; 24 female, 0 male; HADS anxiety mean 10.85 (SD 3.16); HADS depression mean 11.39 (SD 4.47).; HADS anxiety mean 4.0 (SD 4.27); HADS depression mean 2.21 (SD 3.05).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tab3)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "41188758-W2LuUNLMaJ52",
+     "table_id": "tab3",
+     "table_label": "tab3",
+     "table_caption": "",
+     "name": "MDD < Healthy controls (reappraise > view)",
+     "description": "Analysis 41188758-W2LuUNLMaJ52: MDD < Healthy controls (reappraise > view)\n  Contrast: Healthy controls; reappraise (healthy participants) > MDD; view (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 48; patients and healthy participants; age mean 35.5; 34.33, sd 14.38; 13.94; 24 female, 0 male; HADS anxiety mean 10.85 (SD 3.16); HADS depression mean 11.39 (SD 4.47).; HADS anxiety mean 4.0 (SD 4.27); HADS depression mean 2.21 (SD 3.05).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "41188758-wPb4t42KbarH",
+     "table_id": "tab4",
+     "table_label": "tab4",
+     "table_caption": "",
+     "name": "Healthy controls (HRV-IM)",
+     "description": "Analysis 41188758-wPb4t42KbarH: Healthy controls (HRV-IM)\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 24; healthy participants; age mean 34.33, sd 13.94; 11 female, 0 male; HADS anxiety mean 4.0 (SD 4.27); HADS depression mean 2.21 (SD 3.05).\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab4)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "41188758-6WB4RRCqr8e7",
+     "table_id": "tab4",
+     "table_label": "tab4",
+     "table_caption": "",
+     "name": "MDD (HRV-IM)",
+     "description": "Analysis 41188758-6WB4RRCqr8e7: MDD (HRV-IM)\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 24; patients; age mean 35.5, sd 14.38; 13 female, 0 male; HADS anxiety mean 10.85 (SD 3.16); HADS depression mean 11.39 (SD 4.47).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab4)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "41188758-vkN5LUpQNBk3",
+     "table_id": "tab4",
+     "table_label": "tab4",
+     "table_caption": "",
+     "name": "Healthy controls (Respiration-IM)",
+     "description": "Analysis 41188758-vkN5LUpQNBk3: Healthy controls (Respiration-IM)\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 24; healthy participants; age mean 34.33, sd 13.94; 11 female, 0 male; HADS anxiety mean 4.0 (SD 4.27); HADS depression mean 2.21 (SD 3.05).\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tab4)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "41188758-dJXTquyH4Mhm",
+     "table_id": "tab4",
+     "table_label": "tab4",
+     "table_caption": "",
+     "name": "MDD (Respiration-IM)",
+     "description": "Analysis 41188758-dJXTquyH4Mhm: MDD (Respiration-IM)\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 24; patients; age mean 35.5, sd 14.38; 13 female, 0 male; HADS anxiety mean 10.85 (SD 3.16); HADS depression mean 11.39 (SD 4.47).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab4)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "41188758-qWJY4W4Bvj73",
+     "table_id": "tab4",
+     "table_label": "tab4",
+     "table_caption": "",
+     "name": "MDD > Healthy controls (Respiration-IM)",
+     "description": "Analysis 41188758-qWJY4W4Bvj73: MDD > Healthy controls (Respiration-IM)\n  Contrast: MDD (patients) > Healthy controls (healthy participants) [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 48; patients and healthy participants; age mean 35.5; 34.33, sd 14.38; 13.94; 24 female, 0 male; HADS anxiety mean 10.85 (SD 3.16); HADS depression mean 11.39 (SD 4.47).; HADS anxiety mean 4.0 (SD 4.27); HADS depression mean 2.21 (SD 3.05).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tab4)",
+     "n_points": 4
+    }
+   ]
+  },
+  {
+   "pmid": "41232478",
+   "title": "Contributions of the default mode and central executive networks during posterior cingulate cortex-targeted fMRI neurofeedback in PTSD.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/41232478/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/41232478/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "41232478-xTNwHfY2PwGp",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "DMN — Main effect of group",
+     "description": "Analysis 41232478-xTNwHfY2PwGp: DMN — Main effect of group\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table t0010)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "41232478-GqPVxPR4mHCk",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "DMN — Main effect of run",
+     "description": "Analysis 41232478-GqPVxPR4mHCk: DMN — Main effect of run\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "41232478-YQnm2eWPQpim",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "DMN — Group x Condition",
+     "description": "Analysis 41232478-YQnm2eWPQpim: DMN — Group x Condition\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t0010)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "41232478-8efEUdfcKJ2K",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "CEN — Main effect of group",
+     "description": "Analysis 41232478-8efEUdfcKJ2K: CEN — Main effect of group\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t0010)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "41232478-GJjbJhVV98CG",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "CEN — Main effect of run",
+     "description": "Analysis 41232478-GJjbJhVV98CG: CEN — Main effect of run\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t0010)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "41232478-8j9h29MVDxBj",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "CEN — Main effect of condition",
+     "description": "Analysis 41232478-8j9h29MVDxBj: CEN — Main effect of condition\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table t0010)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "41232478-abtBAwUFi8z4",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "PTSD > Control",
+     "description": "Analysis 41232478-abtBAwUFi8z4: PTSD > Control\n  Contrast: PTSD; Reg; regulate (patients) > Control; View (healthy participants) [interaction, between-group]\n  Result: connectivity\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 10; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: 10 personalized trauma/distressing words and 10 neutral words selected with a trauma-informed clinician; Two thermometers displaying PCC BOLD activation; Intertrial fixation cross; instructions: Focus on the presented word for the duration of each condition while monitoring the thermometers with peripheral vision. In regulate, decrease the signal; in...\n  Participants: n = 29; patients and healthy participants; age mean 49.5; 37.7, sd 5.1; 12.9; 16 female, 13 male; DSM-5; Clinician-Administered PTSD Scale-5 (CAPS-5); Structured Clinical Interview for DSM-5 (SCID); CAPS-5 43.2 (SD 8.3); BDI 32.1 (12.6); CTQ 61.5 (25.8); MDI 87.4 (28.2); DERS 107.6 (24.8). Current MDD: 9; past MDD: 2; other current psychiatric conditions: 5.; CAPS-5 0 (SD 0); BDI 1.2 (2.5); CTQ 31...\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder; agoraphobia; Phobia; panic disorder; Panic Disorder; comorbid: major depressive disorder; Depressive Disorder\n  Measure: component loading (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: Mixed-design repeated measures ANOVA for DMN; Back-reconstructed component time courses regressed onto the HRF-convolved task design matrix; Independent component analysis; terms: Group; Run; Condition; outlier volumes and movement\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t0015)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "41232478-oM4ACiCWv5yW",
+     "table_id": "t0020",
+     "table_label": "t0020",
+     "table_caption": "",
+     "name": "Within-group — PTSD — View > Reg",
+     "description": "Analysis 41232478-oM4ACiCWv5yW: Within-group — PTSD — View > Reg\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t0020)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "41232478-CwB38rimeLC2",
+     "table_id": "t0020",
+     "table_label": "t0020",
+     "table_caption": "",
+     "name": "Within-group — Control — View > Reg",
+     "description": "Analysis 41232478-CwB38rimeLC2: Within-group — Control — View > Reg\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t0020)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "41232478-uJrekcJRZHKH",
+     "table_id": "t0025",
+     "table_label": "t0025",
+     "table_caption": "",
+     "name": "PTSD Reg > View 1 > 3",
+     "description": "Analysis 41232478-uJrekcJRZHKH: PTSD Reg > View 1 > 3\n  Contrast: Reg; regulate; 1 > View; 3 [interaction, within-group]\n  Result: connectivity\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 10; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: 10 personalized trauma/distressing words and 10 neutral words selected with a trauma-informed clinician; Two thermometers displaying PCC BOLD activation; Intertrial fixation cross; instructions: Focus on the presented word for the duration of each condition while monitoring the thermometers with peripheral vision. In regulate, decrease the signal; in...\n  Participants: n = 14; patients; age mean 49.5, sd 5.1; 6 female, 8 male; DSM-5; Clinician-Administered PTSD Scale-5 (CAPS-5); Structured Clinical Interview for DSM-5 (SCID); CAPS-5 43.2 (SD 8.3); BDI 32.1 (12.6); CTQ 61.5 (25.8); MDI 87.4 (28.2); DERS 107.6 (24.8). Current MDD: 9; past MDD: 2; other current psychiatric conditions: 5.\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder; agoraphobia; Phobia; panic disorder; Panic Disorder; comorbid: major depressive disorder; Depressive Disorder\n  Measure: component loading (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: Mixed-design repeated measures ANOVA for CEN; Back-reconstructed component time courses regressed onto the HRF-convolved task design matrix; Independent component analysis; terms: Group; Run; Condition; outlier volumes and movement\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t0025)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "41232478-SniE9QKsZnbz",
+     "table_id": "t0030",
+     "table_label": "t0030",
+     "table_caption": "",
+     "name": "PTSD — DMN > CEN — Reg > View",
+     "description": "Analysis 41232478-SniE9QKsZnbz: PTSD — DMN > CEN — Reg > View\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table t0030)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "41232478-pvTDsuZgYkTi",
+     "table_id": "t0030",
+     "table_label": "t0030",
+     "table_caption": "",
+     "name": "Control — DMN > CEN — Reg > View",
+     "description": "Analysis 41232478-pvTDsuZgYkTi: Control — DMN > CEN — Reg > View\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t0030)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "41232478-oW3oMqtjXdpW",
+     "table_id": "t0035",
+     "table_label": "t0035",
+     "table_caption": "",
+     "name": "DMN",
+     "description": "Analysis 41232478-oW3oMqtjXdpW: DMN\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t0035)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "41232478-bKJMbbA7hCjP",
+     "table_id": "t0035",
+     "table_label": "t0035",
+     "table_caption": "",
+     "name": "DERS",
+     "description": "Analysis 41232478-bKJMbbA7hCjP: DERS\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t0035)",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "41188758": "39577ec92379a5ab",
+  "41232478": "681f27d955602eda"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0205.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "41188758": "1836265bdca89ba3",
+  "41232478": "d7d03df6a515b508"
+ }
+}

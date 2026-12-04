@@ -1,0 +1,343 @@
+{
+ "neurostore": {
+  "base_study_id": "y8Gr6btssy22",
+  "version_id": "v8dZt2ucZnmA",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:20:54.902151+00:00"
+ },
+ "analyses": [
+  {
+   "key": "2bxEkiwoKiW2",
+   "name": "Healthy controls (reappraise > view)",
+   "description": null,
+   "table_id": "tab3",
+   "points": [
+    {
+     "coordinates": [
+      -4.0,
+      8.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 25.12,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 41188758-2bxEkiwoKiW2: Healthy controls (reappraise > view)\n  Contrast: reappraise > view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 24; healthy participants; age mean 34.33, sd 13.94; 11 female, 0 male; HADS anxiety mean 4.0 (SD 4.27); HADS depression mean 2.21 (SD 3.05).\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab3)"
+  },
+  {
+   "key": "MzBbhryV3Mbt",
+   "name": "MDD (reappraise > view)",
+   "description": null,
+   "table_id": "tab3",
+   "points": [
+    {
+     "coordinates": [
+      -2.0,
+      8.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 25.07,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 41188758-MzBbhryV3Mbt: MDD (reappraise > view)\n  Contrast: reappraise > view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 24; patients; age mean 35.5, sd 14.38; 13 female, 0 male; HADS anxiety mean 10.85 (SD 3.16); HADS depression mean 11.39 (SD 4.47).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab3)"
+  },
+  {
+   "key": "tGqeSFSv9Uow",
+   "name": "MDD > Healthy controls (reappraise > view)",
+   "description": null,
+   "table_id": "tab3",
+   "points": [
+    {
+     "coordinates": [
+      -4.0,
+      0.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.3,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      46.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.08,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -58.0,
+      -8.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.02,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      56.0,
+      -2.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.88,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -38.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.81,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 41188758-tGqeSFSv9Uow: MDD > Healthy controls (reappraise > view)\n  Contrast: MDD; reappraise (patients) > Healthy controls; view (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 48; patients and healthy participants; age mean 35.5; 34.33, sd 14.38; 13.94; 24 female, 0 male; HADS anxiety mean 10.85 (SD 3.16); HADS depression mean 11.39 (SD 4.47).; HADS anxiety mean 4.0 (SD 4.27); HADS depression mean 2.21 (SD 3.05).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tab3)"
+  },
+  {
+   "key": "W2LuUNLMaJ52",
+   "name": "MDD < Healthy controls (reappraise > view)",
+   "description": null,
+   "table_id": "tab3",
+   "points": [
+    {
+     "coordinates": [
+      -14.0,
+      14.0,
+      68.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.11,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 41188758-W2LuUNLMaJ52: MDD < Healthy controls (reappraise > view)\n  Contrast: Healthy controls; reappraise (healthy participants) > MDD; view (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 48; patients and healthy participants; age mean 35.5; 34.33, sd 14.38; 13.94; 24 female, 0 male; HADS anxiety mean 10.85 (SD 3.16); HADS depression mean 11.39 (SD 4.47).; HADS anxiety mean 4.0 (SD 4.27); HADS depression mean 2.21 (SD 3.05).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab3)"
+  },
+  {
+   "key": "wPb4t42KbarH",
+   "name": "Healthy controls (HRV-IM)",
+   "description": null,
+   "table_id": "tab4",
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      -8.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.47,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 41188758-wPb4t42KbarH: Healthy controls (HRV-IM)\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 24; healthy participants; age mean 34.33, sd 13.94; 11 female, 0 male; HADS anxiety mean 4.0 (SD 4.27); HADS depression mean 2.21 (SD 3.05).\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab4)"
+  },
+  {
+   "key": "6WB4RRCqr8e7",
+   "name": "MDD (HRV-IM)",
+   "description": null,
+   "table_id": "tab4",
+   "points": [
+    {
+     "coordinates": [
+      -26.0,
+      -10.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.05,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 41188758-6WB4RRCqr8e7: MDD (HRV-IM)\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 24; patients; age mean 35.5, sd 14.38; 13 female, 0 male; HADS anxiety mean 10.85 (SD 3.16); HADS depression mean 11.39 (SD 4.47).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab4)"
+  },
+  {
+   "key": "vkN5LUpQNBk3",
+   "name": "Healthy controls (Respiration-IM)",
+   "description": null,
+   "table_id": "tab4",
+   "points": [
+    {
+     "coordinates": [
+      -4.0,
+      -34.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.25,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      -2.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.78,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      -8.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.45,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 41188758-vkN5LUpQNBk3: Healthy controls (Respiration-IM)\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 24; healthy participants; age mean 34.33, sd 13.94; 11 female, 0 male; HADS anxiety mean 4.0 (SD 4.27); HADS depression mean 2.21 (SD 3.05).\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tab4)"
+  },
+  {
+   "key": "dJXTquyH4Mhm",
+   "name": "MDD (Respiration-IM)",
+   "description": null,
+   "table_id": "tab4",
+   "points": [
+    {
+     "coordinates": [
+      46.0,
+      -30.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.76,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 41188758-dJXTquyH4Mhm: MDD (Respiration-IM)\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 24; patients; age mean 35.5, sd 14.38; 13 female, 0 male; HADS anxiety mean 10.85 (SD 3.16); HADS depression mean 11.39 (SD 4.47).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab4)"
+  },
+  {
+   "key": "qWJY4W4Bvj73",
+   "name": "MDD > Healthy controls (Respiration-IM)",
+   "description": null,
+   "table_id": "tab4",
+   "points": [
+    {
+     "coordinates": [
+      44.0,
+      -28.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.44,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      -18.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.26,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      -34.0,
+      76.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.66,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      -48.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.39,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 41188758-qWJY4W4Bvj73: MDD > Healthy controls (Respiration-IM)\n  Contrast: MDD (patients) > Healthy controls (healthy participants) [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative images from the International Affective Picture System (IAPS); Numerical neurofeedback based on left or right vlPFC BOLD differences; instructions: Maintain the emotion induced during view; positively reinterpret the image during reappraise.\n  Participants: n = 48; patients and healthy participants; age mean 35.5; 34.33, sd 14.38; 13.94; 24 female, 0 male; HADS anxiety mean 10.85 (SD 3.16); HADS depression mean 11.39 (SD 4.47).; HADS anxiety mean 4.0 (SD 4.27); HADS depression mean 2.21 (SD 3.05).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject; blinding double-blind\n  Model: full factorial model; first-level General Linear Model (GLM); terms: group; task conditions; power of the HRV IM band; power of the respiratory IM band; six motion parameters; 12 RETROICOR regressors\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tab4)"
+  }
+ ]
+}

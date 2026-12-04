@@ -1,0 +1,165 @@
+{
+ "neurostore": {
+  "base_study_id": "nY4vd8VaoCBM",
+  "version_id": "wwg7GGBSedkQ",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:55:28.703091+00:00"
+ },
+ "analyses": [
+  {
+   "key": "jy9uSeKHJwss",
+   "name": "positive correlation with symptom severity during the middle phase",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -24.0,
+      -6.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.74,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -6.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.45,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 19398537-jy9uSeKHJwss: positive correlation with symptom severity during the middle phase\n  Contrast: look spider > look neutral [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.01; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 pictures from the International Affective Picture System (IAPS), an additional picture set, or compiled by the authors; 54 spider pictures; Aversive scenes; Neutral scenes depicting objects or humans; instructions: Down-regulate by imagining the situation is unreal and personally uninvolved; up-regulate by imagining a real personally inv...\n  Participants: n = 14; patients; age mean 22.1, sd 2.8, min 19.0, max 26.0; 16 female, 0 male; DSM-IV; diagnostic interview; spider phobia questionnaire (SPQ); SPQ mean 22.79, SD 1.72.\n  Medical condition: Specific phobia (animal type: spiders)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: simple regression analyses; Finite impulse response modelling of BOLD responses; terms: SPQ; condition; time bin; Motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "FjoDaczzMsXS",
+   "name": "positive correlation with symptom severity (SPQ) during the early phase: spider > aversive pictures",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      27.0,
+      -6.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.29,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 19398537-FjoDaczzMsXS: positive correlation with symptom severity (SPQ) during the early phase: spider > aversive pictures\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "bW3nNyAGvcL4",
+   "name": "correlation with symptom severity (SPQ) during the early phase: spider > aversive pictures",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      27.0,
+      -6.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.29,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 19398537-bW3nNyAGvcL4: correlation with symptom severity (SPQ) during the early phase: spider > aversive pictures\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "KHUagxEYXxdr",
+   "name": "spider > aversive pictures (late processing phase)",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -3.0,
+      48.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      3.0,
+      48.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 19398537-KHUagxEYXxdr: spider > aversive pictures (late processing phase)\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "wid9mGVvXySz",
+   "name": "aversive (down-look) > spider (down-look)",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      9.0,
+      69.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 19398537-wid9mGVvXySz: aversive (down-look) > spider (down-look)\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "aagcmrY52LVf",
+   "name": "spider (up-look) > aversive (up-look) masked inclusive with spider (up-look)",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      36.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      3.0,
+      36.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 19398537-aagcmrY52LVf: spider (up-look) > aversive (up-look) masked inclusive with spider (up-look)\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  }
+ ]
+}

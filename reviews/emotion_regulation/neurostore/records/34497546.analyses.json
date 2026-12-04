@@ -1,0 +1,562 @@
+{
+ "neurostore": {
+  "base_study_id": "EDpqYR29YD3o",
+  "version_id": "THttBgfQAHaj",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:23:00.647775+00:00"
+ },
+ "analyses": [
+  {
+   "key": "zt3hsqyu4FoG",
+   "name": "reappraise vs. view in healthy controls",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -58.0,
+      -52.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.64,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      60.0,
+      -42.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.68,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      18.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -6.69,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      -38.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -5.27,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      30.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.81,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34497546-zt3hsqyu4FoG: reappraise vs. view in healthy controls\n  No features were extracted for this analysis.\n  Reported peaks: 5"
+  },
+  {
+   "key": "6TXN9pnNbNXS",
+   "name": "reappraise vs. view in patients",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      10.0,
+      -102.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.14,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      -94.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.03,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      -82.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.56,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34497546-6TXN9pnNbNXS: reappraise vs. view in patients\n  No features were extracted for this analysis.\n  Reported peaks: 3"
+  },
+  {
+   "key": "4YRN6UT5QP75",
+   "name": "patients < healthy controls: functional connectivity during NF",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -46.0,
+      -48.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -6.69,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34497546-4YRN6UT5QP75: patients < healthy controls: functional connectivity during NF\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "cNyaAFebNNjL",
+   "name": "All (regulate > view)",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -4.0,
+      6.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 52.84,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34497546-cNyaAFebNNjL: All (regulate > view)\n  Contrast: reappraise > view [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative-valence International Affective Picture System pictures, divided into two sets of 36 matched for valence and arousal; Numerical feedback values 1\u201399 or placeholder %%; Fixation crosses x and +; instructions: Passively view during view blocks; use cognitive reappraisal during reappraise blocks, sticking to the same strategy within a regul...\n  Participants: n = 76; patients and healthy participants; age mean 35.2; 32.3, sd 13.6; 12.8; 32 female, 44 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Average number of MDEs 4.5 \u00b1 5.7; illness duration 8.4 \u00b1 8.0 years in prose, 8.5 \u00b1 8.0 in Table 1. HAM-D 16.5 \u00b1 7.5, mild to moderate symptoms. Comorbid dysthimia n=1, anxiety disorders n=24, eating disorders n=2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; anxiety disorder; eating disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: 2 \u00d7 2 \u00d7 2 \u00d7 4 full factorial model; first level analysis; terms: group; gender; condition; run; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t3)"
+  },
+  {
+   "key": "shNwaCBNDDsd",
+   "name": "Healthy controls > MDD (regulate > view)",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -36.0,
+      56.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.07,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      62.0,
+      20.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.76,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      2.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.14,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      60.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.04,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      -92.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.6,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      -42.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.81,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      12.0,
+      68.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.76,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      0.94,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.19,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34497546-shNwaCBNDDsd: Healthy controls > MDD (regulate > view)\n  Contrast: Healthy controls; regulate; reappraise (healthy participants) > MDD; view (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative-valence International Affective Picture System pictures, divided into two sets of 36 matched for valence and arousal; Numerical feedback values 1\u201399 or placeholder %%; Fixation crosses x and +; instructions: Passively view during view blocks; use cognitive reappraisal during reappraise blocks, sticking to the same strategy within a regul...\n  Participants: n = 76; patients and healthy participants; age mean 35.2; 32.3, sd 13.6; 12.8; 32 female, 44 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Average number of MDEs 4.5 \u00b1 5.7; illness duration 8.4 \u00b1 8.0 years in prose, 8.5 \u00b1 8.0 in Table 1. HAM-D 16.5 \u00b1 7.5, mild to moderate symptoms. Comorbid dysthimia n=1, anxiety disorders n=24, eating disorders n=2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; anxiety disorder; eating disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: 2 \u00d7 2 \u00d7 2 \u00d7 4 full factorial model; first level analysis; terms: group; gender; condition; run; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t3)"
+  },
+  {
+   "key": "nV9Nu7Wgrm9u",
+   "name": "MDD > Healthy controls (regulate > view)",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -34.0,
+      28.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.02,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      62.0,
+      2.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.06,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -60.0,
+      -8.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.45,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      -4.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.05,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      38.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.79,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -20.0,
+      74.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.79,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -50.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.77,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34497546-nV9Nu7Wgrm9u: MDD > Healthy controls (regulate > view)\n  Contrast: MDD; regulate; reappraise (patients) > Healthy controls; view (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative-valence International Affective Picture System pictures, divided into two sets of 36 matched for valence and arousal; Numerical feedback values 1\u201399 or placeholder %%; Fixation crosses x and +; instructions: Passively view during view blocks; use cognitive reappraisal during reappraise blocks, sticking to the same strategy within a regul...\n  Participants: n = 76; patients and healthy participants; age mean 35.2; 32.3, sd 13.6; 12.8; 32 female, 44 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Average number of MDEs 4.5 \u00b1 5.7; illness duration 8.4 \u00b1 8.0 years in prose, 8.5 \u00b1 8.0 in Table 1. HAM-D 16.5 \u00b1 7.5, mild to moderate symptoms. Comorbid dysthimia n=1, anxiety disorders n=24, eating disorders n=2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; anxiety disorder; eating disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: 2 \u00d7 2 \u00d7 2 \u00d7 4 full factorial model; first level analysis; terms: group; gender; condition; run; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t3)"
+  },
+  {
+   "key": "w8b5tYnEmRPH",
+   "name": "Male > Female (regulate > view)",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -4.0,
+      6.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 52.84,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34497546-w8b5tYnEmRPH: Male > Female (regulate > view)\n  Contrast: Male; regulate; reappraise > Female; view [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative-valence International Affective Picture System pictures, divided into two sets of 36 matched for valence and arousal; Numerical feedback values 1\u201399 or placeholder %%; Fixation crosses x and +; instructions: Passively view during view blocks; use cognitive reappraisal during reappraise blocks, sticking to the same strategy within a regul...\n  Participants: n = 76; patients and healthy participants; age mean 35.2; 32.3, sd 13.6; 12.8; 32 female, 44 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Average number of MDEs 4.5 \u00b1 5.7; illness duration 8.4 \u00b1 8.0 years in prose, 8.5 \u00b1 8.0 in Table 1. HAM-D 16.5 \u00b1 7.5, mild to moderate symptoms. Comorbid dysthimia n=1, anxiety disorders n=24, eating disorders n=2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; anxiety disorder; eating disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: 2 \u00d7 2 \u00d7 2 \u00d7 4 full factorial model; first level analysis; terms: group; gender; condition; run; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t3)"
+  },
+  {
+   "key": "h9idykS9TXGo",
+   "name": "Female > Male (regulate > view)",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      44.0,
+      -62.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.41,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -70.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.5,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      38.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.78,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34497546-h9idykS9TXGo: Female > Male (regulate > view)\n  Contrast: Female; regulate; reappraise > Male; view [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative-valence International Affective Picture System pictures, divided into two sets of 36 matched for valence and arousal; Numerical feedback values 1\u201399 or placeholder %%; Fixation crosses x and +; instructions: Passively view during view blocks; use cognitive reappraisal during reappraise blocks, sticking to the same strategy within a regul...\n  Participants: n = 76; patients and healthy participants; age mean 35.2; 32.3, sd 13.6; 12.8; 32 female, 44 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Average number of MDEs 4.5 \u00b1 5.7; illness duration 8.4 \u00b1 8.0 years in prose, 8.5 \u00b1 8.0 in Table 1. HAM-D 16.5 \u00b1 7.5, mild to moderate symptoms. Comorbid dysthimia n=1, anxiety disorders n=24, eating disorders n=2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; anxiety disorder; eating disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: 2 \u00d7 2 \u00d7 2 \u00d7 4 full factorial model; first level analysis; terms: group; gender; condition; run; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t3)"
+  },
+  {
+   "key": "NyWaVQKYSwBt",
+   "name": "Learning over time (regulate > view)",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      -90.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.32,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      -44.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.31,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -40.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.96,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34497546-NyWaVQKYSwBt: Learning over time (regulate > view)\n  Contrast: NF4; regulate; reappraise > NF1; view [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative-valence International Affective Picture System pictures, divided into two sets of 36 matched for valence and arousal; Numerical feedback values 1\u201399 or placeholder %%; Fixation crosses x and +; instructions: Passively view during view blocks; use cognitive reappraisal during reappraise blocks, sticking to the same strategy within a regul...\n  Participants: n = 76; patients and healthy participants; age mean 35.2; 32.3, sd 13.6; 12.8; 32 female, 44 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Average number of MDEs 4.5 \u00b1 5.7; illness duration 8.4 \u00b1 8.0 years in prose, 8.5 \u00b1 8.0 in Table 1. HAM-D 16.5 \u00b1 7.5, mild to moderate symptoms. Comorbid dysthimia n=1, anxiety disorders n=24, eating disorders n=2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; anxiety disorder; eating disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: 2 \u00d7 2 \u00d7 2 \u00d7 4 full factorial model; first level analysis; terms: group; gender; condition; run; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t3)"
+  },
+  {
+   "key": "jUNm9tF9Ccuc",
+   "name": "Reduction over time (regulate > view)",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      20.0,
+      30.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.2,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34497546-jUNm9tF9Ccuc: Reduction over time (regulate > view)\n  Contrast: NF1; regulate; reappraise > NF4; view [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative-valence International Affective Picture System pictures, divided into two sets of 36 matched for valence and arousal; Numerical feedback values 1\u201399 or placeholder %%; Fixation crosses x and +; instructions: Passively view during view blocks; use cognitive reappraisal during reappraise blocks, sticking to the same strategy within a regul...\n  Participants: n = 76; patients and healthy participants; age mean 35.2; 32.3, sd 13.6; 12.8; 32 female, 44 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Average number of MDEs 4.5 \u00b1 5.7; illness duration 8.4 \u00b1 8.0 years in prose, 8.5 \u00b1 8.0 in Table 1. HAM-D 16.5 \u00b1 7.5, mild to moderate symptoms. Comorbid dysthimia n=1, anxiety disorders n=24, eating disorders n=2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; anxiety disorder; eating disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: 2 \u00d7 2 \u00d7 2 \u00d7 4 full factorial model; first level analysis; terms: group; gender; condition; run; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t3)"
+  }
+ ]
+}

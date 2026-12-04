@@ -1,0 +1,61 @@
+{
+ "neurostore": {
+  "base_study_id": "bEHA77eJN5fd",
+  "version_id": "4rC9jpEuRzhz",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:50:27.186210+00:00"
+ },
+ "analyses": [
+  {
+   "key": "5NzbjdjnFTU2",
+   "name": "Areas differentially connected with the left or right amygdala in depressed and healthy adolescents.",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      42.0,
+      8.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 21.42,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      36.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 17.64,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      44.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 17.49,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32774244-5NzbjdjnFTU2: Areas differentially connected with the left or right amygdala in depressed and healthy adolescents.\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala; right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; p < 0.001; cluster extent 122; cluster-level\n  Regions: left amygdala; right amygdala (defined by same study analysis)\n  Task: Neurofeedback Training; design: block; stimuli: Participants' happy self-face photographs; Unfamiliar teen happy face; Colored bar displaying bilateral amygdala and hippocampus activity; instructions: Recall happy memories discussed before scanning and feel what you felt then; count backward from 100 during the control condition.\n  Participants: n = 53; patients and healthy participants; age mean 16.35; 16.11, sd 1.23; 1.25; 36 female, 17 male; K-SADS-PL; Depression before neurofeedback: 3.76 \u00b1 3.95; after neurofeedback: 2.26 \u00b1 2.47. Rumination before neurofeedback: 29.31 \u00b1 6.97; after neurofeedback: 27.89 \u00b1 7.26. CDRS: 19.21 \u00b1 3.57.; 14 MDD, 1 MDD with psychotic features, 4 dysthymia, 1 melancholic depression, 15 depressive disorder-NOS....\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; melancholia; depressive disorder (+5 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: 2nd level general linear models; 1st level PPI; terms: group; hemisphere; IQ; task condition; left amygdala signal time course; right amygdala signal time course (+4 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t2)"
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "pmid": "23346054",
+ "tables": [
+  {
+   "table_id": "t1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 12,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 12
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "23346054-ck8LjaEbyCHk",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "SOCIAL > NON-SOCIAL",
+   "description": "Analysis 23346054-ck8LjaEbyCHk: SOCIAL > NON-SOCIAL\n  Contrast: social; SP; SN; social baseline > non-social; NSP; NSN; non-social baseline [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 20; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 240 emotional color pictures selected from the internet and International Affective Pictures System (IAPS), 60 per social/non-social by positive/negative category; 40 neutral IAPS images, 20 with humans and 20 without humans; instructions: Judge photographic quality in the neutral baseline; report feelings evoked by the preceding image in th...\n  Participants: n = 19; healthy participants; age mean 24.82, sd 4.0; 19 female, 0 male; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-stage random-effect analysis using one-sample t-tests; general linear model; terms: social content; valence; viewing condition; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 12 (Table t1)",
+   "n_points": 12,
+   "points": [
+    {
+     "xyz": [
+      21.0,
+      -6.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -9.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      -42.0,
+      -27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -6.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      54.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      57.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -3.0,
+      -27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -51.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -84.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -48.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -63.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -102.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.74
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "eb81d741ff589285",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/23346054.analyses.json",
+  "sha256": "37bd2b8d18c14ece"
+ }
+}

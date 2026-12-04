@@ -1,0 +1,245 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0041",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0041.out.jsonl",
+ "items": [
+  {
+   "pmid": "22843102",
+   "title": "Neural correlates of emotional regulation while viewing films.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/22843102/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/22843102/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "22843102-BdEPX3ktGCbF",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Negative Express > Neutral Express",
+     "description": "Analysis 22843102-BdEPX3ktGCbF: Negative Express > Neutral Express\n  Contrast: Negative Express; express negative > Neutral Express; express neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 24 thirty-second clips excerpted from six films: arm amputation, self-mutilation, car chase, skiing, cooking instructions, and fly fishing instructions; Express and suppress instruction words; Clouds with the word relax during rest; instructions: When cued to suppress, pay attention to the action but conceal feelings and minimize the emotional respo...\n  Participants: n = 20; healthy participants; age mean 21.1, min 18.0, max 33.0; 13 female, 7 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group statistics (t-tests); general linear model; terms: experimental condition\n  Coordinate space: MNI\n  Reported peaks: 13 (Table 1)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "22843102-w8rLFPBW2CpC",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Arousal Express > Neutral Express",
+     "description": "Analysis 22843102-w8rLFPBW2CpC: Arousal Express > Neutral Express\n  Contrast: Arousal Express; express arousal > Neutral Express; express neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 24 thirty-second clips excerpted from six films: arm amputation, self-mutilation, car chase, skiing, cooking instructions, and fly fishing instructions; Express and suppress instruction words; Clouds with the word relax during rest; instructions: When cued to suppress, pay attention to the action but conceal feelings and minimize the emotional respo...\n  Participants: n = 20; healthy participants; age mean 21.1, min 18.0, max 33.0; 13 female, 7 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group statistics (t-tests); general linear model; terms: experimental condition\n  Coordinate space: MNI\n  Reported peaks: 16 (Table 1)",
+     "n_points": 16
+    },
+    {
+     "analysis_id": "22843102-gRnznRMivhQK",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "Suppress>Express",
+     "description": "Analysis 22843102-gRnznRMivhQK: Suppress>Express\n  Contrast: Suppress; suppress negative > Express; express negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 24 thirty-second clips excerpted from six films: arm amputation, self-mutilation, car chase, skiing, cooking instructions, and fly fishing instructions; Express and suppress instruction words; Clouds with the word relax during rest; instructions: When cued to suppress, pay attention to the action but conceal feelings and minimize the emotional respo...\n  Participants: n = 20; healthy participants; age mean 21.1, min 18.0, max 33.0; 13 female, 7 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group statistics (t-tests); general linear model; terms: experimental condition\n  Coordinate space: MNI\n  Reported peaks: 38 (Table 2)",
+     "n_points": 38
+    },
+    {
+     "analysis_id": "22843102-T7PHMG6Z5ech",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "Express>Suppress",
+     "description": "Analysis 22843102-T7PHMG6Z5ech: Express>Suppress\n  Contrast: Express; express negative > Suppress; suppress negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 24 thirty-second clips excerpted from six films: arm amputation, self-mutilation, car chase, skiing, cooking instructions, and fly fishing instructions; Express and suppress instruction words; Clouds with the word relax during rest; instructions: When cued to suppress, pay attention to the action but conceal feelings and minimize the emotional respo...\n  Participants: n = 20; healthy participants; age mean 21.1, min 18.0, max 33.0; 13 female, 7 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group statistics (t-tests); general linear model; terms: experimental condition\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "22843102-NC4pi6VEebhZ",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Suppress>Express",
+     "description": "Analysis 22843102-NC4pi6VEebhZ: Suppress>Express\n  Contrast: Suppress; suppress arousal > Express; express arousal [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 24 thirty-second clips excerpted from six films: arm amputation, self-mutilation, car chase, skiing, cooking instructions, and fly fishing instructions; Express and suppress instruction words; Clouds with the word relax during rest; instructions: When cued to suppress, pay attention to the action but conceal feelings and minimize the emotional respo...\n  Participants: n = 20; healthy participants; age mean 21.1, min 18.0, max 33.0; 13 female, 7 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group statistics (t-tests); general linear model; terms: experimental condition\n  Coordinate space: MNI\n  Reported peaks: 21 (Table 3)",
+     "n_points": 21
+    },
+    {
+     "analysis_id": "22843102-vFCT3woLjCrR",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Express>Suppress",
+     "description": "Analysis 22843102-vFCT3woLjCrR: Express>Suppress\n  Contrast: Express; express arousal > Suppress; suppress arousal [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 24 thirty-second clips excerpted from six films: arm amputation, self-mutilation, car chase, skiing, cooking instructions, and fly fishing instructions; Express and suppress instruction words; Clouds with the word relax during rest; instructions: When cued to suppress, pay attention to the action but conceal feelings and minimize the emotional respo...\n  Participants: n = 20; healthy participants; age mean 21.1, min 18.0, max 33.0; 13 female, 7 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group statistics (t-tests); general linear model; terms: experimental condition\n  Coordinate space: MNI\n  Reported peaks: 4 (Table 3)",
+     "n_points": 4
+    }
+   ]
+  },
+  {
+   "pmid": "22905826",
+   "title": "The neural correlates of cognitive reappraisal during emotional autobiographical memory recall.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/22905826/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/22905826/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "22905826-twUK5hqtHEhB",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "decrease > maintain",
+     "description": "Analysis 22905826-twUK5hqtHEhB: decrease > maintain\n  Contrast: Decrease > Maintain Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Self-generated autobiographical memory titles; Regulation prompts: Decrease, Increase, Maintain; Sets of three concrete nouns; Fixation cross; Emotional Intensity and Vividness rating scales; instructions: Decrease or increase emotional reactions by cognitive reappraisal; maintain emotions for negative and neutral memories. Press a button wh...\n  Participants: n = 22; healthy participants; age mean 22.27, sd 3.56, min 18.0, max 28.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level, random-effects analyses; general linear model; terms: Reappraisal Condition; Phase; RT\n  Coordinate space: Talairach\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "22905826-mhRirbWkTzEt",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "maintain > increase",
+     "description": "Analysis 22905826-mhRirbWkTzEt: maintain > increase\n  Contrast: Maintain Negative > Increase [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Self-generated autobiographical memory titles; Regulation prompts: Decrease, Increase, Maintain; Sets of three concrete nouns; Fixation cross; Emotional Intensity and Vividness rating scales; instructions: Decrease or increase emotional reactions by cognitive reappraisal; maintain emotions for negative and neutral memories. Press a button wh...\n  Participants: n = 22; healthy participants; age mean 22.27, sd 3.56, min 18.0, max 28.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level, random-effects analyses; general linear model; terms: Reappraisal Condition; Phase; RT\n  Coordinate space: Talairach\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "22905826-9rLqtiNCeRnK",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "maintain > decrease",
+     "description": "Analysis 22905826-9rLqtiNCeRnK: maintain > decrease\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "22905826-XqPmGLWdLJsp",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "increase > maintain",
+     "description": "Analysis 22905826-XqPmGLWdLJsp: increase > maintain\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "22905826-EMKDJbvfTWBQ",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "decrease condition during the memory onset phase vs increase condition during the elaboration phase",
+     "description": "Analysis 22905826-EMKDJbvfTWBQ: decrease condition during the memory onset phase vs increase condition during the elaboration phase\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "22905826-aTPWvTRro9mx",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Increase > Decrease Instruction",
+     "description": "Analysis 22905826-aTPWvTRro9mx: Increase > Decrease Instruction\n  Contrast: Increase > Decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Self-generated autobiographical memory titles; Regulation prompts: Decrease, Increase, Maintain; Sets of three concrete nouns; Fixation cross; Emotional Intensity and Vividness rating scales; instructions: Decrease or increase emotional reactions by cognitive reappraisal; maintain emotions for negative and neutral memories. Press a button wh...\n  Participants: n = 22; healthy participants; age mean 22.27, sd 3.56, min 18.0, max 28.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level, random-effects analyses; general linear model; terms: Reappraisal Condition; Phase; RT\n  Coordinate space: Talairach\n  Reported peaks: 21 (Table t3)",
+     "n_points": 21
+    },
+    {
+     "analysis_id": "22905826-rdexDdsoYfwG",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "Decrease > Increase Instruction",
+     "description": "Analysis 22905826-rdexDdsoYfwG: Decrease > Increase Instruction\n  Contrast: Decrease > Increase [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Self-generated autobiographical memory titles; Regulation prompts: Decrease, Increase, Maintain; Sets of three concrete nouns; Fixation cross; Emotional Intensity and Vividness rating scales; instructions: Decrease or increase emotional reactions by cognitive reappraisal; maintain emotions for negative and neutral memories. Press a button wh...\n  Participants: n = 22; healthy participants; age mean 22.27, sd 3.56, min 18.0, max 28.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level, random-effects analyses; general linear model; terms: Reappraisal Condition; Phase; RT\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table t4)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "22905826-rfg6zN8y3RRj",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "Decrease > Increase Onset",
+     "description": "Analysis 22905826-rfg6zN8y3RRj: Decrease > Increase Onset\n  No features were extracted for this analysis.\n  Reported peaks: 53 (Table t5)",
+     "n_points": 53
+    },
+    {
+     "analysis_id": "22905826-vQWfMLes8d3k",
+     "table_id": "t6",
+     "table_label": "t6",
+     "table_caption": "",
+     "name": "Increase > Decrease Onset",
+     "description": "Analysis 22905826-vQWfMLes8d3k: Increase > Decrease Onset\n  Contrast: Increase > Decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Self-generated autobiographical memory titles; Regulation prompts: Decrease, Increase, Maintain; Sets of three concrete nouns; Fixation cross; Emotional Intensity and Vividness rating scales; instructions: Decrease or increase emotional reactions by cognitive reappraisal; maintain emotions for negative and neutral memories. Press a button wh...\n  Participants: n = 22; healthy participants; age mean 22.27, sd 3.56, min 18.0, max 28.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level, random-effects analyses; general linear model; terms: Reappraisal Condition; Phase; RT\n  Coordinate space: Talairach\n  Reported peaks: 11 (Table t6)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "22905826-SUmnRegrt3Md",
+     "table_id": "t7",
+     "table_label": "t7",
+     "table_caption": "",
+     "name": "Decrease > Increase Elaboration",
+     "description": "Analysis 22905826-SUmnRegrt3Md: Decrease > Increase Elaboration\n  Contrast: Decrease > Increase [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Self-generated autobiographical memory titles; Regulation prompts: Decrease, Increase, Maintain; Sets of three concrete nouns; Fixation cross; Emotional Intensity and Vividness rating scales; instructions: Decrease or increase emotional reactions by cognitive reappraisal; maintain emotions for negative and neutral memories. Press a button wh...\n  Participants: n = 22; healthy participants; age mean 22.27, sd 3.56, min 18.0, max 28.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level, random-effects analyses; general linear model; terms: Reappraisal Condition; Phase; RT\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t7)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "22905826-7Ky4qyeBhKrF",
+     "table_id": "t8",
+     "table_label": "t8",
+     "table_caption": "",
+     "name": "Increase > Decrease Elaboration",
+     "description": "Analysis 22905826-7Ky4qyeBhKrF: Increase > Decrease Elaboration\n  Contrast: Increase > Decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Self-generated autobiographical memory titles; Regulation prompts: Decrease, Increase, Maintain; Sets of three concrete nouns; Fixation cross; Emotional Intensity and Vividness rating scales; instructions: Decrease or increase emotional reactions by cognitive reappraisal; maintain emotions for negative and neutral memories. Press a button wh...\n  Participants: n = 22; healthy participants; age mean 22.27, sd 3.56, min 18.0, max 28.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level, random-effects analyses; general linear model; terms: Reappraisal Condition; Phase; RT\n  Coordinate space: Talairach\n  Reported peaks: 34 (Table t8)",
+     "n_points": 34
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "22843102": "5a62307aa13474b0",
+  "22905826": "68a1d2795e506c66"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0041.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "22843102": "2dc967cc6303e7e7",
+  "22905826": "eff42e01fbbc8565"
+ }
+}

@@ -1,0 +1,1118 @@
+{
+ "neurostore": {
+  "base_study_id": "PdvKQcvxWP66",
+  "version_id": "ZVQJziKjES2z",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:49:14.418311+00:00"
+ },
+ "analyses": [
+  {
+   "key": "SQ3LXGHKtjkv",
+   "name": "HC > MDD + PTSD",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      56.0,
+      20.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.96,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35260119-SQ3LXGHKtjkv: HC > MDD + PTSD\n  Contrast: HC; reappraise (healthy participants) > MDD; PTSD; view (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; stimuli: 19 pictures from the International Affective Picture System (IAPS) with negative valence; instructions: Maintain negative emotion during view; use cognitive reappraisal during reappraise. Keep eyes open and focus on the fixation cross.\n  Participants: n = 89; patients and healthy participants; age mean 39.38; 37.34; 43.4, sd 12.1; 13.5; 13.0; 0 female, 45 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Most individuals were treated on the ward.; Relatively mild symptoms; a high percentage was treated in an outpatient clinic.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effect group analysis; whole-brain first-level analysis based on General Linear Models; terms: group; condition; Head motion parameters and their temporal derivatives\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "NFQGD3wQJhLf",
+   "name": "HC > MDD",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      56.0,
+      20.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.7,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35260119-NFQGD3wQJhLf: HC > MDD\n  Contrast: HC; reappraise (healthy participants) > MDD; view (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; stimuli: 19 pictures from the International Affective Picture System (IAPS) with negative valence; instructions: Maintain negative emotion during view; use cognitive reappraisal during reappraise. Keep eyes open and focus on the fixation cross.\n  Participants: n = 69; patients and healthy participants; age mean 39.38; 37.34, sd 12.1; 13.5; 0 female, 35 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Most individuals were treated on the ward.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effect group analysis; whole-brain first-level analysis based on General Linear Models; terms: group; condition; Head motion parameters and their temporal derivatives\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "mmyxxAZMfafQ",
+   "name": "HC vs PTSD",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      52.0,
+      26.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.3,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35260119-mmyxxAZMfafQ: HC vs PTSD\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "Fvp6KCJCrXEm",
+   "name": "reappraise > view, HCs",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -26.0,
+      -48.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -22.0,
+      -96.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.004,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      -80.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.007,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      16.0,
+      -30.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.007,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -18.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.028,
+       "kind": "p-value"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35260119-Fvp6KCJCrXEm: reappraise > view, HCs\n  No features were extracted for this analysis.\n  Reported peaks: 5"
+  },
+  {
+   "key": "ikJJ4Z3g3npb",
+   "name": "reappraise > view, MDD patients",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -2.0,
+      -72.0,
+      -34.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 35260119-ikJJ4Z3g3npb: reappraise > view, MDD patients\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "2dyF8n29EH9y",
+   "name": "rIFG seed: increased FC in MDD patients",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -2.0,
+      -72.0,
+      -34.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 35260119-2dyF8n29EH9y: rIFG seed: increased FC in MDD patients\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "eTnKymRvwaEB",
+   "name": "rIFG seed: reduced FC in MDD patients",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -32.0,
+      12.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 35260119-eTnKymRvwaEB: rIFG seed: reduced FC in MDD patients\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "XVzRRVL2Enac",
+   "name": "rIFG seed: increased FC in PTSD patients",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      8.0,
+      46.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.0018,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      48.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.03,
+       "kind": "p-value"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35260119-XVzRRVL2Enac: rIFG seed: increased FC in PTSD patients\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "pYfbr4rjqBTB",
+   "name": "HC (activation)",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      -36.0,
+      4.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.08,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      6.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.97,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      28.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.63,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -14.0,
+      10.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.57,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      26.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.54,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      -36.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.9,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -58.0,
+      -36.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.79,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -14.0,
+      -8.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.54,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      18.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.53,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      -4.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.35,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      28.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.33,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      20.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.32,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      -74.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.18,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      16.0,
+      10.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.17,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      50.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.14,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      10.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.13,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      16.0,
+      -6.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.0,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      28.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.98,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      -84.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.92,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35260119-pYfbr4rjqBTB: HC (activation)\n  No features were extracted for this analysis.\n  Reported peaks: 19 (Table s1-table-001)"
+  },
+  {
+   "key": "CkhLsM3p88YM",
+   "name": "HC (deactivation)",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      46.0,
+      -22.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.89,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -22.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.89,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      -14.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.89,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35260119-CkhLsM3p88YM: HC (deactivation)\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-001)"
+  },
+  {
+   "key": "VGCKcfG6mvBb",
+   "name": "MDD (activation)",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      -46.0,
+      30.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.89,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      8.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.89,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -58.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.89,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -56.0,
+      -40.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.89,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      -80.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.06,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35260119-VGCKcfG6mvBb: MDD (activation)\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-001)"
+  },
+  {
+   "key": "iZ2fHosH5Cgn",
+   "name": "MDD (deactivation)",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      62.0,
+      -34.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.291,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -62.0,
+      -32.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.085,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      -26.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.852,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      52.0,
+      2.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.632,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      4.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.299,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      0.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.211,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      -22.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.164,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      -70.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.012,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      -44.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.994,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -10.0,
+      40.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.987,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35260119-iZ2fHosH5Cgn: MDD (deactivation)\n  No features were extracted for this analysis.\n  Reported peaks: 10 (Table s1-table-001)"
+  },
+  {
+   "key": "w5kMmc9jEkTW",
+   "name": "PTSD (activation)",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      -42.0,
+      28.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.11,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35260119-w5kMmc9jEkTW: PTSD (activation)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-001)"
+  },
+  {
+   "key": "ijLqC5CuvxS5",
+   "name": "HC > PTSD",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      36.0,
+      -58.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -7.22,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      -66.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -6.35,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      52.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.27,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      18.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -5.41,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      20.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -5.76,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      -62.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -5.01,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      -54.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.51,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      42.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.44,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35260119-ijLqC5CuvxS5: HC > PTSD\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-002)"
+  },
+  {
+   "key": "WVXjMpU5gvYj",
+   "name": "HC > MDD",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      -14.0,
+      -30.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.23,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      -68.0,
+      -40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.89,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35260119-WVXjMpU5gvYj: HC > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-002)"
+  },
+  {
+   "key": "6nyHJg8ykQ9B",
+   "name": "PTSD > MDD",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      -66.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.88,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      56.0,
+      -38.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.77,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      70.0,
+      -50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.45,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      -76.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.79,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35260119-6nyHJg8ykQ9B: PTSD > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-002)"
+  },
+  {
+   "key": "5kheD4APxUxA",
+   "name": "PTSD > HC",
+   "description": null,
+   "table_id": "tab2",
+   "points": [
+    {
+     "coordinates": [
+      -42.0,
+      24.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -5.49,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35260119-5kheD4APxUxA: PTSD > HC\n  Contrast: PTSD; reappraise (patients) > HC; view (healthy participants) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right inferior frontal gyrus (pars triangularis and opercularis)\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p uncorrected < 0.005; cluster-level\n  Regions: right inferior frontal gyrus (pars triangularis and opercularis) (defined by same study analysis)\n  Task: Emotion Regulation Task; stimuli: 19 pictures from the International Affective Picture System (IAPS) with negative valence; instructions: Maintain negative emotion during view; use cognitive reappraisal during reappraise. Keep eyes open and focus on the fixation cross.\n  Participants: n = 54; patients and healthy participants; age mean 43.4; 39.38, sd 13.0; 12.1; 0 female, 27 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Relatively mild symptoms; a high percentage was treated in an outpatient clinic.\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: between-group connectivity estimates; generalized psychophysiological interaction (gPPI); terms: group; condition; right IFG seed signal; gPPI\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab2)"
+  },
+  {
+   "key": "KqrTZx4bVgSQ",
+   "name": "PTSD > MDD",
+   "description": null,
+   "table_id": "tab2",
+   "points": [
+    {
+     "coordinates": [
+      -6.0,
+      -38.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.53,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      48.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.23,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -46.0,
+      24.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.32,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35260119-KqrTZx4bVgSQ: PTSD > MDD\n  Contrast: PTSD; reappraise (patients) > MDD; view (patients) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right inferior frontal gyrus (pars triangularis and opercularis)\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p uncorrected < 0.005; cluster-level\n  Regions: right inferior frontal gyrus (pars triangularis and opercularis) (defined by same study analysis)\n  Task: Emotion Regulation Task; stimuli: 19 pictures from the International Affective Picture System (IAPS) with negative valence; instructions: Maintain negative emotion during view; use cognitive reappraisal during reappraise. Keep eyes open and focus on the fixation cross.\n  Participants: n = 55; patients; age mean 43.4; 37.34, sd 13.0; 13.5; 0 female, 28 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Relatively mild symptoms; a high percentage was treated in an outpatient clinic.; Most individuals were treated on the ward.\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder; major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: between-group connectivity estimates; generalized psychophysiological interaction (gPPI); terms: group; condition; right IFG seed signal; gPPI\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tab2)"
+  }
+ ]
+}

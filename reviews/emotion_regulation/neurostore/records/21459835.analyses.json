@@ -1,0 +1,311 @@
+{
+ "neurostore": {
+  "base_study_id": "4L6n4tWcGZiN",
+  "version_id": "4N5MJyxQioyz",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:51:41.331880+00:00"
+ },
+ "analyses": [
+  {
+   "key": "vZFsUjRLU8VY",
+   "name": "Main effect of expected reward \u20ac1.00 > \u20ac0.05",
+   "description": null,
+   "table_id": "1",
+   "points": [
+    {
+     "coordinates": [
+      18.0,
+      10.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.54,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      8.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.46,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      14.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.27,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      10.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.06,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      18.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.44,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -10.0,
+      10.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.21,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21459835-vZFsUjRLU8VY: Main effect of expected reward \u20ac1.00 > \u20ac0.05\n  Contrast: \u20ac1.00; \u20ac1.00 permit; \u20ac1.00 regulate > \u20ac0.05; \u20ac0.05 permit; \u20ac0.05 regulate [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: Monetary Incentive Delay Task; design: event related; stimuli: \u20ac1.00 and \u20ac0.05 coin cues; Two white balls displaying 100 and 005; Written permit and regulate instructions; Fixation cross; instructions: Attend to and memorize the announced reward. In permit blocks, allow pleasant anticipation to arise and be perceived. In distance blocks, adopt the position of a neutral observer, disengaging from e...\n  Participants: n = 24; healthy participants; age mean 25.05, sd 2.79; 13 female, 11 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full-factorial analysis of variance (ANOVA); first single-subject model; terms: expected reward; strategy; target period; feedback period; error trials; instructions (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 6 (Table 1)"
+  },
+  {
+   "key": "ZdkQB3Jc4t3t",
+   "name": "Regulate > permit",
+   "description": null,
+   "table_id": "1",
+   "points": [
+    {
+     "coordinates": [
+      62.0,
+      -56.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.0,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      34.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.62,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      -56.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.27,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21459835-ZdkQB3Jc4t3t: Regulate > permit\n  Contrast: regulate; \u20ac1.00 regulate; \u20ac0.05 regulate > permit; \u20ac1.00 permit; \u20ac0.05 permit [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: Monetary Incentive Delay Task; design: event related; stimuli: \u20ac1.00 and \u20ac0.05 coin cues; Two white balls displaying 100 and 005; Written permit and regulate instructions; Fixation cross; instructions: Attend to and memorize the announced reward. In permit blocks, allow pleasant anticipation to arise and be perceived. In distance blocks, adopt the position of a neutral observer, disengaging from e...\n  Participants: n = 24; healthy participants; age mean 25.05, sd 2.79; 13 female, 11 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full-factorial analysis of variance (ANOVA); first single-subject model; terms: expected reward; strategy; target period; feedback period; error trials; instructions (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 1)"
+  },
+  {
+   "key": "h8zjCuGk8VW8",
+   "name": "Interaction expected reward \u00d7 strategy II (\u20ac1.00 > \u20ac0.05Permit + \u20ac1.00 < \u20ac0.05Regulate)",
+   "description": null,
+   "table_id": "1",
+   "points": [
+    {
+     "coordinates": [
+      -20.0,
+      -4.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.74,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      4.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.63,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21459835-h8zjCuGk8VW8: Interaction expected reward \u00d7 strategy II (\u20ac1.00 > \u20ac0.05Permit + \u20ac1.00 < \u20ac0.05Regulate)\n  Contrast: \u20ac1.00; \u20ac1.00 permit; \u20ac1.00 regulate; permit; \u20ac0.05 permit > \u20ac0.05; \u20ac0.05 permit; \u20ac0.05 regulate; regulate; \u20ac1.00 regulate [interaction, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; cluster- and voxel-level-level\n  Regions: striatal ROI (defined by atlas)\n  Task: Monetary Incentive Delay Task; design: event related; stimuli: \u20ac1.00 and \u20ac0.05 coin cues; Two white balls displaying 100 and 005; Written permit and regulate instructions; Fixation cross; instructions: Attend to and memorize the announced reward. In permit blocks, allow pleasant anticipation to arise and be perceived. In distance blocks, adopt the position of a neutral observer, disengaging from e...\n  Participants: n = 24; healthy participants; age mean 25.05, sd 2.79; 13 female, 11 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full-factorial analysis of variance (ANOVA); first single-subject model; terms: expected reward; strategy; target period; feedback period; error trials; instructions (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 1)"
+  },
+  {
+   "key": "mMwH5qnpymzR",
+   "name": "Interaction expected reward \u00d7 strategy II + simple main effect expected reward (\u20ac1.00 > \u20ac0.05Permit) (conjunction analysis)",
+   "description": null,
+   "table_id": "1",
+   "points": [
+    {
+     "coordinates": [
+      -20.0,
+      -4.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.74,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      4.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.59,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21459835-mMwH5qnpymzR: Interaction expected reward \u00d7 strategy II + simple main effect expected reward (\u20ac1.00 > \u20ac0.05Permit) (conjunction analysis)\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table 1)"
+  },
+  {
+   "key": "EXwkMcbrg2wn",
+   "name": "Negative modulation of \u20ac1.00 > \u20ac0.05 encoding by DLPFC contribution",
+   "description": null,
+   "table_id": "2",
+   "points": [
+    {
+     "coordinates": [
+      -26.0,
+      2.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.05,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21459835-EXwkMcbrg2wn: Negative modulation of \u20ac1.00 > \u20ac0.05 encoding by DLPFC contribution\n  Contrast: parametric modulation, within-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions right DLPFC\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE; cluster- and voxel-level-level\n  Regions: right DLPFC (defined by same study analysis)\n  Task: Monetary Incentive Delay Task; design: event related; stimuli: \u20ac1.00 and \u20ac0.05 coin cues; Two white balls displaying 100 and 005; Written permit and regulate instructions; Fixation cross; instructions: Attend to and memorize the announced reward. In permit blocks, allow pleasant anticipation to arise and be perceived. In distance blocks, adopt the position of a neutral observer, disengaging from e...\n  Participants: n = 24; healthy participants; age mean 25.05, sd 2.79; 13 female, 11 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level one-sample t-test; single-subject psychophysiological interaction model; terms: DLPFC time series; expected reward stimulus function; PPI.ppi\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 2)"
+  },
+  {
+   "key": "5tstEG5NTUvd",
+   "name": "RT encoding during permit",
+   "description": null,
+   "table_id": "2",
+   "points": [
+    {
+     "coordinates": [
+      -28.0,
+      0.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.72,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21459835-5tstEG5NTUvd: RT encoding during permit\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE; cluster- and voxel-level-level\n  Task: Monetary Incentive Delay Task; design: event related; stimuli: \u20ac1.00 and \u20ac0.05 coin cues; Two white balls displaying 100 and 005; Written permit and regulate instructions; Fixation cross; instructions: Attend to and memorize the announced reward. In permit blocks, allow pleasant anticipation to arise and be perceived. In distance blocks, adopt the position of a neutral observer, disengaging from e...\n  Participants: n = 24; healthy participants; age mean 25.05, sd 2.79; 13 female, 11 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level paired and one-sample t-tests; modified single-subject model; terms: anticipation strategy; RT during permit; RT during regulate; regressors of no interest; 6 realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 2)"
+  },
+  {
+   "key": "3e2cTeKAB5Ug",
+   "name": "RT encoding during permit > RT encoding during regulate",
+   "description": null,
+   "table_id": "2",
+   "points": [
+    {
+     "coordinates": [
+      26.0,
+      -8.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.2,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      0.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.47,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21459835-3e2cTeKAB5Ug: RT encoding during permit > RT encoding during regulate\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE; cluster- and voxel-level-level\n  Task: Monetary Incentive Delay Task; design: event related; stimuli: \u20ac1.00 and \u20ac0.05 coin cues; Two white balls displaying 100 and 005; Written permit and regulate instructions; Fixation cross; instructions: Attend to and memorize the announced reward. In permit blocks, allow pleasant anticipation to arise and be perceived. In distance blocks, adopt the position of a neutral observer, disengaging from e...\n  Participants: n = 24; healthy participants; age mean 25.05, sd 2.79; 13 female, 11 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level paired and one-sample t-tests; modified single-subject model; terms: anticipation strategy; RT during permit; RT during regulate; regressors of no interest; 6 realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 2)"
+  }
+ ]
+}

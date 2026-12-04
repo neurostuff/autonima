@@ -1,0 +1,944 @@
+{
+ "neurostore": {
+  "base_study_id": "XTURPJ2ZefNS",
+  "version_id": "9iyywkSmZySu",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:52:12.117946+00:00"
+ },
+ "analyses": [
+  {
+   "key": "gmTseo45aKne",
+   "name": "group x sex interaction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      18.0,
+      6.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.39,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30554861-gmTseo45aKne: group x sex interaction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction, with additional Bonferroni correction across seven ROIs; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; stimuli: International Affective Picture System (IAPS) neutral and negative pictures; Six-letter strings; Test letters; instructions: Passively attend during viewing conditions; remember the letter string during distraction and judge whether the test letter was part of it. Press a button after each picture in passive viewing conditions.\n  Participants: n = 71; patients; 36 female, 41 male; DSM-IV; Clinician-Administered PTSD Scale (CAPS); CAPS total scores: males 68.05 (15.62), females 67.56 (11.83). Comorbidity: MDD 4 males and 4 females; dysthymia 2 males and 1 female; panic disorder 1 male; specific phobia 1 male.; CAPS total scores: males 4.7 (4.79), females 4.45 (4.66).\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder; major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder (+4 more)\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: second-level repeated measures ANCOVA; First-level contrast images; terms: group; sex; drug; drug-order; task condition; six realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "P9NiKE6HRbYk",
+   "name": "male trauma-exposed controls > male PTSD patients during distraction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      18.0,
+      6.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.97,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30554861-P9NiKE6HRbYk: male trauma-exposed controls > male PTSD patients during distraction\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "Dv3VahPoVZfC",
+   "name": "main effect of drug: oxytocin > placebo during distraction > passive viewing of negative pictures",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -14.0,
+      -10.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.26,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30554861-Dv3VahPoVZfC: main effect of drug: oxytocin > placebo during distraction > passive viewing of negative pictures\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "De9aJ8zjX4r3",
+   "name": "PPI with left thalamus seed: distraction > passive viewing of negative pictures, under placebo",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -26.0,
+      -10.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.13,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -2.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.13,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30554861-De9aJ8zjX4r3: PPI with left thalamus seed: distraction > passive viewing of negative pictures, under placebo\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "ytXg5AyjsjDa",
+   "name": "group x sex x drug interaction effect on left thalamus-amygdala functional connectivity during distraction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -18.0,
+      -6.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.41,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30554861-ytXg5AyjsjDa: group x sex x drug interaction effect on left thalamus-amygdala functional connectivity during distraction\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "iMc5U7aRRZ8F",
+   "name": "oxytocin > placebo: left thalamus-amygdala functional connectivity during distraction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -22.0,
+      -6.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.33,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      -4.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.16,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30554861-iMc5U7aRRZ8F: oxytocin > placebo: left thalamus-amygdala functional connectivity during distraction\n  Contrast: oxytocin; distract-negative > placebo; attend-negative [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left thalamus\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction, with additional Bonferroni correction across seven ROIs; p < 0.001; voxel-level\n  Regions: left thalamus (defined by same study analysis)\n  Task: Emotion Regulation Task; stimuli: International Affective Picture System (IAPS) neutral and negative pictures; Six-letter strings; Test letters; instructions: Passively attend during viewing conditions; remember the letter string during distraction and judge whether the test letter was part of it. Press a button after each picture in passive viewing conditions.\n  Participants: n = 53; patients; 36 female, 41 male; DSM-IV; Clinician-Administered PTSD Scale (CAPS); CAPS total scores: males 68.05 (15.62), females 67.56 (11.83). Comorbidity: MDD 4 males and 4 females; dysthymia 2 males and 1 female; panic disorder 1 male; specific phobia 1 male.; CAPS total scores: males 4.7 (4.79), females 4.45 (4.66).\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder; major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder (+4 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: second-level full-factorial model; psychophysiological interaction (PPI) analysis; terms: group; sex; drug-order; drug; task condition; left thalamus time course\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "MczTQM98SKdc",
+   "name": "oxytocin < placebo: left thalamus-amygdala functional connectivity during distraction in female trauma-exposed controls",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -18.0,
+      -8.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.12,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30554861-MczTQM98SKdc: oxytocin < placebo: left thalamus-amygdala functional connectivity during distraction in female trauma-exposed controls\n  Contrast: placebo; distract-negative > oxytocin; attend-negative [interaction, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left thalamus\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction, with additional Bonferroni correction across seven ROIs; p < 0.001; voxel-level\n  Regions: left thalamus (defined by same study analysis)\n  Task: Emotion Regulation Task; stimuli: International Affective Picture System (IAPS) neutral and negative pictures; Six-letter strings; Test letters; instructions: Passively attend during viewing conditions; remember the letter string during distraction and judge whether the test letter was part of it. Press a button after each picture in passive viewing conditions.\n  Participants: n = 18; patients; 20 female, 20 male; DSM-IV; Clinician-Administered PTSD Scale (CAPS); CAPS total scores: males 4.7 (4.79), females 4.45 (4.66).\n  Medical condition: Trauma-exposed without current PTSD\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: second-level full-factorial model; psychophysiological interaction (PPI) analysis; terms: group; sex; drug-order; drug; task condition; left thalamus time course\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "YseuqZJoE2Be",
+   "name": "group x sex x drug interaction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      26.0,
+      0.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.19,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30554861-YseuqZJoE2Be: group x sex x drug interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "V7zSLFgWgp5B",
+   "name": "sex x drug interaction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -26.0,
+      0.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.16,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30554861-V7zSLFgWgp5B: sex x drug interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "X2KW5XuLjss2",
+   "name": "Attend negative > Attend neutral",
+   "description": null,
+   "table_id": "s1-table-004",
+   "points": [
+    {
+     "coordinates": [
+      -48.0,
+      -76.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 16.0,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      -66.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 15.54,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -28.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 14.32,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      -30.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.09,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      20.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.89,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      18.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.37,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      -52.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.04,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      -8.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.71,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      -6.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.02,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      -58.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.33,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      -52.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.02,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      42.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.56,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      50.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.61,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      22.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.3,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      -4.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.91,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      6.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.44,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      8.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.9,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      58.0,
+      -4.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.95,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30554861-X2KW5XuLjss2: Attend negative > Attend neutral\n  No features were extracted for this analysis.\n  Reported peaks: 18 (Table s1-table-004)"
+  },
+  {
+   "key": "ubKzYT4zDTmR",
+   "name": "Distract > Attend negative",
+   "description": null,
+   "table_id": "s1-table-004",
+   "points": [
+    {
+     "coordinates": [
+      2.0,
+      6.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 13.6,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      20.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 13.22,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      20.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 12.98,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      -62.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.4,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      -66.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 13.09,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -62.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 12.48,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      -60.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.9,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      30.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.31,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      38.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 12.14,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      -100.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.1,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      -90.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.16,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -56.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.95,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      6.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.15,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      -68.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.63,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      -34.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.36,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -62.0,
+      -36.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.21,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      4.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.34,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30554861-ubKzYT4zDTmR: Distract > Attend negative\n  No features were extracted for this analysis.\n  Reported peaks: 17 (Table s1-table-004)"
+  },
+  {
+   "key": "i4Z5nQoojuXM",
+   "name": "Attend negative > Distract",
+   "description": null,
+   "table_id": "s1-table-004",
+   "points": [
+    {
+     "coordinates": [
+      -8.0,
+      -52.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 12.66,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      52.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.56,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -60.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.3,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      -64.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.93,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      52.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.68,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      -40.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.14,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -38.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.52,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -58.0,
+      -6.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.05,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      -10.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.8,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      30.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.7,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      -14.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.9,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      -12.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.58,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      30.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.8,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30554861-i4Z5nQoojuXM: Attend negative > Distract\n  No features were extracted for this analysis.\n  Reported peaks: 13 (Table s1-table-004)"
+  }
+ ]
+}

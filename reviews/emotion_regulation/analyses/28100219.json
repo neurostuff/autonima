@@ -1,0 +1,182 @@
+{
+ "pmid": "28100219",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "tab2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "28100219-DcMuen46VyV6",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "sad > neutral mood",
+   "description": "Analysis 28100219-DcMuen46VyV6: sad > neutral mood\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -28.0,
+      -4.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      -4.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.92
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "28100219-oDQwvTuT7SDh",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "Left amygdala functional connectivity in early life stress group during sad memory recall",
+   "description": "Analysis 28100219-oDQwvTuT7SDh: Left amygdala functional connectivity in early life stress group during sad memory recall\n  Contrast: sad mood recall > neutral mood recall [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo cluster correction; uncorrected p < 0.005; cluster extent 290; cluster-level\n  Regions: left amygdala (defined by same study analysis)\n  Task: Mood / Emotion Induction; design: block; stimuli: Four autobiographical scripts: two very sad personal experiences and two specific unemotional days; Russia under the Mongolian Yoke, played at half speed; Adagio for Strings; Peer Gynt - The Death of Ase; Adagio in G Minor; Venus, the Bringer of Peace (+1 more); instructions: Read and attempt to re-experience the sadness of the autobiographical eve...\n  Participants: n = 7; healthy participants; DSM-IV; MINI International Neuropsychiatric Interview; Child Abuse and Trauma Scale (CATS); Low levels of ELS; CATS scores in the mild to moderate range.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: generalized psychophysiological interaction (gPPI); terms: task regressor\n  Coordinate space: OTHER\n  Reported peaks: 6 (Table tab2)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      -50.0,
+      32.0,
+      24.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.47
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      -8.0,
+      36.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      26.0,
+      16.0,
+      0.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      66.0,
+      -16.0,
+      28.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      42.0,
+      32.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      4.0,
+      6.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.12
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "53bb2f1855a92e9e",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/28100219.analyses.json",
+  "sha256": "d1a21cd171345fa1"
+ }
+}

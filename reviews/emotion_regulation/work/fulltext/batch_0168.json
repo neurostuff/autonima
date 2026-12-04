@@ -1,0 +1,209 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0168",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0168.out.jsonl",
+ "items": [
+  {
+   "pmid": "35290819",
+   "title": "Neural substrates of emotional conflict with anxiety in major depressive disorder: Findings from the Establishing Moderators and biosignatures of Antidepressant Response in Clinical Care (EMBARC) randomized controlled trial.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/35290819/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/35290819/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "35290819-63ZBoxbg5SbH",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Factor 1 - Immediate State Anxiety",
+     "description": "Analysis 35290819-63ZBoxbg5SbH: Factor 1 - Immediate State Anxiety\n  Contrast: Incongruent > Congruent [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: SPM random field theory cluster-extent FWE and topological FDR; results reported for both correction schemes.; p, uncorrected < 0.001; cluster-level\n  Task: Conflict/Interference (unspecified); stimuli: Fearful or happy emotional faces; Emotional words FEAR or HAPPY superimposed on faces; instructions: Respond fear when the face is fearful and happy when the face is happy, judging the facial expression while disregarding the word.\n  Participants: n = 172; patients; age mean 35.8, sd 12.6; 124 female, 48 male; DSM-IV-TR; Structured Clinical Interview for DSM-IV-TR (SCID-I); Baseline depressive symptoms in the moderate-to-severe range; HRSD17 mean 18.8 (SD 4.4), QIDS16 mean 18.0 (SD 2.7).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: whole-brain, voxel-wise multiple regression; terms: immediate state anxiety; task condition; age; sex; site; handedness (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35290819-vjsDBquytzvb",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Factor 2 - Physiological/Panic",
+     "description": "Analysis 35290819-vjsDBquytzvb: Factor 2 - Physiological/Panic\n  Contrast: Incongruent > Congruent [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: SPM random field theory cluster-extent FWE and topological FDR; results reported for both correction schemes.; p, uncorrected < 0.001; cluster-level\n  Task: Conflict/Interference (unspecified); stimuli: Fearful or happy emotional faces; Emotional words FEAR or HAPPY superimposed on faces; instructions: Respond fear when the face is fearful and happy when the face is happy, judging the facial expression while disregarding the word.\n  Participants: n = 171; patients; age mean 35.8, sd 12.6; 124 female, 48 male; DSM-IV-TR; Structured Clinical Interview for DSM-IV-TR (SCID-I); Baseline depressive symptoms in the moderate-to-severe range; HRSD17 mean 18.8 (SD 4.4), QIDS16 mean 18.0 (SD 2.7).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: whole-brain, voxel-wise multiple regression; terms: physiological/panic anxiety; task condition; age; sex; site; handedness (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl2)",
+     "n_points": 2
+    }
+   ]
+  },
+  {
+   "pmid": "35318114",
+   "title": "Neural correlates of novelty and appropriateness processing in cognitive reappraisal.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/35318114/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/35318114/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "35318114-afmyL9zZEdHv",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Novel_main_effect",
+     "description": "Analysis 35318114-afmyL9zZEdHv: Novel_main_effect\n  No features were extracted for this analysis.\n  Reported peaks: 11 (Table s1-table-001)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "35318114-uSEo2M2TbXaE",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Appropriateness_main_effect",
+     "description": "Analysis 35318114-uSEo2M2TbXaE: Appropriateness_main_effect\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table s1-table-001)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "35318114-goREeL9vfcpF",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "***Interactive effect",
+     "description": "Analysis 35318114-goREeL9vfcpF: ***Interactive effect\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-001)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "35318114-DwEKrVbno3R3",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "HighApp - LowApp",
+     "description": "Analysis 35318114-DwEKrVbno3R3: HighApp - LowApp\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-002)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "35318114-hw6UQpaw9dTh",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "LowApp - HighApp",
+     "description": "Analysis 35318114-hw6UQpaw9dTh: LowApp - HighApp\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-002)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35318114-qMyQuWRknEtR",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Left IFG Appropriateness",
+     "description": "Analysis 35318114-qMyQuWRknEtR: Left IFG Appropriateness\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-003)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "35318114-tVKHQ6jvwdJ3",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Right AI Appropriateness",
+     "description": "Analysis 35318114-tVKHQ6jvwdJ3: Right AI Appropriateness\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-003)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "35318114-9G6su535SUzW",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Left mPFC novelty",
+     "description": "Analysis 35318114-9G6su535SUzW: Left mPFC novelty\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35318114-9TNeLxRZ2NTg",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "HighNov-LowNov (positive main effects of novelty)",
+     "description": "Analysis 35318114-9TNeLxRZ2NTg: HighNov-LowNov (positive main effects of novelty)\n  Contrast: HighNov; HNHA; HNLA > LowNov; LNHA; LNLA [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 20; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 88 negative International Affective Picture System pictures; Cognitive reappraisal sentences of 25–35 Chinese characters; instructions: Attentively read the sentence in the mind at a natural speed and look at the corresponding picture, then indicate pleasantness on a four-point scale from very unpleasant to very pleasant.\n  Participants: n = 25; healthy participants; age mean 23.5, sd 2.3; 13 female, 0 male; Normal or corrected-to-normal vision; no reported history of neurological disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: flexible factorial model; general linear model (GLM); terms: subject; novelty; appropriateness; condition; Six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl0010)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "35318114-QV52bhxbBTAf",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "HighApp-LowApp (positive main effects of appropriateness)",
+     "description": "Analysis 35318114-QV52bhxbBTAf: HighApp-LowApp (positive main effects of appropriateness)\n  Contrast: HighApp; HNHA; LNHA > LowApp; HNLA; LNLA [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 20; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 88 negative International Affective Picture System pictures; Cognitive reappraisal sentences of 25–35 Chinese characters; instructions: Attentively read the sentence in the mind at a natural speed and look at the corresponding picture, then indicate pleasantness on a four-point scale from very unpleasant to very pleasant.\n  Participants: n = 25; healthy participants; age mean 23.5, sd 2.3; 13 female, 0 male; Normal or corrected-to-normal vision; no reported history of neurological disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: flexible factorial model; general linear model (GLM); terms: subject; novelty; appropriateness; condition; Six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 13 (Table tbl0010)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "35318114-k8rViwrVXZcQ",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "“HNHA-HNLA” ∩ “HNHA-LNHA” （creative cognitive reappraisal）",
+     "description": "Analysis 35318114-k8rViwrVXZcQ: “HNHA-HNLA” ∩ “HNHA-LNHA” （creative cognitive reappraisal）\n  Contrast: HNHA > HNLA; LNHA [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 20; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 88 negative International Affective Picture System pictures; Cognitive reappraisal sentences of 25–35 Chinese characters; instructions: Attentively read the sentence in the mind at a natural speed and look at the corresponding picture, then indicate pleasantness on a four-point scale from very unpleasant to very pleasant.\n  Participants: n = 25; healthy participants; age mean 23.5, sd 2.3; 13 female, 0 male; Normal or corrected-to-normal vision; no reported history of neurological disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: flexible factorial model; general linear model (GLM); terms: subject; novelty; appropriateness; condition; Six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tbl0010)",
+     "n_points": 6
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "35290819": "13e05496bf9fc5d9",
+  "35318114": "11e3526190e2fd2b"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0168.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "35290819": "8ee429a31735413b",
+  "35318114": "636726f1bb3221aa"
+ }
+}

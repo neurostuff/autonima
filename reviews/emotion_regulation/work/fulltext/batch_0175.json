@@ -1,0 +1,200 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0175",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0175.out.jsonl",
+ "items": [
+  {
+   "pmid": "36138864",
+   "title": "Neural Activity Associated with Symptoms Change in Depressed Adolescents following Self-Processing Neurofeedback.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/36138864/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/36138864/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "36138864-Z3MEWsz2EGxX",
+     "table_id": "brainsci-12-01128-t002",
+     "table_label": "brainsci-12-01128-t002",
+     "table_caption": "",
+     "name": "Areas linked to depression change during neurofeedback vs. counting-backwards (ESOM-NF).",
+     "description": "Analysis 36138864-Z3MEWsz2EGxX: Areas linked to depression change during neurofeedback vs. counting-backwards (ESOM-NF).\n  Contrast: feedback > counting-backwards [cross subject regression, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.005; cluster extent 97; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: Own happy face; Unfamiliar happy face; Visual thermometer bar displaying AMYHIPP activity; instructions: Recall positive autobiographical memories while viewing one's own happy face and try to increase AMYHIPP activity; count backwards from 100 during the control task.\n  Participants: n = 34; patients; age mean 16.11, sd 1.25; 24 female, 10 male; Kiddie Schedule for Affective Disorders and Schizophrenia Present and Lifetime Version, K-SADS-PL; 15 suicide attempters; 14 MDD, 1 MDD with psychotic features, 4 dysthymia, 1 melancholic depression, 15 depressive disorder-NOS. CDRS mean 49.85 (SD 16.14).\n  Medical condition: primary: depressive disorder; Depressive Disorder; major depressive disorder; dysthymic disorder; Mood Disorder; melancholia (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: multiple regressions; general linear model; terms: depression change; rumination change; severity of depression at intake; IQ; gender; medication load (+6 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table brainsci-12-01128-t002)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "36138864-yfwwBFkzh2Vt",
+     "table_id": "brainsci-12-01128-t002",
+     "table_label": "brainsci-12-01128-t002",
+     "table_caption": "",
+     "name": "Areas linked to rumination change during neurofeedback vs. counting backwards (ESOM-NF).",
+     "description": "Analysis 36138864-yfwwBFkzh2Vt: Areas linked to rumination change during neurofeedback vs. counting backwards (ESOM-NF).\n  Contrast: feedback > counting-backwards [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.005; cluster extent 97; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: Own happy face; Unfamiliar happy face; Visual thermometer bar displaying AMYHIPP activity; instructions: Recall positive autobiographical memories while viewing one's own happy face and try to increase AMYHIPP activity; count backwards from 100 during the control task.\n  Participants: n = 34; patients; age mean 16.11, sd 1.25; 24 female, 10 male; Kiddie Schedule for Affective Disorders and Schizophrenia Present and Lifetime Version, K-SADS-PL; 15 suicide attempters; 14 MDD, 1 MDD with psychotic features, 4 dysthymia, 1 melancholic depression, 15 depressive disorder-NOS. CDRS mean 49.85 (SD 16.14).\n  Medical condition: primary: depressive disorder; Depressive Disorder; major depressive disorder; dysthymic disorder; Mood Disorder; melancholia (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: multiple regressions; general linear model; terms: depression change; rumination change; severity of depression at intake; IQ; gender; medication load (+6 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table brainsci-12-01128-t002)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "36138864-EZufsLTP64Du",
+     "table_id": "brainsci-12-01128-t002",
+     "table_label": "brainsci-12-01128-t002",
+     "table_caption": "",
+     "name": "Areas linked to depression change during self-recognition post- vs. pre- neurofeedback (ESOM-Post minus ESOM-Pre).",
+     "description": "Analysis 36138864-EZufsLTP64Du: Areas linked to depression change during self-recognition post- vs. pre- neurofeedback (ESOM-Post minus ESOM-Pre).\n  Contrast: self-face; ESOM-Post > other-face; ESOM-Pre [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.005; cluster extent 93; cluster-level\n  Task: social cognition and games; design: block; stimuli: 112 images of the participant's own face morphed with another person's face, with happy, sad, or neutral expressions; instructions: Indicate whether each face image is a self or other face via a button press.\n  Participants: n = 34; patients; age mean 16.11, sd 1.25; 24 female, 10 male; Kiddie Schedule for Affective Disorders and Schizophrenia Present and Lifetime Version, K-SADS-PL; 15 suicide attempters; 14 MDD, 1 MDD with psychotic features, 4 dysthymia, 1 melancholic depression, 15 depressive disorder-NOS. CDRS mean 49.85 (SD 16.14).\n  Medical condition: primary: depressive disorder; Depressive Disorder; major depressive disorder; dysthymic disorder; Mood Disorder; melancholia (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: multiple regressions; general linear model; terms: scan occasion; depression change; rumination change; severity of depression at intake; IQ; gender (+7 more)\n  Coordinate space: MNI\n  Reported peaks: 6 (Table brainsci-12-01128-t002)",
+     "n_points": 6
+    }
+   ]
+  },
+  {
+   "pmid": "36138951",
+   "title": "Approaching or Decentering? Differential Neural Networks Underlying Experiential Emotion Regulation and Cognitive Defusion.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/36138951/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/36138951/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "36138951-avKJdXaJ5VCZ",
+     "table_id": "brainsci-12-01215-t002",
+     "table_label": "brainsci-12-01215-t002",
+     "table_caption": "",
+     "name": "Positive activation for the rating response across all the conditions",
+     "description": "Analysis 36138951-avKJdXaJ5VCZ: Positive activation for the rating response across all the conditions\n  Contrast: rating response [simple effect, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 79; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one-sample t-test; General Linear Model; terms: experimental condition; rating response; six-movement parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table brainsci-12-01215-t002)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "36138951-aULrcAJ3DCUM",
+     "table_id": "brainsci-12-01215-t003",
+     "table_label": "brainsci-12-01215-t003",
+     "table_caption": "",
+     "name": "Watch Negative Versus Watch Neutral",
+     "description": "Analysis 36138951-aULrcAJ3DCUM: Watch Negative Versus Watch Neutral\n  Contrast: watch negative > watch neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 67; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one-sample t-test; General Linear Model; terms: experimental condition; rating response; six-movement parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table brainsci-12-01215-t003)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "36138951-vQWKG2DQzZiw",
+     "table_id": "brainsci-12-01215-t003",
+     "table_label": "brainsci-12-01215-t003",
+     "table_caption": "",
+     "name": "Watch Neutral Versus Watch Negative",
+     "description": "Analysis 36138951-vQWKG2DQzZiw: Watch Neutral Versus Watch Negative\n  Contrast: watch neutral > watch negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 67; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one-sample t-test; General Linear Model; terms: experimental condition; rating response; six-movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table brainsci-12-01215-t003)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "36138951-NwtLS2DHqkcz",
+     "table_id": "brainsci-12-01215-t004",
+     "table_label": "brainsci-12-01215-t004",
+     "table_caption": "",
+     "name": "Experiential Emotion Regulation versus Watch Negative",
+     "description": "Analysis 36138951-NwtLS2DHqkcz: Experiential Emotion Regulation versus Watch Negative\n  Contrast: experiential emotion regulation > watch negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 67; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one-sample t-test; General Linear Model; terms: experimental condition; rating response; six-movement parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table brainsci-12-01215-t004)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "36138951-JCJ6SvMhDBNn",
+     "table_id": "brainsci-12-01215-t004",
+     "table_label": "brainsci-12-01215-t004",
+     "table_caption": "",
+     "name": "Cognitive Defusion versus Watch Negative",
+     "description": "Analysis 36138951-JCJ6SvMhDBNn: Cognitive Defusion versus Watch Negative\n  Contrast: cognitive defusion > watch negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 67; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one-sample t-test; General Linear Model; terms: experimental condition; rating response; six-movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table brainsci-12-01215-t004)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "36138951-pWow9CJy9Emm",
+     "table_id": "brainsci-12-01215-t004",
+     "table_label": "brainsci-12-01215-t004",
+     "table_caption": "",
+     "name": "Watch Negative versus Cognitive Defusion",
+     "description": "Analysis 36138951-pWow9CJy9Emm: Watch Negative versus Cognitive Defusion\n  Contrast: watch negative > cognitive defusion [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 67; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one-sample t-test; General Linear Model; terms: experimental condition; rating response; six-movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table brainsci-12-01215-t004)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "36138951-cd6VEnsSq9Kw",
+     "table_id": "brainsci-12-01215-t004",
+     "table_label": "brainsci-12-01215-t004",
+     "table_caption": "",
+     "name": "Experiential Emotion Regulation versus Cognitive Defusion",
+     "description": "Analysis 36138951-cd6VEnsSq9Kw: Experiential Emotion Regulation versus Cognitive Defusion\n  Contrast: experiential emotion regulation > cognitive defusion [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 67; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: one-sample t-test; General Linear Model; terms: experimental condition; rating response; six-movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table brainsci-12-01215-t004)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "36138951-Xk4VALLRtGWm",
+     "table_id": "brainsci-12-01215-t005",
+     "table_label": "brainsci-12-01215-t005",
+     "table_caption": "",
+     "name": "gPPI for experiential emotion regulation with the left amygdala as the seed region",
+     "description": "Analysis 36138951-Xk4VALLRtGWm: gPPI for experiential emotion regulation with the left amygdala as the seed region\n  Contrast: experiential emotion regulation [simple effect, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 46; cluster-level\n  Regions: left amygdala (defined by prior literature)\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: second-level random-effects model; generalized psychophysiological interactions (gPPIs); terms: gPPI experimental condition; left amygdala BOLD signal; aCompCor and individual-level nuisance regressors\n  Coordinate space: MNI\n  Reported peaks: 3 (Table brainsci-12-01215-t005)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "36138951-G2ZCEbbxMwLk",
+     "table_id": "brainsci-12-01215-t005",
+     "table_label": "brainsci-12-01215-t005",
+     "table_caption": "",
+     "name": "gPPI for cognitive defusion with left amygdala as the seed region",
+     "description": "Analysis 36138951-G2ZCEbbxMwLk: gPPI for cognitive defusion with left amygdala as the seed region\n  Contrast: cognitive defusion [simple effect, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 46; cluster-level\n  Regions: left amygdala (defined by prior literature)\n  Task: Emotion Regulation Task; design: mixed; stimuli: 81 aversive and 27 neutral International Affective Picture System (IAPS) pictures; Dutch instruction cues; White fixation crosses; instructions: Follow the Dutch Watch, Experiential, or Defusion cue; focus on picture colors during Watch, approach bodily felt feelings during Experiential, and adopt a spectator perspective during Defusion. Rate affect...\n  Participants: n = 19; healthy participants; age mean 21.47, sd 2.91; 22 female, 0 male; Mini International Neuropsychiatric (semi-structured) Interview (M.I.N.I); Healthy participants; neurological, psychiatric, or medical illnesses or syndromes and substance addiction were exclusion criteria. All had normal or corrected-to-normal vision.\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure crossover\n  Model: second-level random-effects model; generalized psychophysiological interactions (gPPIs); terms: gPPI experimental condition; left amygdala BOLD signal; aCompCor and individual-level nuisance regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table brainsci-12-01215-t005)",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "36138864": "45223f5cd07a40b8",
+  "36138951": "00b65571f64d3b77"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0175.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "36138864": "e1a0628013416e3f",
+  "36138951": "1890b66ff8fcaa6a"
+ }
+}

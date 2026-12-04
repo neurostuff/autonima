@@ -1,0 +1,190 @@
+{
+ "pmid": "42385998",
+ "tables": [
+  {
+   "table_id": "t0010",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 10,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 10
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "42385998-2T5dPCrHJevM",
+   "table_id": "t0010",
+   "table_label": "t0010",
+   "table_caption": "",
+   "name": "Brain activations related to reappraisal strategy.",
+   "description": "Analysis 42385998-2T5dPCrHJevM: Brain activations related to reappraisal strategy.\n  Contrast: reappraisal > view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Whole-brain FWE correction using 3dClustSim autocorrelation function and Monte Carlo simulation; uncorrected p < 0.001; cluster extent 69; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: Pictures depicting negative scenarios; instructions: Naturally view pictures or change their emotional meaning by imagining a positive, hopeful outcome to down-regulate emotional feelings.\n  Participants: n = 32; healthy participants; age mean 19.63, sd 1.34; 16 female, 16 male\n  Measure: bold response (functional bold)\n  Design: allocation counterbalanced; assignment structure crossover; blinding participant blind\n  Model: paired-samples t-test; general linear model (GLM); terms: trait cognitive reappraisal scores; task condition; rating periods; six spatial movement regressors\n  Coordinate space: MNI\n  Reported peaks: 10 (Table t0010)",
+   "n_points": 10,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      15.0,
+      57.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      21.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      24.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      18.0,
+      51.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      21.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      6.0,
+      51.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      24.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      15.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      12.0,
+      45.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      27.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.65
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "a18bbf16dcb931f5",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/42385998.analyses.json",
+  "sha256": "3ab8df647afd1bbf"
+ }
+}

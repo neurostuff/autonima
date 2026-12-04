@@ -1,0 +1,168 @@
+{
+ "neurostore": {
+  "base_study_id": "dJpnC9dThNmA",
+  "version_id": "JdVnnuZbopn6",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:11:19.210863+00:00"
+ },
+ "analyses": [
+  {
+   "key": "HUqXCqUyt4FP",
+   "name": "Decrease-Fear minus Look-Fear",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      6.0,
+      35.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.5,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      3.0,
+      5.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.0,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      47.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.8,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32521570-HUqXCqUyt4FP: Decrease-Fear minus Look-Fear\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; cluster-level\n  Regions: vmPFC/mOFC; vlPFC; dlPFC; dmPFC; dACC (defined by atlas)\n  Task: emotion; design: event related; stimuli: NimStim Series fearful, happy and neutral facial expressions; Look and Decrease prompts; Fixation cross; instructions: Look: experience whatever emotion is felt. Decrease: decrease the emotions felt, without instructions on a specific strategy.\n  Participants: n = 103; patients and healthy participants; age mean 34.7; 29.6; 35.8, sd 13.4; 13.2, min 16.0, max 58.0; 55 female, 0 male; DSM-IV-TR; Structured Clinical Interview for DSM-IV-TR Axis I disorders (SCID-IV); Schedule for Affective Disorders and Schizophrenia for School-Age Children (K-SADS); Family History Screen for Epidemiological Studies; BD I/II: 18/6; rapid cycling: 4; lifetime psychosis: 7....\n  Medical condition: primary: bipolar disorder; Bipolar Disorder; alcohol dependence; Substance Dependence; alcohol abuse; Alcohol Abuse (+19 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Analysis of covariance (ANCOVA); General Linear Model (GLM); terms: group; age; face presentation condition; prompt phase; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t2)"
+  },
+  {
+   "key": "yJnZ4HimL4CD",
+   "name": "Regions of Differences from Whole-Brain Analyses in Participants with Bipolar Disorder Relative to Healthy Volunteers During Regulation of Responses to Fearful Faces",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      36.0,
+      -19.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 16.8,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -28.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 19.3,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -39.0,
+      -67.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 20.4,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -70.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.0,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      -82.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 13.3,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      27.0,
+      -79.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 13.2,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      -61.0,
+      -29.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 15.8,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32521570-yJnZ4HimL4CD: Regions of Differences from Whole-Brain Analyses in Participants with Bipolar Disorder Relative to Healthy Volunteers During Regulation of Responses to Fearful Faces\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table t3)"
+  }
+ ]
+}

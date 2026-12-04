@@ -1,0 +1,254 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0074",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0074.out.jsonl",
+ "items": [
+  {
+   "pmid": "25536500",
+   "title": "Age-related changes in reappraisal of appetitive cravings during adolescence.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/25536500/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/25536500/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "25536500-6HMp46sEQRej",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive linear correlation with age: Regulate Craved > Look Craved",
+     "description": "Analysis 25536500-6HMp46sEQRej: positive linear correlation with age: Regulate Craved > Look Craved\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "25536500-33aWtio2C7sb",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive linear effect of age on Look Craved > Look Not Craved",
+     "description": "Analysis 25536500-33aWtio2C7sb: positive linear effect of age on Look Craved > Look Not Craved\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "25536500-CDB5kdqF9XXw",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative linear effect of age on Look Craved > Look Not Craved",
+     "description": "Analysis 25536500-CDB5kdqF9XXw: negative linear effect of age on Look Craved > Look Not Craved\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "25536500-c4KdP6piuDxA",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Regulate (Craved+Not Craved)>Look (Craved+Not Craved) (p<.005, k=62)",
+     "description": "Analysis 25536500-c4KdP6piuDxA: Regulate (Craved+Not Craved)>Look (Craved+Not Craved) (p<.005, k=62)\n  Contrast: Regulate; Regulate Craved; Regulate Not Craved > Look; Look Neutral; Look Craved; Look Not Craved [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo voxel-height and cluster-extent FWE correction; p < 0.005; cluster extent 62; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 14 pictures of low energy-density foods: carrots, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 28 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; instructions: Look: focu...\n  Participants: n = 59; healthy participants; age mean 16.66, sd 3.68, min 10.16, max 22.89; 60 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level RMANOVA; fixed effects analysis; terms: Instruction; Stimulus; hunger; condition; instruction and rating periods; six-parameter motion regressors\n  Coordinate space: MNI\n  Reported peaks: 16 (Table t0005)",
+     "n_points": 16
+    },
+    {
+     "analysis_id": "25536500-ZZctXSdHehN3",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Look (Craved+Not Craved)>Regulate (Craved+Not Craved) (p<.005, k=62)",
+     "description": "Analysis 25536500-ZZctXSdHehN3: Look (Craved+Not Craved)>Regulate (Craved+Not Craved) (p<.005, k=62)\n  Contrast: Look; Look Neutral; Look Craved; Look Not Craved > Regulate; Regulate Craved; Regulate Not Craved [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo voxel-height and cluster-extent FWE correction; p < 0.005; cluster extent 62; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 14 pictures of low energy-density foods: carrots, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 28 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; instructions: Look: focu...\n  Participants: n = 59; healthy participants; age mean 16.66, sd 3.68, min 10.16, max 22.89; 60 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level RMANOVA; fixed effects analysis; terms: Instruction; Stimulus; hunger; condition; instruction and rating periods; six-parameter motion regressors\n  Coordinate space: MNI\n  Reported peaks: 11 (Table t0005)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "25536500-V8bzNdfaVwrU",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Stimulus×Instruction (RC>LC)>(RNC>LNC) (p<.005, k=62)",
+     "description": "Analysis 25536500-V8bzNdfaVwrU: Stimulus×Instruction (RC>LC)>(RNC>LNC) (p<.005, k=62)\n  Contrast: Regulate; Regulate Craved; Regulate Not Craved; Craved; Look Craved > Look; Look Neutral; Look Craved; Look Not Craved; Not Craved; Regulate Not Craved [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo voxel-height and cluster-extent FWE correction; p < 0.005; cluster extent 62; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 14 pictures of low energy-density foods: carrots, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 28 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; instructions: Look: focu...\n  Participants: n = 59; healthy participants; age mean 16.66, sd 3.68, min 10.16, max 22.89; 60 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level RMANOVA; fixed effects analysis; terms: Instruction; Stimulus; hunger; condition; instruction and rating periods; six-parameter motion regressors\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t0010)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "25536500-YNNpK7vugfMS",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Stimulus×Instruction (RNC>LNC)>(RC>LC) (p<.005, k=62)",
+     "description": "Analysis 25536500-YNNpK7vugfMS: Stimulus×Instruction (RNC>LNC)>(RC>LC) (p<.005, k=62)\n  Contrast: Regulate; Regulate Craved; Regulate Not Craved; Not Craved; Look Not Craved > Look; Look Neutral; Look Craved; Look Not Craved; Craved; Regulate Craved [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo voxel-height and cluster-extent FWE correction; p < 0.005; cluster extent 62; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 14 pictures of low energy-density foods: carrots, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 28 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; instructions: Look: focu...\n  Participants: n = 59; healthy participants; age mean 16.66, sd 3.68, min 10.16, max 22.89; 60 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level RMANOVA; fixed effects analysis; terms: Instruction; Stimulus; hunger; condition; instruction and rating periods; six-parameter motion regressors\n  Coordinate space: MNI\n  Reported peaks: 16 (Table t0010)",
+     "n_points": 16
+    },
+    {
+     "analysis_id": "25536500-uRZRoXGPRrZd",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Regulate Craved>Look Craved (p<.005, k=62)",
+     "description": "Analysis 25536500-uRZRoXGPRrZd: Regulate Craved>Look Craved (p<.005, k=62)\n  Contrast: Regulate; Regulate Craved; Regulate Not Craved > Look; Look Neutral; Look Craved; Look Not Craved [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo voxel-height and cluster-extent FWE correction; p < 0.005; cluster extent 62; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 14 pictures of low energy-density foods: carrots, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 28 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; instructions: Look: focu...\n  Participants: n = 59; healthy participants; age mean 16.66, sd 3.68, min 10.16, max 22.89; 60 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level RMANOVA; fixed effects analysis; terms: Instruction; Stimulus; hunger; condition; instruction and rating periods; six-parameter motion regressors\n  Coordinate space: MNI\n  Reported peaks: 15 (Table t0010)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "25536500-Qqg5ubNW3Mwo",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Regulate Craved>Regulate Not Craved (p<.005, k=62)",
+     "description": "Analysis 25536500-Qqg5ubNW3Mwo: Regulate Craved>Regulate Not Craved (p<.005, k=62)\n  Contrast: Craved; Look Craved; Regulate Craved > Not Craved; Look Not Craved; Regulate Not Craved [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo voxel-height and cluster-extent FWE correction; p < 0.005; cluster extent 62; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 14 pictures of low energy-density foods: carrots, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 28 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; instructions: Look: focu...\n  Participants: n = 59; healthy participants; age mean 16.66, sd 3.68, min 10.16, max 22.89; 60 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level RMANOVA; fixed effects analysis; terms: Instruction; Stimulus; hunger; condition; instruction and rating periods; six-parameter motion regressors\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t0010)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "25536500-wx2pKgXuYvnY",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "Look Craved>Look Not Craved (p<.005, k=62)",
+     "description": "Analysis 25536500-wx2pKgXuYvnY: Look Craved>Look Not Craved (p<.005, k=62)\n  Contrast: Look Craved > Look Not Craved [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Relaxed cluster extent threshold to investigate the small VS structure; p < 0.005; cluster extent 20; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 14 pictures of low energy-density foods: carrots, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 28 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; instructions: Look: focu...\n  Participants: n = 59; healthy participants; age mean 16.66, sd 3.68, min 10.16, max 22.89; 60 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level RMANOVA; fixed effects analysis; terms: Instruction; Stimulus; hunger; condition; instruction and rating periods; six-parameter motion regressors\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t0015)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "25536500-xttRzVU3ESxX",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "Look Craved>Look Neutral (from one-sample t-test; p<.005; k=72)",
+     "description": "Analysis 25536500-xttRzVU3ESxX: Look Craved>Look Neutral (from one-sample t-test; p<.005; k=72)\n  Contrast: Look Craved > Look Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo voxel-height and cluster-extent FWE correction; p < 0.005; cluster extent 72; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 14 pictures of low energy-density foods: carrots, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 28 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; instructions: Look: focu...\n  Participants: n = 59; healthy participants; age mean 16.66, sd 3.68, min 10.16, max 22.89; 60 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analyses using a one-sample t-test; fixed effects analysis; terms: hunger; condition; instruction and rating periods; six-parameter motion regressors\n  Coordinate space: MNI\n  Reported peaks: 9 (Table t0015)",
+     "n_points": 9
+    }
+   ]
+  },
+  {
+   "pmid": "25617820",
+   "title": "Neural indicators of emotion regulation via acceptance vs reappraisal in remitted major depressive disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/25617820/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/25617820/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "25617820-cyQLjMhfsErw",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Control",
+     "description": "Analysis 25617820-cyQLjMhfsErw: Control\n  Contrast: accept > view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; A normed set of sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate during view; accept thoughts and feelings without changing them during accept; reinterpret the image to reduce its negative impact during rea...\n  Participants: n = 19; healthy participants; age mean 27.9, sd 6.3; 12 female, 7 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I semi-structured interview; BDI mean 1.4 (SD 2.4).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects higher level analysis; General linear models; terms: trial type\n  Coordinate space: MNI\n  Reported peaks: 8 (Table 1)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "25617820-zmYmFNxPumou",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "rMDD",
+     "description": "Analysis 25617820-zmYmFNxPumou: rMDD\n  Contrast: accept > view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; A normed set of sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate during view; accept thoughts and feelings without changing them during accept; reinterpret the image to reduce its negative impact during rea...\n  Participants: n = 18; patients; age mean 24.8, sd 4.7; 14 female, 4 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I semi-structured interview; BDI mean 2.9 (SD 5.0); previous depressive episodes 1.6 (SD 0.9); months since previous episode 40.4 (SD 46.2). Two participants were receiving psychotherapy.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects higher level analysis; General linear models; terms: trial type\n  Coordinate space: MNI\n  Reported peaks: 5 (Table 1)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "25617820-53mKUGdv5bVm",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "rMDD < control",
+     "description": "Analysis 25617820-53mKUGdv5bVm: rMDD < control\n  Contrast: control; accept (healthy participants) > rMDD; view (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; A normed set of sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate during view; accept thoughts and feelings without changing them during accept; reinterpret the image to reduce its negative impact during rea...\n  Participants: n = 37; patients and healthy participants; age mean 24.8; 27.9, sd 4.7; 6.3; 26 female, 11 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I semi-structured interview; BDI mean 2.9 (SD 5.0); previous depressive episodes 1.6 (SD 0.9); months since previous episode 40.4 (SD 46.2). Two participants were receiving psychotherapy.; BDI mean 1.4 (SD 2.4).\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects higher level analysis; General linear models; terms: Group; trial type\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "25617820-SgPeyUMYPHKA",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "Control",
+     "description": "Analysis 25617820-SgPeyUMYPHKA: Control\n  Contrast: accept > reappraise [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; A normed set of sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate during view; accept thoughts and feelings without changing them during accept; reinterpret the image to reduce its negative impact during rea...\n  Participants: n = 19; healthy participants; age mean 27.9, sd 6.3; 12 female, 7 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I semi-structured interview; BDI mean 1.4 (SD 2.4).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects higher level analysis; General linear models; terms: trial type\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "25617820-QdRRn52ABJFu",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "rMDD < control",
+     "description": "Analysis 25617820-QdRRn52ABJFu: rMDD < control\n  Contrast: control; accept (healthy participants) > rMDD; reappraise (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; A normed set of sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate during view; accept thoughts and feelings without changing them during accept; reinterpret the image to reduce its negative impact during rea...\n  Participants: n = 37; patients and healthy participants; age mean 24.8; 27.9, sd 4.7; 6.3; 26 female, 11 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I semi-structured interview; BDI mean 2.9 (SD 5.0); previous depressive episodes 1.6 (SD 0.9); months since previous episode 40.4 (SD 46.2). Two participants were receiving psychotherapy.; BDI mean 1.4 (SD 2.4).\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects higher level analysis; General linear models; terms: Group; trial type\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "25617820-ggQviM8K47x5",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Control",
+     "description": "Analysis 25617820-ggQviM8K47x5: Control\n  Contrast: reappraise > accept [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; A normed set of sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate during view; accept thoughts and feelings without changing them during accept; reinterpret the image to reduce its negative impact during rea...\n  Participants: n = 19; healthy participants; age mean 27.9, sd 6.3; 12 female, 7 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I semi-structured interview; BDI mean 1.4 (SD 2.4).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects higher level analysis; General linear models; terms: trial type\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "25617820-8njHfsGsuWSx",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "rMDD",
+     "description": "Analysis 25617820-8njHfsGsuWSx: rMDD\n  Contrast: reappraise > accept [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; A normed set of sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate during view; accept thoughts and feelings without changing them during accept; reinterpret the image to reduce its negative impact during rea...\n  Participants: n = 18; patients; age mean 24.8, sd 4.7; 14 female, 4 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I semi-structured interview; BDI mean 2.9 (SD 5.0); previous depressive episodes 1.6 (SD 0.9); months since previous episode 40.4 (SD 46.2). Two participants were receiving psychotherapy.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects higher level analysis; General linear models; terms: trial type\n  Coordinate space: MNI\n  Reported peaks: 6 (Table 3)",
+     "n_points": 6
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "25536500": "761bc825d0fc1135",
+  "25617820": "ddb6696d99bd72da"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0074.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "25536500": "96dfc9a8010dec9f",
+  "25617820": "56f19b4e98d54ac3"
+ }
+}

@@ -1,0 +1,1440 @@
+{
+ "pmid": "24430617",
+ "tables": [
+  {
+   "table_id": "table-1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 28,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 28
+  },
+  {
+   "table_id": "table-2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 32,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 32
+  },
+  {
+   "table_id": "table-3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 7,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 7
+  },
+  {
+   "table_id": "table-4",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 13,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 13
+  },
+  {
+   "table_id": "table-5",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "24430617-MNrjCxCTXH5X",
+   "table_id": "table-1",
+   "table_label": "table-1",
+   "table_caption": "",
+   "name": "A. Reappraise > look for only bottom-up trials during the instruction portion of the task",
+   "description": "Analysis 24430617-MNrjCxCTXH5X: A. Reappraise > look for only bottom-up trials during the instruction portion of the task\n  Contrast: reappraise > look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim joint voxel and extent thresholds; p < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Top-down negative sentences; Bottom-up fearful faces; Scrambled faces and sentences; Neutral faces (Tottenham et al., 2009); Colored frame surrounding the neutral face; Fixation cross; instructions: Consider the background information while viewing the neutral face. Respond naturally for the look frame color, or use reappraisal to decrease n...\n  Participants: n = 26; healthy participants; age mean 24.88, sd 5.58, min 18.0, max 35.0; 26 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM (3dDeconvolve); terms: emotion generation; emotion generation/regulation; task part\n  Coordinate space: TAL\n  Reported peaks: 20 (Table table-1)",
+   "n_points": 20,
+   "points": [
+    {
+     "xyz": [
+      35.0,
+      -81.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -65.0,
+      -20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -41.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -59.0,
+      21.0,
+      20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      9.0,
+      66.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.92
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      -47.0,
+      36.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.08
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      -51.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -19.0,
+      -81.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -55.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      41.0,
+      38.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -47.0,
+      -1.0,
+      52.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      -19.0,
+      38.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -53.0,
+      -47.0,
+      2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      19.0,
+      48.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -13.0,
+      27.0,
+      28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      21.0,
+      14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -1.0,
+      -23.0,
+      6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      49.0,
+      3.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      -65.0,
+      20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      -33.0,
+      2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.82
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24430617-ZnnbhmEigKJP",
+   "table_id": "table-1",
+   "table_label": "table-1",
+   "table_caption": "",
+   "name": "B. Look > reappraise for only bottom-up trials during the instruction portion of the task",
+   "description": "Analysis 24430617-ZnnbhmEigKJP: B. Look > reappraise for only bottom-up trials during the instruction portion of the task\n  Contrast: look > reappraise [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim joint voxel and extent thresholds; p < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Top-down negative sentences; Bottom-up fearful faces; Scrambled faces and sentences; Neutral faces (Tottenham et al., 2009); Colored frame surrounding the neutral face; Fixation cross; instructions: Consider the background information while viewing the neutral face. Respond naturally for the look frame color, or use reappraisal to decrease n...\n  Participants: n = 26; healthy participants; age mean 24.88, sd 5.58, min 18.0, max 35.0; 26 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM (3dDeconvolve); terms: emotion generation; emotion generation/regulation; task part\n  Coordinate space: TAL\n  Reported peaks: 8 (Table table-1)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      13.0,
+      -65.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -17.0,
+      -67.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      13.0,
+      -51.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      31.0,
+      -45.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -13.0,
+      12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -43.0,
+      -45.0,
+      44.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      -41.0,
+      50.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      -11.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.26
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24430617-vDytTiVatSUf",
+   "table_id": "table-2",
+   "table_label": "table-2",
+   "table_caption": "",
+   "name": "A. Top-down > bottom-up for only look trials during the instruction portion of the task",
+   "description": "Analysis 24430617-vDytTiVatSUf: A. Top-down > bottom-up for only look trials during the instruction portion of the task\n  No features were extracted for this analysis.\n  Reported peaks: 23 (Table table-2)",
+   "n_points": 23,
+   "points": [
+    {
+     "xyz": [
+      -51.0,
+      -3.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      31.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -55.0,
+      19.0,
+      2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      45.0,
+      32.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      31.0,
+      48.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -23.0,
+      23.0,
+      44.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -53.0,
+      -69.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -53.0,
+      -69.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -29.0,
+      -83.0,
+      40.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      -59.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      17.0,
+      -16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      15.0,
+      62.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -47.0,
+      2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      49.0,
+      3.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -1.0,
+      -35.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      61.0,
+      -61.0,
+      22.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -1.0,
+      -15.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -71.0,
+      -26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -17.0,
+      -99.0,
+      -16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      1.0,
+      67.0,
+      6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -31.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -47.0,
+      7.0,
+      50.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      41.0,
+      9.0,
+      -26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.27
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24430617-VSBwnYbjfuKb",
+   "table_id": "table-2",
+   "table_label": "table-2",
+   "table_caption": "",
+   "name": "B. Bottom-up > top-down for only look trials during the instruction portion of the task",
+   "description": "Analysis 24430617-VSBwnYbjfuKb: B. Bottom-up > top-down for only look trials during the instruction portion of the task\n  Contrast: bottom-up > top-down [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim joint voxel and extent thresholds; p < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Top-down negative sentences; Bottom-up fearful faces; Scrambled faces and sentences; Neutral faces (Tottenham et al., 2009); Colored frame surrounding the neutral face; Fixation cross; instructions: Consider the background information while viewing the neutral face. Respond naturally for the look frame color, or use reappraisal to decrease n...\n  Participants: n = 26; healthy participants; age mean 24.88, sd 5.58, min 18.0, max 35.0; 26 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM (3dDeconvolve); terms: emotion generation; emotion generation/regulation; task part\n  Coordinate space: TAL\n  Reported peaks: 9 (Table table-2)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      27.0,
+      -65.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      41.0,
+      43.0,
+      24.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -39.0,
+      50.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -49.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -47.0,
+      39.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      25.0,
+      -55.0,
+      36.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -99.0,
+      12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -31.0,
+      -59.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      -23.0,
+      58.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.03
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24430617-HAGPfMBM2WJL",
+   "table_id": "table-3",
+   "table_label": "table-3",
+   "table_caption": "",
+   "name": "Table 3 Activations for conjunction of reappraise > look and top-down > bottom-up contrasts during instruction",
+   "description": "Analysis 24430617-HAGPfMBM2WJL: Table 3 Activations for conjunction of reappraise > look and top-down > bottom-up contrasts during instruction\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table table-3)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      -45.0,
+      27.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      -59.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      39.0,
+      48.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -53.0,
+      -69.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      15.0,
+      62.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -47.0,
+      2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      -11.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.36
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24430617-AVezSwZG4VZa",
+   "table_id": "table-4",
+   "table_label": "table-4",
+   "table_caption": "",
+   "name": "Top-down > bottom-up during the background portion of the task, masked with reappraise > look during the instruction portion of the task",
+   "description": "Analysis 24430617-AVezSwZG4VZa: Top-down > bottom-up during the background portion of the task, masked with reappraise > look during the instruction portion of the task\n  No features were extracted for this analysis.\n  Reported peaks: 13 (Table table-4)",
+   "n_points": 13,
+   "points": [
+    {
+     "xyz": [
+      -51.0,
+      9.0,
+      2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      -57.0,
+      14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -47.0,
+      -1.0,
+      48.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -53.0,
+      -7.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -55.0,
+      -67.0,
+      20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      -61.0,
+      22.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      49.0,
+      7.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -61.0,
+      -39.0,
+      2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      7.0,
+      15.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      43.0,
+      -29.0,
+      -4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -1.0,
+      -3.0,
+      70.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -11.0,
+      41.0,
+      42.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -59.0,
+      -55.0,
+      24.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.12
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24430617-9MUpkukkJemD",
+   "table_id": "table-5",
+   "table_label": "table-5",
+   "table_caption": "",
+   "name": "reappraise > look and top-down > bottom-up",
+   "description": "Analysis 24430617-9MUpkukkJemD: reappraise > look and top-down > bottom-up\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table table-5)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      -57.0,
+      23.0,
+      14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -11.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 12.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      5.0,
+      11.0,
+      64.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -37.0,
+      19.0,
+      54.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -47.0,
+      2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -13.0,
+      47.0,
+      36.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.8
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "caab028bba574e4b",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/24430617.analyses.json",
+  "sha256": "2720dfaa3a10e616"
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "neurostore": {
+  "base_study_id": "8VsdSWe27jue",
+  "version_id": "yntxeXpaybZg",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:18:15.123430+00:00"
+ },
+ "analyses": [
+  {
+   "key": "SmuatgpBoQw5",
+   "name": "group x condition interaction: NegReapp",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      30.0,
+      -4.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.96,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 33841199-SmuatgpBoQw5: group x condition interaction: NegReapp\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "fEJFyh44dZgn",
+   "name": "NegW > NegDistr",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      26.0,
+      -4.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.61,
+       "kind": "z-statistic"
+      },
+      {
+       "value": 3.45,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      0.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.35,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      8.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.96,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 33841199-fEJFyh44dZgn: NegW > NegDistr\n  Contrast: NegW > NegDistr [contrast, within-group]\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction\n  Task: Emotion Regulation Task; design: block; stimuli: 57 negative and 41 neutral International Affective Picture System (IAPS) images; Arithmetical problems with three operands including addition and subtraction; instructions: Watch without influencing emotions, reappraise to reduce emotional impact, or calculate whether the arithmetic equation is correct. Participants were instructed and familiarized...\n  Participants: n = 24; patients; age mean 42.6, sd 16.0, min 18.2, max 62.7; 15 female, 9 male; DSM-V; Diagnosed by the same experienced clinician; extensive neurological diagnostic procedures did not reveal pathological results. Symptoms included paresis, gait disorder, seizures, somatosensory disorder and dystonia. SCL90R-GSI T-scores exceeded thresholds for somatization, anxiety and GSI.\n  Medical condition: primary: conversion disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed measures ANOVA; general linear model; terms: group; condition; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3"
+  },
+  {
+   "key": "pLmjXcmRGDdD",
+   "name": "NegReapp patients > NegReapp controls",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      30.0,
+      -4.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.96,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 33841199-pLmjXcmRGDdD: NegReapp patients > NegReapp controls\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  }
+ ]
+}

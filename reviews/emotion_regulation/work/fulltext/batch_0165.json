@@ -1,0 +1,263 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0165",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0165.out.jsonl",
+ "items": [
+  {
+   "pmid": "34894621",
+   "title": "Coping under stress: Prefrontal control predicts stress burden during the COVID-19 crisis.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/34894621/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/34894621/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "34894621-DHA6RGryHnkS",
+     "table_id": "tbl0001",
+     "table_label": "tbl0001",
+     "table_caption": "",
+     "name": "Emotion Regulation Task",
+     "description": "Analysis 34894621-DHA6RGryHnkS: Emotion Regulation Task\n  Contrast: Reappraisal > Look neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Picture System (IAPS) negative and neutral pictures; Look or Reappraise instruction forms; White fixation cross on black background; instructions: Reappraise negative pictures to reduce negative affect, or simply watch negative or neutral pictures; rate current negative feelings on a seven-point scale.\n  Participants: n = 104; patients; age mean 33.31, sd 0.54, min 32.25, max 34.25; 58 female, 0 male; SCID-5-CV German version; At-risk birth cohort; 28 participants had a current mental disorder. One participant reported COVID-19 infection.\n  Medical condition: comorbid: mental disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: random-effects analysis; general linear models; terms: emotion regulation condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl0001)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "34894621-UPzKaFvgPaP3",
+     "table_id": "tbl0001",
+     "table_label": "tbl0001",
+     "table_caption": "",
+     "name": "Stop-Signal Task",
+     "description": "Analysis 34894621-UPzKaFvgPaP3: Stop-Signal Task\n  Contrast: successful inhibition; correct go-trials > unsuccessful inhibition [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Stop-Signal Task; design: event related; stimuli: Fixation cross; Left, right and upward arrows; instructions: React as quickly and accurately as possible to the arrow; inhibit the response when the upward stop-signal appears.\n  Participants: n = 104; patients; age mean 33.31, sd 0.54, min 32.25, max 34.25; 58 female, 0 male; SCID-5-CV German version; At-risk birth cohort; 28 participants had a current mental disorder. One participant reported COVID-19 infection.\n  Medical condition: comorbid: mental disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: Second-level random effects analyses; general linear models; terms: SST event type; six motion estimation parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl0001)",
+     "n_points": 4
+    }
+   ]
+  },
+  {
+   "pmid": "34921746",
+   "title": "Differential mechanisms of posterior cingulate cortex downregulation and symptom decreases in posttraumatic stress disorder and healthy individuals using real-time fMRI neurofeedback.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/34921746/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/34921746/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "34921746-hzH6dRX4JDz5",
+     "table_id": "brb32441-tbl-0002",
+     "table_label": "brb32441-tbl-0002",
+     "table_caption": "",
+     "name": "Group × condition × run interaction",
+     "description": "Analysis 34921746-hzH6dRX4JDz5: Group × condition × run interaction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 10; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: 10 personalized trauma/stressful words; 10 personalized neutral words; Two thermometers displaying PCC activation; Fixation cross; instructions: Regulate an area of the brain related to emotional experience by decreasing PCC activation; no specific regulatory strategy was provided. Focus on the word and view thermometers peripherally.\n  Participants: n = 29; patients and healthy participants; age mean 49.5; 37.73, sd 5.11; 12.86; 16 female, 13 male; DSM-5; Clinician-Administered PTSD Scale (CAPS-5); Structured Clinical Interview for DSM-5 (SCID); CAPS total 43.21 ± 8.26; BDI total 32.14 ± 12.55. Current MDD 9, past MDD 2; current agoraphobia 1; current panic disorder 1; current somatization disorder 3. One participant excluded for falling asle...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; agoraphobia; Phobia; panic disorder; Panic Disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: split-plot full factorial 2 (group) by 3 (condition) by 3 (NFB training run) ANOVA; First-level block model; terms: group; NFB training run; condition; other modeled events; ART nuisance regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table brb32441-tbl-0002)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34921746-5GMAe4yWHUR4",
+     "table_id": "brb32441-tbl-0003",
+     "table_label": "brb32441-tbl-0003",
+     "table_caption": "",
+     "name": "PTSD Reg < View",
+     "description": "Analysis 34921746-5GMAe4yWHUR4: PTSD Reg < View\n  Contrast: View > Reg; regulate [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 10; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: 10 personalized trauma/stressful words; 10 personalized neutral words; Two thermometers displaying PCC activation; Fixation cross; instructions: Regulate an area of the brain related to emotional experience by decreasing PCC activation; no specific regulatory strategy was provided. Focus on the word and view thermometers peripherally.\n  Participants: n = 14; patients; age mean 49.5, sd 5.11; 6 female, 8 male; DSM-5; Clinician-Administered PTSD Scale (CAPS-5); Structured Clinical Interview for DSM-5 (SCID); CAPS total 43.21 ± 8.26; BDI total 32.14 ± 12.55. Current MDD 9, past MDD 2; current agoraphobia 1; current panic disorder 1; current somatization disorder 3. One participant excluded for falling asleep during transfer.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; agoraphobia; Phobia; panic disorder; Panic Disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: split-plot full factorial 2 (group) by 3 (condition) by 3 (NFB training run) ANOVA; First-level block model; terms: group; NFB training run; condition; other modeled events; ART nuisance regressors\n  Coordinate space: MNI\n  Reported peaks: 8 (Table brb32441-tbl-0003)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "34921746-oBhmwRhRknt3",
+     "table_id": "brb32441-tbl-0003",
+     "table_label": "brb32441-tbl-0003",
+     "table_caption": "",
+     "name": "Healthy controls Reg < View",
+     "description": "Analysis 34921746-oBhmwRhRknt3: Healthy controls Reg < View\n  Contrast: View > Reg; regulate [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 10; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: 10 personalized trauma/stressful words; 10 personalized neutral words; Two thermometers displaying PCC activation; Fixation cross; instructions: Regulate an area of the brain related to emotional experience by decreasing PCC activation; no specific regulatory strategy was provided. Focus on the word and view thermometers peripherally.\n  Participants: n = 15; healthy participants; age mean 37.73, sd 12.86; 10 female, 5 male; CAPS total 0 ± 0; BDI total 1.2 ± 2.46; no current or past MDD, agoraphobia, panic disorder, or somatization disorder.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: split-plot full factorial 2 (group) by 3 (condition) by 3 (NFB training run) ANOVA; First-level block model; terms: group; NFB training run; condition; other modeled events; ART nuisance regressors\n  Coordinate space: MNI\n  Reported peaks: 5 (Table brb32441-tbl-0003)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "34921746-JqERNFBRRguG",
+     "table_id": "brb32441-tbl-0003",
+     "table_label": "brb32441-tbl-0003",
+     "table_caption": "",
+     "name": "Healthy controls Reg > View",
+     "description": "Analysis 34921746-JqERNFBRRguG: Healthy controls Reg > View\n  Contrast: Reg; regulate > View [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 10; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: 10 personalized trauma/stressful words; 10 personalized neutral words; Two thermometers displaying PCC activation; Fixation cross; instructions: Regulate an area of the brain related to emotional experience by decreasing PCC activation; no specific regulatory strategy was provided. Focus on the word and view thermometers peripherally.\n  Participants: n = 15; healthy participants; age mean 37.73, sd 12.86; 10 female, 5 male; CAPS total 0 ± 0; BDI total 1.2 ± 2.46; no current or past MDD, agoraphobia, panic disorder, or somatization disorder.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: split-plot full factorial 2 (group) by 3 (condition) by 3 (NFB training run) ANOVA; First-level block model; terms: group; NFB training run; condition; other modeled events; ART nuisance regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table brb32441-tbl-0003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34921746-AqckxHXMzpCr",
+     "table_id": "brb32441-tbl-0003",
+     "table_label": "brb32441-tbl-0003",
+     "table_caption": "",
+     "name": "Healthy controls > PTSD Reg > View",
+     "description": "Analysis 34921746-AqckxHXMzpCr: Healthy controls > PTSD Reg > View\n  Contrast: Healthy controls; Reg; regulate (healthy participants) > PTSD; View (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 10; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: 10 personalized trauma/stressful words; 10 personalized neutral words; Two thermometers displaying PCC activation; Fixation cross; instructions: Regulate an area of the brain related to emotional experience by decreasing PCC activation; no specific regulatory strategy was provided. Focus on the word and view thermometers peripherally.\n  Participants: n = 29; patients and healthy participants; age mean 49.5; 37.73, sd 5.11; 12.86; 16 female, 13 male; DSM-5; Clinician-Administered PTSD Scale (CAPS-5); Structured Clinical Interview for DSM-5 (SCID); CAPS total 43.21 ± 8.26; BDI total 32.14 ± 12.55. Current MDD 9, past MDD 2; current agoraphobia 1; current panic disorder 1; current somatization disorder 3. One participant excluded for falling asle...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; agoraphobia; Phobia; panic disorder; Panic Disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: split-plot full factorial 2 (group) by 3 (condition) by 3 (NFB training run) ANOVA; First-level block model; terms: group; NFB training run; condition; other modeled events; ART nuisance regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table brb32441-tbl-0003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34921746-KXYtaxzpnsb7",
+     "table_id": "brb32441-tbl-0004",
+     "table_label": "brb32441-tbl-0004",
+     "table_caption": "",
+     "name": "Healthy controls Reg < View",
+     "description": "Analysis 34921746-KXYtaxzpnsb7: Healthy controls Reg < View\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table brb32441-tbl-0004)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "34921746-3DpwGu3mBxK5",
+     "table_id": "brb32441-tbl-0005",
+     "table_label": "brb32441-tbl-0005",
+     "table_caption": "",
+     "name": "PTSD severity scores (CAPS total) — View > Reg — Positive",
+     "description": "Analysis 34921746-3DpwGu3mBxK5: PTSD severity scores (CAPS total) — View > Reg — Positive\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table brb32441-tbl-0005)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "34921746-noaba5oAcaV3",
+     "table_id": "brb32441-tbl-0005",
+     "table_label": "brb32441-tbl-0005",
+     "table_caption": "",
+     "name": "PTSD severity scores (CAPS total) — Reg > View — Negative",
+     "description": "Analysis 34921746-noaba5oAcaV3: PTSD severity scores (CAPS total) — Reg > View — Negative\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table brb32441-tbl-0005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34921746-AYGWsJtNrEbu",
+     "table_id": "brb32441-tbl-0005",
+     "table_label": "brb32441-tbl-0005",
+     "table_caption": "",
+     "name": "Intrusion symptoms (CAPS Cluster B) — View > Reg — Positive",
+     "description": "Analysis 34921746-AYGWsJtNrEbu: Intrusion symptoms (CAPS Cluster B) — View > Reg — Positive\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table brb32441-tbl-0005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34921746-ZgsAYsW4Mzox",
+     "table_id": "brb32441-tbl-0005",
+     "table_label": "brb32441-tbl-0005",
+     "table_caption": "",
+     "name": "Intrusion symptoms (CAPS Cluster B) — Reg > View — Negative",
+     "description": "Analysis 34921746-ZgsAYsW4Mzox: Intrusion symptoms (CAPS Cluster B) — Reg > View — Negative\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table brb32441-tbl-0005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34921746-EZMJeDUxNgib",
+     "table_id": "brb32441-tbl-0005",
+     "table_label": "brb32441-tbl-0005",
+     "table_caption": "",
+     "name": "Negative alterations in cognitions and mood (CAPS Cluster D) — View > Reg — Positive",
+     "description": "Analysis 34921746-EZMJeDUxNgib: Negative alterations in cognitions and mood (CAPS Cluster D) — View > Reg — Positive\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table brb32441-tbl-0005)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "34921746-rCWWspbQNZJF",
+     "table_id": "brb32441-tbl-0005",
+     "table_label": "brb32441-tbl-0005",
+     "table_caption": "",
+     "name": "Negative alterations in cognitions and mood (CAPS Cluster D) — Reg > View — Negative",
+     "description": "Analysis 34921746-rCWWspbQNZJF: Negative alterations in cognitions and mood (CAPS Cluster D) — Reg > View — Negative\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table brb32441-tbl-0005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34921746-grJSpzSdJwPp",
+     "table_id": "brb32441-tbl-0005",
+     "table_label": "brb32441-tbl-0005",
+     "table_caption": "",
+     "name": "Arousal and reactivity symptoms (CAPS Cluster E) — View > Reg — Positive",
+     "description": "Analysis 34921746-grJSpzSdJwPp: Arousal and reactivity symptoms (CAPS Cluster E) — View > Reg — Positive\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table brb32441-tbl-0005)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "34921746-vuABdHz3wcz9",
+     "table_id": "brb32441-tbl-0005",
+     "table_label": "brb32441-tbl-0005",
+     "table_caption": "",
+     "name": "Arousal and reactivity symptoms (CAPS Cluster E) — Reg > View — Negative",
+     "description": "Analysis 34921746-vuABdHz3wcz9: Arousal and reactivity symptoms (CAPS Cluster E) — Reg > View — Negative\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table brb32441-tbl-0005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34921746-hV6HE4zFmJDe",
+     "table_id": "brb32441-tbl-0005",
+     "table_label": "brb32441-tbl-0005",
+     "table_caption": "",
+     "name": "Difficulty in emotion regulation (DERS total) — View > Reg — Positive",
+     "description": "Analysis 34921746-hV6HE4zFmJDe: Difficulty in emotion regulation (DERS total) — View > Reg — Positive\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table brb32441-tbl-0005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34921746-YQFb8cK6eUSd",
+     "table_id": "brb32441-tbl-0005",
+     "table_label": "brb32441-tbl-0005",
+     "table_caption": "",
+     "name": "Difficulty in emotion regulation (DERS total) — Reg > View — Negative",
+     "description": "Analysis 34921746-YQFb8cK6eUSd: Difficulty in emotion regulation (DERS total) — Reg > View — Negative\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table brb32441-tbl-0005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34921746-iDJrEf2dbNX9",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "View > Neutral",
+     "description": "Analysis 34921746-iDJrEf2dbNX9: View > Neutral\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-002)",
+     "n_points": 7
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "34894621": "0b472952bbf2ba47",
+  "34921746": "e06f4ed031f75850"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0165.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "34894621": "e8ff9755037a6a5e",
+  "34921746": "b094b3b54c6cbe2d"
+ }
+}

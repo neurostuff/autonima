@@ -1,0 +1,137 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0021",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0021.out.jsonl",
+ "items": [
+  {
+   "pmid": "20385663",
+   "title": "Cognitive and neural contributors to emotion regulation in aging.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/20385663/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/20385663/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "20385663-7gZiL27XJGdk",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Reappraise > experience",
+     "description": "Analysis 20385663-7gZiL27XJGdk: Reappraise > experience\n  No features were extracted for this analysis.\n  Reported peaks: 68 (Table 1)",
+     "n_points": 68
+    },
+    {
+     "analysis_id": "20385663-EnNYuWEJbgup",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Experience > Reappraise",
+     "description": "Analysis 20385663-EnNYuWEJbgup: Experience > Reappraise\n  No features were extracted for this analysis.\n  Reported peaks: 32 (Table 1)",
+     "n_points": 32
+    },
+    {
+     "analysis_id": "20385663-itUFxnNVcuq4",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "Activations for left and right amygdala PPI",
+     "description": "Analysis 20385663-itUFxnNVcuq4: Activations for left and right amygdala PPI\n  Contrast: interaction, between-group\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: whole-brain-corrected cluster significance; z < 2.3; cluster-level\n  Regions: right amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System photographs; positive, negative and neutral images, half containing people and half not; instructions: Experience emotions naturally or decrease emotional response by thinking of oneself as an emotionally detached and objective third party; continue the cued strategy throughout the 6-s block and do not...\n  Participants: n = 42; healthy participants; age mean 23.1; 69.0, sd 4.0; 3.9, min 19.0; 59.0, max 33.0; 73.0; MMSE 29.6 (SD 0.5); BDI 2.5 (SD 2.7).; MMSE 29.3 (SD 0.7); BDI 3.8 (SD 2.7).\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: psychophysiological interaction model; terms: right amygdala activation time course; task regressor; right amygdala PPI regressor\n  Coordinate space: MNI\n  Reported peaks: 15 (Table 2)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "20385663-vzohTgm5Tzo7",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Age group difference for negative-reappraise > negative-experience",
+     "description": "Analysis 20385663-vzohTgm5Tzo7: Age group difference for negative-reappraise > negative-experience\n  Contrast: younger; negative-reappraise; Reappraise-Negative (healthy participants) > older; negative-experience; Experience-Negative (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: whole-brain-corrected cluster significance; z < 2.3; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System photographs; positive, negative and neutral images, half containing people and half not; instructions: Experience emotions naturally or decrease emotional response by thinking of oneself as an emotionally detached and objective third party; continue the cued strategy throughout the 6-s block and do not...\n  Participants: n = 42; healthy participants; age mean 23.1; 69.0, sd 4.0; 3.9, min 19.0; 59.0, max 33.0; 73.0; MMSE 29.6 (SD 0.5); BDI 2.5 (SD 2.7).; MMSE 29.3 (SD 0.7); BDI 3.8 (SD 2.7).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain comparisons with age group as a covariate; regression model for condition effects; terms: age group; trial type; visual presentation; response period\n  Coordinate space: MNI\n  Reported peaks: 4 (Table 3)",
+     "n_points": 4
+    }
+   ]
+  },
+  {
+   "pmid": "20419567",
+   "title": "Regulatory brain development: balancing emotion and cognition.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/20419567/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/20419567/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "20419567-to9gEmctYggf",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Main effect of condition",
+     "description": "Analysis 20419567-to9gEmctYggf: Main effect of condition\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR\n  Task: Go/No-Go Task; design: event-related within a blocked design; stimuli: Pictures of common objects, such as balls, shoes, and umbrellas; Fearful faces from the NimStim set of facial expressions; Point totals, a large X, and slide-whistle sounds; Short chime accompanying fearful faces; instructions: Press a button for objects in a green frame and inhibit responses for objects in a red frame. Fearful...\n  Participants: n = 20; age mean 8.166666666666666, min 0.41666666666666663, max 0.9166666666666666; 0 female, 9 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: multiparticipant statistical analysis; general linear model; terms: condition\n  Coordinate space: Talairach\n  Reported peaks: 14 (Table t1)",
+     "n_points": 14
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "20385663": "f168e821c5cbd403",
+  "20419567": "13cbd12a2568b923"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0021.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "20385663": "69871e31d6932c0c",
+  "20419567": "c4a69fbf23d91572"
+ }
+}

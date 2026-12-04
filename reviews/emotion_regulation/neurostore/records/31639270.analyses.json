@@ -1,0 +1,1224 @@
+{
+ "neurostore": {
+  "base_study_id": "38i7CoUvogrv",
+  "version_id": "awtuHwKD8QZw",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:32:12.845750+00:00"
+ },
+ "analyses": [
+  {
+   "key": "DBK2WQ3Fk7bY",
+   "name": "Interaction effect: Face emotion \u00d7 attention condition",
+   "description": null,
+   "table_id": "hbm24836-tbl-0002",
+   "points": [
+    {
+     "coordinates": [
+      -6.0,
+      24.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 28.36,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      26.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 26.02,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      16.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 25.96,
+       "kind": "other"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31639270-DBK2WQ3Fk7bY: Interaction effect: Face emotion \u00d7 attention condition\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; F < 22.4; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: 48 unique actors displaying sad, angry, happy and neutral facial expressions; Fixation crosses; Instruction screens; instructions: Rate \u201cHow sad does this face make you feel?\u201d or \u201cHow wide is the nose?\u201d from 1 = Not at all to 5 = Very much so.\n  Participants: n = 156; age mean 16.1, sd 0.4; 77 female, 79 male; Community sample with elevated depressive symptoms oversampled; not a clinical sample.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 \u00d7 4 repeated-measures analysis of variance with a flexible factorial design; individual subject general linear model; terms: attention condition; facial emotion; motion estimates\n  Coordinate space: MNI\n  Reported peaks: 3 (Table hbm24836-tbl-0002)"
+  },
+  {
+   "key": "NTmp73qNSWYN",
+   "name": "Main effect: Sadness introspection > nonemotional judgment",
+   "description": null,
+   "table_id": "hbm24836-tbl-0002",
+   "points": [
+    {
+     "coordinates": [
+      56.0,
+      24.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.68,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -60.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.96,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      -34.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.46,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      24.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.19,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      60.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.63,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      14.0,
+      -98.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.05,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      -16.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.45,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -98.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.55,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -46.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.93,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      -76.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.77,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      10.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.39,
+       "kind": "other"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31639270-NTmp73qNSWYN: Main effect: Sadness introspection > nonemotional judgment\n  Contrast: Sadness introspection; introspection > nonemotional judgment [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; t < 4.7; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: 48 unique actors displaying sad, angry, happy and neutral facial expressions; Fixation crosses; Instruction screens; instructions: Rate \u201cHow sad does this face make you feel?\u201d or \u201cHow wide is the nose?\u201d from 1 = Not at all to 5 = Very much so.\n  Participants: n = 156; age mean 16.1, sd 0.4; 77 female, 79 male; Community sample with elevated depressive symptoms oversampled; not a clinical sample.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 \u00d7 4 repeated-measures analysis of variance with a flexible factorial design; individual subject general linear model; terms: attention condition; facial emotion; motion estimates\n  Coordinate space: MNI\n  Reported peaks: 11 (Table hbm24836-tbl-0002)"
+  },
+  {
+   "key": "tvrv4M8p5HTJ",
+   "name": "Main effect: Nonemotional judgment > sadness introspection",
+   "description": null,
+   "table_id": "hbm24836-tbl-0002",
+   "points": [
+    {
+     "coordinates": [
+      -50.0,
+      -64.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 16.15,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      -56.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 13.5,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      -34.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 12.91,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      6.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 12.89,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      38.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.48,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      2.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.37,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      8.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.58,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      38.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.35,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      2.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.86,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      -4.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.39,
+       "kind": "other"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31639270-tvrv4M8p5HTJ: Main effect: Nonemotional judgment > sadness introspection\n  Contrast: nonemotional judgment > sadness introspection; introspection [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; t < 4.7; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: 48 unique actors displaying sad, angry, happy and neutral facial expressions; Fixation crosses; Instruction screens; instructions: Rate \u201cHow sad does this face make you feel?\u201d or \u201cHow wide is the nose?\u201d from 1 = Not at all to 5 = Very much so.\n  Participants: n = 156; age mean 16.1, sd 0.4; 77 female, 79 male; Community sample with elevated depressive symptoms oversampled; not a clinical sample.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 \u00d7 4 repeated-measures analysis of variance with a flexible factorial design; individual subject general linear model; terms: attention condition; facial emotion; motion estimates\n  Coordinate space: MNI\n  Reported peaks: 10 (Table hbm24836-tbl-0002)"
+  },
+  {
+   "key": "sZxvBvqYhFt4",
+   "name": "Main effect: Sadness introspection > Nonemotional judgment",
+   "description": null,
+   "table_id": "hbm24836-tbl-0003",
+   "points": [
+    {
+     "coordinates": [
+      -46.0,
+      24.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.41,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      60.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.28,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -42.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.18,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      26.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.48,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      38.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.11,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      -32.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.09,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      -92.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.39,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      18.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.21,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      10.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.19,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -10.0,
+      -50.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.32,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -10.0,
+      20.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.32,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      -14.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.01,
+       "kind": "other"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31639270-sZxvBvqYhFt4: Main effect: Sadness introspection > Nonemotional judgment\n  Contrast: Sadness introspection; introspection > nonemotional judgment [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; t < 4.7; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: 48 unique actors displaying sad, angry, happy and neutral facial expressions; Fixation crosses; Instruction screens; instructions: Rate \u201cHow sad does this face make you feel?\u201d or \u201cHow wide is the nose?\u201d from 1 = Not at all to 5 = Very much so.\n  Participants: n = 119; age mean 16.9, sd 0.6; 119 female, 0 male; Community sample with elevated depressive symptoms oversampled; not a clinical sample.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 \u00d7 4 repeated-measures analysis of variance with a flexible factorial design; individual subject general linear model; terms: attention condition; facial emotion; motion estimates\n  Coordinate space: MNI\n  Reported peaks: 12 (Table hbm24836-tbl-0003)"
+  },
+  {
+   "key": "3NsmuDwQf8PR",
+   "name": "Main effect: Nonemotional judgment > sadness introspection",
+   "description": null,
+   "table_id": "hbm24836-tbl-0003",
+   "points": [
+    {
+     "coordinates": [
+      -42.0,
+      -68.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 15.65,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -68.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 13.82,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      6.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 12.32,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      4.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.75,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      -62.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.69,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      4.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.64,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      2.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.26,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      38.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.96,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -46.0,
+      36.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.31,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      -4.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.65,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -50.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.58,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      14.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.55,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      4.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.22,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      14.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.2,
+       "kind": "other"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31639270-3NsmuDwQf8PR: Main effect: Nonemotional judgment > sadness introspection\n  Contrast: nonemotional judgment > sadness introspection; introspection [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; t < 4.7; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: 48 unique actors displaying sad, angry, happy and neutral facial expressions; Fixation crosses; Instruction screens; instructions: Rate \u201cHow sad does this face make you feel?\u201d or \u201cHow wide is the nose?\u201d from 1 = Not at all to 5 = Very much so.\n  Participants: n = 119; age mean 16.9, sd 0.6; 119 female, 0 male; Community sample with elevated depressive symptoms oversampled; not a clinical sample.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 \u00d7 4 repeated-measures analysis of variance with a flexible factorial design; individual subject general linear model; terms: attention condition; facial emotion; motion estimates\n  Coordinate space: MNI\n  Reported peaks: 14 (Table hbm24836-tbl-0003)"
+  },
+  {
+   "key": "6zPJ5oqXwQBz",
+   "name": "CFP > PGS-E during emotion introspection",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      54.0,
+      20.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -8.0,
+      54.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31639270-6zPJ5oqXwQBz: CFP > PGS-E during emotion introspection\n  Contrast: CFP; emotion introspection; introspection > PGS-E; nonemotional judgment [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: 48 unique actors displaying sad, angry, happy and neutral facial expressions; Fixation crosses; Instruction screens; instructions: Rate \u201cHow sad does this face make you feel?\u201d or \u201cHow wide is the nose?\u201d from 1 = Not at all to 5 = Very much so.\n  Participants: n = 275; age mean 16.1; 16.9, sd 0.4; 0.6; 196 female, 79 male; Community sample with elevated depressive symptoms oversampled; not a clinical sample.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: two-sample t test; individual subject general linear model; terms: sample; attention condition; facial emotion; motion estimates\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "hCYXtX9tFyLq",
+   "name": "facial emotion \u00d7 attention condition interaction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -6.0,
+      24.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 22.44,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      26.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 22.44,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31639270-hCYXtX9tFyLq: facial emotion \u00d7 attention condition interaction\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "LvLgFs2tzLjw",
+   "name": "Introspection > Non-emotional judgement",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      -16.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      0.0,
+      -14.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -46.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -10.0,
+      -50.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -50.0,
+      24.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -46.0,
+      24.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      50.0,
+      -34.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      46.0,
+      -32.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      56.0,
+      24.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      48.0,
+      26.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -60.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -42.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      6.0,
+      60.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -10.0,
+      20.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -6.0,
+      38.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      6.0,
+      60.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      14.0,
+      -98.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -98.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -8.0,
+      -92.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      2.0,
+      -76.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      44.0,
+      10.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -40.0,
+      10.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31639270-LvLgFs2tzLjw: Introspection > Non-emotional judgement\n  No features were extracted for this analysis.\n  Reported peaks: 22 (Table s1-table-002)"
+  },
+  {
+   "key": "EvN33YWpm4e6",
+   "name": "Non-emotional judgement > Introspection",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      -24.0,
+      2.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -24.0,
+      2.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      28.0,
+      8.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      26.0,
+      4.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      50.0,
+      -34.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      30.0,
+      -68.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      38.0,
+      -4.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      38.0,
+      -4.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -64.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -68.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -50.0,
+      38.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -46.0,
+      36.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      46.0,
+      38.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      48.0,
+      38.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -48.0,
+      2.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -48.0,
+      4.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      48.0,
+      6.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      48.0,
+      6.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -32.0,
+      14.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      4.0,
+      14.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      4.0,
+      4.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31639270-EvN33YWpm4e6: Non-emotional judgement > Introspection\n  No features were extracted for this analysis.\n  Reported peaks: 21 (Table s1-table-002)"
+  }
+ ]
+}

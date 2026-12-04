@@ -1,0 +1,227 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0127",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0127.out.jsonl",
+ "items": [
+  {
+   "pmid": "31251695",
+   "title": "High Endogenous Testosterone Levels Are Associated With Diminished Neural Emotional Control in Aggressive Police Recruits.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/31251695/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/31251695/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "31251695-Srhm9Zbjd6Hs",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "incongruent > congruent trials",
+     "description": "Analysis 31251695-Srhm9Zbjd6Hs: incongruent > congruent trials\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31251695-kKPZcAsaDTXZ",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "aggression x incongruent > congruent",
+     "description": "Analysis 31251695-kKPZcAsaDTXZ: aggression x incongruent > congruent\n  No features were extracted for this analysis.\n  Reported peaks: 4",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "31251695-ygR5JN57DmhY",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "congruency-by-aggression-by-testosterone interaction effect",
+     "description": "Analysis 31251695-ygR5JN57DmhY: congruency-by-aggression-by-testosterone interaction effect\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31251695-fA2kocvTsspf",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "congruency-by-aggression-by-testosterone interaction",
+     "description": "Analysis 31251695-fA2kocvTsspf: congruency-by-aggression-by-testosterone interaction\n  Contrast: incongruent; approach–angry; avoid–happy > congruent; approach–happy; avoid–angry [interaction, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions bilateral amygdala; target regions bilateral aPFC\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; p, uncorrected < 0.005; peak-level\n  Regions: bilateral amygdala; bilateral aPFC (defined by atlas)\n  Task: Approach-Avoidance Task; design: event related; stimuli: Facial expressions from 36 models (18 male), each showing happy and angry emotions; AM10HAS and AM10ANS from the Karolinska Directed Emotional Faces database; instructions: Respond to each facial expression as quickly as possible by pushing the joystick away or pulling it toward oneself, depending on the valence of the facial expression; res...\n  Participants: n = 275; healthy participants; age mean 24.7, sd 5.32, min 18.0, max 45.0; 66 female, 209 male; Average aggression and testosterone levels were within the normal range for their respective groups.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: multiple-regression analysis; psychophysiological-interaction analysis; terms: gender-normalized RPQ scores; log-transformed testosterone levels; log-transformed cortisol levels; RPQ-sum-score-by-testosterone interaction; congruency; amygdala VOI time course (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31251695-VLMfhxufZPU8",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "police recruits > independent control sample: incongruent > congruent",
+     "description": "Analysis 31251695-VLMfhxufZPU8: police recruits > independent control sample: incongruent > congruent\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31251695-Ua9HEjXnK3CY",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Incongruent > Congruent",
+     "description": "Analysis 31251695-Ua9HEjXnK3CY: Incongruent > Congruent\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-002)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "31251695-jr6pdPyLCcZ9",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Congruent > Incongruent",
+     "description": "Analysis 31251695-jr6pdPyLCcZ9: Congruent > Incongruent\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-002)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "31251695-fJJfkGfz5xK8",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Aggression: Incongruent > Congruent",
+     "description": "Analysis 31251695-fJJfkGfz5xK8: Aggression: Incongruent > Congruent\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-002)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "31251695-meFkEYDGKeng",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Aggression: Congruent > Incongruent",
+     "description": "Analysis 31251695-meFkEYDGKeng: Aggression: Congruent > Incongruent\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-002)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31251695-wJrZ2KK2ybrJ",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "SVC over anatomically defined ROI",
+     "description": "Analysis 31251695-wJrZ2KK2ybrJ: SVC over anatomically defined ROI\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table s1-table-003)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "31251695-kNqxroNSMhYq",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Testosterone: Congruent > Incongruent",
+     "description": "Analysis 31251695-kNqxroNSMhYq: Testosterone: Congruent > Incongruent\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31251695-fE5KSMypjpNf",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Testosterone x Aggression: Congruent > Incongruent",
+     "description": "Analysis 31251695-fE5KSMypjpNf: Testosterone x Aggression: Congruent > Incongruent\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-003)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31251695-YwFXCjK2Pbqa",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Psycho-physiological interaction (amygdala seed): Testosterone x Aggression: Incongruent > Congruent",
+     "description": "Analysis 31251695-YwFXCjK2Pbqa: Psycho-physiological interaction (amygdala seed): Testosterone x Aggression: Incongruent > Congruent\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "31254647",
+   "title": "Superior emotional regulating effects of creative cognitive reappraisal.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/31254647/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/31254647/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "31254647-qxfkbKzVLEAh",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "Brain regions associated with early creative reappraisal specificity (0–6 s, creative reappraisal - ordinary reappraisal)",
+     "description": "Analysis 31254647-qxfkbKzVLEAh: Brain regions associated with early creative reappraisal specificity (0–6 s, creative reappraisal - ordinary reappraisal)\n  Contrast: creative early; creative > ordinary early; ordinary [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; t < 5.19; cluster extent 10; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 unpleasant IAPS images; Creative reappraisal sentences; Ordinary reappraisal sentences; Objective descriptions; Five cartoon facial expressions; instructions: Passively view the picture, attentively read the description in the mind at a natural speed to understand its meaning and implications, then report direct and present true feelings...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: one-way ANOVAs; general linear model; terms: condition; phase; other watching and rating events; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 17 (Table tbl1)",
+     "n_points": 17
+    },
+    {
+     "analysis_id": "31254647-7Sw9nMvJaDsh",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Brain regions associated with late creative reappraisal specificity (7–12 s, creative reappraisal-ordinary reappraisal)",
+     "description": "Analysis 31254647-7Sw9nMvJaDsh: Brain regions associated with late creative reappraisal specificity (7–12 s, creative reappraisal-ordinary reappraisal)\n  Contrast: creative late; creative > ordinary late; ordinary [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; t < 5.19; cluster extent 10; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 75 unpleasant IAPS images; Creative reappraisal sentences; Ordinary reappraisal sentences; Objective descriptions; Five cartoon facial expressions; instructions: Passively view the picture, attentively read the description in the mind at a natural speed to understand its meaning and implications, then report direct and present true feelings...\n  Participants: n = 23; age mean 24.0, sd 2.01, min 21.0, max 27.0; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: one-way ANOVAs; general linear model; terms: condition; phase; other watching and rating events; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 22 (Table tbl2)",
+     "n_points": 22
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "31251695": "d9a6d335e37eb805",
+  "31254647": "581dc92722cd2ce0"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0127.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "31251695": "eba863660af1124c",
+  "31254647": "5e6401d5e8f87ab9"
+ }
+}

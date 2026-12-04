@@ -1,0 +1,398 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0162",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0162.out.jsonl",
+ "items": [
+  {
+   "pmid": "34473749",
+   "title": "Should we keep some distance from distancing? Regulatory and post-regulatory effects of emotion downregulation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/34473749/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/34473749/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "34473749-AS6q2r6LsE4v",
+     "table_id": "pone-0255800-t001",
+     "table_label": "pone-0255800-t001",
+     "table_caption": "",
+     "name": "Neutral Stim Phase > Negative Stim Phase",
+     "description": "Analysis 34473749-AS6q2r6LsE4v: Neutral Stim Phase > Negative Stim Phase\n  Contrast: Neutral Stim Phase; permit neutral; distance neutral > Negative Stim Phase; permit negative; distance negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System [IAPS]; EmoPicS picture set; Two sets of negative and two sets of neutral pictures, 16 pictures per set; instructions: Permit: take a close look and permit emotions, imagining witnessing the situation, without intensifying emotions, reinterpreting or distracting. Distance: take the position of a non-inv...\n  Participants: n = 46; healthy participants; age mean 24.6, sd 4.1, min 18.0, max 38.0; 0 female, 16 male; No current or prior neurological or psychiatric illness or treatment reported.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level, random-effects analysis; general linear model; terms: picture; regulation; time; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 7 (Table pone-0255800-t001)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "34473749-Z4eKZDoy9P3j",
+     "table_id": "pone-0255800-t001",
+     "table_label": "pone-0255800-t001",
+     "table_caption": "",
+     "name": "Negative Stim Phase > Neutral Stim Phase",
+     "description": "Analysis 34473749-Z4eKZDoy9P3j: Negative Stim Phase > Neutral Stim Phase\n  Contrast: Negative Stim Phase; permit negative; distance negative > Neutral Stim Phase; permit neutral; distance neutral [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System [IAPS]; EmoPicS picture set; Two sets of negative and two sets of neutral pictures, 16 pictures per set; instructions: Permit: take a close look and permit emotions, imagining witnessing the situation, without intensifying emotions, reinterpreting or distracting. Distance: take the position of a non-inv...\n  Participants: n = 46; healthy participants; age mean 24.6, sd 4.1, min 18.0, max 38.0; 0 female, 16 male; No current or prior neurological or psychiatric illness or treatment reported.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level, random-effects analysis; additional sensitivity analysis for the amygdala; terms: picture; regulation; time; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 13 (Table pone-0255800-t001)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "34473749-vSHow9g96Qvv",
+     "table_id": "pone-0255800-t001",
+     "table_label": "pone-0255800-t001",
+     "table_caption": "",
+     "name": "Distance Stim Phase > Permit Stim Phase",
+     "description": "Analysis 34473749-vSHow9g96Qvv: Distance Stim Phase > Permit Stim Phase\n  Contrast: Distance Stim Phase; distance negative; distance neutral > Permit Stim Phase; permit negative; permit neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System [IAPS]; EmoPicS picture set; Two sets of negative and two sets of neutral pictures, 16 pictures per set; instructions: Permit: take a close look and permit emotions, imagining witnessing the situation, without intensifying emotions, reinterpreting or distracting. Distance: take the position of a non-inv...\n  Participants: n = 46; healthy participants; age mean 24.6, sd 4.1, min 18.0, max 38.0; 0 female, 16 male; No current or prior neurological or psychiatric illness or treatment reported.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level, random-effects analysis; general linear model; terms: picture; regulation; time; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 13 (Table pone-0255800-t001)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "34473749-dg2AvrsdTGia",
+     "table_id": "pone-0255800-t001",
+     "table_label": "pone-0255800-t001",
+     "table_caption": "",
+     "name": "Permit Stim Phase > Distance Stim Phase",
+     "description": "Analysis 34473749-dg2AvrsdTGia: Permit Stim Phase > Distance Stim Phase\n  Contrast: Permit Stim Phase; permit negative; permit neutral > Distance Stim Phase; distance negative; distance neutral [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System [IAPS]; EmoPicS picture set; Two sets of negative and two sets of neutral pictures, 16 pictures per set; instructions: Permit: take a close look and permit emotions, imagining witnessing the situation, without intensifying emotions, reinterpreting or distracting. Distance: take the position of a non-inv...\n  Participants: n = 46; healthy participants; age mean 24.6, sd 4.1, min 18.0, max 38.0; 0 female, 16 male; No current or prior neurological or psychiatric illness or treatment reported.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level, random-effects analysis; additional sensitivity analysis for the amygdala; terms: picture; regulation; time; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 6 (Table pone-0255800-t001)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "34473749-mb8ZH9zADyFq",
+     "table_id": "pone-0255800-t001",
+     "table_label": "pone-0255800-t001",
+     "table_caption": "",
+     "name": "(DistanceNeutral Stim Phase > PermitNeutral Stim Phase) > (DistanceNegative Stim Phase > PermitNegative Stim Phase)",
+     "description": "Analysis 34473749-mb8ZH9zADyFq: (DistanceNeutral Stim Phase > PermitNeutral Stim Phase) > (DistanceNegative Stim Phase > PermitNegative Stim Phase)\n  Contrast: DistanceNeutral Stim Phase; distance negative; distance neutral; Neutral; permit neutral > PermitNeutral Stim Phase; permit negative; permit neutral; Negative; distance negative [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System [IAPS]; EmoPicS picture set; Two sets of negative and two sets of neutral pictures, 16 pictures per set; instructions: Permit: take a close look and permit emotions, imagining witnessing the situation, without intensifying emotions, reinterpreting or distracting. Distance: take the position of a non-inv...\n  Participants: n = 46; healthy participants; age mean 24.6, sd 4.1, min 18.0, max 38.0; 0 female, 16 male; No current or prior neurological or psychiatric illness or treatment reported.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level, random-effects analysis; additional sensitivity analysis for the amygdala; terms: picture; regulation; time; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 2 (Table pone-0255800-t001)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "34473749-qBG4fsr6ZdJb",
+     "table_id": "pone-0255800-t001",
+     "table_label": "pone-0255800-t001",
+     "table_caption": "",
+     "name": "(PermitNeutral Stim Phase > DistanceNeutral Stim Phase) > (PermitNegative Stim Phase > DistanceNegative Stim Phase)",
+     "description": "Analysis 34473749-qBG4fsr6ZdJb: (PermitNeutral Stim Phase > DistanceNeutral Stim Phase) > (PermitNegative Stim Phase > DistanceNegative Stim Phase)\n  Contrast: PermitNeutral Stim Phase; permit negative; permit neutral; Neutral; distance neutral > DistanceNeutral Stim Phase; distance negative; distance neutral; Negative; permit negative [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System [IAPS]; EmoPicS picture set; Two sets of negative and two sets of neutral pictures, 16 pictures per set; instructions: Permit: take a close look and permit emotions, imagining witnessing the situation, without intensifying emotions, reinterpreting or distracting. Distance: take the position of a non-inv...\n  Participants: n = 46; healthy participants; age mean 24.6, sd 4.1, min 18.0, max 38.0; 0 female, 16 male; No current or prior neurological or psychiatric illness or treatment reported.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level, random-effects analysis; general linear model; terms: picture; regulation; time; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table pone-0255800-t001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34473749-KJqDbxXGyPo4",
+     "table_id": "pone-0255800-t001",
+     "table_label": "pone-0255800-t001",
+     "table_caption": "",
+     "name": "DistanceNegative Stim Phase > PermitNegative Stim Phase",
+     "description": "Analysis 34473749-KJqDbxXGyPo4: DistanceNegative Stim Phase > PermitNegative Stim Phase\n  Contrast: DistanceNegative Stim Phase; distance negative; distance neutral > PermitNegative Stim Phase; permit negative; permit neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System [IAPS]; EmoPicS picture set; Two sets of negative and two sets of neutral pictures, 16 pictures per set; instructions: Permit: take a close look and permit emotions, imagining witnessing the situation, without intensifying emotions, reinterpreting or distracting. Distance: take the position of a non-inv...\n  Participants: n = 46; healthy participants; age mean 24.6, sd 4.1, min 18.0, max 38.0; 0 female, 16 male; No current or prior neurological or psychiatric illness or treatment reported.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level, random-effects analysis; general linear model; terms: picture; regulation; time; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 9 (Table pone-0255800-t001)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "34473749-VEK3WQJwZ3yg",
+     "table_id": "pone-0255800-t001",
+     "table_label": "pone-0255800-t001",
+     "table_caption": "",
+     "name": "PermitNegative Stim Phase > DistanceNegative Stim Phase",
+     "description": "Analysis 34473749-VEK3WQJwZ3yg: PermitNegative Stim Phase > DistanceNegative Stim Phase\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table pone-0255800-t001)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "34473749-rEnaUjd8JzRD",
+     "table_id": "pone-0255800-t001",
+     "table_label": "pone-0255800-t001",
+     "table_caption": "",
+     "name": "PermitNeutral Stim Phase > DistanceNeutral Stim Phase",
+     "description": "Analysis 34473749-rEnaUjd8JzRD: PermitNeutral Stim Phase > DistanceNeutral Stim Phase\n  Contrast: PermitNeutral Stim Phase; permit negative; permit neutral > DistanceNeutral Stim Phase; distance negative; distance neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System [IAPS]; EmoPicS picture set; Two sets of negative and two sets of neutral pictures, 16 pictures per set; instructions: Permit: take a close look and permit emotions, imagining witnessing the situation, without intensifying emotions, reinterpreting or distracting. Distance: take the position of a non-inv...\n  Participants: n = 46; healthy participants; age mean 24.6, sd 4.1, min 18.0, max 38.0; 0 female, 16 male; No current or prior neurological or psychiatric illness or treatment reported.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level, random-effects analysis; general linear model; terms: picture; regulation; time; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 2 (Table pone-0255800-t001)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "34473749-PYb48SxjUMHV",
+     "table_id": "pone-0255800-t001",
+     "table_label": "pone-0255800-t001",
+     "table_caption": "",
+     "name": "PermitNeutral Stim Phase > DistanceNeutral Stim Phase",
+     "description": "Analysis 34473749-PYb48SxjUMHV: PermitNeutral Stim Phase > DistanceNeutral Stim Phase\n  Contrast: PermitNeutral Stim Phase; permit negative; permit neutral > DistanceNeutral Stim Phase; distance negative; distance neutral [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System [IAPS]; EmoPicS picture set; Two sets of negative and two sets of neutral pictures, 16 pictures per set; instructions: Permit: take a close look and permit emotions, imagining witnessing the situation, without intensifying emotions, reinterpreting or distracting. Distance: take the position of a non-inv...\n  Participants: n = 46; healthy participants; age mean 24.6, sd 4.1, min 18.0, max 38.0; 0 female, 16 male; No current or prior neurological or psychiatric illness or treatment reported.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level, random-effects analysis; additional sensitivity analysis for the amygdala; terms: picture; regulation; time; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 6 (Table pone-0255800-t001)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "34473749-8A3iMNfaGoj6",
+     "table_id": "pone-0255800-t002",
+     "table_label": "pone-0255800-t002",
+     "table_caption": "",
+     "name": "Main effect picture — Negative Post-Stim Phase > Neutral Post-Stim Phase",
+     "description": "Analysis 34473749-8A3iMNfaGoj6: Main effect picture — Negative Post-Stim Phase > Neutral Post-Stim Phase\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table pone-0255800-t002)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "34473749-9ijk9B3S7ypK",
+     "table_id": "pone-0255800-t002",
+     "table_label": "pone-0255800-t002",
+     "table_caption": "",
+     "name": "Main effect regulation — Distance Post-Stim Phase > Permit Post-Stim Phase",
+     "description": "Analysis 34473749-9ijk9B3S7ypK: Main effect regulation — Distance Post-Stim Phase > Permit Post-Stim Phase\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table pone-0255800-t002)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "34473749-xUMTzzJFKG38",
+     "table_id": "pone-0255800-t002",
+     "table_label": "pone-0255800-t002",
+     "table_caption": "",
+     "name": "Regulation effect negative pictures only — DistanceNegative Post-Stim Phase > PermitNegative Post-Stim Phase",
+     "description": "Analysis 34473749-xUMTzzJFKG38: Regulation effect negative pictures only — DistanceNegative Post-Stim Phase > PermitNegative Post-Stim Phase\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table pone-0255800-t002)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "34473749-LLCCxssDCbpu",
+     "table_id": "pone-0255800-t002",
+     "table_label": "pone-0255800-t002",
+     "table_caption": "",
+     "name": "Regulation effect neutral pictures only — DistanceNeutral Post-Stim Phase > PermitNeutral Post-Stim Phase",
+     "description": "Analysis 34473749-LLCCxssDCbpu: Regulation effect neutral pictures only — DistanceNeutral Post-Stim Phase > PermitNeutral Post-Stim Phase\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table pone-0255800-t002)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "34473749-aXR5NuqDQTv3",
+     "table_id": "pone-0255800-t003",
+     "table_label": "pone-0255800-t003",
+     "table_caption": "",
+     "name": "(Distance Stim Phase > Permit Stim Phase) > (Distance Post-Stim Phase > Permit Post-Stim Phase)",
+     "description": "Analysis 34473749-aXR5NuqDQTv3: (Distance Stim Phase > Permit Stim Phase) > (Distance Post-Stim Phase > Permit Post-Stim Phase)\n  Contrast: Distance; distance negative; distance neutral; Stim Phase > Permit; permit negative; permit neutral; Post-Stim Phase [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System [IAPS]; EmoPicS picture set; Two sets of negative and two sets of neutral pictures, 16 pictures per set; instructions: Permit: take a close look and permit emotions, imagining witnessing the situation, without intensifying emotions, reinterpreting or distracting. Distance: take the position of a non-inv...\n  Participants: n = 46; healthy participants; age mean 24.6, sd 4.1, min 18.0, max 38.0; 0 female, 16 male; No current or prior neurological or psychiatric illness or treatment reported.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level, random-effects analysis; general linear model; terms: picture; regulation; time; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 2 (Table pone-0255800-t003)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "34473749-JCDXXfVnUPkU",
+     "table_id": "pone-0255800-t003",
+     "table_label": "pone-0255800-t003",
+     "table_caption": "",
+     "name": "(Permit Stim Phase > Distance Stim Phase) > (Permit Post-Stim Phase > Distance Post-Stim Phase)",
+     "description": "Analysis 34473749-JCDXXfVnUPkU: (Permit Stim Phase > Distance Stim Phase) > (Permit Post-Stim Phase > Distance Post-Stim Phase)\n  Contrast: Permit; permit negative; permit neutral; Stim Phase > Distance; distance negative; distance neutral; Post-Stim Phase [interaction, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System [IAPS]; EmoPicS picture set; Two sets of negative and two sets of neutral pictures, 16 pictures per set; instructions: Permit: take a close look and permit emotions, imagining witnessing the situation, without intensifying emotions, reinterpreting or distracting. Distance: take the position of a non-inv...\n  Participants: n = 46; healthy participants; age mean 24.6, sd 4.1, min 18.0, max 38.0; 0 female, 16 male; No current or prior neurological or psychiatric illness or treatment reported.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level, random-effects analysis; additional sensitivity analysis for the amygdala; terms: picture; regulation; time; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 8 (Table pone-0255800-t003)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "34473749-ekiCMQg3fQ7o",
+     "table_id": "pone-0255800-t003",
+     "table_label": "pone-0255800-t003",
+     "table_caption": "",
+     "name": "(DistanceNegative Stim Phase > PermitNegative Stim Phase) > (DistanceNegative Post-Stim Phase > PermitNegative Post-Stim Phase)",
+     "description": "Analysis 34473749-ekiCMQg3fQ7o: (DistanceNegative Stim Phase > PermitNegative Stim Phase) > (DistanceNegative Post-Stim Phase > PermitNegative Post-Stim Phase)\n  Contrast: DistanceNegative; distance negative; distance neutral; Stim Phase > PermitNegative; permit negative; permit neutral; Post-Stim Phase [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System [IAPS]; EmoPicS picture set; Two sets of negative and two sets of neutral pictures, 16 pictures per set; instructions: Permit: take a close look and permit emotions, imagining witnessing the situation, without intensifying emotions, reinterpreting or distracting. Distance: take the position of a non-inv...\n  Participants: n = 46; healthy participants; age mean 24.6, sd 4.1, min 18.0, max 38.0; 0 female, 16 male; No current or prior neurological or psychiatric illness or treatment reported.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level, random-effects analysis; general linear model; terms: picture; regulation; time; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table pone-0255800-t003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34473749-eCMiGugF7Uhp",
+     "table_id": "pone-0255800-t003",
+     "table_label": "pone-0255800-t003",
+     "table_caption": "",
+     "name": "(PermitNegative Stim Phase > DistanceNegative Stim Phase) > (PermitNegative Post-Stim Phase > DistanceNegative Post-Stim Phase)",
+     "description": "Analysis 34473749-eCMiGugF7Uhp: (PermitNegative Stim Phase > DistanceNegative Stim Phase) > (PermitNegative Post-Stim Phase > DistanceNegative Post-Stim Phase)\n  Contrast: PermitNegative; permit negative; permit neutral; Stim Phase > DistanceNegative; distance negative; distance neutral; Post-Stim Phase [interaction, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System [IAPS]; EmoPicS picture set; Two sets of negative and two sets of neutral pictures, 16 pictures per set; instructions: Permit: take a close look and permit emotions, imagining witnessing the situation, without intensifying emotions, reinterpreting or distracting. Distance: take the position of a non-inv...\n  Participants: n = 46; healthy participants; age mean 24.6, sd 4.1, min 18.0, max 38.0; 0 female, 16 male; No current or prior neurological or psychiatric illness or treatment reported.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level, random-effects analysis; additional sensitivity analysis for the amygdala; terms: picture; regulation; time; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 4 (Table pone-0255800-t003)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "34473749-t9keVPyHkobM",
+     "table_id": "pone-0255800-t003",
+     "table_label": "pone-0255800-t003",
+     "table_caption": "",
+     "name": "(PermitNeutral Stim Phase > DistanceNeutral Stim Phase) > (PermitNeutral Post-Stim Phase > DistanceNeutral Post-Stim Phase)",
+     "description": "Analysis 34473749-t9keVPyHkobM: (PermitNeutral Stim Phase > DistanceNeutral Stim Phase) > (PermitNeutral Post-Stim Phase > DistanceNeutral Post-Stim Phase)\n  Contrast: PermitNeutral; permit negative; permit neutral; Stim Phase > DistanceNeutral; distance negative; distance neutral; Post-Stim Phase [interaction, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System [IAPS]; EmoPicS picture set; Two sets of negative and two sets of neutral pictures, 16 pictures per set; instructions: Permit: take a close look and permit emotions, imagining witnessing the situation, without intensifying emotions, reinterpreting or distracting. Distance: take the position of a non-inv...\n  Participants: n = 46; healthy participants; age mean 24.6, sd 4.1, min 18.0, max 38.0; 0 female, 16 male; No current or prior neurological or psychiatric illness or treatment reported.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level, random-effects analysis; additional sensitivity analysis for the amygdala; terms: picture; regulation; time; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 3 (Table pone-0255800-t003)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "34473749-W9yZ2eSjm2qk",
+     "table_id": "pone-0255800-t004",
+     "table_label": "pone-0255800-t004",
+     "table_caption": "",
+     "name": "Main effect picture — Negative > Neutral",
+     "description": "Analysis 34473749-W9yZ2eSjm2qk: Main effect picture — Negative > Neutral\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table pone-0255800-t004)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "34473749-AQT6JFKYDbGT",
+     "table_id": "pone-0255800-t004",
+     "table_label": "pone-0255800-t004",
+     "table_caption": "",
+     "name": "Regulation effect negative pictures only — DistanceNegative > PermitNegative",
+     "description": "Analysis 34473749-AQT6JFKYDbGT: Regulation effect negative pictures only — DistanceNegative > PermitNegative\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table pone-0255800-t004)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "34473749-FGwWURSsjATj",
+     "table_id": "pone-0255800-t005",
+     "table_label": "pone-0255800-t005",
+     "table_caption": "",
+     "name": "Main effect picture — Negative > Neutral",
+     "description": "Analysis 34473749-FGwWURSsjATj: Main effect picture — Negative > Neutral\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table pone-0255800-t005)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "34473749-hLpogqGTxU2P",
+     "table_id": "pone-0255800-t005",
+     "table_label": "pone-0255800-t005",
+     "table_caption": "",
+     "name": "Main effect regulation — Distance > Permit",
+     "description": "Analysis 34473749-hLpogqGTxU2P: Main effect regulation — Distance > Permit\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table pone-0255800-t005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34473749-tFNWPxRUpjGz",
+     "table_id": "pone-0255800-t005",
+     "table_label": "pone-0255800-t005",
+     "table_caption": "",
+     "name": "Regulation effect neutral pictures only — DistanceNeutral > PermitNeutral",
+     "description": "Analysis 34473749-tFNWPxRUpjGz: Regulation effect neutral pictures only — DistanceNeutral > PermitNeutral\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table pone-0255800-t005)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "34497546",
+   "title": "fMRI Neurofeedback-Enhanced Cognitive Reappraisal Training in Depression: A Double-Blind Comparison of Left and Right vlPFC Regulation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/34497546/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/34497546/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "34497546-zt3hsqyu4FoG",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "reappraise vs. view in healthy controls",
+     "description": "Analysis 34497546-zt3hsqyu4FoG: reappraise vs. view in healthy controls\n  No features were extracted for this analysis.\n  Reported peaks: 5",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "34497546-6TXN9pnNbNXS",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "reappraise vs. view in patients",
+     "description": "Analysis 34497546-6TXN9pnNbNXS: reappraise vs. view in patients\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "34497546-4YRN6UT5QP75",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "patients < healthy controls: functional connectivity during NF",
+     "description": "Analysis 34497546-4YRN6UT5QP75: patients < healthy controls: functional connectivity during NF\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34497546-cNyaAFebNNjL",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "All (regulate > view)",
+     "description": "Analysis 34497546-cNyaAFebNNjL: All (regulate > view)\n  Contrast: reappraise > view [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative-valence International Affective Picture System pictures, divided into two sets of 36 matched for valence and arousal; Numerical feedback values 1–99 or placeholder %%; Fixation crosses x and +; instructions: Passively view during view blocks; use cognitive reappraisal during reappraise blocks, sticking to the same strategy within a regul...\n  Participants: n = 76; patients and healthy participants; age mean 35.2; 32.3, sd 13.6; 12.8; 32 female, 44 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Average number of MDEs 4.5 ± 5.7; illness duration 8.4 ± 8.0 years in prose, 8.5 ± 8.0 in Table 1. HAM-D 16.5 ± 7.5, mild to moderate symptoms. Comorbid dysthimia n=1, anxiety disorders n=24, eating disorders n=2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; anxiety disorder; eating disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: 2 × 2 × 2 × 4 full factorial model; first level analysis; terms: group; gender; condition; run; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34497546-shNwaCBNDDsd",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Healthy controls > MDD (regulate > view)",
+     "description": "Analysis 34497546-shNwaCBNDDsd: Healthy controls > MDD (regulate > view)\n  Contrast: Healthy controls; regulate; reappraise (healthy participants) > MDD; view (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative-valence International Affective Picture System pictures, divided into two sets of 36 matched for valence and arousal; Numerical feedback values 1–99 or placeholder %%; Fixation crosses x and +; instructions: Passively view during view blocks; use cognitive reappraisal during reappraise blocks, sticking to the same strategy within a regul...\n  Participants: n = 76; patients and healthy participants; age mean 35.2; 32.3, sd 13.6; 12.8; 32 female, 44 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Average number of MDEs 4.5 ± 5.7; illness duration 8.4 ± 8.0 years in prose, 8.5 ± 8.0 in Table 1. HAM-D 16.5 ± 7.5, mild to moderate symptoms. Comorbid dysthimia n=1, anxiety disorders n=24, eating disorders n=2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; anxiety disorder; eating disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: 2 × 2 × 2 × 4 full factorial model; first level analysis; terms: group; gender; condition; run; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t3)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "34497546-nV9Nu7Wgrm9u",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "MDD > Healthy controls (regulate > view)",
+     "description": "Analysis 34497546-nV9Nu7Wgrm9u: MDD > Healthy controls (regulate > view)\n  Contrast: MDD; regulate; reappraise (patients) > Healthy controls; view (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative-valence International Affective Picture System pictures, divided into two sets of 36 matched for valence and arousal; Numerical feedback values 1–99 or placeholder %%; Fixation crosses x and +; instructions: Passively view during view blocks; use cognitive reappraisal during reappraise blocks, sticking to the same strategy within a regul...\n  Participants: n = 76; patients and healthy participants; age mean 35.2; 32.3, sd 13.6; 12.8; 32 female, 44 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Average number of MDEs 4.5 ± 5.7; illness duration 8.4 ± 8.0 years in prose, 8.5 ± 8.0 in Table 1. HAM-D 16.5 ± 7.5, mild to moderate symptoms. Comorbid dysthimia n=1, anxiety disorders n=24, eating disorders n=2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; anxiety disorder; eating disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: 2 × 2 × 2 × 4 full factorial model; first level analysis; terms: group; gender; condition; run; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t3)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "34497546-w8b5tYnEmRPH",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Male > Female (regulate > view)",
+     "description": "Analysis 34497546-w8b5tYnEmRPH: Male > Female (regulate > view)\n  Contrast: Male; regulate; reappraise > Female; view [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative-valence International Affective Picture System pictures, divided into two sets of 36 matched for valence and arousal; Numerical feedback values 1–99 or placeholder %%; Fixation crosses x and +; instructions: Passively view during view blocks; use cognitive reappraisal during reappraise blocks, sticking to the same strategy within a regul...\n  Participants: n = 76; patients and healthy participants; age mean 35.2; 32.3, sd 13.6; 12.8; 32 female, 44 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Average number of MDEs 4.5 ± 5.7; illness duration 8.4 ± 8.0 years in prose, 8.5 ± 8.0 in Table 1. HAM-D 16.5 ± 7.5, mild to moderate symptoms. Comorbid dysthimia n=1, anxiety disorders n=24, eating disorders n=2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; anxiety disorder; eating disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: 2 × 2 × 2 × 4 full factorial model; first level analysis; terms: group; gender; condition; run; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34497546-h9idykS9TXGo",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Female > Male (regulate > view)",
+     "description": "Analysis 34497546-h9idykS9TXGo: Female > Male (regulate > view)\n  Contrast: Female; regulate; reappraise > Male; view [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative-valence International Affective Picture System pictures, divided into two sets of 36 matched for valence and arousal; Numerical feedback values 1–99 or placeholder %%; Fixation crosses x and +; instructions: Passively view during view blocks; use cognitive reappraisal during reappraise blocks, sticking to the same strategy within a regul...\n  Participants: n = 76; patients and healthy participants; age mean 35.2; 32.3, sd 13.6; 12.8; 32 female, 44 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Average number of MDEs 4.5 ± 5.7; illness duration 8.4 ± 8.0 years in prose, 8.5 ± 8.0 in Table 1. HAM-D 16.5 ± 7.5, mild to moderate symptoms. Comorbid dysthimia n=1, anxiety disorders n=24, eating disorders n=2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; anxiety disorder; eating disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: 2 × 2 × 2 × 4 full factorial model; first level analysis; terms: group; gender; condition; run; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "34497546-NyWaVQKYSwBt",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Learning over time (regulate > view)",
+     "description": "Analysis 34497546-NyWaVQKYSwBt: Learning over time (regulate > view)\n  Contrast: NF4; regulate; reappraise > NF1; view [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative-valence International Affective Picture System pictures, divided into two sets of 36 matched for valence and arousal; Numerical feedback values 1–99 or placeholder %%; Fixation crosses x and +; instructions: Passively view during view blocks; use cognitive reappraisal during reappraise blocks, sticking to the same strategy within a regul...\n  Participants: n = 76; patients and healthy participants; age mean 35.2; 32.3, sd 13.6; 12.8; 32 female, 44 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Average number of MDEs 4.5 ± 5.7; illness duration 8.4 ± 8.0 years in prose, 8.5 ± 8.0 in Table 1. HAM-D 16.5 ± 7.5, mild to moderate symptoms. Comorbid dysthimia n=1, anxiety disorders n=24, eating disorders n=2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; anxiety disorder; eating disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: 2 × 2 × 2 × 4 full factorial model; first level analysis; terms: group; gender; condition; run; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "34497546-jUNm9tF9Ccuc",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Reduction over time (regulate > view)",
+     "description": "Analysis 34497546-jUNm9tF9Ccuc: Reduction over time (regulate > view)\n  Contrast: NF1; regulate; reappraise > NF4; view [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 72 negative-valence International Affective Picture System pictures, divided into two sets of 36 matched for valence and arousal; Numerical feedback values 1–99 or placeholder %%; Fixation crosses x and +; instructions: Passively view during view blocks; use cognitive reappraisal during reappraise blocks, sticking to the same strategy within a regul...\n  Participants: n = 76; patients and healthy participants; age mean 35.2; 32.3, sd 13.6; 12.8; 32 female, 44 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Average number of MDEs 4.5 ± 5.7; illness duration 8.4 ± 8.0 years in prose, 8.5 ± 8.0 in Table 1. HAM-D 16.5 ± 7.5, mild to moderate symptoms. Comorbid dysthimia n=1, anxiety disorders n=24, eating disorders n=2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; anxiety disorder; eating disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: 2 × 2 × 2 × 4 full factorial model; first level analysis; terms: group; gender; condition; run; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t3)",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "34473749": "1a2ee35ba8395cf2",
+  "34497546": "91737bf42f31bf7a"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0162.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "34473749": "525ada1c3c6306b6",
+  "34497546": "24b205892bfe9216"
+ }
+}

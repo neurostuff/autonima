@@ -1,0 +1,1411 @@
+{
+ "neurostore": {
+  "base_study_id": "63LC3H4SD8FM",
+  "version_id": "6fUGiz453oVp",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:57:59.700558+00:00"
+ },
+ "analyses": [
+  {
+   "key": "9WttysHZwUR5",
+   "name": "group x motivation interaction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -6.0,
+      -32.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.82,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-9WttysHZwUR5: group x motivation interaction\n  Contrast: Control (healthy participants) > MDD (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim; p < 0.05; cluster extent 54; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Picture System (IAPS) pictures; Different affect-arousing images for practice; instructions: Attend naturally; detach by interpreting the scene as fake or unreal; immerse by imagining oneself or a loved one in the scene. Rate emotional intensity on a four-point scale.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV-TR; SCID I; BDI 26.17 \u00b1 12.65; SDS 64.08 \u00b1 12.60; HAMD-24 25.17 \u00b1 5.18. Previous episodes: one in 9/12, two in 2/12, three in 1/12.; BDI 4.27 \u00b1 4.23; SDS 36.54 \u00b1 5.74.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxel-wise analysis of covariance (ANCOVA); multiple linear regression model; terms: group; BIS/BAS subscale scores; ER; emotion; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "GU28xvuQJHv4",
+   "name": "Postive/detach \u2014 BASR \u2014 Control>MDD",
+   "description": null,
+   "table_id": "s2-table-001",
+   "points": [
+    {
+     "coordinates": [
+      16.0,
+      -6.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.18,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -4.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.68,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-GU28xvuQJHv4: Postive/detach \u2014 BASR \u2014 Control>MDD\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s2-table-001)"
+  },
+  {
+   "key": "YvogspAajmL5",
+   "name": "Negative/detach \u2014 A.BASR \u2014 Control>MDD",
+   "description": null,
+   "table_id": "s2-table-001",
+   "points": [
+    {
+     "coordinates": [
+      -2.0,
+      -14.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.29,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-YvogspAajmL5: Negative/detach \u2014 A.BASR \u2014 Control>MDD\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)"
+  },
+  {
+   "key": "CJkxR3ZeMBkS",
+   "name": "Negative/detach \u2014 B.BASF \u2014 Control>MDD",
+   "description": null,
+   "table_id": "s2-table-001",
+   "points": [
+    {
+     "coordinates": [
+      32.0,
+      -14.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 1.98,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-CJkxR3ZeMBkS: Negative/detach \u2014 B.BASF \u2014 Control>MDD\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)"
+  },
+  {
+   "key": "kbWATJum547F",
+   "name": "Positive/immerse \u2014 A.BASF \u2014 MDD>Control",
+   "description": null,
+   "table_id": "s2-table-001",
+   "points": [
+    {
+     "coordinates": [
+      16.0,
+      -16.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 1.99,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-kbWATJum547F: Positive/immerse \u2014 A.BASF \u2014 MDD>Control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)"
+  },
+  {
+   "key": "wae2f78GuFEE",
+   "name": "Positive/immerse \u2014 B.BIS \u2014 MDD>Control",
+   "description": null,
+   "table_id": "s2-table-001",
+   "points": [
+    {
+     "coordinates": [
+      20.0,
+      -2.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 1.91,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-wae2f78GuFEE: Positive/immerse \u2014 B.BIS \u2014 MDD>Control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)"
+  },
+  {
+   "key": "R3PecijyWUnZ",
+   "name": "Negative/immerse \u2014 A.BASF \u2014 MDD>Control",
+   "description": null,
+   "table_id": "s2-table-001",
+   "points": [
+    {
+     "coordinates": [
+      16.0,
+      -16.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 1.99,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-R3PecijyWUnZ: Negative/immerse \u2014 A.BASF \u2014 MDD>Control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)"
+  },
+  {
+   "key": "zgqriZ6bSXAS",
+   "name": "Negative/immerse \u2014 B.BIS \u2014 MDD>Control",
+   "description": null,
+   "table_id": "s2-table-001",
+   "points": [
+    {
+     "coordinates": [
+      20.0,
+      -2.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 1.91,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      14.0,
+      -20.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.66,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-zgqriZ6bSXAS: Negative/immerse \u2014 B.BIS \u2014 MDD>Control\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s2-table-001)"
+  },
+  {
+   "key": "A2M2eWig8DAm",
+   "name": "A. POSITIVE(DETACH-ATTEND) \u2014 MDD<control",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      22.0,
+      -64.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.33,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-A2M2eWig8DAm: A. POSITIVE(DETACH-ATTEND) \u2014 MDD<control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t3)"
+  },
+  {
+   "key": "GPDnmdkiU6Nm",
+   "name": "A. POSITIVE(DETACH-ATTEND) \u2014 MDD > control",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      42.0,
+      -60.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.02,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -36.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.42,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-GPDnmdkiU6Nm: A. POSITIVE(DETACH-ATTEND) \u2014 MDD > control\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)"
+  },
+  {
+   "key": "b58U6kaP7JS2",
+   "name": "B. NEGATIVE(DETACH-ATTEND) \u2014 MDD<control",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -22.0,
+      -62.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.06,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      -50.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.72,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      -66.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.52,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      -52.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.51,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-b58U6kaP7JS2: B. NEGATIVE(DETACH-ATTEND) \u2014 MDD<control\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t3)"
+  },
+  {
+   "key": "98cv2B6naRgR",
+   "name": "B. NEGATIVE(DETACH-ATTEND) \u2014 MDD > control",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -52.0,
+      -46.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.13,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-98cv2B6naRgR: B. NEGATIVE(DETACH-ATTEND) \u2014 MDD > control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t3)"
+  },
+  {
+   "key": "EEsmC7aBDU9E",
+   "name": "C. POSITIVE(IMMERSE-ATTEND) \u2014 MDD<control",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      32.0,
+      -40.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      14.0,
+      -82.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 1.7,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-EEsmC7aBDU9E: C. POSITIVE(IMMERSE-ATTEND) \u2014 MDD<control\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)"
+  },
+  {
+   "key": "cRtnxZDoMJTa",
+   "name": "C. POSITIVE(IMMERSE-ATTEND) \u2014 MDD > control",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -54.0,
+      -28.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.06,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -6.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.79,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      56.0,
+      -28.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.07,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      2.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.31,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-cRtnxZDoMJTa: C. POSITIVE(IMMERSE-ATTEND) \u2014 MDD > control\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t3)"
+  },
+  {
+   "key": "4QHbAkpCLEJE",
+   "name": "D. NEGATIVE(IMMERSE-ATTEND) \u2014 MDD<control",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -26.0,
+      -44.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.71,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -44.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 1.72,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      -62.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.0,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-4QHbAkpCLEJE: D. NEGATIVE(IMMERSE-ATTEND) \u2014 MDD<control\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t3)"
+  },
+  {
+   "key": "Bc8qiuGyfafg",
+   "name": "D. NEGATIVE(IMMERSE-ATTEND) \u2014 MDD > control",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      50.0,
+      -38.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.38,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      -26.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 1.98,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-Bc8qiuGyfafg: D. NEGATIVE(IMMERSE-ATTEND) \u2014 MDD > control\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)"
+  },
+  {
+   "key": "EwtL5tewftih",
+   "name": "A. BASD \u2014 Control > MDD",
+   "description": null,
+   "table_id": "t4",
+   "points": [
+    {
+     "coordinates": [
+      -28.0,
+      34.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.16,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      -34.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.56,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -44.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.39,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      -20.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.28,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      -34.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.1,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      -66.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.01,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -54.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 1.82,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-EwtL5tewftih: A. BASD \u2014 Control > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table t4)"
+  },
+  {
+   "key": "XWgGWKGwfnq9",
+   "name": "B. BASR \u2014 Control > MDD",
+   "description": null,
+   "table_id": "t4",
+   "points": [
+    {
+     "coordinates": [
+      46.0,
+      22.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.02,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      -46.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.93,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      -70.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      14.0,
+      40.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 29163097-XWgGWKGwfnq9: B. BASR \u2014 Control > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t4)"
+  },
+  {
+   "key": "YMk8jV6CDvyC",
+   "name": "C. BASF \u2014 Control > MDD",
+   "description": null,
+   "table_id": "t4",
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      -36.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.25,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -46.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 1.82,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-YMk8jV6CDvyC: C. BASF \u2014 Control > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t4)"
+  },
+  {
+   "key": "DupWabSsmmRw",
+   "name": "C. BASF \u2014 MDD > Control",
+   "description": null,
+   "table_id": "t4",
+   "points": [
+    {
+     "coordinates": [
+      -28.0,
+      -8.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.12,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -20.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.05,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -8.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 1.82,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-DupWabSsmmRw: C. BASF \u2014 MDD > Control\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t4)"
+  },
+  {
+   "key": "CfDDS27zenwA",
+   "name": "D. BIS \u2014 Control > MDD",
+   "description": null,
+   "table_id": "t4",
+   "points": [
+    {
+     "coordinates": [
+      28.0,
+      8.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.32,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-CfDDS27zenwA: D. BIS \u2014 Control > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t4)"
+  },
+  {
+   "key": "3ub53KrJGreD",
+   "name": "A. POSITIVE (DETACH-ATTEND) \u2014 Control \u2014 [BIS]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      46.0,
+      22.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.86,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      54.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.11,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-3ub53KrJGreD: A. POSITIVE (DETACH-ATTEND) \u2014 Control \u2014 [BIS]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)"
+  },
+  {
+   "key": "vTB6gACi7ZXx",
+   "name": "A. POSITIVE (DETACH-ATTEND) \u2014 Control \u2014 [BASR]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      26.0,
+      32.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.56,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      -12.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.44,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-vTB6gACi7ZXx: A. POSITIVE (DETACH-ATTEND) \u2014 Control \u2014 [BASR]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)"
+  },
+  {
+   "key": "HfWsKEZCsHf2",
+   "name": "A. POSITIVE (DETACH-ATTEND) \u2014 Control \u2014 [BASD]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      -30.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.04,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-HfWsKEZCsHf2: A. POSITIVE (DETACH-ATTEND) \u2014 Control \u2014 [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)"
+  },
+  {
+   "key": "tfFSc7BjF6np",
+   "name": "A. POSITIVE (DETACH-ATTEND) \u2014 MDD \u2014 [BIS]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      14.0,
+      -58.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.93,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      22.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.02,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-tfFSc7BjF6np: A. POSITIVE (DETACH-ATTEND) \u2014 MDD \u2014 [BIS]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)"
+  },
+  {
+   "key": "5iPF45ZU97Zv",
+   "name": "B. NEGATIVE (DETACH-ATTEND) \u2014 Control \u2014 [BASD]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      6.0,
+      56.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.9,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      36.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.74,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      -24.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.66,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-5iPF45ZU97Zv: B. NEGATIVE (DETACH-ATTEND) \u2014 Control \u2014 [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t5)"
+  },
+  {
+   "key": "pEbtaSYygwGt",
+   "name": "B. NEGATIVE (DETACH-ATTEND) \u2014 Control \u2014 [BASR]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      -26.0,
+      -46.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.45,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      14.0,
+      54.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.36,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-pEbtaSYygwGt: B. NEGATIVE (DETACH-ATTEND) \u2014 Control \u2014 [BASR]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)"
+  },
+  {
+   "key": "sX7rNLAszfEX",
+   "name": "B. NEGATIVE (DETACH-ATTEND) \u2014 MDD \u2014 [BASD]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      -40.0,
+      20.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.59,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      28.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.32,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-sX7rNLAszfEX: B. NEGATIVE (DETACH-ATTEND) \u2014 MDD \u2014 [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)"
+  },
+  {
+   "key": "Gv4LKn4e3xrW",
+   "name": "B. NEGATIVE (DETACH-ATTEND) \u2014 MDD \u2014 [BASR]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      -18.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.23,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      -62.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.2,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-Gv4LKn4e3xrW: B. NEGATIVE (DETACH-ATTEND) \u2014 MDD \u2014 [BASR]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)"
+  },
+  {
+   "key": "rH3PvKRE7Gde",
+   "name": "C. POSITIVE (IMMERSE-ATTEND) \u2014 Control \u2014 [BASD]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      4.0,
+      -24.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.66,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-rH3PvKRE7Gde: C. POSITIVE (IMMERSE-ATTEND) \u2014 Control \u2014 [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)"
+  },
+  {
+   "key": "Uy9v7XJ9pcRE",
+   "name": "C. POSITIVE (IMMERSE-ATTEND) \u2014 Control \u2014 [BASR]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      6.0,
+      -24.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.53,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      34.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.42,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      4.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.36,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      -4.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.25,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-Uy9v7XJ9pcRE: C. POSITIVE (IMMERSE-ATTEND) \u2014 Control \u2014 [BASR]\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t5)"
+  },
+  {
+   "key": "gB85atBXHDaC",
+   "name": "C. POSITIVE (IMMERSE-ATTEND) \u2014 Control \u2014 [BASF]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      40.0,
+      40.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.51,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      52.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.46,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      40.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.41,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-gB85atBXHDaC: C. POSITIVE (IMMERSE-ATTEND) \u2014 Control \u2014 [BASF]\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t5)"
+  },
+  {
+   "key": "cTT3Sj7egZaX",
+   "name": "C. POSITIVE (IMMERSE-ATTEND) \u2014 MDD \u2014 [BASD]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      2.0,
+      -2.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.03,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-cTT3Sj7egZaX: C. POSITIVE (IMMERSE-ATTEND) \u2014 MDD \u2014 [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)"
+  },
+  {
+   "key": "nQAWffG2kMc2",
+   "name": "C. POSITIVE (IMMERSE-ATTEND) \u2014 MDD \u2014 [BASF]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      32.0,
+      -12.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.02,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-nQAWffG2kMc2: C. POSITIVE (IMMERSE-ATTEND) \u2014 MDD \u2014 [BASF]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)"
+  },
+  {
+   "key": "Gj9VxKTRDYQc",
+   "name": "C. POSITIVE (IMMERSE-ATTEND) \u2014 MDD \u2014 [BIS]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      -20.0,
+      44.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.36,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-Gj9VxKTRDYQc: C. POSITIVE (IMMERSE-ATTEND) \u2014 MDD \u2014 [BIS]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)"
+  },
+  {
+   "key": "EFnE8ms3BEa9",
+   "name": "D. NEGATIVE (IMMERSE-ATTEND) \u2014 Control \u2014 [BIS]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      -4.0,
+      -8.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.76,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-EFnE8ms3BEa9: D. NEGATIVE (IMMERSE-ATTEND) \u2014 Control \u2014 [BIS]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)"
+  },
+  {
+   "key": "yAor5syiyy5X",
+   "name": "D. NEGATIVE (IMMERSE-ATTEND) \u2014 MDD \u2014 [BASD]",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      -42.0,
+      18.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.39,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      -4.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.05,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      -24.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.14,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29163097-yAor5syiyy5X: D. NEGATIVE (IMMERSE-ATTEND) \u2014 MDD \u2014 [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t5)"
+  }
+ ]
+}

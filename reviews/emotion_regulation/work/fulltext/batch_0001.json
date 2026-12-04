@@ -1,0 +1,200 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0001",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0001.out.jsonl",
+ "items": [
+  {
+   "pmid": "11549754",
+   "title": "Neural correlates of conscious self-regulation of emotion.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/11549754/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/11549754/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "11549754-ajcsW8J9GJJo",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "Sexual arousal condition",
+     "description": "Analysis 11549754-ajcsW8J9GJJo: Sexual arousal condition\n  Contrast: erotic film excerpts > emotionally neutral film excerpts [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: corrected; method not specified; cluster extent 10; voxel-level\n  Regions: PFC (orbitofrontal PFC, dorsolateral PFC, anterior cingulate cortex); amygdala; temporal pole; hypothalamus (defined by anatomical a priori)\n  Task: perceptual judgment; design: block; stimuli: Erotic film excerpts depicting sexual interactions between women and men, with original instrumental-music soundtracks; Emotionally neutral film excerpts matched for number and gender of individuals, with neutral music superimposed; Blank cyan screen during rest; instructions: Look directly at the stimuli. In sexual arousal, react normally and allow sex...\n  Participants: n = 10; age mean 23.5, min 20.0, max 42.0; 0 female, 10 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: fixed effects general linear model for autocorrelated observations; terms: experimental condition; film excerpt category\n  Coordinate space: Talairach and Tournoux (1988)\n  Reported peaks: 3 (Table table-1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "11549754-dpcy4mF5mTg9",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "Attempted inhibition condition",
+     "description": "Analysis 11549754-dpcy4mF5mTg9: Attempted inhibition condition\n  Contrast: erotic film excerpts > emotionally neutral film excerpts [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: corrected; method not specified; cluster extent 10; voxel-level\n  Regions: PFC (orbitofrontal PFC, dorsolateral PFC, anterior cingulate cortex); amygdala; temporal pole; hypothalamus (defined by anatomical a priori)\n  Task: perceptual judgment; design: block; stimuli: Erotic film excerpts depicting sexual interactions between women and men, with original instrumental-music soundtracks; Emotionally neutral film excerpts matched for number and gender of individuals, with neutral music superimposed; Blank cyan screen during rest; instructions: Look directly at the stimuli. In sexual arousal, react normally and allow sex...\n  Participants: n = 10; age mean 23.5, min 20.0, max 42.0; 0 female, 10 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: fixed effects general linear model for autocorrelated observations; terms: experimental condition; film excerpt category\n  Coordinate space: Talairach and Tournoux (1988)\n  Reported peaks: 2 (Table table-1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "11549754-WMLKkXZZvGcg",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Sexual arousal condition",
+     "description": "Analysis 11549754-WMLKkXZZvGcg: Sexual arousal condition\n  Contrast: erotic film excerpts > emotionally neutral film excerpts [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: corrected; method not specified; cluster extent 10; voxel-level\n  Task: perceptual judgment; design: block; stimuli: Erotic film excerpts depicting sexual interactions between women and men, with original instrumental-music soundtracks; Emotionally neutral film excerpts matched for number and gender of individuals, with neutral music superimposed; Blank cyan screen during rest; instructions: Look directly at the stimuli. In sexual arousal, react normally and allow sex...\n  Participants: n = 10; age mean 23.5, min 20.0, max 42.0; 0 female, 10 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: fixed effects general linear model for autocorrelated observations; terms: experimental condition; film excerpt category\n  Coordinate space: Talairach and Tournoux (1988)\n  Reported peaks: 6 (Table table-2)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "11549754-AGsQ7K5dWoQP",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Attempted inhibition condition",
+     "description": "Analysis 11549754-AGsQ7K5dWoQP: Attempted inhibition condition\n  Contrast: erotic film excerpts > emotionally neutral film excerpts [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: corrected; method not specified; cluster extent 10; voxel-level\n  Task: perceptual judgment; design: block; stimuli: Erotic film excerpts depicting sexual interactions between women and men, with original instrumental-music soundtracks; Emotionally neutral film excerpts matched for number and gender of individuals, with neutral music superimposed; Blank cyan screen during rest; instructions: Look directly at the stimuli. In sexual arousal, react normally and allow sex...\n  Participants: n = 10; age mean 23.5, min 20.0, max 42.0; 0 female, 10 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: fixed effects general linear model for autocorrelated observations; terms: experimental condition; film excerpt category\n  Coordinate space: Talairach and Tournoux (1988)\n  Reported peaks: 7 (Table table-2)",
+     "n_points": 7
+    }
+   ]
+  },
+  {
+   "pmid": "15488398",
+   "title": "For better or for worse: neural systems supporting the cognitive down- and up-regulation of negative emotion.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/15488398/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/15488398/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "15488398-868p8t4c3cZi",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "Group activations for increase > look contrast",
+     "description": "Analysis 15488398-868p8t4c3cZi: Group activations for increase > look contrast\n  Contrast: increase > look [contrast, between-group]\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: small volume correction; p < 0.006; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System negative and neutral images; Instruction words: increase, decrease, look; Rating bar; Relaxation word: relax; instructions: Increase or decrease negative emotion using the assigned strategy, or look and respond naturally. Rate current negative affect on a 0–7 scale by pressing a key when the growing bar...\n  Participants: n = 23; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: SPM{t} maps for the group; Fixed effects for each participant were modeled using a mixed design; terms: strategy group; type of instruction; valence of stimuli; instruction period; rating period; relaxation period\n  Coordinate space: ICBM152\n  Reported peaks: 41 (Table tbl1)",
+     "n_points": 41
+    },
+    {
+     "analysis_id": "15488398-MiiaYMd8jcXE",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Group activations for decrease > look contrast",
+     "description": "Analysis 15488398-MiiaYMd8jcXE: Group activations for decrease > look contrast\n  Contrast: decrease > look [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System negative and neutral images; Instruction words: increase, decrease, look; Rating bar; Relaxation word: relax; instructions: Increase or decrease negative emotion using the assigned strategy, or look and respond naturally. Rate current negative affect on a 0–7 scale by pressing a key when the growing bar...\n  Participants: n = 23; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: SPM{t} maps for the group; Fixed effects for each participant were modeled using a mixed design; terms: strategy group; type of instruction; valence of stimuli; instruction period; rating period; relaxation period\n  Coordinate space: ICBM152\n  Reported peaks: 41 (Table tbl2)",
+     "n_points": 41
+    },
+    {
+     "analysis_id": "15488398-aKYdRtLaWA67",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Group activations for look > decrease contrast",
+     "description": "Analysis 15488398-aKYdRtLaWA67: Group activations for look > decrease contrast\n  No features were extracted for this analysis.\n  Reported peaks: 12 (Table tbl3)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "15488398-ZseNofawDkgG",
+     "table_id": "tbl4",
+     "table_label": "tbl4",
+     "table_caption": "",
+     "name": "Increase > decrease",
+     "description": "Analysis 15488398-ZseNofawDkgG: Increase > decrease\n  Contrast: increase > decrease [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System negative and neutral images; Instruction words: increase, decrease, look; Rating bar; Relaxation word: relax; instructions: Increase or decrease negative emotion using the assigned strategy, or look and respond naturally. Rate current negative affect on a 0–7 scale by pressing a key when the growing bar...\n  Participants: n = 23; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: SPM{t} maps for the group; Fixed effects for each participant were modeled using a mixed design; terms: strategy group; type of instruction; valence of stimuli; instruction period; rating period; relaxation period\n  Coordinate space: ICBM152\n  Reported peaks: 12 (Table tbl4)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "15488398-ks5aBznTWJqb",
+     "table_id": "tbl4",
+     "table_label": "tbl4",
+     "table_caption": "",
+     "name": "Decrease > increase",
+     "description": "Analysis 15488398-ks5aBznTWJqb: Decrease > increase\n  Contrast: decrease > increase [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System negative and neutral images; Instruction words: increase, decrease, look; Rating bar; Relaxation word: relax; instructions: Increase or decrease negative emotion using the assigned strategy, or look and respond naturally. Rate current negative affect on a 0–7 scale by pressing a key when the growing bar...\n  Participants: n = 23; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: SPM{t} maps for the group; Fixed effects for each participant were modeled using a mixed design; terms: strategy group; type of instruction; valence of stimuli; instruction period; rating period; relaxation period\n  Coordinate space: ICBM152\n  Reported peaks: 7 (Table tbl4)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "15488398-xkrsretLgNfz",
+     "table_id": "tbl5",
+     "table_label": "tbl5",
+     "table_caption": "",
+     "name": "Situation(increase-look)> self(increase-look)",
+     "description": "Analysis 15488398-xkrsretLgNfz: Situation(increase-look)> self(increase-look)\n  Contrast: situation-focused; increase > self-focused; look [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System negative and neutral images; Instruction words: increase, decrease, look; Rating bar; Relaxation word: relax; instructions: Increase or decrease negative emotion using the assigned strategy, or look and respond naturally. Rate current negative affect on a 0–7 scale by pressing a key when the growing bar...\n  Participants: n = 23; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: SPM{t} maps for the group; Fixed effects for each participant were modeled using a mixed design; terms: strategy group; type of instruction; valence of stimuli; instruction period; rating period; relaxation period\n  Coordinate space: ICBM152\n  Reported peaks: 5 (Table tbl5)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "15488398-YqmXMPqJHHqM",
+     "table_id": "tbl6",
+     "table_label": "tbl6",
+     "table_caption": "",
+     "name": "Situation(decrease-look)> self(decrease-look)",
+     "description": "Analysis 15488398-YqmXMPqJHHqM: Situation(decrease-look)> self(decrease-look)\n  Contrast: situation-focused; decrease > self-focused; look [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System negative and neutral images; Instruction words: increase, decrease, look; Rating bar; Relaxation word: relax; instructions: Increase or decrease negative emotion using the assigned strategy, or look and respond naturally. Rate current negative affect on a 0–7 scale by pressing a key when the growing bar...\n  Participants: n = 23; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: SPM{t} maps for the group; Fixed effects for each participant were modeled using a mixed design; terms: strategy group; type of instruction; valence of stimuli; instruction period; rating period; relaxation period\n  Coordinate space: ICBM152\n  Reported peaks: 26 (Table tbl6)",
+     "n_points": 26
+    },
+    {
+     "analysis_id": "15488398-o7CLuCBhM24o",
+     "table_id": "tbl6",
+     "table_label": "tbl6",
+     "table_caption": "",
+     "name": "Self(decrease-look)> situation(decrease-look)",
+     "description": "Analysis 15488398-o7CLuCBhM24o: Self(decrease-look)> situation(decrease-look)\n  Contrast: self-focused; decrease > situation-focused; look [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System negative and neutral images; Instruction words: increase, decrease, look; Rating bar; Relaxation word: relax; instructions: Increase or decrease negative emotion using the assigned strategy, or look and respond naturally. Rate current negative affect on a 0–7 scale by pressing a key when the growing bar...\n  Participants: n = 23; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: SPM{t} maps for the group; Fixed effects for each participant were modeled using a mixed design; terms: strategy group; type of instruction; valence of stimuli; instruction period; rating period; relaxation period\n  Coordinate space: ICBM152\n  Reported peaks: 2 (Table tbl6)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "11549754": "805c971da27e8604",
+  "15488398": "891ddf72a6bf1f69"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0001.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "11549754": "c8c359794d8b4b47",
+  "15488398": "6bd763e32c1ca7eb"
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "pmid": "29162186",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "29162186-YucgWSZmuhEb",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "negative correlation with ELS severity, controlling for chronological age",
+   "description": "Analysis 29162186-YucgWSZmuhEb: negative correlation with ELS severity, controlling for chronological age\n  Contrast: positive/label; negative/label > positive/match; negative/match [cross subject regression, between-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based correction (Worsley, 2001); Z < 2.3; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: NimStim facial displays from ten actors, five female and five male; Positive displays: happy, excited, surprised, calm; Negative displays: sad, angry, fearful; Shapes; instructions: For label conditions, indicate whether the appropriate label is at the bottom left or bottom right; for match conditions, indicate whether the top target is more similar...\n  Participants: n = 137; age mean 12.018; 11.146, sd 0.925; 1.033; 78 female, 59 male; ELS severity 6.864 (SD 5.265); YSR Internalizing Problems 11.220 (SD 8.413).; ELS severity 5.987 (SD 4.768); YSR Internalizing Problems 13.150 (SD 10.276).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding assessor blind\n  Model: whole-brain correlational analyses; fixed-effects model; voxel-wise general linear model; terms: ELS severity; chronological age; block condition; temporal derivatives; Twelve motion correction parameters; excessive motion indicator\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      18.0,
+      -72.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.95
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29162186-85nhesAyUujG",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "males > females, controlling for chronological age",
+   "description": "Analysis 29162186-85nhesAyUujG: males > females, controlling for chronological age\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -12.0,
+      -70.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.38
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29162186-8eykEMYXnZyb",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "ELS x sex interaction",
+   "description": "Analysis 29162186-8eykEMYXnZyb: ELS x sex interaction\n  Contrast: positive/label; negative/label > positive/match; negative/match [interaction, between-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based correction (Worsley, 2001); Z < 2.3; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: NimStim facial displays from ten actors, five female and five male; Positive displays: happy, excited, surprised, calm; Negative displays: sad, angry, fearful; Shapes; instructions: For label conditions, indicate whether the appropriate label is at the bottom left or bottom right; for match conditions, indicate whether the top target is more similar...\n  Participants: n = 137; age mean 12.018; 11.146, sd 0.925; 1.033; 78 female, 59 male; ELS severity 6.864 (SD 5.265); YSR Internalizing Problems 11.220 (SD 8.413).; ELS severity 5.987 (SD 4.768); YSR Internalizing Problems 13.150 (SD 10.276).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding assessor blind\n  Model: whole brain interaction model; fixed-effects model; voxel-wise general linear model; terms: ELS severity; sex; ELS severity × sex; chronological age; block condition; temporal derivatives (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 3",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -36.0,
+      48.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      44.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -72.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.18
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "6e8dd78f636443fd",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/29162186.analyses.json",
+  "sha256": "fd5d5add5c457f2d"
+ }
+}

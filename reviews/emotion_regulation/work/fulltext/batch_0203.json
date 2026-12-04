@@ -1,0 +1,191 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0203",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0203.out.jsonl",
+ "items": [
+  {
+   "pmid": "40944622",
+   "title": "Trauma Timing and Its Impact on Brain Activation During Flexible Emotion Regulation in PTSD: Insights From Functional MRI.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/40944622/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/40944622/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "40944622-eFqemgZSh7i6",
+     "table_id": "hbm70346-tbl-0002",
+     "table_label": "hbm70346-tbl-0002",
+     "table_caption": "",
+     "name": "One-sample t test in all participants during emotion regulation by attention shifting — Positive activation",
+     "description": "Analysis 40944622-eFqemgZSh7i6: One-sample t test in all participants during emotion regulation by attention shifting — Positive activation\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table hbm70346-tbl-0002)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "40944622-Ckmaje2a9D93",
+     "table_id": "hbm70346-tbl-0002",
+     "table_label": "hbm70346-tbl-0002",
+     "table_caption": "",
+     "name": "One-sample t test in all participants during emotion regulation by attention shifting — Negative activation",
+     "description": "Analysis 40944622-Ckmaje2a9D93: One-sample t test in all participants during emotion regulation by attention shifting — Negative activation\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table hbm70346-tbl-0002)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "40944622-q9WTWHeuLJZF",
+     "table_id": "hbm70346-tbl-0002",
+     "table_label": "hbm70346-tbl-0002",
+     "table_caption": "",
+     "name": "Whole PTSD group > HC group (two-sample t test) during emotion regulation by attention shifting — Positive activation",
+     "description": "Analysis 40944622-q9WTWHeuLJZF: Whole PTSD group > HC group (two-sample t test) during emotion regulation by attention shifting — Positive activation\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table hbm70346-tbl-0002)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40944622-3t93KJwRDw4o",
+     "table_id": "hbm70346-tbl-0002",
+     "table_label": "hbm70346-tbl-0002",
+     "table_caption": "",
+     "name": "Whole PTSD group > HC group (two-sample t test) during emotion regulation by attention shifting — Negative activation",
+     "description": "Analysis 40944622-3t93KJwRDw4o: Whole PTSD group > HC group (two-sample t test) during emotion regulation by attention shifting — Negative activation\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table hbm70346-tbl-0002)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "40944622-Crs6mGavGL4Z",
+     "table_id": "hbm70346-tbl-0003",
+     "table_label": "hbm70346-tbl-0003",
+     "table_caption": "",
+     "name": "Childhood experienced>adolescence experienced",
+     "description": "Analysis 40944622-Crs6mGavGL4Z: Childhood experienced>adolescence experienced\n  Contrast: Childhood experienced; Indoor/Outdoor (patients) > adolescence experienced; Male/Female (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field (GRF) theory correction; p < 0.001; cluster-level\n  Task: emotion; design: event related; stimuli: 60 composite pictures of superimposed faces and buildings; 20 pictures of faces or buildings only; Neutral, angry, or fearful facial expressions; Indoor or outdoor building scenes; instructions: Respond to Gender, Inside/Outside, Like/Dislike, or Face/Place judgments according to the cue.\n  Participants: n = 46; patients; age mean 22.53; 20.48, sd 4.14; 2.61; 28 female, 18 male; Posttraumatic Stress Disorder Checklist‐5 (PCL‐5); PCL‐5 44.65 ± 9.91; GAD‐7 11.76 ± 4.09; PHQ‐9 13.88 ± 5.22.; PCL‐5 39.48 ± 9.50; GAD‐7 9.97 ± 4.49; PHQ‐9 13.00 ± 4.36.\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: two-sample t test; first‐level analysis; terms: trauma exposure subgroup; age; sex; mean framewise displacement; SEAT condition; motion parameters and their derivatives (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 5 (Table hbm70346-tbl-0003)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "40944622-78nhgDkT3xvh",
+     "table_id": "hbm70346-tbl-0003",
+     "table_label": "hbm70346-tbl-0003",
+     "table_caption": "",
+     "name": "Adulthood experienced>adolescence experienced",
+     "description": "Analysis 40944622-78nhgDkT3xvh: Adulthood experienced>adolescence experienced\n  Contrast: Adulthood experienced; Indoor/Outdoor (patients) > adolescence experienced; Male/Female (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field (GRF) theory correction; p < 0.001; cluster-level\n  Task: emotion; design: event related; stimuli: 60 composite pictures of superimposed faces and buildings; 20 pictures of faces or buildings only; Neutral, angry, or fearful facial expressions; Indoor or outdoor building scenes; instructions: Respond to Gender, Inside/Outside, Like/Dislike, or Face/Place judgments according to the cue.\n  Participants: n = 59; patients; age mean 20.48; 22.63, sd 2.61; 4.42; 36 female, 23 male; Posttraumatic Stress Disorder Checklist‐5 (PCL‐5); PCL‐5 39.48 ± 9.50; GAD‐7 9.97 ± 4.49; PHQ‐9 13.00 ± 4.36.; PCL‐5 45.73 ± 9.95; GAD‐7 11.73 ± 4.99; PHQ‐9 14.27 ± 5.57.\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: two-sample t test; first‐level analysis; terms: trauma exposure subgroup; age; sex; mean framewise displacement; SEAT condition; motion parameters and their derivatives (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 4 (Table hbm70346-tbl-0003)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "40944622-AuD3seox84pc",
+     "table_id": "hbm70346-tbl-0003",
+     "table_label": "hbm70346-tbl-0003",
+     "table_caption": "",
+     "name": "Childhood experienced>adulthood experienced",
+     "description": "Analysis 40944622-AuD3seox84pc: Childhood experienced>adulthood experienced\n  Contrast: Childhood experienced; Indoor/Outdoor (patients) > adulthood experienced; Male/Female (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field (GRF) theory correction; p < 0.005; cluster-level\n  Task: emotion; design: event related; stimuli: 60 composite pictures of superimposed faces and buildings; 20 pictures of faces or buildings only; Neutral, angry, or fearful facial expressions; Indoor or outdoor building scenes; instructions: Respond to Gender, Inside/Outside, Like/Dislike, or Face/Place judgments according to the cue.\n  Participants: n = 47; patients; age mean 22.53; 22.63, sd 4.14; 4.42; 28 female, 19 male; Posttraumatic Stress Disorder Checklist‐5 (PCL‐5); PCL‐5 44.65 ± 9.91; GAD‐7 11.76 ± 4.09; PHQ‐9 13.88 ± 5.22.; PCL‐5 45.73 ± 9.95; GAD‐7 11.73 ± 4.99; PHQ‐9 14.27 ± 5.57.\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: two-sample t test; first‐level analysis; terms: trauma exposure subgroup; age; sex; mean framewise displacement; SEAT condition; motion parameters and their derivatives (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table hbm70346-tbl-0003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40944622-eWAJhzSDMhBH",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Table S1. Coordinates of ROIs and Shapiro Wilk test",
+     "description": "Analysis 40944622-eWAJhzSDMhBH: Table S1. Coordinates of ROIs and Shapiro Wilk test\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-001)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "40944622-7bnJj8xesXUy",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Table S1. Coordinates of ROIs and Shapiro Wilk test (inverse)",
+     "description": "Analysis 40944622-7bnJj8xesXUy: Table S1. Coordinates of ROIs and Shapiro Wilk test (inverse)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-001)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "40981533",
+   "title": "Neural, psychological, and daily life evidence for a transdiagnostic process of affective dysregulation in depression and chronic widespread pain.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/40981533/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/40981533/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "40981533-VoiFJQJYAaZ3",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "pre–post neurofeedback training effect in “regulate” > “view” conditions: HC > MDD and FMS",
+     "description": "Analysis 40981533-VoiFJQJYAaZ3: pre–post neurofeedback training effect in “regulate” > “view” conditions: HC > MDD and FMS\n  Contrast: HC; REG; Baseline (healthy participants) > FMS; MDD; VIEW; Transfer (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; FWE-corrected p < 0.05; peak voxel-level\n  Regions: bilateral amygdalae (defined by atlas)\n  Task: Neurofeedback Training; design: event related; stimuli: International Affective Picture Set (IAPS) pictures selected for moderate to high negative valence and arousal; Bilateral thermometer-bar feedback of amygdala activity; Aversive pictures; instructions: Downregulate negative emotions in regulate trials or simply attend to the image in view trials; participants could choose any beneficial regul...\n  Participants: n = 128; patients and healthy participants; age mean 52.07; 36.25; 42.7, sd 8.82; 12.56; 11.93; 94 female, 0 male; American College of Rheumatology criteria; Diagnostic and Statistical Manual of Mental Disorders, version 5; Mini-DIPS; 12 of 46 patients additionally fulfilled diagnostic criteria for MDD.\n  Medical condition: primary: fibromyalgia; Fibromyalgia; comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: univariate analysis of variance (ANCOVA); general linear model; terms: group; age; sex; condition type; block type; 18 RETROICOR regressors (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40981533-CS8mt63o9JuD",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "MDD > FMS: pre–post neurofeedback training effect in “regulate” > “view” conditions",
+     "description": "Analysis 40981533-CS8mt63o9JuD: MDD > FMS: pre–post neurofeedback training effect in “regulate” > “view” conditions\n  Contrast: MDD; REG; Baseline (patients) > FMS; VIEW; Transfer (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; FWE-corrected p < 0.05; peak voxel-level\n  Regions: bilateral amygdalae (defined by atlas)\n  Task: Neurofeedback Training; design: event related; stimuli: International Affective Picture Set (IAPS) pictures selected for moderate to high negative valence and arousal; Bilateral thermometer-bar feedback of amygdala activity; Aversive pictures; instructions: Downregulate negative emotions in regulate trials or simply attend to the image in view trials; participants could choose any beneficial regul...\n  Participants: n = 94; patients; age mean 52.07; 36.25, sd 8.82; 12.56; 73 female, 0 male; American College of Rheumatology criteria; Diagnostic and Statistical Manual of Mental Disorders, version 5; Mini-DIPS; 12 of 46 patients additionally fulfilled diagnostic criteria for MDD.\n  Medical condition: primary: fibromyalgia; Fibromyalgia; comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: univariate analysis of variance (ANCOVA); general linear model; terms: group; age; sex; condition type; block type; 18 RETROICOR regressors (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "40944622": "61503501bcf0b15a",
+  "40981533": "aaceba306cb6071f"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0203.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "40944622": "6aae2c8cab66a710",
+  "40981533": "4b7210c41ce0e3a8"
+ }
+}

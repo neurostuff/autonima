@@ -1,0 +1,758 @@
+{
+ "pmid": "37434487",
+ "tables": [
+  {
+   "table_id": "table-2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 41,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 41
+  },
+  {
+   "table_id": "table-2-2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "37434487-GdVdCx9Qpk92",
+   "table_id": "table-2",
+   "table_label": "table-2",
+   "table_caption": "",
+   "name": "Drug cue reactivity",
+   "description": "Analysis 37434487-GdVdCx9Qpk92: Drug cue reactivity\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table table-2)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      37.0,
+      33.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      5.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      16.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.08
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      -40.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -13.0,
+      -53.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      58.0,
+      -57.0,
+      -7.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.3
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "37434487-YyXNXx4ZiXNA",
+   "table_id": "table-2",
+   "table_label": "table-2",
+   "table_caption": "",
+   "name": "Look drug>look neutral within the heroin use disorder group, correlations with posttask drug craving",
+   "description": "Analysis 37434487-YyXNXx4ZiXNA: Look drug>look neutral within the heroin use disorder group, correlations with posttask drug craving\n  Contrast: look drug > look neutral [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; Z < 3.1; cluster-level\n  Task: Cue Reactivity Task; design: block; stimuli: 72 images: 38 depicting individuals using heroin and 34 depicting paraphernalia; Food images; Neutral images matched to drug images on body-part/non-body-part ratio and brightness; instructions: Passively look at images; downregulate emotional reactivity to drug images by imagining the scenario and/or heroin was not real; upregulate emotional reactivity...\n  Participants: n = 32; patients; age mean 40.25, sd 8.82; 7 female, 25 male; DSM-5; Mini-International Neuropsychiatric Interview; Addiction Severity Index; Comorbidities were in partial or sustained remission. Four participants had used heroin during the preceding 30 days. Mean days since last heroin use 196.78 (SD 255.04); heroin lifetime use 10.98 years (SD 7.66); current treatment length 184.77 days (SD 171....\n  Medical condition: primary: major depressive disorder; Depressive Disorder; panic disorder; Panic Disorder; antisocial personality disorder; Personality Disorders (+2 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: within-heroin use disorder group correlations; general linear model; terms: posttask drug craving; task condition; translation and rotation parameters; motion outlier time points\n  Coordinate space: MNI\n  Reported peaks: 1 (Table table-2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      4.0,
+      61.0,
+      -1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.3
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "37434487-NTHg4WwWtk7u",
+   "table_id": "table-2",
+   "table_label": "table-2",
+   "table_caption": "",
+   "name": "Heroin use disorder>control: look drug>look food",
+   "description": "Analysis 37434487-NTHg4WwWtk7u: Heroin use disorder>control: look drug>look food\n  Contrast: Heroin use disorder; look drug (patients) > control; look food (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; Z < 3.1; cluster-level\n  Task: Cue Reactivity Task; design: block; stimuli: 72 images: 38 depicting individuals using heroin and 34 depicting paraphernalia; Food images; Neutral images matched to drug images on body-part/non-body-part ratio and brightness; instructions: Passively look at images; downregulate emotional reactivity to drug images by imagining the scenario and/or heroin was not real; upregulate emotional reactivity...\n  Participants: n = 53; patients and healthy participants; age mean 40.25; 40.58, sd 8.82; 10.84; 15 female, 38 male; DSM-5; Mini-International Neuropsychiatric Interview; Addiction Severity Index; Comorbidities were in partial or sustained remission. Four participants had used heroin during the preceding 30 days. Mean days since last heroin use 196.78 (SD 255.04); heroin lifetime use 10.98 years (SD 7.66); curre...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; panic disorder; Panic Disorder; antisocial personality disorder; Personality Disorders (+2 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: higher-level analysis using FSL FLAME 1+2; general linear model; terms: group; task condition; translation and rotation parameters; motion outlier time points\n  Coordinate space: MNI\n  Reported peaks: 7 (Table table-2)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      47.0,
+      7.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      -66.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -79.0,
+      35.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -81.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      -81.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      26.0,
+      -85.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -90.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.36
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "37434487-HLpFyc4cW3w3",
+   "table_id": "table-2",
+   "table_label": "table-2",
+   "table_caption": "",
+   "name": "Drug cue reappraisal",
+   "description": "Analysis 37434487-HLpFyc4cW3w3: Drug cue reappraisal\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table table-2)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      -58.0,
+      11.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      5.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -60.0,
+      -25.0,
+      -1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -41.0,
+      -60.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      47.0,
+      -66.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      41.0,
+      -68.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -75.0,
+      1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      -98.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.49
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "37434487-qEEgAGW3BSBT",
+   "table_id": "table-2",
+   "table_label": "table-2",
+   "table_caption": "",
+   "name": "Reappraise drug>look drug within the heroin use disorder group, correlations with post-MRI cue-induced drug craving",
+   "description": "Analysis 37434487-qEEgAGW3BSBT: Reappraise drug>look drug within the heroin use disorder group, correlations with post-MRI cue-induced drug craving\n  Contrast: reappraise drug > look drug [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.05; voxel-level\n  Task: Cue Reactivity Task; design: block; stimuli: 72 images: 38 depicting individuals using heroin and 34 depicting paraphernalia; Food images; Neutral images matched to drug images on body-part/non-body-part ratio and brightness; instructions: Passively look at images; downregulate emotional reactivity to drug images by imagining the scenario and/or heroin was not real; upregulate emotional reactivity...\n  Participants: n = 32; patients; age mean 40.25, sd 8.82; 7 female, 25 male; DSM-5; Mini-International Neuropsychiatric Interview; Addiction Severity Index; Comorbidities were in partial or sustained remission. Four participants had used heroin during the preceding 30 days. Mean days since last heroin use 196.78 (SD 255.04); heroin lifetime use 10.98 years (SD 7.66); current treatment length 184.77 days (SD 171....\n  Medical condition: primary: major depressive disorder; Depressive Disorder; panic disorder; Panic Disorder; antisocial personality disorder; Personality Disorders (+2 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: within-heroin use disorder group correlations; general linear model; terms: post-MRI cue-induced drug craving; task condition; translation and rotation parameters; motion outlier time points\n  Coordinate space: MNI\n  Reported peaks: 1 (Table table-2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -41.0,
+      22.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": -4.14
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "37434487-fcZuZSBZHN5Z",
+   "table_id": "table-2",
+   "table_label": "table-2",
+   "table_caption": "",
+   "name": "Food cue savoring",
+   "description": "Analysis 37434487-fcZuZSBZHN5Z: Food cue savoring\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table table-2)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      -26.0,
+      44.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -43.0,
+      3.0,
+      37.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      3.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 7.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      -4.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      -4.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.47
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -11.0,
+      -15.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      -27.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      -27.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      -72.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 7.97
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "37434487-tCV3CLEPEq2M",
+   "table_id": "table-2",
+   "table_label": "table-2",
+   "table_caption": "",
+   "name": "Drug cue reappraisal and food cue savoring",
+   "description": "Analysis 37434487-tCV3CLEPEq2M: Drug cue reappraisal and food cue savoring\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table table-2)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      -49.0,
+      39.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      39.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      39.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      37.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      33.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      7.0,
+      -1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.38
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      3.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      3.0,
+      35.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      3.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.01
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "37434487-abzhmrTK3ed4",
+   "table_id": "table-2-2",
+   "table_label": "table-2-2",
+   "table_caption": "",
+   "name": "Heroin use disorder>control: ([reappraise drug>look drug]>[savor food>look food])",
+   "description": "Analysis 37434487-abzhmrTK3ed4: Heroin use disorder>control: ([reappraise drug>look drug]>[savor food>look food])\n  Contrast: Heroin use disorder; reappraise drug; look food (patients) > control; look drug; savor food (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; Z < 3.1; cluster-level\n  Task: Cue Reactivity Task; design: block; stimuli: 72 images: 38 depicting individuals using heroin and 34 depicting paraphernalia; Food images; Neutral images matched to drug images on body-part/non-body-part ratio and brightness; instructions: Passively look at images; downregulate emotional reactivity to drug images by imagining the scenario and/or heroin was not real; upregulate emotional reactivity...\n  Participants: n = 53; patients and healthy participants; age mean 40.25; 40.58, sd 8.82; 10.84; 15 female, 38 male; DSM-5; Mini-International Neuropsychiatric Interview; Addiction Severity Index; Comorbidities were in partial or sustained remission. Four participants had used heroin during the preceding 30 days. Mean days since last heroin use 196.78 (SD 255.04); heroin lifetime use 10.98 years (SD 7.66); curre...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; panic disorder; Panic Disorder; antisocial personality disorder; Personality Disorders (+2 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: higher-level analysis using FSL FLAME 1+2; general linear model; terms: group; task condition; translation and rotation parameters; motion outlier time points\n  Coordinate space: MNI\n  Reported peaks: 1 (Table table-2-2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -41.0,
+      3.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.23
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "896358c2a41b3438",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/37434487.analyses.json",
+  "sha256": "0a0f05ac66f99984"
+ }
+}

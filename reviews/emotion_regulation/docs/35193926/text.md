@@ -1,0 +1,109 @@
+NEUROSTORE RECORD
+
+Title: Emotion Downregulation Targets Interoceptive Brain Regions While Emotion Upregulation Targets Other Affective Brain Regions.
+
+Abstract: Researchers generally agree that when upregulating and downregulating emotion, control regions in the prefrontal cortex turn up or down activity in affect-generating brain areas. However, the "affective dial hypothesis" that turning up and down emotions produces opposite effects in the same affect-generating regions is untested. We tested this hypothesis by examining the overlap between the regions activated during upregulation and those deactivated during downregulation in 54 male and 51 female humans. We found that upregulation and downregulation both recruit regulatory regions, such as the inferior frontal gyrus and dorsal anterior cingulate gyrus, but act on distinct affect-generating regions. Upregulation increased activity in regions associated with emotional experience, such as the amygdala, anterior insula, striatum, and anterior cingulate gyrus as well as in regions associated with sympathetic vascular activity, such as periventricular white matter, while downregulation decreased activity in regions receiving interoceptive input, such as the posterior insula and postcentral gyrus. Nevertheless, participants' subjective sense of emotional intensity was associated with activity in overlapping brain regions (dorsal anterior cingulate, insula, thalamus, and frontal pole) across upregulation and downregulation. These findings indicate that upregulation and downregulation rely on overlapping brain regions to control and assess emotions but target different affect-generating brain regions.SIGNIFICANCE STATEMENT Many contexts require modulating one's own emotions. Identifying the brain areas implementing these regulatory processes should advance understanding emotional disorders and designing potential interventions. The emotion regulation field has an implicit assumption we call the affective dial hypothesis: both emotion upregulation and downregulation modulate the same emotion-generating brain areas. Countering the hypothesis, our findings indicate that up- and down-modulating emotions target different brain areas. Thus, the mechanisms underlying emotion regulation might differ more than previously appreciated for upregulation versus downregulation. In addition to their theoretical importance, these findings are critical for researchers attempting to target activity in particular brain regions during an emotion regulation intervention.
+
+Analyses (8). Each lists only what NeuroStore's extraction states; a feature it is silent on is left out. 'Model fit over' is where the model was estimated (an estimate at every voxel of the whole brain, or of a region only). 'Inference over' or 'Inference restricted to' is where significance was tested, which can be a subset of where the model was fit, as in a small-volume correction.
+
+Analysis 35193926-5LMekv7Xs9hG: Diminish > view clusters(Harvard-Oxford Structural Atlas)
+  Contrast: diminish-negative; diminish-positive > view-negative; view-positive; view-neutral [contrast, within-group]
+  Result: contrast
+  Model fit over: whole brain
+  Inference over: whole brain
+  Thresholding: FWE; z < 3.1; cluster-level
+  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: six sets, each containing 18 negative, 18 positive, and 6 neutral images; each participant viewed 42 images from one set in randomized order; instructions: Intensify, diminish, or view image-induced emotion; use reappraisal strategies devised during practice, adjusting emotional intensity in the moment...
+  Participants: n = 105; age mean 22.8, sd 2.69, min 18.0, max 31.0; 51 female, 54 male
+  Measure: bold response (functional bold)
+  Design: allocation randomized; assignment structure parallel
+  Model: FSL's mixed-effects model (FLAME 1); Individual whole-brain BOLD time series modeled with a linear combination of seven emotion-regulation regressors; terms: emotion-regulation condition; temporal derivatives
+  Coordinate space: MNI
+  Reported peaks: 22 (Table table-2)
+
+Analysis 35193926-5Sv82aXZ7ph8: Intensify > view clusters(Harvard-Oxford Structural Atlas)
+  Contrast: intensify-negative; intensify-positive > view-negative; view-positive; view-neutral [contrast, within-group]
+  Result: contrast
+  Model fit over: whole brain
+  Inference over: whole brain
+  Thresholding: FWE; z < 3.1; cluster-level
+  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: six sets, each containing 18 negative, 18 positive, and 6 neutral images; each participant viewed 42 images from one set in randomized order; instructions: Intensify, diminish, or view image-induced emotion; use reappraisal strategies devised during practice, adjusting emotional intensity in the moment...
+  Participants: n = 105; age mean 22.8, sd 2.69, min 18.0, max 31.0; 51 female, 54 male
+  Measure: bold response (functional bold)
+  Design: allocation randomized; assignment structure parallel
+  Model: FSL's mixed-effects model (FLAME 1); Individual whole-brain BOLD time series modeled with a linear combination of seven emotion-regulation regressors; terms: emotion-regulation condition; temporal derivatives
+  Coordinate space: MNI
+  Reported peaks: 62 (Table table-3)
+
+Analysis 35193926-TkQmdQiuHHcz: Intensify > view clusters(Harvard-Oxford Structural Atlas)
+  No features were extracted for this analysis.
+  Reported peaks: 18 (Table table-3-2)
+
+Analysis 35193926-iwRCdQqnUm5p: View > diminish clusters(Harvard-Oxford Structural Atlas)
+  Contrast: view-negative; view-positive; view-neutral > diminish-negative; diminish-positive [contrast, within-group]
+  Result: contrast
+  Model fit over: whole brain
+  Inference over: whole brain
+  Thresholding: FWE; z < 3.1; cluster-level
+  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: six sets, each containing 18 negative, 18 positive, and 6 neutral images; each participant viewed 42 images from one set in randomized order; instructions: Intensify, diminish, or view image-induced emotion; use reappraisal strategies devised during practice, adjusting emotional intensity in the moment...
+  Participants: n = 105; age mean 22.8, sd 2.69, min 18.0, max 31.0; 51 female, 54 male
+  Measure: bold response (functional bold)
+  Design: allocation randomized; assignment structure parallel
+  Model: FSL's mixed-effects model (FLAME 1); Individual whole-brain BOLD time series modeled with a linear combination of seven emotion-regulation regressors; terms: emotion-regulation condition; temporal derivatives
+  Coordinate space: MNI
+  Reported peaks: 20 (Table table-4)
+
+Analysis 35193926-hUdAcrSxEvhd: View > intensify clusters(Harvard-Oxford Structural Atlas)
+  Contrast: view-negative; view-positive; view-neutral > intensify-negative; intensify-positive [contrast, within-group]
+  Result: contrast
+  Model fit over: whole brain
+  Inference over: whole brain
+  Thresholding: FWE; z < 3.1; cluster-level
+  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: six sets, each containing 18 negative, 18 positive, and 6 neutral images; each participant viewed 42 images from one set in randomized order; instructions: Intensify, diminish, or view image-induced emotion; use reappraisal strategies devised during practice, adjusting emotional intensity in the moment...
+  Participants: n = 105; age mean 22.8, sd 2.69, min 18.0, max 31.0; 51 female, 54 male
+  Measure: bold response (functional bold)
+  Design: allocation randomized; assignment structure parallel
+  Model: FSL's mixed-effects model (FLAME 1); Individual whole-brain BOLD time series modeled with a linear combination of seven emotion-regulation regressors; terms: emotion-regulation condition; temporal derivatives
+  Coordinate space: MNI
+  Reported peaks: 20 (Table table-5)
+
+Analysis 35193926-AcQjSyTtxrE2: Regions positively correlated with ratings during diminish
+  Contrast: parametric modulation, within-group
+  Result: association
+  Model fit over: whole brain
+  Inference over: whole brain
+  Thresholding: FWE; z < 3.1; cluster-level
+  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: six sets, each containing 18 negative, 18 positive, and 6 neutral images; each participant viewed 42 images from one set in randomized order; instructions: Intensify, diminish, or view image-induced emotion; use reappraisal strategies devised during practice, adjusting emotional intensity in the moment...
+  Participants: n = 96; age mean 22.8, sd 2.69, min 18.0, max 31.0; 51 female, 54 male
+  Measure: bold response (functional bold)
+  Design: allocation randomized; assignment structure parallel
+  Model: FSL's FLAME1; individual-level analysis with normalized rating scores weighting the two emotion-regulation regressors; terms: emotion-regulation condition; normalized diminish rating scores; normalized intensify rating scores; temporal derivatives
+  Coordinate space: MNI
+  Reported peaks: 13 (Table table-7)
+
+Analysis 35193926-DpmUrEykZEZ3: Regions positively correlated with ratings during intensify
+  Contrast: parametric modulation, within-group
+  Result: association
+  Model fit over: whole brain
+  Inference over: whole brain
+  Thresholding: FWE; z < 3.1; cluster-level
+  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: six sets, each containing 18 negative, 18 positive, and 6 neutral images; each participant viewed 42 images from one set in randomized order; instructions: Intensify, diminish, or view image-induced emotion; use reappraisal strategies devised during practice, adjusting emotional intensity in the moment...
+  Participants: n = 96; age mean 22.8, sd 2.69, min 18.0, max 31.0; 51 female, 54 male
+  Measure: bold response (functional bold)
+  Design: allocation randomized; assignment structure parallel
+  Model: FSL's FLAME1; individual-level analysis with normalized rating scores weighting the two emotion-regulation regressors; terms: emotion-regulation condition; normalized diminish rating scores; normalized intensify rating scores; temporal derivatives
+  Coordinate space: MNI
+  Reported peaks: 60 (Table table-8)
+
+Analysis 35193926-PejB42RBFEJS: Regions negatively correlated with ratings during intensify
+  Contrast: parametric modulation, within-group
+  Result: association
+  Model fit over: whole brain
+  Inference over: whole brain
+  Thresholding: FWE; z < 3.1; cluster-level
+  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: six sets, each containing 18 negative, 18 positive, and 6 neutral images; each participant viewed 42 images from one set in randomized order; instructions: Intensify, diminish, or view image-induced emotion; use reappraisal strategies devised during practice, adjusting emotional intensity in the moment...
+  Participants: n = 96; age mean 22.8, sd 2.69, min 18.0, max 31.0; 51 female, 54 male
+  Measure: bold response (functional bold)
+  Design: allocation randomized; assignment structure parallel
+  Model: FSL's FLAME1; individual-level analysis with normalized rating scores weighting the two emotion-regulation regressors; terms: emotion-regulation condition; normalized diminish rating scores; normalized intensify rating scores; temporal derivatives
+  Coordinate space: MNI
+  Reported peaks: 9 (Table table-9)

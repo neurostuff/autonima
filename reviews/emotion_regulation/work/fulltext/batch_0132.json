@@ -1,0 +1,245 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0132",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0132.out.jsonl",
+ "items": [
+  {
+   "pmid": "31680164",
+   "title": "Neural correlates of up-regulating positive emotions in fMRI and their link to affect in daily life.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/31680164/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/31680164/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "31680164-fshTwAQEtYHV",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "main effect of valence",
+     "description": "Analysis 31680164-fshTwAQEtYHV: main effect of valence\n  Contrast: Pos; PosUp; PosWatch > Neu; NeuUp; NeuWatch [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: bilateral ventral striatum (VS) (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition; valence; instruction; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31680164-nSM59VrZBa2d",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "main effect of instruction",
+     "description": "Analysis 31680164-nSM59VrZBa2d: main effect of instruction\n  Contrast: Up; PosUp; NeuUp > Watch; PosWatch; NeuWatch [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: bilateral ventral striatum (VS) (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition; valence; instruction; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "31680164-CG2DMxV4V6kb",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "PosUp > PosWatch",
+     "description": "Analysis 31680164-CG2DMxV4V6kb: PosUp > PosWatch\n  Contrast: PosUp > PosWatch [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: bilateral ventral striatum (VS) (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition; valence; instruction; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31680164-WfxEDU5vstWC",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "NeuUp > NeuWatch",
+     "description": "Analysis 31680164-WfxEDU5vstWC: NeuUp > NeuWatch\n  Contrast: NeuUp > NeuWatch [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: bilateral ventral striatum (VS) (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition; valence; instruction; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31680164-vZmaBqEwjx3v",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "parametric increase in AffVal fMRI during PosUp condition",
+     "description": "Analysis 31680164-vZmaBqEwjx3v: parametric increase in AffVal fMRI during PosUp condition\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31680164-KYqH2SNwQxKL",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "valence x instruction interaction",
+     "description": "Analysis 31680164-KYqH2SNwQxKL: valence x instruction interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31680164-ZJsJ5FMSE4SD",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive association of changes in AffValfMRI during PosUp",
+     "description": "Analysis 31680164-ZJsJ5FMSE4SD: positive association of changes in AffValfMRI during PosUp\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31680164-AyeUAufhVsb7",
+     "table_id": "s2-table-001",
+     "table_label": "s2-table-001",
+     "table_caption": "",
+     "name": "Positive > Neutral",
+     "description": "Analysis 31680164-AyeUAufhVsb7: Positive > Neutral\n  Contrast: Pos; PosUp; PosWatch > Neu; NeuUp; NeuWatch [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition; valence; instruction; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table s2-table-001)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "31680164-oHes6CfWSvcg",
+     "table_id": "s2-table-001",
+     "table_label": "s2-table-001",
+     "table_caption": "",
+     "name": "Up-regulate > Watch",
+     "description": "Analysis 31680164-oHes6CfWSvcg: Up-regulate > Watch\n  Contrast: Up; PosUp; NeuUp > Watch; PosWatch; NeuWatch [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition; valence; instruction; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table s2-table-001)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "31680164-uq4RPaKCU2NG",
+     "table_id": "s2-table-002",
+     "table_label": "s2-table-002",
+     "table_caption": "",
+     "name": "Increased activation",
+     "description": "Analysis 31680164-uq4RPaKCU2NG: Increased activation\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; parametric analysis; terms: condition; trial-by-trial changes in AffVal; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table s2-table-002)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "31680164-iv3MMwSSv6fV",
+     "table_id": "s2-table-002",
+     "table_label": "s2-table-002",
+     "table_caption": "",
+     "name": "Decreased activation",
+     "description": "Analysis 31680164-iv3MMwSSv6fV: Decreased activation\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; parametric analysis; terms: condition; trial-by-trial changes in AffVal; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table s2-table-002)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "31680164-7Xn88HpTfxYe",
+     "table_id": "s2-table-006",
+     "table_label": "s2-table-006",
+     "table_caption": "",
+     "name": "Interaction: Hypoactivation",
+     "description": "Analysis 31680164-7Xn88HpTfxYe: Interaction: Hypoactivation\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-006)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31680164-Cs9HfgvbiqKL",
+     "table_id": "s2-table-006",
+     "table_label": "s2-table-006",
+     "table_caption": "",
+     "name": "Neutral > Positive",
+     "description": "Analysis 31680164-Cs9HfgvbiqKL: Neutral > Positive\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s2-table-006)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "31680164-GwBLibwnYJjj",
+     "table_id": "s2-table-006",
+     "table_label": "s2-table-006",
+     "table_caption": "",
+     "name": "Watch > Up-regulate",
+     "description": "Analysis 31680164-GwBLibwnYJjj: Watch > Up-regulate\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s2-table-006)",
+     "n_points": 2
+    }
+   ]
+  },
+  {
+   "pmid": "31733523",
+   "title": "Neurofeedback and neuroplasticity of visual self-processing in depressed and healthy adolescents: A preliminary study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/31733523/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/31733523/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "31733523-e8FvkE7LGt3M",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "feedback + self-face > count-backward + other-face",
+     "description": "Analysis 31733523-e8FvkE7LGt3M: feedback + self-face > count-backward + other-face\n  Contrast: feedback + self-face; feedback > count-backward + other-face; count-backwards [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: small-volume correction; p < 0.001; voxel-level\n  Regions: bilateral amygdala and hippocampus (defined by anatomical a priori)\n  Task: Neurofeedback Training; design: block; stimuli: Participant's own happy face; Unfamiliar teen happy face; Colored bar displaying amygdala and hippocampus activity; instructions: Increase amygdala and hippocampus activity; recall happy autobiographical memories and try to feel what you felt then. Count backwards from 100 during the control condition.\n  Participants: n = 53; patients and healthy participants; age mean 16.35; 16.11, sd 1.23; 1.25; 36 female, 17 male; Kiddie Schedule for Affective Disorders and Schizophrenia for School-age Children – Present and Lifetime version (K-SADS-PL); CDRS mean 19.21, SD 3.56; no suicide attempters.; 15 suicide attempters; CDRS mean 49.85, SD 16.14. Diagnostic counts: MDD 14, MDD with psychotic features 1, dysthymia 4, me...\n  Medical condition: primary: depressive disorder; Depressive Disorder; major depressive disorder; dysthymic disorder; Mood Disorder; melancholia (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: One-sample t-tests including diagnosis, IQ and gender as predictors; general linear model; terms: diagnosis; IQ; gender; Emotion Self-Other Morph Neurofeedback condition; movement-related signal modulation; outlier time points (+3 more)\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31733523-K36iqmhpudTX",
+     "table_id": "tbl0020",
+     "table_label": "tbl0020",
+     "table_caption": "",
+     "name": "Whole-Brain Results",
+     "description": "Analysis 31733523-K36iqmhpudTX: Whole-Brain Results\n  Contrast: ESOM Pre; self > ESOM Post; other [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Old/New Recognition Memory Task; design: block; stimuli: 112 faces with high or low percentages of self-features across Happy, Neutral, or Sad expressions; instructions: Indicate self versus other faces via button press.\n  Participants: n = 53; patients and healthy participants; age mean 16.35; 16.11, sd 1.23; 1.25; 36 female, 17 male; Kiddie Schedule for Affective Disorders and Schizophrenia for School-age Children – Present and Lifetime version (K-SADS-PL); CDRS mean 19.21, SD 3.56; no suicide attempters.; 15 suicide attempters; CDRS mean 49.85, SD 16.14. Diagnostic counts: MDD 14, MDD with psychotic features 1, dysthymia 4, me...\n  Medical condition: primary: depressive disorder; Depressive Disorder; major depressive disorder; dysthymic disorder; Mood Disorder; melancholia (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: general linear model; terms: self versus other face recognition; movement-related signal modulation; outlier time points; mean signal for the session; discrete cosine transform basis set; realignment and censoring regressors (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0020)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "31733523-Thy3ddDiHsTH",
+     "table_id": "tbl0025",
+     "table_label": "tbl0025",
+     "table_caption": "",
+     "name": "Whole-Brain Results",
+     "description": "Analysis 31733523-Thy3ddDiHsTH: Whole-Brain Results\n  Contrast: feedback; ESOM Pre; self > count-backwards; ESOM Post; other [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Neurofeedback Training; Old/New Recognition Memory Task; design: block; stimuli: Participant's own happy face; Unfamiliar teen happy face; Colored bar displaying amygdala and hippocampus activity; 112 faces with high or low percentages of self-features across Happy, Neutral, or Sad expressions; instructions: Increase amygdala and hippocampus activity; recall happy autobiographical memories and try...\n  Participants: n = 53; patients and healthy participants; age mean 16.35; 16.11, sd 1.23; 1.25; 36 female, 17 male; Kiddie Schedule for Affective Disorders and Schizophrenia for School-age Children – Present and Lifetime version (K-SADS-PL); CDRS mean 19.21, SD 3.56; no suicide attempters.; 15 suicide attempters; CDRS mean 49.85, SD 16.14. Diagnostic counts: MDD 14, MDD with psychotic features 1, dysthymia 4, me...\n  Medical condition: primary: depressive disorder; Depressive Disorder; major depressive disorder; dysthymic disorder; Mood Disorder; melancholia (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: conjunction analysis testing for the conjunction null; general linear model; paired t-tests; terms: Emotion Self-Other Morph Neurofeedback condition; movement-related signal modulation; outlier time points; mean signal for the session; discrete cosine transform basis set; realignment and censoring regressors (+6 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl0025)",
+     "n_points": 3
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "31680164": "94e37511c958f71e",
+  "31733523": "7b2404ba84498313"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0132.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "31680164": "4063ddd2cd2b0417",
+  "31733523": "a7c42eda57984fa9"
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "pmid": "22586252",
+ "tables": [
+  {
+   "table_id": "1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "html-table-2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "22586252-FcKyokossMM2",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "Observe > react",
+   "description": "Analysis 22586252-FcKyokossMM2: Observe > react\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table 1)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -10.0,
+      -10.0,
+      50.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      -37.0,
+      39.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      -68.0,
+      22.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.1
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "22586252-WXMq29uWa8e9",
+   "table_id": "html-table-2",
+   "table_label": "html-table-2",
+   "table_caption": "",
+   "name": "React NSBs > read neutral",
+   "description": "Analysis 22586252-WXMq29uWa8e9: React NSBs > read neutral\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; p < 0.004; cluster extent 7; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: One experimenter-composed neutral situation about washing a car; Four participant-generated autobiographical social anxiety situations characterized by social anxiety, humiliation and embarrassment; Negative self-beliefs embedded in the unfolding story; instructions: React to NSBs by reflecting on their truth; observe by cultivating present...\n  Participants: n = 42; patients; age mean 32.87; 32.88, sd 8.83; 7.97; 29 female, 0 male; DSM-IV; Anxiety Disorders Interview Schedule for the DSM-IV-Lifetime version (ADIS-IV-L); Current comorbidity counts: generalized anxiety disorder 10, major depressive disorder 5, specific phobia 3, dysthymia 2, panic disorder 2, agoraphobia 1, obsessive-compulsive disorder 1. Past comorbidity: major depressive disorder 9,...\n  Medical condition: primary: generalized anxiety disorder; major depressive disorder; Depressive Disorder; specific phobia; Phobia; dysthymic disorder (+4 more); comorbid: obsessive-compulsive disorder; Obsessive-Compulsive Disorder; eating disorder; substance abuse\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: 2 Group (MBSR, AE) × 2 Time (pre, post) repeated-measures ANOVA; Multiple-regression; terms: Group; Time; condition; mean; linear trend; quadratic trend (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table html-table-2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      21.0,
+      45.0,
+      5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 15.8
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "22586252-nXRZwd99btF8",
+   "table_id": "html-table-2",
+   "table_label": "html-table-2",
+   "table_caption": "",
+   "name": "Regulate > react NSBs",
+   "description": "Analysis 22586252-nXRZwd99btF8: Regulate > react NSBs\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; p < 0.004; cluster extent 7; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: One experimenter-composed neutral situation about washing a car; Four participant-generated autobiographical social anxiety situations characterized by social anxiety, humiliation and embarrassment; Negative self-beliefs embedded in the unfolding story; instructions: React to NSBs by reflecting on their truth; observe by cultivating present...\n  Participants: n = 42; patients; age mean 32.87; 32.88, sd 8.83; 7.97; 29 female, 0 male; DSM-IV; Anxiety Disorders Interview Schedule for the DSM-IV-Lifetime version (ADIS-IV-L); Current comorbidity counts: generalized anxiety disorder 10, major depressive disorder 5, specific phobia 3, dysthymia 2, panic disorder 2, agoraphobia 1, obsessive-compulsive disorder 1. Past comorbidity: major depressive disorder 9,...\n  Medical condition: primary: generalized anxiety disorder; major depressive disorder; Depressive Disorder; specific phobia; Phobia; dysthymic disorder (+4 more); comorbid: obsessive-compulsive disorder; Obsessive-Compulsive Disorder; eating disorder; substance abuse\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: 2 Group (MBSR, AE) × 2 Time (pre, post) repeated-measures ANOVA; Multiple-regression; terms: Group; Time; condition; mean; linear trend; quadratic trend (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table html-table-2)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      -72.0,
+      53.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      52.0,
+      -58.0,
+      50.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 10.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      58.0,
+      -41.0,
+      46.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 13.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -68.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 9.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -37.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.0
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "a240ec69dd198839",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/22586252.analyses.json",
+  "sha256": "9c9834bd20187651"
+ }
+}

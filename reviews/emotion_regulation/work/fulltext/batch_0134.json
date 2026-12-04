@@ -1,0 +1,218 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0134",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0134.out.jsonl",
+ "items": [
+  {
+   "pmid": "31813987",
+   "title": "Multivariate Patterns of Posterior Cortical Activity Differentiate Forms of Emotional Distancing.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/31813987/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/31813987/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "31813987-GwXpmTz9PNMj",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "DISTANCING>negative-VIEW",
+     "description": "Analysis 31813987-GwXpmTz9PNMj: DISTANCING>negative-VIEW\n  Contrast: negative-FAR; negative-TIME; negative-OBJECTIVE > negative-VIEW [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Voxelwise FDR and clusterwise Monte Carlo simulations using AFNI 3dClustSim; q, FDR < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher level analyses; general linear model; terms: regulation period by trial type; cue; rating period; intertrial interval; failed-implementation regulation period; temporal derivatives (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "31813987-S9KbyYJmT7PU",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "OBJECTIVE>negative-VIEW",
+     "description": "Analysis 31813987-S9KbyYJmT7PU: OBJECTIVE>negative-VIEW\n  Contrast: negative-OBJECTIVE > negative-VIEW [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Voxelwise FDR and clusterwise Monte Carlo simulations using AFNI 3dClustSim; q, FDR < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher level analyses; general linear model; terms: regulation period by trial type; cue; rating period; intertrial interval; failed-implementation regulation period; temporal derivatives (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "31813987-gD7MnGnfaX3s",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "Regression of distancing deactivation on distancing performance",
+     "description": "Analysis 31813987-gD7MnGnfaX3s: Regression of distancing deactivation on distancing performance\n  Contrast: negative-VIEW > negative-FAR; negative-TIME; negative-OBJECTIVE [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FDR; q, FDR < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: regression analysis; general linear model; terms: distancing performance; regulation period by trial type; cue; rating period; intertrial interval; failed-implementation regulation period (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31813987-aPxKcA3QDdBu",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "SPATIAL",
+     "description": "Analysis 31813987-aPxKcA3QDdBu: SPATIAL\n  Contrast: SPATIAL; negative-FAR [simple effect, within-group]\n  Result: multivariate\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: component loading (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: PLS discriminant analysis; general linear model; terms: distancing technique; individual distancing trial regulation periods; other modeled periods; single-volume confound regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31813987-hUDxzes2Wuq4",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "OBJECTIVE",
+     "description": "Analysis 31813987-hUDxzes2Wuq4: OBJECTIVE\n  Contrast: OBJECTIVE; negative-OBJECTIVE [simple effect, within-group]\n  Result: multivariate\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: component loading (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: PLS discriminant analysis; general linear model; terms: distancing technique; individual distancing trial regulation periods; other modeled periods; single-volume confound regressors\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31813987-xvx5dLKXQhaK",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "TEMPORAL",
+     "description": "Analysis 31813987-xvx5dLKXQhaK: TEMPORAL\n  Contrast: TEMPORAL; negative-TIME [simple effect, within-group]\n  Result: multivariate\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: component loading (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: PLS discriminant analysis; general linear model; terms: distancing technique; individual distancing trial regulation periods; other modeled periods; single-volume confound regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31813987-VYxkkEme3Yon",
+     "table_id": "html-table-1",
+     "table_label": "html-table-1",
+     "table_caption": "",
+     "name": "SPATIAL > negative-VIEW",
+     "description": "Analysis 31813987-VYxkkEme3Yon: SPATIAL > negative-VIEW\n  Contrast: SPATIAL; negative-FAR > negative-VIEW [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Voxelwise FDR and clusterwise Monte Carlo simulations using AFNI 3dClustSim; q, FDR < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher level analyses; general linear model; terms: regulation period by trial type; cue; rating period; intertrial interval; failed-implementation regulation period; temporal derivatives (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 16 (Table html-table-1)",
+     "n_points": 16
+    },
+    {
+     "analysis_id": "31813987-2KsECmFZejSN",
+     "table_id": "html-table-1",
+     "table_label": "html-table-1",
+     "table_caption": "",
+     "name": "OBJECTIVE > negative-VIEW",
+     "description": "Analysis 31813987-2KsECmFZejSN: OBJECTIVE > negative-VIEW\n  Contrast: negative-OBJECTIVE > negative-VIEW [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Voxelwise FDR and clusterwise Monte Carlo simulations using AFNI 3dClustSim; q, FDR < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher level analyses; general linear model; terms: regulation period by trial type; cue; rating period; intertrial interval; failed-implementation regulation period; temporal derivatives (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 18 (Table html-table-1)",
+     "n_points": 18
+    },
+    {
+     "analysis_id": "31813987-YMbE7zr9iTsd",
+     "table_id": "html-table-1",
+     "table_label": "html-table-1",
+     "table_caption": "",
+     "name": "TEMPORAL > negative-VIEW",
+     "description": "Analysis 31813987-YMbE7zr9iTsd: TEMPORAL > negative-VIEW\n  Contrast: TEMPORAL; negative-TIME > negative-VIEW [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Voxelwise FDR and clusterwise Monte Carlo simulations using AFNI 3dClustSim; q, FDR < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher level analyses; general linear model; terms: regulation period by trial type; cue; rating period; intertrial interval; failed-implementation regulation period; temporal derivatives (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 14 (Table html-table-1)",
+     "n_points": 14
+    },
+    {
+     "analysis_id": "31813987-M9vqChh5snC7",
+     "table_id": "html-table-1",
+     "table_label": "html-table-1",
+     "table_caption": "",
+     "name": "3-way conjunction",
+     "description": "Analysis 31813987-M9vqChh5snC7: 3-way conjunction\n  Contrast: negative-FAR; negative-TIME; negative-OBJECTIVE > negative-VIEW [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Voxelwise FDR and clusterwise Monte Carlo simulations using AFNI 3dClustSim; q, FDR < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher level analyses; general linear model; terms: regulation period by trial type; cue; rating period; intertrial interval; failed-implementation regulation period; temporal derivatives (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 5 (Table html-table-1)",
+     "n_points": 5
+    }
+   ]
+  },
+  {
+   "pmid": "31884222",
+   "title": "Takotsubo syndrome: How the broken heart deals with negative emotions.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/31884222/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/31884222/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "31884222-JY3RvfF88QuN",
+     "table_id": "tbl0002",
+     "table_label": "tbl0002",
+     "table_caption": "",
+     "name": "Control subjects > Takotsubo patients",
+     "description": "Analysis 31884222-JY3RvfF88QuN: Control subjects > Takotsubo patients\n  Contrast: Control subjects; NegExpPic (healthy participants) > Takotsubo patients; PosExpPic (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE-corrected non-parametric permutation tests; p < 0.001; cluster extent 10; cluster-level\n  Regions: visual-emotional mask (defined by prior literature)\n  Task: Affective Picture Viewing Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures containing positive, negative, and neutral emotional content; White cue symbols: ∪, ∩, –, |; White fixation dot; instructions: The meaning of the symbols was explained to the subjects before the fMRI scanning session.\n  Participants: n = 48; patients and healthy participants; age mean 60.0; 55.36, sd 15.54; 15.77; 39 female, 0 male; InterTAK diagnostic criteria; Time between episode and MRI: 822.42 ± 817.63 days. HADS anxiety: 6.32 ± 4.09 (n=25); HADS depression: 3.44 ± 3.69 (n=25). Left ventricular ejection fraction: 45.46 ± 13.91% (n=26).; HADS anxiety: 3.27 ± 3.58 (n=22); HADS depression: 1.82 ± 2.44 (n=22).\n  Medical condition: primary: Tako-tsubo cardiomyopathy; Cardiovascular Disease; comorbid: coronary artery disorder; Coronary Artery Disease\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Between-subject random effects two-sample t-tests; First-level general linear model; terms: group; expectation condition; picture condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0002)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31884222-SmYVehrLKjAU",
+     "table_id": "tbl0003",
+     "table_label": "tbl0003",
+     "table_caption": "",
+     "name": "Control subjects > Takotsubo patients",
+     "description": "Analysis 31884222-SmYVehrLKjAU: Control subjects > Takotsubo patients\n  Contrast: Control subjects; NegExp (healthy participants) > Takotsubo patients; PosExp (patients) [interaction, between-group]\n  Result: multivariate\n  Model fit over: searchlight\n  Inference restricted to: region of interest\n  Thresholding: FWE-corrected non-parametric permutation tests; p < 0.001; cluster extent 10; cluster-level\n  Task: Affective Picture Viewing Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures containing positive, negative, and neutral emotional content; White cue symbols: ∪, ∩, –, |; White fixation dot; instructions: The meaning of the symbols was explained to the subjects before the fMRI scanning session.\n  Participants: n = 48; patients and healthy participants; age mean 60.0; 55.36, sd 15.54; 15.77; 39 female, 0 male; InterTAK diagnostic criteria; Time between episode and MRI: 822.42 ± 817.63 days. HADS anxiety: 6.32 ± 4.09 (n=25); HADS depression: 3.44 ± 3.69 (n=25). Left ventricular ejection fraction: 45.46 ± 13.91% (n=26).; HADS anxiety: 3.27 ± 3.58 (n=22); HADS depression: 1.82 ± 2.44 (n=22).\n  Medical condition: primary: Tako-tsubo cardiomyopathy; Cardiovascular Disease; comorbid: coronary artery disorder; Coronary Artery Disease\n  Measure: decoding performance (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Between-subject random effects two-sample t-tests; searchlight analysis; Separate GLM for each contrast of interest; terms: group; decoded condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0003)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31884222-yZY8ofeW4r2X",
+     "table_id": "tbl0003",
+     "table_label": "tbl0003",
+     "table_caption": "",
+     "name": "Control subjects > Takotsubo patients",
+     "description": "Analysis 31884222-yZY8ofeW4r2X: Control subjects > Takotsubo patients\n  Contrast: Control subjects; NegExpPic (healthy participants) > Takotsubo patients; NeutrExpPic (patients) [interaction, between-group]\n  Result: multivariate\n  Model fit over: searchlight\n  Inference restricted to: region of interest\n  Thresholding: FWE-corrected non-parametric permutation tests; p < 0.001; cluster extent 10; cluster-level\n  Task: Affective Picture Viewing Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures containing positive, negative, and neutral emotional content; White cue symbols: ∪, ∩, –, |; White fixation dot; instructions: The meaning of the symbols was explained to the subjects before the fMRI scanning session.\n  Participants: n = 48; patients and healthy participants; age mean 60.0; 55.36, sd 15.54; 15.77; 39 female, 0 male; InterTAK diagnostic criteria; Time between episode and MRI: 822.42 ± 817.63 days. HADS anxiety: 6.32 ± 4.09 (n=25); HADS depression: 3.44 ± 3.69 (n=25). Left ventricular ejection fraction: 45.46 ± 13.91% (n=26).; HADS anxiety: 3.27 ± 3.58 (n=22); HADS depression: 1.82 ± 2.44 (n=22).\n  Medical condition: primary: Tako-tsubo cardiomyopathy; Cardiovascular Disease; comorbid: coronary artery disorder; Coronary Artery Disease\n  Measure: decoding performance (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Between-subject random effects two-sample t-tests; searchlight analysis; Separate GLM for each contrast of interest; terms: group; decoded condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl0003)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "31884222-UrfmXuMrUi2s",
+     "table_id": "tbl0004",
+     "table_label": "tbl0004",
+     "table_caption": "",
+     "name": "Control subjects > Takotsubo patients",
+     "description": "Analysis 31884222-UrfmXuMrUi2s: Control subjects > Takotsubo patients\n  Contrast: Control subjects; NegExpPic (healthy participants) > Takotsubo patients; NeutrExpPic (patients) [interaction, between-group]\n  Model fit over: searchlight\n  Inference over: whole brain\n  Thresholding: FWE-corrected non-parametric permutation tests; p < 0.001; cluster extent 10; cluster-level\n  Task: Affective Picture Viewing Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures containing positive, negative, and neutral emotional content; White cue symbols: ∪, ∩, –, |; White fixation dot; instructions: The meaning of the symbols was explained to the subjects before the fMRI scanning session.\n  Participants: n = 48; patients and healthy participants; age mean 60.0; 55.36, sd 15.54; 15.77; 39 female, 0 male; InterTAK diagnostic criteria; Time between episode and MRI: 822.42 ± 817.63 days. HADS anxiety: 6.32 ± 4.09 (n=25); HADS depression: 3.44 ± 3.69 (n=25). Left ventricular ejection fraction: 45.46 ± 13.91% (n=26).; HADS anxiety: 3.27 ± 3.58 (n=22); HADS depression: 1.82 ± 2.44 (n=22).\n  Medical condition: primary: Tako-tsubo cardiomyopathy; Cardiovascular Disease; comorbid: coronary artery disorder; Coronary Artery Disease\n  Measure: decoding performance (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Between-subject random effects two-sample t-tests; searchlight analysis; Separate GLM for each contrast of interest; terms: group; decoded condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 7 (Table tbl0004)",
+     "n_points": 7
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "31813987": "0f77e47b63341606",
+  "31884222": "ee025e06e6aedbf3"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0134.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "31813987": "4d02ed1eeb50707e",
+  "31884222": "047abad8ad87f26f"
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0051",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0051.out.jsonl",
+ "items": [
+  {
+   "pmid": "23570916",
+   "title": "Evidence of successful modulation of brain activation and subjective experience during reappraisal of negative emotion in unmedicated depression.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/23570916/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/23570916/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "23570916-4JLL8ZjAkPUD",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "high confidence negative hits > negative misses, collapsed across groups",
+     "description": "Analysis 23570916-4JLL8ZjAkPUD: high confidence negative hits > negative misses, collapsed across groups\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23570916-BXgnFb9HNMS3",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "right amygdala ROI",
+     "description": "Analysis 23570916-BXgnFb9HNMS3: right amygdala ROI\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23570916-b9egPbNK3XuD",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Seed: rostral anterior cingulate",
+     "description": "Analysis 23570916-b9egPbNK3XuD: Seed: rostral anterior cingulate\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23570916-dGFaXLzfxprD",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Seed: left DLPFC",
+     "description": "Analysis 23570916-dGFaXLzfxprD: Seed: left DLPFC\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23570916-xUEHkcm6UrSo",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Seed: right amygdala",
+     "description": "Analysis 23570916-xUEHkcm6UrSo: Seed: right amygdala\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23570916-mDaFksvRXkFB",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative correlation with BDI scores in the MDD group: negative/real > negative/photo",
+     "description": "Analysis 23570916-mDaFksvRXkFB: negative correlation with BDI scores in the MDD group: negative/real > negative/photo\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "23570916-qhjcECD3YHMU",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation between [negative/real—negative/photo] contrast and [negative/photo—negative/real] valence rating difference scores, across groups",
+     "description": "Analysis 23570916-qhjcECD3YHMU: positive correlation between [negative/real—negative/photo] contrast and [negative/photo—negative/real] valence rating difference scores, across groups\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23570916-Zmpgk4eD94ef",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Main effect of reappraisal condition",
+     "description": "Analysis 23570916-Zmpgk4eD94ef: Main effect of reappraisal condition\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian Random Fields; p < 0.005; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Three sets of 144 pictures, 72 negative and 72 neutral per set; Negative pictures from IAPS and the Internet depicting threatening animals, violence, drug use, accidents, painful medical procedures, poverty, and old age; Neutral pictures depicting mundane activities; REAL, LOOK, and PHOTO cue words; Self-assessment manikins on a five-level v...\n  Participants: n = 36; patients and healthy participants; age mean 34.42; 31.0, sd 14.93; 8.2; 19 female, 17 male; DSM-IV-TR; Structured Clinical Interview for DSM-IV-TR Axis I Disorders, Patient Edition; BDI-II: 1.63 (2.34) at MRI and 1.18 (2.65) at memory testing.; Number of MDEs 2.33 (1.56); age at first MDE 18.58 (7.65). Four participants had comorbid anxiety and one binge eating disorder. Two attended psych...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; social phobia; Social Phobia; panic disorder; Panic Disorder (+3 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group × Reappraisal Condition ANOVA; general linear model; terms: Group; Reappraisal Condition; run-to-run fluctuations in mean image intensity\n  Coordinate space: MNI152\n  Reported peaks: 6 (Table t0010)",
+     "n_points": 6
+    }
+   ]
+  },
+  {
+   "pmid": "23590840",
+   "title": "Fronto-limbic function in unaffected offspring at familial risk for bipolar disorder during an emotional working memory paradigm.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/23590840/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/23590840/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "23590840-os6vsS6WEkf7",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "group x emotion interaction",
+     "description": "Analysis 23590840-os6vsS6WEkf7: group x emotion interaction\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "23590840-c6x6NraHVmvV",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HBO < HC",
+     "description": "Analysis 23590840-c6x6NraHVmvV: HBO < HC\n  Contrast: HC; 2-back (healthy participants) > HBO; 0-back (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim family-wise error correction; cluster extent 26; cluster-level\n  Regions: bilateral VLPFC (BA 45/47) (defined by atlas)\n  Task: N-Back Task; design: block; stimuli: Letters; Gray-scaled NimStim faces of ten male and ten female actors, cropped, normalized for size and luminance, and aligned by the eyes; instructions: Attend to the letter while ignoring the faces; respond to M in 0-back and to a match two trials previously in 2-back.\n  Participants: n = 31; healthy participants; age mean 14.2; 13.8, sd 2.3; 2.7; 18 female, 13 male; DSM-IV; Schedule for Affective Disorders and Schizophrenia for School Aged Children – Present and Lifetime Version (KSADS-PL); Stony Brook Symptom Inventory; Structural Clinical Interview for DSM-IV (SCID I); Mean parent-report MFQ-L 3.0 (SD 3.1), below the clinical cutoff of 26; mean CALS 3.5 (SD 5.0).; Mean paren...\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding assessor blind\n  Model: Independent t-tests of 2-back no distracter > 0-back no distracter; general linear model (GLM); terms: group; memory condition; emotional distracter; six movement parameter vectors; drift terms\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23590840-GHb24NovFohw",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HBO > HC: right amygdala modulation by VLPFC",
+     "description": "Analysis 23590840-GHb24NovFohw: HBO > HC: right amygdala modulation by VLPFC\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23590840-HX29LmNta453",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HBO < HC: left amygdala seed",
+     "description": "Analysis 23590840-HX29LmNta453: HBO < HC: left amygdala seed\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23590840-KGLfMqnuQ6nf",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HBO < HC: right VLPFC seed",
+     "description": "Analysis 23590840-KGLfMqnuQ6nf: HBO < HC: right VLPFC seed\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23590840-MfhiMQXACTd4",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "group × emotion interaction",
+     "description": "Analysis 23590840-MfhiMQXACTd4: group × emotion interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23590840-YP3htJXdzFX4",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "group × emotion interaction",
+     "description": "Analysis 23590840-YP3htJXdzFX4: group × emotion interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23590840-H56iyYu7wGUN",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HBO < HC: positive functional connectivity between right VLPFC seed and right amygdala",
+     "description": "Analysis 23590840-H56iyYu7wGUN: HBO < HC: positive functional connectivity between right VLPFC seed and right amygdala\n  Contrast: HC (healthy participants) > HBO (healthy participants) [contrast, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions right VLPFC seed; target regions bilateral amygdalae; DLPFC (BA 9/46)\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim family-wise error correction; p < 0.001; cluster-level\n  Regions: bilateral amygdalae; DLPFC (BA 9/46); right VLPFC seed (defined by atlas; same study analysis)\n  Task: N-Back Task; design: block; stimuli: Letters; Gray-scaled NimStim faces of ten male and ten female actors, cropped, normalized for size and luminance, and aligned by the eyes; instructions: Attend to the letter while ignoring the faces; respond to M in 0-back and to a match two trials previously in 2-back.\n  Participants: n = 31; healthy participants; age mean 14.2; 13.8, sd 2.3; 2.7; 18 female, 13 male; DSM-IV; Schedule for Affective Disorders and Schizophrenia for School Aged Children – Present and Lifetime Version (KSADS-PL); Stony Brook Symptom Inventory; Structural Clinical Interview for DSM-IV (SCID I); Mean parent-report MFQ-L 3.0 (SD 3.1), below the clinical cutoff of 26; mean CALS 3.5 (SD 5.0).; Mean paren...\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding assessor blind\n  Model: independent t-test; psychophysiological interaction (PPI) analysis; terms: group; VLPFC time series; fearful emotion condition effect; fearful PPI regressor\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23590840-R7967Rn3HMYL",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HBO < HC: positive functional connectivity between right VLPFC seed and left amygdala",
+     "description": "Analysis 23590840-R7967Rn3HMYL: HBO < HC: positive functional connectivity between right VLPFC seed and left amygdala\n  Contrast: HC (healthy participants) > HBO (healthy participants) [contrast, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions right VLPFC seed; target regions bilateral amygdalae; DLPFC (BA 9/46)\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim family-wise error correction; p < 0.001; cluster-level\n  Regions: bilateral amygdalae; DLPFC (BA 9/46); right VLPFC seed (defined by atlas; same study analysis)\n  Task: N-Back Task; design: block; stimuli: Letters; Gray-scaled NimStim faces of ten male and ten female actors, cropped, normalized for size and luminance, and aligned by the eyes; instructions: Attend to the letter while ignoring the faces; respond to M in 0-back and to a match two trials previously in 2-back.\n  Participants: n = 31; healthy participants; age mean 14.2; 13.8, sd 2.3; 2.7; 18 female, 13 male; DSM-IV; Schedule for Affective Disorders and Schizophrenia for School Aged Children – Present and Lifetime Version (KSADS-PL); Stony Brook Symptom Inventory; Structural Clinical Interview for DSM-IV (SCID I); Mean parent-report MFQ-L 3.0 (SD 3.1), below the clinical cutoff of 26; mean CALS 3.5 (SD 5.0).; Mean paren...\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding assessor blind\n  Model: independent t-test; psychophysiological interaction (PPI) analysis; terms: group; VLPFC time series; happy emotion condition effect; happy PPI regressor\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23590840-vPkvNPaWXNV9",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HBO < HC: positive functional connectivity between right VLPFC seed and left dorsolateral prefrontal cortex",
+     "description": "Analysis 23590840-vPkvNPaWXNV9: HBO < HC: positive functional connectivity between right VLPFC seed and left dorsolateral prefrontal cortex\n  Contrast: HC (healthy participants) > HBO (healthy participants) [contrast, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions right VLPFC seed; target regions bilateral amygdalae; DLPFC (BA 9/46)\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim family-wise error correction; p < 0.001; cluster-level\n  Regions: bilateral amygdalae; DLPFC (BA 9/46); right VLPFC seed (defined by atlas; same study analysis)\n  Task: N-Back Task; design: block; stimuli: Letters; Gray-scaled NimStim faces of ten male and ten female actors, cropped, normalized for size and luminance, and aligned by the eyes; instructions: Attend to the letter while ignoring the faces; respond to M in 0-back and to a match two trials previously in 2-back.\n  Participants: n = 31; healthy participants; age mean 14.2; 13.8, sd 2.3; 2.7; 18 female, 13 male; DSM-IV; Schedule for Affective Disorders and Schizophrenia for School Aged Children – Present and Lifetime Version (KSADS-PL); Stony Brook Symptom Inventory; Structural Clinical Interview for DSM-IV (SCID I); Mean parent-report MFQ-L 3.0 (SD 3.1), below the clinical cutoff of 26; mean CALS 3.5 (SD 5.0).; Mean paren...\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding assessor blind\n  Model: independent t-test; psychophysiological interaction (PPI) analysis; terms: group; VLPFC time series; happy emotion condition effect; happy PPI regressor\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "23570916": "6f66a69811cd6044",
+  "23590840": "936fa03bbe08c684"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0051.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "23570916": "b05df34cf669d67f",
+  "23590840": "9e7bc1825f5f08a5"
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0050",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0050.out.jsonl",
+ "items": [
+  {
+   "pmid": "23565239",
+   "title": "Suppressing emotions impairs subsequent stroop performance and reduces prefrontal brain activation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/23565239/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/23565239/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "23565239-p3n8swpLY8t8",
+     "table_id": "pone-0060385-t001",
+     "table_label": "pone-0060385-t001",
+     "table_caption": "",
+     "name": "Analysis I: incongruent vs. congruent trials",
+     "description": "Analysis 23565239-p3n8swpLY8t8: Analysis I: incongruent vs. congruent trials\n  Contrast: Picture-viewing: Suppression>control; Picture-viewing; negative pictures; neutral; incongruent > Picture-viewing: Suppression>control; Stroop; congruent; incongruent; neutral [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim Monte Carlo simulation; p, uncorrected < 0.001; cluster extent 8; cluster-level\n  Regions: prefrontal search volume (defined by functional localizer)\n  Task: Emotion Regulation Task; Stroop Color-Word Task; design: block; event related; stimuli: 24 neutral and 24 negative pictures from the International Affective Picture System; Color words in blue, red, or yellow ink; XXX in blue, red, or yellow ink; instructions: Suppression group: suppress all emotions elicited by the pictures and control facial reactions. Control group: it was okay to allow emotion...\n  Participants: n = 39; 39 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: factorial model; general linear model; terms: experimental group; type of task; picture category; arousal button presses; picture-viewing movement parameters; Stroop trial type (+3 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table pone-0060385-t001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23565239-6VmVKdaECpQk",
+     "table_id": "pone-0060385-t001",
+     "table_label": "pone-0060385-t001",
+     "table_caption": "",
+     "name": "Analysis II: incongruent vs. neutral trials",
+     "description": "Analysis 23565239-6VmVKdaECpQk: Analysis II: incongruent vs. neutral trials\n  Contrast: Picture-viewing: Suppression>control; Picture-viewing; negative pictures; neutral; incongruent > Picture-viewing: Suppression>control; Stroop; congruent; incongruent; neutral [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim Monte Carlo simulation; p, uncorrected < 0.001; cluster extent 8; cluster-level\n  Regions: prefrontal search volume (defined by functional localizer)\n  Task: Emotion Regulation Task; Stroop Color-Word Task; design: block; event related; stimuli: 24 neutral and 24 negative pictures from the International Affective Picture System; Color words in blue, red, or yellow ink; XXX in blue, red, or yellow ink; instructions: Suppression group: suppress all emotions elicited by the pictures and control facial reactions. Control group: it was okay to allow emotion...\n  Participants: n = 39; 39 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: factorial model; general linear model; terms: experimental group; type of task; picture category; arousal button presses; picture-viewing movement parameters; Stroop trial type (+3 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table pone-0060385-t001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23565239-7UMnQ6xBGA9x",
+     "table_id": "pone-0060385-t002",
+     "table_label": "pone-0060385-t002",
+     "table_caption": "",
+     "name": "Analysis IAPS task: negative vs. neutral pictures — Suppression>control",
+     "description": "Analysis 23565239-7UMnQ6xBGA9x: Analysis IAPS task: negative vs. neutral pictures — Suppression>control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table pone-0060385-t002)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23565239-NjyzMN2fXbEM",
+     "table_id": "pone-0060385-t002",
+     "table_label": "pone-0060385-t002",
+     "table_caption": "",
+     "name": "Analysis Stroop II: incongruent vs. neutral trials — Inverse contrast",
+     "description": "Analysis 23565239-NjyzMN2fXbEM: Analysis Stroop II: incongruent vs. neutral trials — Inverse contrast\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table pone-0060385-t002)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "23565239-nixb83JaxKiD",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "incongruent > congruent",
+     "description": "Analysis 23565239-nixb83JaxKiD: incongruent > congruent\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "23565239-8WjDeyYnmXLY",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "suppression group > Stroop task ROIs",
+     "description": "Analysis 23565239-8WjDeyYnmXLY: suppression group > Stroop task ROIs\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "23565239-nYh3S2GZifR7",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "suppression > control",
+     "description": "Analysis 23565239-nYh3S2GZifR7: suppression > control\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    }
+   ]
+  },
+  {
+   "pmid": "23567923",
+   "title": "Cognitive regulation of food craving: effects of three cognitive reappraisal strategies on neural response to palatable foods.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/23567923/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/23567923/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "23567923-YysgHtVsrKg2",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Costs of eating > imagine eating",
+     "description": "Analysis 23567923-YysgHtVsrKg2: Costs of eating > imagine eating\n  Contrast: costs of eating > imagine eating [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3DClustSim; p < 0.001; cluster extent 19; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 128 food pictures rated for appetizingness; 20 most appetizing and 20 least appetizing food images selected individually; Fruits, discretionary foods, grains, dairy, fats and oils, vegetables, mixed dishes, and protein; instructions: Follow the instruction to imagine eating, consider costs of eating, consider benefits of not eating, or suppr...\n  Participants: n = 21; patients; age mean 15.2, sd 1.18; 13 female, 8 male; Centers for Disease Control BMI-for-age growth chart; BMI; Schedule for Affective Disorders and Schizophrenia for School Age Children – Epidemiologic Version (K-SADS-E); Mean BMI 27.9 ± 5.16. Weight-group counts conflict: prose reports 7 obese, 9 overweight and 5 lean; Table 1 reports 9 obese, 7 overweight and 5 lean.\n  Medical condition: comorbid: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample random effects t-tests; general linear models; terms: instruction\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "23567923-M6efxVYDjJDT",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Imagine eating > costs of eating",
+     "description": "Analysis 23567923-M6efxVYDjJDT: Imagine eating > costs of eating\n  Contrast: imagine eating > costs of eating [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3DClustSim; p < 0.001; cluster extent 19; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 128 food pictures rated for appetizingness; 20 most appetizing and 20 least appetizing food images selected individually; Fruits, discretionary foods, grains, dairy, fats and oils, vegetables, mixed dishes, and protein; instructions: Follow the instruction to imagine eating, consider costs of eating, consider benefits of not eating, or suppr...\n  Participants: n = 21; patients; age mean 15.2, sd 1.18; 13 female, 8 male; Centers for Disease Control BMI-for-age growth chart; BMI; Schedule for Affective Disorders and Schizophrenia for School Age Children – Epidemiologic Version (K-SADS-E); Mean BMI 27.9 ± 5.16. Weight-group counts conflict: prose reports 7 obese, 9 overweight and 5 lean; Table 1 reports 9 obese, 7 overweight and 5 lean.\n  Medical condition: comorbid: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample random effects t-tests; general linear models; terms: instruction\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23567923-rSRRZSb8wAfS",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Benefits of not eating > imagine eating",
+     "description": "Analysis 23567923-rSRRZSb8wAfS: Benefits of not eating > imagine eating\n  Contrast: benefits of not eating > imagine eating [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3DClustSim; p < 0.001; cluster extent 19; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 128 food pictures rated for appetizingness; 20 most appetizing and 20 least appetizing food images selected individually; Fruits, discretionary foods, grains, dairy, fats and oils, vegetables, mixed dishes, and protein; instructions: Follow the instruction to imagine eating, consider costs of eating, consider benefits of not eating, or suppr...\n  Participants: n = 21; patients; age mean 15.2, sd 1.18; 13 female, 8 male; Centers for Disease Control BMI-for-age growth chart; BMI; Schedule for Affective Disorders and Schizophrenia for School Age Children – Epidemiologic Version (K-SADS-E); Mean BMI 27.9 ± 5.16. Weight-group counts conflict: prose reports 7 obese, 9 overweight and 5 lean; Table 1 reports 9 obese, 7 overweight and 5 lean.\n  Medical condition: comorbid: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample random effects t-tests; general linear models; terms: instruction\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "23567923-4F2nCCRr487s",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Imagine eating > benefits of not eating",
+     "description": "Analysis 23567923-4F2nCCRr487s: Imagine eating > benefits of not eating\n  Contrast: imagine eating > benefits of not eating [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3DClustSim; p < 0.001; cluster extent 19; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 128 food pictures rated for appetizingness; 20 most appetizing and 20 least appetizing food images selected individually; Fruits, discretionary foods, grains, dairy, fats and oils, vegetables, mixed dishes, and protein; instructions: Follow the instruction to imagine eating, consider costs of eating, consider benefits of not eating, or suppr...\n  Participants: n = 21; patients; age mean 15.2, sd 1.18; 13 female, 8 male; Centers for Disease Control BMI-for-age growth chart; BMI; Schedule for Affective Disorders and Schizophrenia for School Age Children – Epidemiologic Version (K-SADS-E); Mean BMI 27.9 ± 5.16. Weight-group counts conflict: prose reports 7 obese, 9 overweight and 5 lean; Table 1 reports 9 obese, 7 overweight and 5 lean.\n  Medical condition: comorbid: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample random effects t-tests; general linear models; terms: instruction\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "23567923-BdjcV2YbgHJK",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Suppress craving > imagine eating",
+     "description": "Analysis 23567923-BdjcV2YbgHJK: Suppress craving > imagine eating\n  Contrast: suppress craving > imagine eating [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3DClustSim; p < 0.001; cluster extent 19; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 128 food pictures rated for appetizingness; 20 most appetizing and 20 least appetizing food images selected individually; Fruits, discretionary foods, grains, dairy, fats and oils, vegetables, mixed dishes, and protein; instructions: Follow the instruction to imagine eating, consider costs of eating, consider benefits of not eating, or suppr...\n  Participants: n = 21; patients; age mean 15.2, sd 1.18; 13 female, 8 male; Centers for Disease Control BMI-for-age growth chart; BMI; Schedule for Affective Disorders and Schizophrenia for School Age Children – Epidemiologic Version (K-SADS-E); Mean BMI 27.9 ± 5.16. Weight-group counts conflict: prose reports 7 obese, 9 overweight and 5 lean; Table 1 reports 9 obese, 7 overweight and 5 lean.\n  Medical condition: comorbid: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample random effects t-tests; general linear models; terms: instruction\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23567923-ftuGJBmww8kr",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Imagine eating > suppress craving",
+     "description": "Analysis 23567923-ftuGJBmww8kr: Imagine eating > suppress craving\n  Contrast: imagine eating > suppress craving [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3DClustSim; p < 0.001; cluster extent 19; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 128 food pictures rated for appetizingness; 20 most appetizing and 20 least appetizing food images selected individually; Fruits, discretionary foods, grains, dairy, fats and oils, vegetables, mixed dishes, and protein; instructions: Follow the instruction to imagine eating, consider costs of eating, consider benefits of not eating, or suppr...\n  Participants: n = 21; patients; age mean 15.2, sd 1.18; 13 female, 8 male; Centers for Disease Control BMI-for-age growth chart; BMI; Schedule for Affective Disorders and Schizophrenia for School Age Children – Epidemiologic Version (K-SADS-E); Mean BMI 27.9 ± 5.16. Weight-group counts conflict: prose reports 7 obese, 9 overweight and 5 lean; Table 1 reports 9 obese, 7 overweight and 5 lean.\n  Medical condition: comorbid: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample random effects t-tests; general linear models; terms: instruction\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23567923-LxsQHo9mAb68",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Costs of eating > suppress craving",
+     "description": "Analysis 23567923-LxsQHo9mAb68: Costs of eating > suppress craving\n  Contrast: costs of eating > suppress craving [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3DClustSim; p < 0.001; cluster extent 19; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 128 food pictures rated for appetizingness; 20 most appetizing and 20 least appetizing food images selected individually; Fruits, discretionary foods, grains, dairy, fats and oils, vegetables, mixed dishes, and protein; instructions: Follow the instruction to imagine eating, consider costs of eating, consider benefits of not eating, or suppr...\n  Participants: n = 21; patients; age mean 15.2, sd 1.18; 13 female, 8 male; Centers for Disease Control BMI-for-age growth chart; BMI; Schedule for Affective Disorders and Schizophrenia for School Age Children – Epidemiologic Version (K-SADS-E); Mean BMI 27.9 ± 5.16. Weight-group counts conflict: prose reports 7 obese, 9 overweight and 5 lean; Table 1 reports 9 obese, 7 overweight and 5 lean.\n  Medical condition: comorbid: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample random effects t-tests; general linear models; terms: instruction\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23567923-YhjBaYkDCnqV",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Future benefits of not eating > suppress craving",
+     "description": "Analysis 23567923-YhjBaYkDCnqV: Future benefits of not eating > suppress craving\n  Contrast: Future benefits of not eating; benefits of not eating > suppress craving [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3DClustSim; p < 0.001; cluster extent 19; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 128 food pictures rated for appetizingness; 20 most appetizing and 20 least appetizing food images selected individually; Fruits, discretionary foods, grains, dairy, fats and oils, vegetables, mixed dishes, and protein; instructions: Follow the instruction to imagine eating, consider costs of eating, consider benefits of not eating, or suppr...\n  Participants: n = 21; patients; age mean 15.2, sd 1.18; 13 female, 8 male; Centers for Disease Control BMI-for-age growth chart; BMI; Schedule for Affective Disorders and Schizophrenia for School Age Children – Epidemiologic Version (K-SADS-E); Mean BMI 27.9 ± 5.16. Weight-group counts conflict: prose reports 7 obese, 9 overweight and 5 lean; Table 1 reports 9 obese, 7 overweight and 5 lean.\n  Medical condition: comorbid: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample random effects t-tests; general linear models; terms: instruction\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23567923-woxid8pbDL5Q",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Suppress craving > benefits of not eating",
+     "description": "Analysis 23567923-woxid8pbDL5Q: Suppress craving > benefits of not eating\n  Contrast: suppress craving > benefits of not eating [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3DClustSim; p < 0.001; cluster extent 19; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 128 food pictures rated for appetizingness; 20 most appetizing and 20 least appetizing food images selected individually; Fruits, discretionary foods, grains, dairy, fats and oils, vegetables, mixed dishes, and protein; instructions: Follow the instruction to imagine eating, consider costs of eating, consider benefits of not eating, or suppr...\n  Participants: n = 21; patients; age mean 15.2, sd 1.18; 13 female, 8 male; Centers for Disease Control BMI-for-age growth chart; BMI; Schedule for Affective Disorders and Schizophrenia for School Age Children – Epidemiologic Version (K-SADS-E); Mean BMI 27.9 ± 5.16. Weight-group counts conflict: prose reports 7 obese, 9 overweight and 5 lean; Table 1 reports 9 obese, 7 overweight and 5 lean.\n  Medical condition: comorbid: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample random effects t-tests; general linear models; terms: instruction\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t2)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "23565239": "114fa7f9cf2288ed",
+  "23567923": "e9b8db7fadce517b"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0050.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "23565239": "e62a9433e8c0a39a",
+  "23567923": "a0b87b811b8d1a1c"
+ }
+}

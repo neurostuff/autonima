@@ -1,0 +1,272 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0186",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0186.out.jsonl",
+ "items": [
+  {
+   "pmid": "38263400",
+   "title": "Neural correlates of automatic emotion regulation and their association with suicidal ideation in adolescents during the first 90-days of residential care.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/38263400/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/38263400/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "38263400-eW8jkdyFCNaf",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "group x condition interaction: adolescents with SI > adolescents without SI, incongruent > view",
+     "description": "Analysis 38263400-eW8jkdyFCNaf: group x condition interaction: adolescents with SI > adolescents without SI, incongruent > view\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "38263400-EyEtWdG5tnbH",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Valence",
+     "description": "Analysis 38263400-EyEtWdG5tnbH: Valence\n  No features were extracted for this analysis.\n  Reported peaks: 13 (Table s1-table-002)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "38263400-MJeB5mpJoirP",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Task",
+     "description": "Analysis 38263400-MJeB5mpJoirP: Task\n  No features were extracted for this analysis.\n  Reported peaks: 17 (Table s1-table-002)",
+     "n_points": 17
+    },
+    {
+     "analysis_id": "38263400-zknT6MjQqGWK",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "SI-by-Condition-by-Valence",
+     "description": "Analysis 38263400-zknT6MjQqGWK: SI-by-Condition-by-Valence\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table s1-table-003)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "38263400-5qmCTWyxjbBs",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "SI-by-Condition",
+     "description": "Analysis 38263400-5qmCTWyxjbBs: SI-by-Condition\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-003)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "38263400-BLVedVfhNZbn",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "SI-by-Condition-by-Valence",
+     "description": "Analysis 38263400-BLVedVfhNZbn: SI-by-Condition-by-Valence\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-004)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "38263400-Ft9xWykA4hae",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "SI-by-Condition",
+     "description": "Analysis 38263400-Ft9xWykA4hae: SI-by-Condition\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-004)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "38263400-WqVmxbxb4Wwp",
+     "table_id": "s1-table-005",
+     "table_label": "s1-table-005",
+     "table_caption": "",
+     "name": "SI-by-Condition-by-Valence",
+     "description": "Analysis 38263400-WqVmxbxb4Wwp: SI-by-Condition-by-Valence\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-005)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "38263400-h3vaJVQS7mKg",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Group-by-Condition-by-Valence",
+     "description": "Analysis 38263400-h3vaJVQS7mKg: Group-by-Condition-by-Valence\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim Monte Carlo spatial clustering with autocorrelation function (-acf); p < 0.001; cluster extent 19; cluster-level\n  Task: Stroop Color-Word Task; design: event related; stimuli: Arabic numerals; 16 negative, 16 neutral, and 16 positive images from the International Affective Picture System; Fixation points; instructions: On congruent/incongruent trials, respond via button press according to the number of numerals (3, 4, 5, or 6) in the numerical display.\n  Participants: n = 111; patients; age mean 15.97; 16.23, sd 1.42; 1.43; 32 female, 79 male; psychiatric interviews; SI episodes: mean 2.76, SD 2.69, range 1–14. MDD 6/31; GAD 12/31; CD 16/31; ADHD 23/31. No suicide attempts during the study period.; SI episodes: 0. MDD 12/80; GAD 22/80; CD 52/80; ADHD 54/80.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; generalized anxiety disorder; conduct disorder; Conduct Disorders; attention deficit-hyperactivity disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding assessor blind\n  Model: 2 (Group)-by-3 (Condition)-by-3 (Valence) repeated measures ANOVA; GLM fitting; terms: Group; Condition; Valence; missed/incorrect; six motion regressors; baseline drift\n  Coordinate space: Tournoux and Talairach standard brain template (TT_N27)\n  Reported peaks: 2 (Table tab2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "38263400-XKFQRGKYAxiX",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Group-by-Condition",
+     "description": "Analysis 38263400-XKFQRGKYAxiX: Group-by-Condition\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim Monte Carlo spatial clustering with autocorrelation function (-acf); p < 0.001; cluster extent 19; cluster-level\n  Task: Stroop Color-Word Task; design: event related; stimuli: Arabic numerals; 16 negative, 16 neutral, and 16 positive images from the International Affective Picture System; Fixation points; instructions: On congruent/incongruent trials, respond via button press according to the number of numerals (3, 4, 5, or 6) in the numerical display.\n  Participants: n = 111; patients; age mean 15.97; 16.23, sd 1.42; 1.43; 32 female, 79 male; psychiatric interviews; SI episodes: mean 2.76, SD 2.69, range 1–14. MDD 6/31; GAD 12/31; CD 16/31; ADHD 23/31. No suicide attempts during the study period.; SI episodes: 0. MDD 12/80; GAD 22/80; CD 52/80; ADHD 54/80.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; generalized anxiety disorder; conduct disorder; Conduct Disorders; attention deficit-hyperactivity disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding assessor blind\n  Model: 2 (Group)-by-3 (Condition)-by-3 (Valence) repeated measures ANOVA; GLM fitting; terms: Group; Condition; Valence; missed/incorrect; six motion regressors; baseline drift\n  Coordinate space: Tournoux and Talairach standard brain template (TT_N27)\n  Reported peaks: 4 (Table tab2)",
+     "n_points": 4
+    }
+   ]
+  },
+  {
+   "pmid": "38375106",
+   "title": "Neuronal correlates of intensification and acceptance of symptoms during exposure therapy in patients with obsessive-compulsive disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/38375106/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/38375106/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "38375106-zvujaykNr88N",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "ACS: T1 vs T2 (OCD-related pictures vs neutral pictures)",
+     "description": "Analysis 38375106-zvujaykNr88N: ACS: T1 vs T2 (OCD-related pictures vs neutral pictures)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "38375106-JoDymiB8qCMH",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "ACS > INS, OCD-related pictures vs neutral pictures, T2",
+     "description": "Analysis 38375106-JoDymiB8qCMH: ACS > INS, OCD-related pictures vs neutral pictures, T2\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "38375106-Sx7DMNeVTCYJ",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "ACS > neutral",
+     "description": "Analysis 38375106-Sx7DMNeVTCYJ: ACS > neutral\n  Contrast: ACS; OCD-related pictures > INS; neutral pictures [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Bonferroni; cluster extent 4; voxel-level\n  Task: emotion; design: block; stimuli: 32 individual symptom-triggering images; 32 neutral images from the International Affective Picture System (IAPS); instructions: Acceptance: I accept all of my current sensations, feelings, and thoughts. I am able to endure my condition. There is no need to change or control my feelings and thoughts. It's okay to react emotionally like I do right now. Intensificati...\n  Participants: n = 21; patients; age mean 34.7, sd 10.87; 16 female, 7 male; DSM-IV; ICD10: F42.1/F42.2; German version of the Structured Clinical Interview for DSM-IV; Six patients had comorbid anxiety disorder, seven comorbid depression, and one another comorbid diagnosis. Inpatient stay lasted 2–3 months.\n  Medical condition: comorbid: anxiety disorder; depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: general linear model (GLM); terms: strategy; pictures; measurement occasion\n  Coordinate space: Talairach\n  Reported peaks: 18 (Table t5)",
+     "n_points": 18
+    },
+    {
+     "analysis_id": "38375106-5SD2hF7qjUV3",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "ACS<neutral",
+     "description": "Analysis 38375106-5SD2hF7qjUV3: ACS<neutral\n  Contrast: ACS; neutral pictures > INS; OCD-related pictures [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Bonferroni; cluster extent 4; voxel-level\n  Task: emotion; design: block; stimuli: 32 individual symptom-triggering images; 32 neutral images from the International Affective Picture System (IAPS); instructions: Acceptance: I accept all of my current sensations, feelings, and thoughts. I am able to endure my condition. There is no need to change or control my feelings and thoughts. It's okay to react emotionally like I do right now. Intensificati...\n  Participants: n = 21; patients; age mean 34.7, sd 10.87; 16 female, 7 male; DSM-IV; ICD10: F42.1/F42.2; German version of the Structured Clinical Interview for DSM-IV; Six patients had comorbid anxiety disorder, seven comorbid depression, and one another comorbid diagnosis. Inpatient stay lasted 2–3 months.\n  Medical condition: comorbid: anxiety disorder; depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: general linear model (GLM); terms: strategy; pictures; measurement occasion\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table t5)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "38375106-9KT6MHqaU5RU",
+     "table_id": "t6",
+     "table_label": "t6",
+     "table_caption": "",
+     "name": "INS > neutral",
+     "description": "Analysis 38375106-9KT6MHqaU5RU: INS > neutral\n  Contrast: ACS; OCD-related pictures > INS; neutral pictures [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Bonferroni; cluster extent 4; voxel-level\n  Task: emotion; design: block; stimuli: 32 individual symptom-triggering images; 32 neutral images from the International Affective Picture System (IAPS); instructions: Acceptance: I accept all of my current sensations, feelings, and thoughts. I am able to endure my condition. There is no need to change or control my feelings and thoughts. It's okay to react emotionally like I do right now. Intensificati...\n  Participants: n = 21; patients; age mean 34.7, sd 10.87; 16 female, 7 male; DSM-IV; ICD10: F42.1/F42.2; German version of the Structured Clinical Interview for DSM-IV; Six patients had comorbid anxiety disorder, seven comorbid depression, and one another comorbid diagnosis. Inpatient stay lasted 2–3 months.\n  Medical condition: comorbid: anxiety disorder; depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: general linear model (GLM); terms: strategy; pictures; measurement occasion\n  Coordinate space: Talairach\n  Reported peaks: 25 (Table t6)",
+     "n_points": 25
+    },
+    {
+     "analysis_id": "38375106-PNvWwcwNibL3",
+     "table_id": "t6",
+     "table_label": "t6",
+     "table_caption": "",
+     "name": "INS<neutral",
+     "description": "Analysis 38375106-PNvWwcwNibL3: INS<neutral\n  Contrast: ACS; neutral pictures > INS; OCD-related pictures [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Bonferroni; cluster extent 4; voxel-level\n  Task: emotion; design: block; stimuli: 32 individual symptom-triggering images; 32 neutral images from the International Affective Picture System (IAPS); instructions: Acceptance: I accept all of my current sensations, feelings, and thoughts. I am able to endure my condition. There is no need to change or control my feelings and thoughts. It's okay to react emotionally like I do right now. Intensificati...\n  Participants: n = 21; patients; age mean 34.7, sd 10.87; 16 female, 7 male; DSM-IV; ICD10: F42.1/F42.2; German version of the Structured Clinical Interview for DSM-IV; Six patients had comorbid anxiety disorder, seven comorbid depression, and one another comorbid diagnosis. Inpatient stay lasted 2–3 months.\n  Medical condition: comorbid: anxiety disorder; depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: general linear model (GLM); terms: strategy; pictures; measurement occasion\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t6)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "38375106-nzgbYD2Qerg5",
+     "table_id": "t7",
+     "table_label": "t7",
+     "table_caption": "",
+     "name": "T2 > T1",
+     "description": "Analysis 38375106-nzgbYD2Qerg5: T2 > T1\n  Contrast: ACS; OCD-related pictures; T2 > INS; neutral pictures; T1 [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Bonferroni; cluster extent 4; voxel-level\n  Task: emotion; design: block; stimuli: 32 individual symptom-triggering images; 32 neutral images from the International Affective Picture System (IAPS); instructions: Acceptance: I accept all of my current sensations, feelings, and thoughts. I am able to endure my condition. There is no need to change or control my feelings and thoughts. It's okay to react emotionally like I do right now. Intensificati...\n  Participants: n = 14; patients; age mean 34.7, sd 10.87; 16 female, 7 male; DSM-IV; ICD10: F42.1/F42.2; German version of the Structured Clinical Interview for DSM-IV; Six patients had comorbid anxiety disorder, seven comorbid depression, and one another comorbid diagnosis. Inpatient stay lasted 2–3 months.\n  Medical condition: comorbid: anxiety disorder; depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: general linear model (GLM); terms: strategy; pictures; measurement occasion\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table t7)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "38375106-m5jkMZmVhR6v",
+     "table_id": "t7",
+     "table_label": "t7",
+     "table_caption": "",
+     "name": "T1 > T2",
+     "description": "Analysis 38375106-m5jkMZmVhR6v: T1 > T2\n  Contrast: ACS; OCD-related pictures; T1 > INS; neutral pictures; T2 [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Bonferroni; cluster extent 4; voxel-level\n  Task: emotion; design: block; stimuli: 32 individual symptom-triggering images; 32 neutral images from the International Affective Picture System (IAPS); instructions: Acceptance: I accept all of my current sensations, feelings, and thoughts. I am able to endure my condition. There is no need to change or control my feelings and thoughts. It's okay to react emotionally like I do right now. Intensificati...\n  Participants: n = 14; patients; age mean 34.7, sd 10.87; 16 female, 7 male; DSM-IV; ICD10: F42.1/F42.2; German version of the Structured Clinical Interview for DSM-IV; Six patients had comorbid anxiety disorder, seven comorbid depression, and one another comorbid diagnosis. Inpatient stay lasted 2–3 months.\n  Medical condition: comorbid: anxiety disorder; depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: general linear model (GLM); terms: strategy; pictures; measurement occasion\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table t7)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "38375106-j8T7kffKM2cD",
+     "table_id": "t8",
+     "table_label": "t8",
+     "table_caption": "",
+     "name": "T2 > T1",
+     "description": "Analysis 38375106-j8T7kffKM2cD: T2 > T1\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t8)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "38375106-A2zHfmhnUzKZ",
+     "table_id": "t9",
+     "table_label": "t9",
+     "table_caption": "",
+     "name": "T2: ACS > INS",
+     "description": "Analysis 38375106-A2zHfmhnUzKZ: T2: ACS > INS\n  Contrast: ACS; OCD-related pictures > INS; neutral pictures [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: FDR; cluster extent 7; voxel-level\n  Task: emotion; design: block; stimuli: 32 individual symptom-triggering images; 32 neutral images from the International Affective Picture System (IAPS); instructions: Acceptance: I accept all of my current sensations, feelings, and thoughts. I am able to endure my condition. There is no need to change or control my feelings and thoughts. It's okay to react emotionally like I do right now. Intensificati...\n  Participants: n = 14; patients; age mean 34.7, sd 10.87; 16 female, 7 male; DSM-IV; ICD10: F42.1/F42.2; German version of the Structured Clinical Interview for DSM-IV; Six patients had comorbid anxiety disorder, seven comorbid depression, and one another comorbid diagnosis. Inpatient stay lasted 2–3 months.\n  Medical condition: comorbid: anxiety disorder; depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: general linear model (GLM); terms: strategy; pictures; measurement occasion\n  Coordinate space: Talairach\n  Reported peaks: 12 (Table t9)",
+     "n_points": 12
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "38263400": "aee7e0030d86151f",
+  "38375106": "0759552bd424e385"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0186.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "38263400": "98e6fb47568e17c9",
+  "38375106": "df09f0c3e13984c2"
+ }
+}

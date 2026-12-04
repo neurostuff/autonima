@@ -1,0 +1,155 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0022",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0022.out.jsonl",
+ "items": [
+  {
+   "pmid": "20673804",
+   "title": "Functioning of neural systems supporting emotion regulation in anxiety-prone individuals.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/20673804/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/20673804/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "20673804-sb4QbnxLfysu",
+     "table_id": "s2-table-001",
+     "table_label": "s2-table-001",
+     "table_caption": "",
+     "name": "Maintain > Baseline",
+     "description": "Analysis 20673804-sb4QbnxLfysu: Maintain > Baseline\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s2-table-001)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "20673804-N6LeekyAdVak",
+     "table_id": "s2-table-001",
+     "table_label": "s2-table-001",
+     "table_caption": "",
+     "name": "Baseline > Maintain",
+     "description": "Analysis 20673804-N6LeekyAdVak: Baseline > Maintain\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "20673804-5RGofCsZYrjJ",
+     "table_id": "s3-table-001",
+     "table_label": "s3-table-001",
+     "table_caption": "",
+     "name": "Reduce > Baseline",
+     "description": "Analysis 20673804-5RGofCsZYrjJ: Reduce > Baseline\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s3-table-001)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "20673804-tuNjLiQ7YpRU",
+     "table_id": "s3-table-001",
+     "table_label": "s3-table-001",
+     "table_caption": "",
+     "name": "Baseline > Reduce",
+     "description": "Analysis 20673804-tuNjLiQ7YpRU: Baseline > Reduce\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s3-table-001)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "20673804-eAUuUBCRzo86",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Reduce > Maintain",
+     "description": "Analysis 20673804-eAUuUBCRzo86: Reduce > Maintain\n  Contrast: Reduce > Maintain [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim; p < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 24 International Affective Picture System images, valence 2–3.5 and arousal 5–7; Pixel-wise randomized scrambled images; Yellow, blue, and red instruction text; instructions: Reduce Emotion or Keep Up Emotion on the next trial; Rate Emotion (1–4) before and during each image. Training emphasized reporting actual feelings rather than what the...\n  Participants: n = 26; patients and healthy participants; DSM-IV; State Trait Anxiety Inventory (STAI); Structured Clinical Interview for DSM-IV; GAD n=9; SAD n=8; OCD n=1; one participant had subthreshold GAD and SAD. Three participants reported a major depressive episode in the past six months.\n  Medical condition: primary: generalized anxiety disorder; social phobia; Social Phobia; obsessive-compulsive disorder; Obsessive-Compulsive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Reduce–Maintain contrast in the total sample; multiple regression model; terms: task condition; residual motion; slow signal drifts\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table t0005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "20673804-iHec5BReQ9Ex",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "High Anxiety > Normal Anxiety",
+     "description": "Analysis 20673804-iHec5BReQ9Ex: High Anxiety > Normal Anxiety\n  Contrast: High Anxiety; Reduce (patients) > Normal Anxiety; Maintain (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim; p < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 24 International Affective Picture System images, valence 2–3.5 and arousal 5–7; Pixel-wise randomized scrambled images; Yellow, blue, and red instruction text; instructions: Reduce Emotion or Keep Up Emotion on the next trial; Rate Emotion (1–4) before and during each image. Training emphasized reporting actual feelings rather than what the...\n  Participants: n = 26; patients and healthy participants; DSM-IV; State Trait Anxiety Inventory (STAI); Structured Clinical Interview for DSM-IV; GAD n=9; SAD n=8; OCD n=1; one participant had subthreshold GAD and SAD. Three participants reported a major depressive episode in the past six months.\n  Medical condition: primary: generalized anxiety disorder; social phobia; Social Phobia; obsessive-compulsive disorder; Obsessive-Compulsive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-model analysis of variance (ANOVA); multiple regression model; terms: group; task condition; residual motion; slow signal drifts\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table t0010)",
+     "n_points": 6
+    }
+   ]
+  },
+  {
+   "pmid": "20674090",
+   "title": "Prefrontal mediation of age differences in cognitive reappraisal.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/20674090/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/20674090/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "20674090-HehNdoLsRJgM",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "increase and decrease reappraisals > view condition",
+     "description": "Analysis 20674090-HehNdoLsRJgM: increase and decrease reappraisals > view condition\n  Contrast: increase; decrease > view [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory; Z < 2.58; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 27 unpleasant International Affective Picture System pictures; 12 neutral International Affective Picture System pictures; Prerecorded auditory cognitive reappraisal instructions; Green dot; instructions: Follow prerecorded increase, decrease, or view instructions; keep gaze within the highlighted area; respond to a green dot by button press...\n  Participants: n = 31; healthy participants; age mean 19.25; 59.87, sd 1.43; 3.14, min 18.0; 55.0, max 22.0; 65.0; 17 female, 0 male; No reported history of psychiatric or neurological disorders; no current psychoactive medication use.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FMRIB's Local Analysis of Mixed Effects (FLAME stage 1); fixed effects model; General Linear Model; terms: reappraisal goal; gaze direction; neutral picture gaze-direction EVs; green-dot detection\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "20673804": "3b90a05531514b94",
+  "20674090": "f4e66d32e155ff43"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0022.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "20673804": "db744b7d2b0c5bff",
+  "20674090": "dde45128b1a4afa7"
+ }
+}

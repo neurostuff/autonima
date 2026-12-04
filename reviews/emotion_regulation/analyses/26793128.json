@@ -1,0 +1,145 @@
+{
+ "pmid": "26793128",
+ "tables": [
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 7,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 7
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "26793128-pmwk7aCDk42g",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "CET > TAU",
+   "description": "Analysis 26793128-pmwk7aCDk42g: CET > TAU\n  Contrast: CET; happy face; fearful face (patients) > TAU; neutral face; no face (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Monte Carlo cluster-extent correction using 3dClustSim; Methods names 3dClustSim, whereas Table 2 names AlphaSim using 3dClustSim.; uncorrected p < 0.001; cluster extent 34; cluster-level\n  Regions: frontolimbic and striatal areas (defined by atlas)\n  Task: N-Back Task; design: block; stimuli: Letter stimuli; Grayscale NimStim faces normalized for size and luminance and balanced by gender; instructions: Respond to the working-memory letter stimuli and inhibit responses to emotional distracters; instructions indicate the 0-back or 2-back condition.\n  Participants: n = 14; patients; age mean 41.2; 32.5, sd 13.65; 11.45; 0 female, 8 male; DSM-IV; Structured Clinical Interview for the DSM-IV; Addiction Severity Index; Illness duration 15.50 (SD 10.52) years; BPRS total 40.90 (SD 7.77). Nine had a substance abuse or dependence diagnosis; five alcohol dependence, two alcohol abuse, and five cannabis dependence. Two participants met the ASI eligibility criterion...\n  Medical condition: primary: schizophrenia; Schizophrenia; schizoaffective disorder; Psychotic Disorder; alcohol dependence; Substance Dependence (+3 more)\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: two (CET vs. TAU) × three (happy face vs. no face, fearful face vs. no face, and neutral face vs. no face) general linear model; first-level general linear models; terms: treatment group; age; race; task condition; signal and motion outliers\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t2)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      -50.0,
+      24.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      26.0,
+      22.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      52.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      24.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      52.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      40.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      6.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.55
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "ece68e08dd876875",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/26793128.analyses.json",
+  "sha256": "dc68aa2017c205fc"
+ }
+}

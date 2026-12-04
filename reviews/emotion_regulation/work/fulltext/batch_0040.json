@@ -1,0 +1,236 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0040",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0040.out.jsonl",
+ "items": [
+  {
+   "pmid": "22675513",
+   "title": "Real-time self-regulation of emotion networks in patients with depression.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/22675513/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/22675513/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "22675513-U68dt9HpbKVS",
+     "table_id": "pone-0038115-t002",
+     "table_label": "pone-0038115-t002",
+     "table_caption": "",
+     "name": "Areas activated for contrast “positive” vs. “neutral” images in the group map of the localizer procedure.",
+     "description": "Analysis 22675513-U68dt9HpbKVS: Areas activated for contrast “positive” vs. “neutral” images in the group map of the localizer procedure.\n  No features were extracted for this analysis.\n  Reported peaks: 15 (Table pone-0038115-t002)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "22675513-SdaMMbvUyHUv",
+     "table_id": "pone-0038115-t003",
+     "table_label": "pone-0038115-t003",
+     "table_caption": "",
+     "name": "a) Areas activated during upregulation periods",
+     "description": "Analysis 22675513-SdaMMbvUyHUv: a) Areas activated during upregulation periods\n  Contrast: upregulation [simple effect, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-level correction algorithm implemented in Brainvoyager; p < 0.05; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: Thermometer display of target-region fMRI signal change; Green and yellow background colours; instructions: Increase activity in the target area by as much and as consistently as possible. Patients were informed of the target area's general function but not given specific strategy instructions.\n  Participants: n = 8; patients; age mean 48.38, min 21.0, max 67.0; 0 female, 8 male; DSM-IV; Structured Interview for DSM-IV (SCID); Mean illness duration 19.25 years; baseline HDRS-21 mean 18.125 and HDRS-17 mean 14.375.\n  Medical condition: primary: depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel; blinding open label\n  Model: 2-way ANOVA; terms: neurofeedback condition; run; session\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table pone-0038115-t003)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "22675513-jETGUnUkoHFK",
+     "table_id": "pone-0038115-t003",
+     "table_label": "pone-0038115-t003",
+     "table_caption": "",
+     "name": "b) Areas deactivated during upregulation periods",
+     "description": "Analysis 22675513-jETGUnUkoHFK: b) Areas deactivated during upregulation periods\n  Contrast: upregulation [simple effect, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-level correction algorithm implemented in Brainvoyager; p < 0.05; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: Thermometer display of target-region fMRI signal change; Green and yellow background colours; instructions: Increase activity in the target area by as much and as consistently as possible. Patients were informed of the target area's general function but not given specific strategy instructions.\n  Participants: n = 8; patients; age mean 48.38, min 21.0, max 67.0; 0 female, 8 male; DSM-IV; Structured Interview for DSM-IV (SCID); Mean illness duration 19.25 years; baseline HDRS-21 mean 18.125 and HDRS-17 mean 14.375.\n  Medical condition: primary: depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel; blinding open label\n  Model: 2-way ANOVA; terms: neurofeedback condition; run; session\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table pone-0038115-t003)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "22675513-bGwt7TRLzWXE",
+     "table_id": "pone-0038115-t003",
+     "table_label": "pone-0038115-t003",
+     "table_caption": "",
+     "name": "c) Areas with increased activity during late compared to early session",
+     "description": "Analysis 22675513-bGwt7TRLzWXE: c) Areas with increased activity during late compared to early session\n  Contrast: Weeks 3 and 4 > Weeks 1 and 2 [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-level correction algorithm implemented in Brainvoyager; p < 0.05; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: Thermometer display of target-region fMRI signal change; Green and yellow background colours; instructions: Increase activity in the target area by as much and as consistently as possible. Patients were informed of the target area's general function but not given specific strategy instructions.\n  Participants: n = 8; patients; age mean 48.38, min 21.0, max 67.0; 0 female, 8 male; DSM-IV; Structured Interview for DSM-IV (SCID); Mean illness duration 19.25 years; baseline HDRS-21 mean 18.125 and HDRS-17 mean 14.375.\n  Medical condition: primary: depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel; blinding open label\n  Model: 2-way ANOVA; terms: neurofeedback condition; run; session\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table pone-0038115-t003)",
+     "n_points": 3
+    }
+   ]
+  },
+  {
+   "pmid": "22832855",
+   "title": "Lack of cortico-limbic coupling in bipolar disorder and schizophrenia during emotion regulation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/22832855/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/22832855/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "22832855-ZQoKExigCB3x",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "BD > Sz during emotion downregulation",
+     "description": "Analysis 22832855-ZQoKExigCB3x: BD > Sz during emotion downregulation\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "22832855-Anp9NHH6WQxr",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "upregulation of negative emotion in people with BD",
+     "description": "Analysis 22832855-Anp9NHH6WQxr: upregulation of negative emotion in people with BD\n  Contrast: increase > maintain [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWER; uncorrected p < 0.005; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 63 negative and 12 neutral images from the International Affect Picture System (IAPS); instructions: Increase, decrease or maintain subjective emotional response using cognitive reframing, reappraisal and/or distancing; rate subjective affect after each image.\n  Participants: n = 13; patients; age mean 41.0; 5 female, 0 male; DSM-IV; Mini International Neuropsychiatric Interview (MINI); Six met criteria for euthymia and five for hypomania on ISS. DASS anxiety 12 (s.e.m. 3), stress 18 (3), depression 10 (3); PANSS positive 10 (1), negative 11 (1), general 25 (2).\n  Medical condition: primary: bipolar I disorder; Bipolar Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: within-group analysis; general linear model; terms: condition\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "22832855-ChnWC8ByhHfh",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "correlation with changes in subjective affect during downregulation in healthy controls",
+     "description": "Analysis 22832855-ChnWC8ByhHfh: correlation with changes in subjective affect during downregulation in healthy controls\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "22832855-kWK32mj6xVmW",
+     "table_id": "s5-table-003",
+     "table_label": "s5-table-003",
+     "table_caption": "",
+     "name": "Downregulation: Bipolar disorder",
+     "description": "Analysis 22832855-kWK32mj6xVmW: Downregulation: Bipolar disorder\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s5-table-003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "22832855-e8BnpdfyHoV8",
+     "table_id": "s5-table-004",
+     "table_label": "s5-table-004",
+     "table_caption": "",
+     "name": "Cluster 2",
+     "description": "Analysis 22832855-e8BnpdfyHoV8: Cluster 2\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s5-table-004)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "22832855-mkEFfReLnK8J",
+     "table_id": "s5-table-005",
+     "table_label": "s5-table-005",
+     "table_caption": "",
+     "name": "Cluster 3",
+     "description": "Analysis 22832855-mkEFfReLnK8J: Cluster 3\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s5-table-005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "22832855-EML8Ae5YWBfd",
+     "table_id": "s5-table-008",
+     "table_label": "s5-table-008",
+     "table_caption": "",
+     "name": "Upregulation: Bipolar disorder",
+     "description": "Analysis 22832855-EML8Ae5YWBfd: Upregulation: Bipolar disorder\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s5-table-008)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "22832855-pTfVTtDR6Gvs",
+     "table_id": "s5-table-1",
+     "table_label": "s5-table-1",
+     "table_caption": "",
+     "name": "Downregulation: Healthy adults",
+     "description": "Analysis 22832855-pTfVTtDR6Gvs: Downregulation: Healthy adults\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s5-table-1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "22832855-ARfDtgm9aRLU",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Downregulation: BD>HC, k=185",
+     "description": "Analysis 22832855-ARfDtgm9aRLU: Downregulation: BD>HC, k=185\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table tbl2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "22832855-Humt4W4TvkF4",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Downregulation: HC>Sz, k=269",
+     "description": "Analysis 22832855-Humt4W4TvkF4: Downregulation: HC>Sz, k=269\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table tbl2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "22832855-mKdjy3H5niG4",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Upregulation: Sz>HC, k=280",
+     "description": "Analysis 22832855-mKdjy3H5niG4: Upregulation: Sz>HC, k=280\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table tbl2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "22832855-HzWmvDz6JQTU",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Downregulation: BD>Sz, k=260",
+     "description": "Analysis 22832855-HzWmvDz6JQTU: Downregulation: BD>Sz, k=260\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table tbl2)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "22675513": "6c90c3fd942b7f5f",
+  "22832855": "349d6de98237e4fd"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0040.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "22675513": "c90fe2985f70d2bd",
+  "22832855": "4abf183f33f85259"
+ }
+}

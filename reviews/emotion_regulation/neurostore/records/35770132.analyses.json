@@ -1,0 +1,376 @@
+{
+ "neurostore": {
+  "base_study_id": "3U3GohzRtTfG",
+  "version_id": "QVs7jTA3ESxu",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:20:23.372451+00:00"
+ },
+ "analyses": [
+  {
+   "key": "iybQBHygo3bD",
+   "name": "Emotion regulation",
+   "description": null,
+   "table_id": "fcac152-t2",
+   "points": [
+    {
+     "coordinates": [
+      -33.0,
+      54.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.03,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35770132-iybQBHygo3bD: Emotion regulation\n  Contrast: negative regulate > negative permit [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Permutation maximum-statistic FWE correction; voxel-level\n  Regions: PFC\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 images from the International Affective Picture System; Cue words permit and regulate; Fixation cross; instructions: Permit induced emotions for negative permit and neutral permit; for negative regulate imagine that stimuli are just pictures, that depicted events will never be experienced, that events are unrelated to you, or that picture...\n  Participants: n = 42; patients; age mean 47.9; 47.3, sd 11.8; 11.7; 28 female, 14 male; McDonald 2010 criteria for multiple sclerosis; MADRS \u22657 for depression classification; McDonald 2010 criteria for multiple sclerosis; MADRS <7 for non-depressed classification; Montgomery-Asberg Depression Rating Scale; MADRS 17.6 \u00b1 6.46; EDSS 2.5, range 1.0\u20136.0; disease duration 15.2 \u00b1 10.3 years.; MADRS 1.31 \u00b1 1.19; EDSS 2...\n  Medical condition: primary: relapsing-remitting multiple sclerosis; Multiple Sclerosis; comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-tests; linear regression model; terms: Whole-brain lesion load; disease duration; age; sex; condition; Head motion parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table fcac152-t2)"
+  },
+  {
+   "key": "K9fCjfxaZNpF",
+   "name": "Emotion regulation (inverse)",
+   "description": null,
+   "table_id": "fcac152-t2",
+   "points": [
+    {
+     "coordinates": [
+      18.0,
+      -3.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.0,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35770132-K9fCjfxaZNpF: Emotion regulation (inverse)\n  Contrast: negative permit > negative regulate [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Permutation maximum-statistic FWE correction; voxel-level\n  Regions: all 41 bihemispheric amygdala voxels\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 images from the International Affective Picture System; Cue words permit and regulate; Fixation cross; instructions: Permit induced emotions for negative permit and neutral permit; for negative regulate imagine that stimuli are just pictures, that depicted events will never be experienced, that events are unrelated to you, or that picture...\n  Participants: n = 42; patients; age mean 47.9; 47.3, sd 11.8; 11.7; 28 female, 14 male; McDonald 2010 criteria for multiple sclerosis; MADRS \u22657 for depression classification; McDonald 2010 criteria for multiple sclerosis; MADRS <7 for non-depressed classification; Montgomery-Asberg Depression Rating Scale; MADRS 17.6 \u00b1 6.46; EDSS 2.5, range 1.0\u20136.0; disease duration 15.2 \u00b1 10.3 years.; MADRS 1.31 \u00b1 1.19; EDSS 2...\n  Medical condition: primary: relapsing-remitting multiple sclerosis; Multiple Sclerosis; comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-tests; linear regression model; terms: Whole-brain lesion load; disease duration; age; sex; condition; Head motion parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table fcac152-t2)"
+  },
+  {
+   "key": "dUdCXJRBEXbH",
+   "name": "Depression",
+   "description": null,
+   "table_id": "fcac152-t2",
+   "points": [
+    {
+     "coordinates": [
+      -18.0,
+      -6.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.03,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35770132-dUdCXJRBEXbH: Depression\n  Contrast: PwMSD; negative regulate (patients) > PwMS; negative permit (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Permutation maximum-statistic FWE correction; voxel-level\n  Regions: all 41 bihemispheric amygdala voxels\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 images from the International Affective Picture System; Cue words permit and regulate; Fixation cross; instructions: Permit induced emotions for negative permit and neutral permit; for negative regulate imagine that stimuli are just pictures, that depicted events will never be experienced, that events are unrelated to you, or that picture...\n  Participants: n = 42; patients; age mean 47.9; 47.3, sd 11.8; 11.7; 28 female, 14 male; McDonald 2010 criteria for multiple sclerosis; MADRS \u22657 for depression classification; McDonald 2010 criteria for multiple sclerosis; MADRS <7 for non-depressed classification; Montgomery-Asberg Depression Rating Scale; MADRS 17.6 \u00b1 6.46; EDSS 2.5, range 1.0\u20136.0; disease duration 15.2 \u00b1 10.3 years.; MADRS 1.31 \u00b1 1.19; EDSS 2...\n  Medical condition: primary: relapsing-remitting multiple sclerosis; Multiple Sclerosis; comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: regression model; linear regression model; terms: depression; Strategic LL; Depression \u00d7 Strategic LL; sex; age; disease duration (+3 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table fcac152-t2)"
+  },
+  {
+   "key": "tf2HDWrD8dER",
+   "name": "Depression \u00d7 Strategic LL",
+   "description": null,
+   "table_id": "fcac152-t2",
+   "points": [
+    {
+     "coordinates": [
+      -18.0,
+      -9.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.53,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -3.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.41,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      -6.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.21,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35770132-tf2HDWrD8dER: Depression \u00d7 Strategic LL\n  Contrast: PwMSD [interaction, between-group]\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Permutation maximum-statistic FWE correction; voxel-level\n  Regions: all 41 bihemispheric amygdala voxels\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 images from the International Affective Picture System; Cue words permit and regulate; Fixation cross; instructions: Permit induced emotions for negative permit and neutral permit; for negative regulate imagine that stimuli are just pictures, that depicted events will never be experienced, that events are unrelated to you, or that picture...\n  Participants: n = 42; patients; age mean 47.9; 47.3, sd 11.8; 11.7; 28 female, 14 male; McDonald 2010 criteria for multiple sclerosis; MADRS \u22657 for depression classification; McDonald 2010 criteria for multiple sclerosis; MADRS <7 for non-depressed classification; Montgomery-Asberg Depression Rating Scale; MADRS 17.6 \u00b1 6.46; EDSS 2.5, range 1.0\u20136.0; disease duration 15.2 \u00b1 10.3 years.; MADRS 1.31 \u00b1 1.19; EDSS 2...\n  Medical condition: primary: relapsing-remitting multiple sclerosis; Multiple Sclerosis; comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: regression model; linear regression model; terms: depression; Strategic LL; Depression \u00d7 Strategic LL; sex; age; disease duration (+3 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table fcac152-t2)"
+  },
+  {
+   "key": "PeKDbcgmaVGA",
+   "name": "Emotional responsivity",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      27.0,
+      -3.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.98,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -21.0,
+      -3.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.3,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      63.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.17,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      51.0,
+      42.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.13,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -45.0,
+      39.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.82,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      54.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.28,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      63.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.23,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -9.0,
+      54.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.11,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35770132-PeKDbcgmaVGA: Emotional responsivity\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-002)"
+  },
+  {
+   "key": "j3LnJhLCBfRx",
+   "name": "Depression \u00d7 Strategic LL",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      15.0,
+      3.0,
+      72.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.31,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      30.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.15,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      57.0,
+      15.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.01,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      63.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.79,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -9.0,
+      33.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.62,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35770132-j3LnJhLCBfRx: Depression \u00d7 Strategic LL\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-002)"
+  },
+  {
+   "key": "eqrbRgdCgMTN",
+   "name": "Emotion regulation \u2014 Depression",
+   "description": null,
+   "table_id": "s1-table-003",
+   "points": [
+    {
+     "coordinates": [
+      -24.0,
+      51.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.35,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35770132-eqrbRgdCgMTN: Emotion regulation \u2014 Depression\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)"
+  },
+  {
+   "key": "6hh8LHrSBt9z",
+   "name": "Emotion regulation \u2014 Depression \u00d7 Strategic LL",
+   "description": null,
+   "table_id": "s1-table-003",
+   "points": [
+    {
+     "coordinates": [
+      -18.0,
+      -6.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.04,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35770132-6hh8LHrSBt9z: Emotion regulation \u2014 Depression \u00d7 Strategic LL\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)"
+  }
+ ]
+}

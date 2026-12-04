@@ -1,0 +1,209 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0003",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0003.out.jsonl",
+ "items": [
+  {
+   "pmid": "16087352",
+   "title": "Attachment-style differences in the ability to suppress negative thoughts: exploring the neural correlates.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/16087352/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/16087352/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "16087352-miiGa6DNWiZb",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "regression of Don't Think Relationship > Think Relationship on avoidance score",
+     "description": "Analysis 16087352-miiGa6DNWiZb: regression of Don't Think Relationship > Think Relationship on avoidance score\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "16087352-hV2Jooi6GVaD",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Don't Think Negative > Think Negative, regressed on avoidance",
+     "description": "Analysis 16087352-hV2Jooi6GVaD: Don't Think Negative > Think Negative, regressed on avoidance\n  Contrast: Don't Think Negative > Think Negative [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 5; voxel-level\n  Task: memory control; design: block; stimuli: Traffic lights; Written scenario instructions; Five relationship scenarios; instructions: Green light: think about the scenario and report shifts in thought. Red light: suppress the scenario and report intrusions. Green light with 2: free thinking and report intrusions. Yellow light: press the button.\n  Participants: n = 20; healthy participants; age mean 20.0, min 18.0, max 25.0; 20 female, 0 male; Healthy; no prior history of neurological or psychiatric disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: regression; general linear model; terms: attachment avoidance; task condition; basis set of cosine functions; session effects\n  Coordinate space: MNI305\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "16087352-8nDqmgm6txsv",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "(A) Thought suppression group contrast (Don't Think > Think)",
+     "description": "Analysis 16087352-8nDqmgm6txsv: (A) Thought suppression group contrast (Don't Think > Think)\n  Contrast: Don't Think > Think [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: memory control; design: block; stimuli: Traffic lights; Written scenario instructions; Five relationship scenarios; instructions: Green light: think about the scenario and report shifts in thought. Red light: suppress the scenario and report intrusions. Green light with 2: free thinking and report intrusions. Yellow light: press the button.\n  Participants: n = 20; healthy participants; age mean 20.0, min 18.0, max 25.0; 20 female, 0 male; Healthy; no prior history of neurological or psychiatric disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-tailed t tests; general linear model; terms: task condition; basis set of cosine functions; session effects\n  Coordinate space: MNI305\n  Reported peaks: 2 (Table tbl1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "16087352-QmbrUpeCGBA9",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "(B) Attachment-related thought suppression (Don't Think Relationship > Think Relationship)",
+     "description": "Analysis 16087352-QmbrUpeCGBA9: (B) Attachment-related thought suppression (Don't Think Relationship > Think Relationship)\n  Contrast: Don't Think Relationship > Think Relationship [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: memory control; design: block; stimuli: Traffic lights; Written scenario instructions; Five relationship scenarios; instructions: Green light: think about the scenario and report shifts in thought. Red light: suppress the scenario and report intrusions. Green light with 2: free thinking and report intrusions. Yellow light: press the button.\n  Participants: n = 20; healthy participants; age mean 20.0, min 18.0, max 25.0; 20 female, 0 male; Healthy; no prior history of neurological or psychiatric disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-tailed t tests; general linear model; terms: task condition; basis set of cosine functions; session effects\n  Coordinate space: MNI305\n  Reported peaks: 2 (Table tbl1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "16087352-zyawrdNM5V3d",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "(C) Negative thought suppression group contrast (Don't Think Negative > Think Negative)",
+     "description": "Analysis 16087352-zyawrdNM5V3d: (C) Negative thought suppression group contrast (Don't Think Negative > Think Negative)\n  Contrast: Don't Think Negative > Think Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: memory control; design: block; stimuli: Traffic lights; Written scenario instructions; Five relationship scenarios; instructions: Green light: think about the scenario and report shifts in thought. Red light: suppress the scenario and report intrusions. Green light with 2: free thinking and report intrusions. Yellow light: press the button.\n  Participants: n = 20; healthy participants; age mean 20.0, min 18.0, max 25.0; 20 female, 0 male; Healthy; no prior history of neurological or psychiatric disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-tailed t tests; general linear model; terms: task condition; basis set of cosine functions; session effects\n  Coordinate space: MNI305\n  Reported peaks: 2 (Table tbl1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "16087352-TADkgD9PyQWQ",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "(D) Regions in which the difference in activation between Think Negative and Think Neutral was correlated with attachment anxiety",
+     "description": "Analysis 16087352-TADkgD9PyQWQ: (D) Regions in which the difference in activation between Think Negative and Think Neutral was correlated with attachment anxiety\n  Contrast: Think Negative > Think Neutral [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: memory control; design: block; stimuli: Traffic lights; Written scenario instructions; Five relationship scenarios; instructions: Green light: think about the scenario and report shifts in thought. Red light: suppress the scenario and report intrusions. Green light with 2: free thinking and report intrusions. Yellow light: press the button.\n  Participants: n = 20; healthy participants; age mean 20.0, min 18.0, max 25.0; 20 female, 0 male; Healthy; no prior history of neurological or psychiatric disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: regression analysis; general linear model; terms: attachment anxiety; task condition; basis set of cosine functions; session effects\n  Coordinate space: MNI305\n  Reported peaks: 3 (Table tbl1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "16087352-FvcPpVCiwB8b",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "(E) Region in which the difference in activation between Don't Think and Think was correlated with attachment avoidance",
+     "description": "Analysis 16087352-FvcPpVCiwB8b: (E) Region in which the difference in activation between Don't Think and Think was correlated with attachment avoidance\n  Contrast: Don't Think > Think [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 5; voxel-level\n  Task: memory control; design: block; stimuli: Traffic lights; Written scenario instructions; Five relationship scenarios; instructions: Green light: think about the scenario and report shifts in thought. Red light: suppress the scenario and report intrusions. Green light with 2: free thinking and report intrusions. Yellow light: press the button.\n  Participants: n = 20; healthy participants; age mean 20.0, min 18.0, max 25.0; 20 female, 0 male; Healthy; no prior history of neurological or psychiatric disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: regression; general linear model; terms: attachment avoidance; task condition; basis set of cosine functions; session effects\n  Coordinate space: MNI305\n  Reported peaks: 1 (Table tbl1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "16087352-y5Begt9NYcKo",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "(A) Regions in which the difference in activation between Think Negative and Think Neutral was correlated with general anxiety",
+     "description": "Analysis 16087352-y5Begt9NYcKo: (A) Regions in which the difference in activation between Think Negative and Think Neutral was correlated with general anxiety\n  Contrast: Think Negative > Think Neutral [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: memory control; design: block; stimuli: Traffic lights; Written scenario instructions; Five relationship scenarios; instructions: Green light: think about the scenario and report shifts in thought. Red light: suppress the scenario and report intrusions. Green light with 2: free thinking and report intrusions. Yellow light: press the button.\n  Participants: n = 20; healthy participants; age mean 20.0, min 18.0, max 25.0; 20 female, 0 male; Healthy; no prior history of neurological or psychiatric disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: regression; general linear model; terms: general anxiety; task condition; basis set of cosine functions; session effects\n  Coordinate space: MNI305\n  Reported peaks: 4 (Table tbl2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "16087352-m77YbQzr5FUw",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "(B) Regions in which the difference in activation between Think Negative and Think Neutral was correlated with neuroticism",
+     "description": "Analysis 16087352-m77YbQzr5FUw: (B) Regions in which the difference in activation between Think Negative and Think Neutral was correlated with neuroticism\n  No features were extracted for this analysis.\n  Reported peaks: 15 (Table tbl2)",
+     "n_points": 15
+    }
+   ]
+  },
+  {
+   "pmid": "16180622",
+   "title": "Individual differences in trait rumination and the neural systems supporting cognitive reappraisal.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/16180622/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/16180622/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "16180622-45bTyc8ypWDH",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "Increase Neutral > Look Neutral",
+     "description": "Analysis 16180622-45bTyc8ypWDH: Increase Neutral > Look Neutral\n  Contrast: increase neutral > look neutral [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 27 highly negative and neutral images from the International Affective Picture System (IAPS); instructions: Increase or decrease negative affect using the assigned self-focused or situation-focused reappraisal strategy, or look naturally without reappraisal. Rate current negative affect after each image and relax during the final period.\n  Participants: n = 24; age mean 20.6; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: whole-brain multiple regression analysis; general linear model analysis; terms: trait rumination; trial type; instruction period; rating period; relaxation period\n  Coordinate space: MNI\n  Reported peaks: 8 (Table table-1)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "16180622-4zP8w99mAaHP",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "Increase Negative > Look Negative",
+     "description": "Analysis 16180622-4zP8w99mAaHP: Increase Negative > Look Negative\n  Contrast: increase negative > look negative [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 27 highly negative and neutral images from the International Affective Picture System (IAPS); instructions: Increase or decrease negative affect using the assigned self-focused or situation-focused reappraisal strategy, or look naturally without reappraisal. Rate current negative affect after each image and relax during the final period.\n  Participants: n = 24; age mean 20.6; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: whole-brain multiple regression analysis; general linear model analysis; terms: trait rumination; trial type; instruction period; rating period; relaxation period\n  Coordinate space: MNI\n  Reported peaks: 2 (Table table-1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "16180622-rn2HXcC9dyiD",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "Look Negative > Look Neutral",
+     "description": "Analysis 16180622-rn2HXcC9dyiD: Look Negative > Look Neutral\n  Contrast: look negative > look neutral [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 27 highly negative and neutral images from the International Affective Picture System (IAPS); instructions: Increase or decrease negative affect using the assigned self-focused or situation-focused reappraisal strategy, or look naturally without reappraisal. Rate current negative affect after each image and relax during the final period.\n  Participants: n = 24; age mean 20.6; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: whole-brain multiple regression analysis; general linear model analysis; terms: trait rumination; trial type; instruction period; rating period; relaxation period\n  Coordinate space: MNI\n  Reported peaks: 3 (Table table-1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "16180622-5h6JGuFxXC9x",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "Look Negative > Decrease Negative",
+     "description": "Analysis 16180622-5h6JGuFxXC9x: Look Negative > Decrease Negative\n  Contrast: look negative > decrease negative [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 27 highly negative and neutral images from the International Affective Picture System (IAPS); instructions: Increase or decrease negative affect using the assigned self-focused or situation-focused reappraisal strategy, or look naturally without reappraisal. Rate current negative affect after each image and relax during the final period.\n  Participants: n = 24; age mean 20.6; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: whole-brain multiple regression analysis; general linear model analysis; terms: trait rumination; trial type; instruction period; rating period; relaxation period\n  Coordinate space: MNI\n  Reported peaks: 7 (Table table-1)",
+     "n_points": 7
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "16087352": "9869585acd447dfd",
+  "16180622": "aebe18b341e24165"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0003.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "16087352": "c555eb11fc0fc67b",
+  "16180622": "67fc106b6cebfaf0"
+ }
+}

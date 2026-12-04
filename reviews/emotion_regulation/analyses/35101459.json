@@ -1,0 +1,710 @@
+{
+ "pmid": "35101459",
+ "tables": [
+  {
+   "table_id": "t0015",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 45,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 45
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "35101459-8TBmiGNg9mTW",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "LOOK-NEGATIVE > LOOK-NEUTRAL",
+   "description": "Analysis 35101459-8TBmiGNg9mTW: LOOK-NEGATIVE > LOOK-NEUTRAL\n  No features were extracted for this analysis.\n  Reported peaks: 16 (Table t0015)",
+   "n_points": 16,
+   "points": [
+    {
+     "xyz": [
+      41.0,
+      -50.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 14.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      47.0,
+      -74.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -77.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      -26.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -32.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      47.0,
+      -62.0,
+      17.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      -53.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      56.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      56.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      2.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -11.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -32.0,
+      -44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      62.0,
+      -17.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      14.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.92
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      35.0,
+      -62.0,
+      -53.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      23.0,
+      44.0,
+      47.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.2
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "35101459-9bywqGWMxpWj",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "LOOK-NEGATIVE < LOOK-NEUTRAL",
+   "description": "Analysis 35101459-9bywqGWMxpWj: LOOK-NEGATIVE < LOOK-NEUTRAL\n  Contrast: SELF-LOOK-NEUTRAL; OTHER-LOOK-NEUTRAL > SELF-LOOK-NEGATIVE; OTHER-LOOK-NEGATIVE [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: International Affective Picture System (IAPS) neutral and negative pictures; LOOK and CHANGE instruction cues; Participant's close friend's name or You for perspective cues; RELAX intertrial screen; instructions: LOOK: allow natural emotional responses. CHANGE: reinterpret the picture to make it less negative or more positive. SELF: use one's own pe...\n  Participants: n = 40; age mean 25.5, sd 4.7; 28 female, 12 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: group-level analyses; general linear model; terms: trial and perspective conditions; cue period; rating period; linear drift functions; perspective block regressors\n  Coordinate space: MNI\n  Reported peaks: 10 (Table t0015)",
+   "n_points": 10,
+   "points": [
+    {
+     "xyz": [
+      41.0,
+      -17.0,
+      23.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      -20.0,
+      5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      -29.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -26.0,
+      -44.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      23.0,
+      -44.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      11.0,
+      41.0,
+      5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      41.0,
+      53.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      -86.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -14.0,
+      44.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -11.0,
+      -68.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.89
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "35101459-3JrpLZ54sfoC",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "CHANGE-NEGATIVE > LOOK-NEGATIVE",
+   "description": "Analysis 35101459-3JrpLZ54sfoC: CHANGE-NEGATIVE > LOOK-NEGATIVE\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table t0015)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      -53.0,
+      2.0,
+      -29.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -17.0,
+      11.0,
+      65.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -11.0,
+      44.0,
+      47.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -41.0,
+      35.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -56.0,
+      23.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      11.0,
+      -80.0,
+      17.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -20.0,
+      2.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      -5.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      -38.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.51
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "35101459-eSV6zumDpQjo",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "CHANGE-NEGATIVE < LOOK-NEGATIVE",
+   "description": "Analysis 35101459-eSV6zumDpQjo: CHANGE-NEGATIVE < LOOK-NEGATIVE\n  Contrast: SELF-LOOK-NEGATIVE; OTHER-LOOK-NEGATIVE > SELF-CHANGE-NEGATIVE; OTHER-CHANGE-NEGATIVE [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: International Affective Picture System (IAPS) neutral and negative pictures; LOOK and CHANGE instruction cues; Participant's close friend's name or You for perspective cues; RELAX intertrial screen; instructions: LOOK: allow natural emotional responses. CHANGE: reinterpret the picture to make it less negative or more positive. SELF: use one's own pe...\n  Participants: n = 40; age mean 25.5, sd 4.7; 28 female, 12 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: group-level analyses; general linear model; terms: trial and perspective conditions; cue period; rating period; linear drift functions; perspective block regressors\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t0015)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -38.0,
+      5.0,
+      17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      2.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      59.0,
+      -14.0,
+      17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.79
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "35101459-XXF3GynzAuLX",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "OTHER > SELF (event-related)",
+   "description": "Analysis 35101459-XXF3GynzAuLX: OTHER > SELF (event-related)\n  Contrast: OTHER-LOOK-NEUTRAL; OTHER-LOOK-NEGATIVE; OTHER-CHANGE-NEGATIVE > SELF-LOOK-NEUTRAL; SELF-LOOK-NEGATIVE; SELF-CHANGE-NEGATIVE [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: International Affective Picture System (IAPS) neutral and negative pictures; LOOK and CHANGE instruction cues; Participant's close friend's name or You for perspective cues; RELAX intertrial screen; instructions: LOOK: allow natural emotional responses. CHANGE: reinterpret the picture to make it less negative or more positive. SELF: use one's own pe...\n  Participants: n = 40; age mean 25.5, sd 4.7; 28 female, 12 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: group-level analyses; general linear model; terms: trial and perspective conditions; cue period; rating period; linear drift functions; perspective block regressors\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t0015)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -5.0,
+      -68.0,
+      29.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      65.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.56
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "35101459-JHAu7ADzxvMg",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "Interaction (OTHER-CHANGE-NEGATIVE - OTHER-LOOK-NEGATIVE) < (SELF-CHANGE-NEGATIVE - SELF-LOOK-NEGATIVE)",
+   "description": "Analysis 35101459-JHAu7ADzxvMg: Interaction (OTHER-CHANGE-NEGATIVE - OTHER-LOOK-NEGATIVE) < (SELF-CHANGE-NEGATIVE - SELF-LOOK-NEGATIVE)\n  Contrast: SELF-CHANGE-NEGATIVE; OTHER-LOOK-NEGATIVE > SELF-LOOK-NEGATIVE; OTHER-CHANGE-NEGATIVE [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: International Affective Picture System (IAPS) neutral and negative pictures; LOOK and CHANGE instruction cues; Participant's close friend's name or You for perspective cues; RELAX intertrial screen; instructions: LOOK: allow natural emotional responses. CHANGE: reinterpret the picture to make it less negative or more positive. SELF: use one's own pe...\n  Participants: n = 40; age mean 25.5, sd 4.7; 28 female, 12 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: group-level analyses; general linear model; terms: trial and perspective conditions; cue period; rating period; linear drift functions; perspective block regressors\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t0015)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -2.0,
+      -71.0,
+      41.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -44.0,
+      -68.0,
+      47.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      -62.0,
+      41.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      5.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -26.0,
+      35.0,
+      53.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.66
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "70ea77f5ffd6f905",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/35101459.analyses.json",
+  "sha256": "63393e47a60379d4"
+ }
+}

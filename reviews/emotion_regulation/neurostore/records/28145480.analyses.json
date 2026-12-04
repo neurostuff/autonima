@@ -1,0 +1,522 @@
+{
+ "neurostore": {
+  "base_study_id": "5qz6ytftJvxt",
+  "version_id": "DaVySQ2frLX5",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:49:34.765657+00:00"
+ },
+ "analyses": [
+  {
+   "key": "kjuzGPBvqHns",
+   "name": "(Opt - Nopt) and (GF - MF) contrasts",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      -16.0,
+      14.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.87,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -6.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.36,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      10.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.71,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      -12.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.42,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      36.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.47,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      28.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.62,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 28145480-kjuzGPBvqHns: (Opt - Nopt) and (GF - MF) contrasts\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table t1)"
+  },
+  {
+   "key": "29zmDogGrRfR",
+   "name": "(Opt-Nopt) contrast exclusively masked by (GF-MF) contrast.",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -4.0,
+      54.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.49,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      58.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.7,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      46.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.35,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      46.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.41,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      -72.0,
+      -36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.98,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -46.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.86,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      -24.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.9,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 28145480-29zmDogGrRfR: (Opt-Nopt) contrast exclusively masked by (GF-MF) contrast.\n  Contrast: Opt; Opt GF; Opt MF > Nopt; Nopt GF; Nopt MF [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; peak-level\n  Task: Risky Decision-Making Task; design: event related; stimuli: Array of eight boxes containing seven golds and one devil; Red squares highlighting collected gains or missed chances; Text indicating total gains or missed chances; instructions: Open the next box or stop and collect gains acquired so far by key-press; opening the devil ends the trial and loses all gains.\n  Participants: n = 18; age mean 23.94, sd 2.39, min 19.0, max 28.0; 10 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects model (flexible factorial design in SPM12); general linear model; terms: Outcome; Context; decision-making phase; movement-related variance\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t2)"
+  },
+  {
+   "key": "DuQAYQ9erSKC",
+   "name": "(GF - MF) contrast exclusively masked by (Opt - Nopt) contrast.",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      2.0,
+      10.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.97,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      18.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.62,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      8.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.6,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      14.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.53,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -84.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.22,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      -50.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.83,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      52.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.88,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      -68.0,
+      -48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.89,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      24.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.69,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      0.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.25,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      68.0,
+      -36.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.92,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 28145480-DuQAYQ9erSKC: (GF - MF) contrast exclusively masked by (Opt - Nopt) contrast.\n  Contrast: GF; Nopt GF; Opt GF > MF; Nopt MF; Opt MF [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; peak-level\n  Task: Risky Decision-Making Task; design: event related; stimuli: Array of eight boxes containing seven golds and one devil; Red squares highlighting collected gains or missed chances; Text indicating total gains or missed chances; instructions: Open the next box or stop and collect gains acquired so far by key-press; opening the devil ends the trial and loses all gains.\n  Participants: n = 18; age mean 23.94, sd 2.39, min 19.0, max 28.0; 10 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects model (flexible factorial design in SPM12); general linear model; terms: Outcome; Context; decision-making phase; movement-related variance\n  Coordinate space: MNI\n  Reported peaks: 11 (Table t3)"
+  },
+  {
+   "key": "YpDBQFS7SiJ2",
+   "name": "Nopt - Devil",
+   "description": null,
+   "table_id": "t4",
+   "points": [
+    {
+     "coordinates": [
+      -32.0,
+      -62.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 14.6,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -56.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 14.33,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      12.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 13.82,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      12.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.98,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      54.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.43,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      24.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.04,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      10.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.15,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      8.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.38,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      -2.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.92,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -30.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.22,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 28145480-YpDBQFS7SiJ2: Nopt - Devil\n  Contrast: Nopt; Nopt GF; Nopt MF > Devil [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; peak-level\n  Task: Risky Decision-Making Task; design: event related; stimuli: Array of eight boxes containing seven golds and one devil; Red squares highlighting collected gains or missed chances; Text indicating total gains or missed chances; instructions: Open the next box or stop and collect gains acquired so far by key-press; opening the devil ends the trial and loses all gains.\n  Participants: n = 18; age mean 23.94, sd 2.39, min 19.0, max 28.0; 10 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects model (flexible factorial design in SPM12); general linear model; terms: Outcome; Context; decision-making phase; movement-related variance\n  Coordinate space: MNI\n  Reported peaks: 10 (Table t4)"
+  }
+ ]
+}

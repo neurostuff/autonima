@@ -1,0 +1,103 @@
+{
+ "neurostore": {
+  "base_study_id": "m3SoQSJAXfJs",
+  "version_id": "WrjWM47tV7nL",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:51:07.985544+00:00"
+ },
+ "analyses": [
+  {
+   "key": "x3PS48Ktyck5",
+   "name": "Regulation",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      3.0,
+      -45.0,
+      30.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.3,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -3.0,
+      27.0,
+      42.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.403,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      3.0,
+      -51.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.797,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      9.0,
+      -15.0,
+      30.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.536,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -39.0,
+      7.0,
+      44.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.896,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      29.0,
+      -65.0,
+      -26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.21,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 24865373-x3PS48Ktyck5: Regulation\n  Contrast: DSH; decrease negative; Amygdala-regulation (patients) > Depression Controls; look negative; Amygdala-reactivity (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.005; cluster extent 31; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Standardized negative images from the International Affective Picture System (IAPS); Standardized neutral images; LOOK and CHANGE instructions; Fixation cross; Negative-emotion rating scale and two unrelated questions; RELAX slide; instructions: LOOK: look at, react naturally, and do not reappraise. CHANGE: decrease negative emotions using r...\n  Participants: n = 48; patients and healthy participants; age mean 27.5; 28.3, sd 4.4; 4.1; 48 female, 0 male; Deliberate Self Harm Inventory (DSHI); Mean depression 17.6 (SD 10.0); mean anxiety 16.9 (SD 10.4). Mean DSH duration 4.3 years (SD 5.0); mean hospitalizations for DSH 0.3 (SD 0.5).; Mean depression 14.8 (SD 7.9); mean anxiety 13.5 (SD 7.6).\n  Medical condition: History of deliberate self-harm\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: two-sample t-test; general linear model; terms: group; experimental condition\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table t5)"
+  }
+ ]
+}

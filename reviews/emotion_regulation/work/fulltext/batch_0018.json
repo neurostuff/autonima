@@ -1,0 +1,272 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0018",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0018.out.jsonl",
+ "items": [
+  {
+   "pmid": "19957268",
+   "title": "The neural correlates of sex differences in emotional reactivity and emotion regulation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/19957268/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/19957268/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "19957268-gJ74MeDvNjRD",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative > neutral pictures in the initial viewing phase",
+     "description": "Analysis 19957268-gJ74MeDvNjRD: negative > neutral pictures in the initial viewing phase\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "19957268-bpWGxviFFMW5",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "women > men: negative > neutral pictures in the initial viewing phase",
+     "description": "Analysis 19957268-bpWGxviFFMW5: women > men: negative > neutral pictures in the initial viewing phase\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "19957268-SqV3xEWoRsRc",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "women > men: negative > neutral pictures, simple main effect of negative pictures",
+     "description": "Analysis 19957268-SqV3xEWoRsRc: women > men: negative > neutral pictures, simple main effect of negative pictures\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "19957268-VsodNJqobSYG",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "increase > maintain",
+     "description": "Analysis 19957268-VsodNJqobSYG: increase > maintain\n  Contrast: increase > maintain [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: SVC; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: 72 negative and 24 neutral pictures; Single-word regulation instructions; instructions: View and understand the picture and let the emotional reaction occur; then maintain, increase, or decrease the reaction according to the instruction. Look directly at the picture without averting gaze or closing the...\n  Participants: n = 33; healthy participants; age mean 25.2; 24.6, sd 1.9; 1.6; 17 female, 16 male; Beck Depression Inventory 3.56 ± 4.66; State Trait Anxiety Inventory 34.06 ± 6.06; short German WAIS-revised IQ 134 ± 11.; Beck Depression Inventory 3.24 ± 2.71; State Trait Anxiety Inventory 33.29 ± 6.05; short German WAIS-revised IQ 129 ± 9. Menstrual cycle status was not controlled.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design (Sex × Phase × Condition), random-effects model; GLM first-level analysis; terms: Sex; picture valence; regulation instruction; Phase; realignment parameters; scanning session constants\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "19957268-SGwF3wofwGG7",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "male > female: increase > maintain",
+     "description": "Analysis 19957268-SGwF3wofwGG7: male > female: increase > maintain\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "19957268-67M2swhDuQrJ",
+     "table_id": "table-ii",
+     "table_label": "table-ii",
+     "table_caption": "",
+     "name": "Contrast: negative > neutral pictures",
+     "description": "Analysis 19957268-67M2swhDuQrJ: Contrast: negative > neutral pictures\n  Contrast: negative > neutral [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction according to random field theory; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: 72 negative and 24 neutral pictures; Single-word regulation instructions; instructions: View and understand the picture and let the emotional reaction occur; then maintain, increase, or decrease the reaction according to the instruction. Look directly at the picture without averting gaze or closing the...\n  Participants: n = 33; healthy participants; age mean 25.2; 24.6, sd 1.9; 1.6; 17 female, 16 male; Beck Depression Inventory 3.56 ± 4.66; State Trait Anxiety Inventory 34.06 ± 6.06; short German WAIS-revised IQ 134 ± 11.; Beck Depression Inventory 3.24 ± 2.71; State Trait Anxiety Inventory 33.29 ± 6.05; short German WAIS-revised IQ 129 ± 9. Menstrual cycle status was not controlled.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design (Sex × Phase × Condition), random-effects model; GLM first-level analysis; terms: Sex; picture valence; regulation instruction; Phase; realignment parameters; scanning session constants\n  Coordinate space: MNI\n  Reported peaks: 24 (Table table-ii)",
+     "n_points": 24
+    },
+    {
+     "analysis_id": "19957268-4JEeMfSPWWDC",
+     "table_id": "table-ii",
+     "table_label": "table-ii",
+     "table_caption": "",
+     "name": "Contrast: neutral > negative pictures",
+     "description": "Analysis 19957268-4JEeMfSPWWDC: Contrast: neutral > negative pictures\n  Contrast: neutral > negative [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction according to random field theory; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: 72 negative and 24 neutral pictures; Single-word regulation instructions; instructions: View and understand the picture and let the emotional reaction occur; then maintain, increase, or decrease the reaction according to the instruction. Look directly at the picture without averting gaze or closing the...\n  Participants: n = 33; healthy participants; age mean 25.2; 24.6, sd 1.9; 1.6; 17 female, 16 male; Beck Depression Inventory 3.56 ± 4.66; State Trait Anxiety Inventory 34.06 ± 6.06; short German WAIS-revised IQ 134 ± 11.; Beck Depression Inventory 3.24 ± 2.71; State Trait Anxiety Inventory 33.29 ± 6.05; short German WAIS-revised IQ 129 ± 9. Menstrual cycle status was not controlled.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design (Sex × Phase × Condition), random-effects model; GLM first-level analysis; terms: Sex; picture valence; regulation instruction; Phase; realignment parameters; scanning session constants\n  Coordinate space: MNI\n  Reported peaks: 3 (Table table-ii)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "19957268-THtBeCthhkFa",
+     "table_id": "table-iii",
+     "table_label": "table-iii",
+     "table_caption": "",
+     "name": "Contrast: female^{negative>neutral} > male^{negative>neutral}",
+     "description": "Analysis 19957268-THtBeCthhkFa: Contrast: female^{negative>neutral} > male^{negative>neutral}\n  Contrast: female; negative (healthy participants) > male; neutral (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel with extent threshold-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: 72 negative and 24 neutral pictures; Single-word regulation instructions; instructions: View and understand the picture and let the emotional reaction occur; then maintain, increase, or decrease the reaction according to the instruction. Look directly at the picture without averting gaze or closing the...\n  Participants: n = 33; healthy participants; age mean 25.2; 24.6, sd 1.9; 1.6; 17 female, 16 male; Beck Depression Inventory 3.56 ± 4.66; State Trait Anxiety Inventory 34.06 ± 6.06; short German WAIS-revised IQ 134 ± 11.; Beck Depression Inventory 3.24 ± 2.71; State Trait Anxiety Inventory 33.29 ± 6.05; short German WAIS-revised IQ 129 ± 9. Menstrual cycle status was not controlled.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design (Sex × Phase × Condition), random-effects model; GLM first-level analysis; terms: Sex; picture valence; regulation instruction; Phase; realignment parameters; scanning session constants\n  Coordinate space: MNI\n  Reported peaks: 4 (Table table-iii)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "19957268-fZvyikdJbP2W",
+     "table_id": "table-iv",
+     "table_label": "table-iv",
+     "table_caption": "",
+     "name": "Contrast: decrease > maintain emotions",
+     "description": "Analysis 19957268-fZvyikdJbP2W: Contrast: decrease > maintain emotions\n  Contrast: decrease > maintain [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction according to random field theory; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: 72 negative and 24 neutral pictures; Single-word regulation instructions; instructions: View and understand the picture and let the emotional reaction occur; then maintain, increase, or decrease the reaction according to the instruction. Look directly at the picture without averting gaze or closing the...\n  Participants: n = 33; healthy participants; age mean 25.2; 24.6, sd 1.9; 1.6; 17 female, 16 male; Beck Depression Inventory 3.56 ± 4.66; State Trait Anxiety Inventory 34.06 ± 6.06; short German WAIS-revised IQ 134 ± 11.; Beck Depression Inventory 3.24 ± 2.71; State Trait Anxiety Inventory 33.29 ± 6.05; short German WAIS-revised IQ 129 ± 9. Menstrual cycle status was not controlled.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design (Sex × Phase × Condition), random-effects model; GLM first-level analysis; terms: Sex; picture valence; regulation instruction; Phase; realignment parameters; scanning session constants\n  Coordinate space: MNI\n  Reported peaks: 17 (Table table-iv)",
+     "n_points": 17
+    },
+    {
+     "analysis_id": "19957268-kqLmdgektEnz",
+     "table_id": "table-iv",
+     "table_label": "table-iv",
+     "table_caption": "",
+     "name": "Contrast: increase > maintain emotions",
+     "description": "Analysis 19957268-kqLmdgektEnz: Contrast: increase > maintain emotions\n  Contrast: increase > maintain [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction according to random field theory; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: 72 negative and 24 neutral pictures; Single-word regulation instructions; instructions: View and understand the picture and let the emotional reaction occur; then maintain, increase, or decrease the reaction according to the instruction. Look directly at the picture without averting gaze or closing the...\n  Participants: n = 33; healthy participants; age mean 25.2; 24.6, sd 1.9; 1.6; 17 female, 16 male; Beck Depression Inventory 3.56 ± 4.66; State Trait Anxiety Inventory 34.06 ± 6.06; short German WAIS-revised IQ 134 ± 11.; Beck Depression Inventory 3.24 ± 2.71; State Trait Anxiety Inventory 33.29 ± 6.05; short German WAIS-revised IQ 129 ± 9. Menstrual cycle status was not controlled.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design (Sex × Phase × Condition), random-effects model; GLM first-level analysis; terms: Sex; picture valence; regulation instruction; Phase; realignment parameters; scanning session constants\n  Coordinate space: MNI\n  Reported peaks: 20 (Table table-iv)",
+     "n_points": 20
+    },
+    {
+     "analysis_id": "19957268-6GbtG6rQKyMq",
+     "table_id": "table-v",
+     "table_label": "table-v",
+     "table_caption": "",
+     "name": "Contrast: male^{decrease >maintain} > female^{decrease >maintain}",
+     "description": "Analysis 19957268-6GbtG6rQKyMq: Contrast: male^{decrease >maintain} > female^{decrease >maintain}\n  Contrast: male; decrease (healthy participants) > female; maintain (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel with extent threshold-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: 72 negative and 24 neutral pictures; Single-word regulation instructions; instructions: View and understand the picture and let the emotional reaction occur; then maintain, increase, or decrease the reaction according to the instruction. Look directly at the picture without averting gaze or closing the...\n  Participants: n = 33; healthy participants; age mean 25.2; 24.6, sd 1.9; 1.6; 17 female, 16 male; Beck Depression Inventory 3.56 ± 4.66; State Trait Anxiety Inventory 34.06 ± 6.06; short German WAIS-revised IQ 134 ± 11.; Beck Depression Inventory 3.24 ± 2.71; State Trait Anxiety Inventory 33.29 ± 6.05; short German WAIS-revised IQ 129 ± 9. Menstrual cycle status was not controlled.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design (Sex × Phase × Condition), random-effects model; GLM first-level analysis; terms: Sex; picture valence; regulation instruction; Phase; realignment parameters; scanning session constants\n  Coordinate space: MNI\n  Reported peaks: 5 (Table table-v)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "19957268-oyqZbLeoY4fs",
+     "table_id": "table-v",
+     "table_label": "table-v",
+     "table_caption": "",
+     "name": "Contrast: male^{increase >maintain} > female^{increase >maintain}",
+     "description": "Analysis 19957268-oyqZbLeoY4fs: Contrast: male^{increase >maintain} > female^{increase >maintain}\n  Contrast: male; increase (healthy participants) > female; maintain (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel with extent threshold-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: 72 negative and 24 neutral pictures; Single-word regulation instructions; instructions: View and understand the picture and let the emotional reaction occur; then maintain, increase, or decrease the reaction according to the instruction. Look directly at the picture without averting gaze or closing the...\n  Participants: n = 33; healthy participants; age mean 25.2; 24.6, sd 1.9; 1.6; 17 female, 16 male; Beck Depression Inventory 3.56 ± 4.66; State Trait Anxiety Inventory 34.06 ± 6.06; short German WAIS-revised IQ 134 ± 11.; Beck Depression Inventory 3.24 ± 2.71; State Trait Anxiety Inventory 33.29 ± 6.05; short German WAIS-revised IQ 129 ± 9. Menstrual cycle status was not controlled.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design (Sex × Phase × Condition), random-effects model; GLM first-level analysis; terms: Sex; picture valence; regulation instruction; Phase; realignment parameters; scanning session constants\n  Coordinate space: MNI\n  Reported peaks: 32 (Table table-v)",
+     "n_points": 32
+    }
+   ]
+  },
+  {
+   "pmid": "19969089",
+   "title": "Volition diminishes genetically mediated amygdala hyperreactivity.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/19969089/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/19969089/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "19969089-PePcYjoBJJXP",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "s-allele carriers > l/l homozygotes — Perception Fear > Perception Neutral (pF > pX)",
+     "description": "Analysis 19969089-PePcYjoBJJXP: s-allele carriers > l/l homozygotes — Perception Fear > Perception Neutral (pF > pX)\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-002)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "19969089-ifTBWTbjBdMj",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "s-allele carriers > l/l homozygotes — Perception Fear > Perception Disgust (pF > pD)",
+     "description": "Analysis 19969089-ifTBWTbjBdMj: s-allele carriers > l/l homozygotes — Perception Fear > Perception Disgust (pF > pD)\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-002)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "19969089-Ba5MWHXHKLgv",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "s-allele carriers > l/l homozygotes — Perception Fear > Regulation Fear (pF > rF)",
+     "description": "Analysis 19969089-Ba5MWHXHKLgv: s-allele carriers > l/l homozygotes — Perception Fear > Regulation Fear (pF > rF)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-002)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "19969089-xwquU65Y4Dbm",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "Fear>Neutral ([pF+rF]>[pX+rX])",
+     "description": "Analysis 19969089-xwquU65Y4Dbm: Fear>Neutral ([pF+rF]>[pX+rX])\n  Contrast: fear; pF; rF > neutral; pX; rX [contrast, between-group]\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Fear, disgust and neutral pictures from a standardized stimulus set, matched for complexity, content, color and brightness; additional disgust pictures collected by the authors.; 32 pictures of each valence.; instructions: Perception: look at the picture and permit yourself to feel whichever emotional response arises naturally, without tryin...\n  Participants: n = 37; healthy participants; 37 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: three-factorial 2 × 2 × 3 design; first-level fixed-effects model; terms: genotype; regulation; valence; instruction phase; fixation period; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 7 (Table tbl1)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "19969089-34ftWK2wyLuJ",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "Disgust>Neutral ([pD+rD]>[pX+rX])",
+     "description": "Analysis 19969089-34ftWK2wyLuJ: Disgust>Neutral ([pD+rD]>[pX+rX])\n  Contrast: disgust; pD; rD > neutral; pX; rX [contrast, between-group]\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Fear, disgust and neutral pictures from a standardized stimulus set, matched for complexity, content, color and brightness; additional disgust pictures collected by the authors.; 32 pictures of each valence.; instructions: Perception: look at the picture and permit yourself to feel whichever emotional response arises naturally, without tryin...\n  Participants: n = 37; healthy participants; 37 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: three-factorial 2 × 2 × 3 design; first-level fixed-effects model; terms: genotype; regulation; valence; instruction phase; fixation period; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 11 (Table tbl1)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "19969089-GtdzJsKbyyki",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "Perception>Regulation ([pF+pD+pX]>[rF+rD+rX])",
+     "description": "Analysis 19969089-GtdzJsKbyyki: Perception>Regulation ([pF+pD+pX]>[rF+rD+rX])\n  Contrast: perception; pF; pD; pX > regulation; rF; rD; rX [contrast, between-group]\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Fear, disgust and neutral pictures from a standardized stimulus set, matched for complexity, content, color and brightness; additional disgust pictures collected by the authors.; 32 pictures of each valence.; instructions: Perception: look at the picture and permit yourself to feel whichever emotional response arises naturally, without tryin...\n  Participants: n = 37; healthy participants; 37 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: three-factorial 2 × 2 × 3 design; first-level fixed-effects model; terms: genotype; regulation; valence; instruction phase; fixation period; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 11 (Table tbl1)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "19969089-EUoUJsbRqxRf",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "Regulation>Perception ([rF+rD+rX]>[pF+pD+pX])",
+     "description": "Analysis 19969089-EUoUJsbRqxRf: Regulation>Perception ([rF+rD+rX]>[pF+pD+pX])\n  Contrast: regulation; rF; rD; rX > perception; pF; pD; pX [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Fear, disgust and neutral pictures from a standardized stimulus set, matched for complexity, content, color and brightness; additional disgust pictures collected by the authors.; 32 pictures of each valence.; instructions: Perception: look at the picture and permit yourself to feel whichever emotional response arises naturally, without tryin...\n  Participants: n = 37; healthy participants; 37 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: three-factorial 2 × 2 × 3 design; first-level fixed-effects model; terms: genotype; regulation; valence; instruction phase; fixation period; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 11 (Table tbl1)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "19969089-DTZpwhPYBL4j",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "s-allele carriers > l/l-homozygotes",
+     "description": "Analysis 19969089-DTZpwhPYBL4j: s-allele carriers > l/l-homozygotes\n  Contrast: s-allele carriers; rF (healthy participants) > l/l-homozygotes; pF (healthy participants) [interaction, between-group]\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; p < 0.005; voxel-level\n  Regions: right amygdala (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: Fear, disgust and neutral pictures from a standardized stimulus set, matched for complexity, content, color and brightness; additional disgust pictures collected by the authors.; 32 pictures of each valence.; instructions: Perception: look at the picture and permit yourself to feel whichever emotional response arises naturally, without tryin...\n  Participants: n = 37; healthy participants; 37 female, 0 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level ANOVA; first-level fixed-effects model; terms: genotype; psychological variable; physiological variable; interaction term; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 21 (Table tbl2)",
+     "n_points": 21
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "19957268": "81cb140cab787d75",
+  "19969089": "91ae3fda36a1c065"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0018.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "19957268": "6a50201b3ee30205",
+  "19969089": "2a738d21eecd4d98"
+ }
+}

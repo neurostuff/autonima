@@ -1,0 +1,81 @@
+{
+ "pmid": "40981533",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "40981533-VoiFJQJYAaZ3",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "pre–post neurofeedback training effect in “regulate” > “view” conditions: HC > MDD and FMS",
+   "description": "Analysis 40981533-VoiFJQJYAaZ3: pre–post neurofeedback training effect in “regulate” > “view” conditions: HC > MDD and FMS\n  Contrast: HC; REG; Baseline (healthy participants) > FMS; MDD; VIEW; Transfer (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; FWE-corrected p < 0.05; peak voxel-level\n  Regions: bilateral amygdalae (defined by atlas)\n  Task: Neurofeedback Training; design: event related; stimuli: International Affective Picture Set (IAPS) pictures selected for moderate to high negative valence and arousal; Bilateral thermometer-bar feedback of amygdala activity; Aversive pictures; instructions: Downregulate negative emotions in regulate trials or simply attend to the image in view trials; participants could choose any beneficial regul...\n  Participants: n = 128; patients and healthy participants; age mean 52.07; 36.25; 42.7, sd 8.82; 12.56; 11.93; 94 female, 0 male; American College of Rheumatology criteria; Diagnostic and Statistical Manual of Mental Disorders, version 5; Mini-DIPS; 12 of 46 patients additionally fulfilled diagnostic criteria for MDD.\n  Medical condition: primary: fibromyalgia; Fibromyalgia; comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: univariate analysis of variance (ANCOVA); general linear model; terms: group; age; sex; condition type; block type; 18 RETROICOR regressors (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -18.0,
+      -2.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.13
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "40981533-CS8mt63o9JuD",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "MDD > FMS: pre–post neurofeedback training effect in “regulate” > “view” conditions",
+   "description": "Analysis 40981533-CS8mt63o9JuD: MDD > FMS: pre–post neurofeedback training effect in “regulate” > “view” conditions\n  Contrast: MDD; REG; Baseline (patients) > FMS; VIEW; Transfer (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; FWE-corrected p < 0.05; peak voxel-level\n  Regions: bilateral amygdalae (defined by atlas)\n  Task: Neurofeedback Training; design: event related; stimuli: International Affective Picture Set (IAPS) pictures selected for moderate to high negative valence and arousal; Bilateral thermometer-bar feedback of amygdala activity; Aversive pictures; instructions: Downregulate negative emotions in regulate trials or simply attend to the image in view trials; participants could choose any beneficial regul...\n  Participants: n = 94; patients; age mean 52.07; 36.25, sd 8.82; 12.56; 73 female, 0 male; American College of Rheumatology criteria; Diagnostic and Statistical Manual of Mental Disorders, version 5; Mini-DIPS; 12 of 46 patients additionally fulfilled diagnostic criteria for MDD.\n  Medical condition: primary: fibromyalgia; Fibromyalgia; comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: univariate analysis of variance (ANCOVA); general linear model; terms: group; age; sex; condition type; block type; 18 RETROICOR regressors (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      2.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.91
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "aaceba306cb6071f",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/40981533.analyses.json",
+  "sha256": "1492a7510c9f50a7"
+ }
+}

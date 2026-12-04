@@ -1,0 +1,178 @@
+{
+ "pmid": "23796796",
+ "tables": [
+  {
+   "table_id": "t0010",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "t0015",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "23796796-qi8yUr4FDXgw",
+   "table_id": "t0010",
+   "table_label": "t0010",
+   "table_caption": "",
+   "name": "Clusters showing decreased activation in the rMDD relative to the control group while viewing sad>neutral images during the pre-regulation phase of the task (there were no areas with relatively increased activation in the rMDD group).",
+   "description": "Analysis 23796796-qi8yUr4FDXgw: Clusters showing decreased activation in the rMDD relative to the control group while viewing sad>neutral images during the pre-regulation phase of the task (there were no areas with relatively increased activation in the rMDD group).\n  Contrast: control; sad images; attend-sad (healthy participants) > rMDD; neutral images; attend-neutral (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; Normed sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate emotion during attend trials; reinterpret sad images to reduce negative tone during reappraise trials. Rate post-trial affect using a visual analogue...\n  Participants: n = 37; patients and healthy participants; age mean 24.8; 27.9, sd 4.7; 6.3; 26 female, 11 male; SCID I semi-structured interview; BDI 2.9 (SD 5.0); previous depressive episodes 1.6 (SD 0.9); months since previous episode 40.4 (SD 46.2). Two participants were receiving psychotherapy; five had previously used psychotropic medications.; BDI 1.4 (SD 2.4); no participants receiving psychotherapy.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group (rMDD, control)×Trial Type (sad images, neutral images) model; terms: Group; Trial Type\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t0010)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -16.0,
+      56.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -56.0,
+      22.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      20.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      0.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -58.0,
+      -4.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.19
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23796796-cgooD5jYcrFE",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "rMDD<Control",
+   "description": "Analysis 23796796-cgooD5jYcrFE: rMDD<Control\n  Contrast: control; reappraise-sad (healthy participants) > rMDD; attend-sad (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; Normed sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate emotion during attend trials; reinterpret sad images to reduce negative tone during reappraise trials. Rate post-trial affect using a visual analogue...\n  Participants: n = 37; patients and healthy participants; age mean 24.8; 27.9, sd 4.7; 6.3; 26 female, 11 male; SCID I semi-structured interview; BDI 2.9 (SD 5.0); previous depressive episodes 1.6 (SD 0.9); months since previous episode 40.4 (SD 46.2). Two participants were receiving psychotherapy; five had previously used psychotropic medications.; BDI 1.4 (SD 2.4); no participants receiving psychotherapy.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group (rMDD, control)×Trial Type (reappraise-sad, attend-sad) models during emotion regulation; terms: Group; Trial Type\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0015)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      10.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.73
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23796796-UJEac6UDB56f",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "rMDD>Control",
+   "description": "Analysis 23796796-UJEac6UDB56f: rMDD>Control\n  Contrast: rMDD; reappraise-sad (patients) > control; attend-sad (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; Normed sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate emotion during attend trials; reinterpret sad images to reduce negative tone during reappraise trials. Rate post-trial affect using a visual analogue...\n  Participants: n = 37; patients and healthy participants; age mean 24.8; 27.9, sd 4.7; 6.3; 26 female, 11 male; SCID I semi-structured interview; BDI 2.9 (SD 5.0); previous depressive episodes 1.6 (SD 0.9); months since previous episode 40.4 (SD 46.2). Two participants were receiving psychotherapy; five had previously used psychotropic medications.; BDI 1.4 (SD 2.4); no participants receiving psychotherapy.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group (rMDD, control)×Trial Type (reappraise-sad, attend-sad) models during emotion regulation; terms: Group; Trial Type\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0015)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      4.0,
+      44.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.07
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "286e4fb989a39f64",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/23796796.analyses.json",
+  "sha256": "97d23485e3b7c2db"
+ }
+}

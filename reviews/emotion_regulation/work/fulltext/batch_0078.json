@@ -1,0 +1,155 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0078",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0078.out.jsonl",
+ "items": [
+  {
+   "pmid": "26111649",
+   "title": "Emotion Regulatory Brain Function and SSRI Treatment in PTSD: Neural Correlates and Predictors of Change.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/26111649/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/26111649/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "26111649-UsQKPUBdwWtJ",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Post (R>M) > Pre (R>M) in the PTSD group",
+     "description": "Analysis 26111649-UsQKPUBdwWtJ: Post (R>M) > Pre (R>M) in the PTSD group\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "26111649-5EZX3o5fMX3b",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative correlation between Pre-Post symptom change and pre-treatment R>M activity",
+     "description": "Analysis 26111649-5EZX3o5fMX3b: negative correlation between Pre-Post symptom change and pre-treatment R>M activity\n  Contrast: R; Reappraise > M; Maintain [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE correction using AFNI 3dClustSim simulation; p < 0.005; cluster extent 125; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 64 unpleasant and 32 neutral International Affective Picture System images; White fixation cross on a black background; Look, Maintain, and Reappraise instruction words; instructions: Look at neutral pictures; experience unpleasant pictures naturally in Maintain; use cognitive reappraisal to reduce negative affect in Reappraise.\n  Participants: n = 17; patients; age mean 29.53, sd 6.16; 0 female, 17 male; DSM-IV; Structured Clinical Interview for Diagnostic and Statistical Manual of Mental Disorders, DSM-IV (SCID-NP); Pre-treatment CAPS mean 67.94, SD 11.64; post-treatment CAPS mean 26.59, SD 16.33. Twelve of 17 showed at least 50% CAPS reduction.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder; alcohol abuse; Alcohol Abuse\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel; blinding open label\n  Model: regression controlling for baseline symptomatology; general linear model; terms: Pre>PostCAPS score change; PreCAPS; condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "26111649-oVd7iLXS6hHB",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Post-treatment > Pre-treatment during Reappraise > Maintain in the PTSD group",
+     "description": "Analysis 26111649-oVd7iLXS6hHB: Post-treatment > Pre-treatment during Reappraise > Maintain in the PTSD group\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "26111649-tCp4EHYs3ZMV",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative correlation between Pre-treatment Reappraise > Maintain activation and Pre-treatment > Post-treatment CAPS scores, controlling for baseline symptom severity (Pre-treatment CAPS scores) in the PTSD group",
+     "description": "Analysis 26111649-tCp4EHYs3ZMV: negative correlation between Pre-treatment Reappraise > Maintain activation and Pre-treatment > Post-treatment CAPS scores, controlling for baseline symptom severity (Pre-treatment CAPS scores) in the PTSD group\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "26210693",
+   "title": "Facilitation of emotion regulation with a single dose of escitalopram: A randomized fMRI study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/26210693/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/26210693/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "26210693-qic6nuFYXDfP",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Escitalopram>Placebo",
+     "description": "Analysis 26210693-qic6nuFYXDfP: Escitalopram>Placebo\n  Contrast: escitalopram; reappraise negative > placebo; watch negative [interaction, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: none; p < 0.05; cluster extent 20; voxel-level\n  Regions: L amygdala; R IFG (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) high-arousal negative images; Low-arousal neutral IAPS images; Fixation cross; instructions: Think Objectively or Watch; during reappraisal assume a medical professional's perspective and focus on technical aspects to decrease emotional reactivity; during Watch feel the emotions associated with t...\n  Participants: n = 36; healthy participants; age mean 25.08, sd 6.49, min 18.0, max 47.0; 36 female, 0 male; PHQ-9; GAD-7; No depressive or anxiety symptoms, no history of psychiatric illness or psychiatric medication use, and no self-reported illicit drug use or heavy alcohol use.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: second-level random effects analysis; paired-samples t-test; First-level model; terms: treatment; task condition\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t0005)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "26210693-j27eoD495swe",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Placebo>Escitalopram",
+     "description": "Analysis 26210693-j27eoD495swe: Placebo>Escitalopram\n  Contrast: placebo; reappraise negative > escitalopram; watch negative [interaction, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: none; p < 0.05; cluster extent 20; voxel-level\n  Regions: L amygdala; R IFG (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) high-arousal negative images; Low-arousal neutral IAPS images; Fixation cross; instructions: Think Objectively or Watch; during reappraisal assume a medical professional's perspective and focus on technical aspects to decrease emotional reactivity; during Watch feel the emotions associated with t...\n  Participants: n = 36; healthy participants; age mean 25.08, sd 6.49, min 18.0, max 47.0; 36 female, 0 male; PHQ-9; GAD-7; No depressive or anxiety symptoms, no history of psychiatric illness or psychiatric medication use, and no self-reported illicit drug use or heavy alcohol use.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: second-level random effects analysis; paired-samples t-test; First-level model; terms: treatment; task condition\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "26210693-rd3fDZmFtBgA",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Peak L amygdala and frontal functional connectivity of the effect of treatment on emotion regulation.",
+     "description": "Analysis 26210693-rd3fDZmFtBgA: Peak L amygdala and frontal functional connectivity of the effect of treatment on emotion regulation.\n  Contrast: placebo; reappraise negative > escitalopram; watch negative [interaction, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions L amygdala seed; target regions AAL atlas mask\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: none; p < 0.001; cluster extent 20; voxel-level\n  Regions: AAL atlas mask; L amygdala seed (defined by atlas; same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) high-arousal negative images; Low-arousal neutral IAPS images; Fixation cross; instructions: Think Objectively or Watch; during reappraisal assume a medical professional's perspective and focus on technical aspects to decrease emotional reactivity; during Watch feel the emotions associated with t...\n  Participants: n = 36; healthy participants; age mean 25.08, sd 6.49, min 18.0, max 47.0; 36 female, 0 male; PHQ-9; GAD-7; No depressive or anxiety symptoms, no history of psychiatric illness or psychiatric medication use, and no self-reported illicit drug use or heavy alcohol use.\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: generalized psychophysiological interaction analysis (gPPI); terms: treatment; physiological variable; task regressors; reappraise negative PPI; watch negative PPI; task condition\n  Coordinate space: MNI\n  Reported peaks: 18 (Table t0010)",
+     "n_points": 18
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "26111649": "5b38dbec5f36a938",
+  "26210693": "c40aabd744d40db6"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0078.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "26111649": "d1d543290bf0e182",
+  "26210693": "452bdedb77a37e5a"
+ }
+}

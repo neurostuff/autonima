@@ -1,0 +1,291 @@
+{
+ "neurostore": {
+  "base_study_id": "8HdKKc8F8KvW",
+  "version_id": "fLhGCcLxizSy",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:07:57.959630+00:00"
+ },
+ "analyses": [
+  {
+   "key": "kdmqg3N6NLYB",
+   "name": "Reappraisal > Fixation",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -44.0,
+      26.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.16,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -21.0,
+      -83.0,
+      6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.39,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -36.0,
+      15.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.8,
+       "kind": "other"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23935231-kdmqg3N6NLYB: Reappraisal > Fixation\n  Contrast: Reappraisal > Fixation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim with smoothing via 3dFWHM; p < 0.005; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Personal negative thoughts; Spoken digits; Tetris geometrically shaped blocks; Fixation cross; Visual reminder phrases; instructions: Maintain negative mood using visual reminder phrases; generate alternative explanations during reappraisal; add serial digits during PASAT; manipulate Tetris blocks; keep eyes on a cross during fixation.\n  Participants: n = 11; healthy participants; age mean 22.2, sd 2.2, min 20.0, max 26.0; 8 female, 0 male; Quick Inventory for Depressive Symptoms Self-Report (QIDS-SR); QIDS-SR: mean 4.4, SD 1.6, range 2\u20137. Clinical screening was limited to this self-report measure; other psychopathology could not be ruled out.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: paired t-tests; terms: condition\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table t2)"
+  },
+  {
+   "key": "HJqsaVcveSfN",
+   "name": "Fixation > Reappraisal",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -23.0,
+      -5.0,
+      -15.0
+     ],
+     "space": "TAL",
+     "values": []
+    }
+   ],
+   "document": "Analysis 23935231-HJqsaVcveSfN: Fixation > Reappraisal\n  Contrast: Fixation > Reappraisal [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: L amygdala (anatomical mask); R amygdala (anatomical mask) (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Personal negative thoughts; Spoken digits; Tetris geometrically shaped blocks; Fixation cross; Visual reminder phrases; instructions: Maintain negative mood using visual reminder phrases; generate alternative explanations during reappraisal; add serial digits during PASAT; manipulate Tetris blocks; keep eyes on a cross during fixation.\n  Participants: n = 11; healthy participants; age mean 22.2, sd 2.2, min 20.0, max 26.0; 8 female, 0 male; Quick Inventory for Depressive Symptoms Self-Report (QIDS-SR); QIDS-SR: mean 4.4, SD 1.6, range 2\u20137. Clinical screening was limited to this self-report measure; other psychopathology could not be ruled out.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: mixed models GLM; terms: condition; time; hemisphere\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table t2)"
+  },
+  {
+   "key": "MtGpAW9hnXUp",
+   "name": "PASAT > Fixation",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -47.0,
+      4.0,
+      32.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.98,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -24.0,
+      57.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.24,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      13.0,
+      -54.0,
+      -4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.86,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      11.0,
+      49.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.16,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -18.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.22,
+       "kind": "other"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23935231-MtGpAW9hnXUp: PASAT > Fixation\n  Contrast: PASAT > Fixation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim with smoothing via 3dFWHM; p < 0.005; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Personal negative thoughts; Spoken digits; Tetris geometrically shaped blocks; Fixation cross; Visual reminder phrases; instructions: Maintain negative mood using visual reminder phrases; generate alternative explanations during reappraisal; add serial digits during PASAT; manipulate Tetris blocks; keep eyes on a cross during fixation.\n  Participants: n = 11; healthy participants; age mean 22.2, sd 2.2, min 20.0, max 26.0; 8 female, 0 male; Quick Inventory for Depressive Symptoms Self-Report (QIDS-SR); QIDS-SR: mean 4.4, SD 1.6, range 2\u20137. Clinical screening was limited to this self-report measure; other psychopathology could not be ruled out.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: paired t-tests; terms: condition\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table t2)"
+  },
+  {
+   "key": "zym22UKU95es",
+   "name": "Fixation > PASAT",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      2.0,
+      33.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 5.17,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -23.0,
+      -5.0,
+      -15.0
+     ],
+     "space": "TAL",
+     "values": []
+    },
+    {
+     "coordinates": [
+      24.0,
+      -5.0,
+      -15.0
+     ],
+     "space": "TAL",
+     "values": []
+    }
+   ],
+   "document": "Analysis 23935231-zym22UKU95es: Fixation > PASAT\n  Contrast: Fixation > PASAT [contrast, within-group]\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: L amygdala (anatomical mask); R amygdala (anatomical mask) (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Personal negative thoughts; Spoken digits; Tetris geometrically shaped blocks; Fixation cross; Visual reminder phrases; instructions: Maintain negative mood using visual reminder phrases; generate alternative explanations during reappraisal; add serial digits during PASAT; manipulate Tetris blocks; keep eyes on a cross during fixation.\n  Participants: n = 11; healthy participants; age mean 22.2, sd 2.2, min 20.0, max 26.0; 8 female, 0 male; Quick Inventory for Depressive Symptoms Self-Report (QIDS-SR); QIDS-SR: mean 4.4, SD 1.6, range 2\u20137. Clinical screening was limited to this self-report measure; other psychopathology could not be ruled out.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: mixed models GLM; terms: condition; time; hemisphere\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table t2)"
+  },
+  {
+   "key": "DsY6A5RCY8eC",
+   "name": "Tetris > Fixation",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      33.0,
+      -64.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 5.27,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      -41.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 5.04,
+       "kind": "other"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23935231-DsY6A5RCY8eC: Tetris > Fixation\n  Contrast: Tetris > Fixation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim with smoothing via 3dFWHM; p < 0.005; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Personal negative thoughts; Spoken digits; Tetris geometrically shaped blocks; Fixation cross; Visual reminder phrases; instructions: Maintain negative mood using visual reminder phrases; generate alternative explanations during reappraisal; add serial digits during PASAT; manipulate Tetris blocks; keep eyes on a cross during fixation.\n  Participants: n = 11; healthy participants; age mean 22.2, sd 2.2, min 20.0, max 26.0; 8 female, 0 male; Quick Inventory for Depressive Symptoms Self-Report (QIDS-SR); QIDS-SR: mean 4.4, SD 1.6, range 2\u20137. Clinical screening was limited to this self-report measure; other psychopathology could not be ruled out.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: paired t-tests; terms: condition\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table t2)"
+  },
+  {
+   "key": "74YGZbzJkE2U",
+   "name": "Fixation > Tetris",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -3.0,
+      -50.0,
+      37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 5.01,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -41.0,
+      -61.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 6.86,
+       "kind": "other"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -23.0,
+      -5.0,
+      -15.0
+     ],
+     "space": "TAL",
+     "values": []
+    },
+    {
+     "coordinates": [
+      24.0,
+      -5.0,
+      -15.0
+     ],
+     "space": "TAL",
+     "values": []
+    }
+   ],
+   "document": "Analysis 23935231-74YGZbzJkE2U: Fixation > Tetris\n  Contrast: Fixation > Tetris [contrast, within-group]\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: L amygdala (anatomical mask); R amygdala (anatomical mask) (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Personal negative thoughts; Spoken digits; Tetris geometrically shaped blocks; Fixation cross; Visual reminder phrases; instructions: Maintain negative mood using visual reminder phrases; generate alternative explanations during reappraisal; add serial digits during PASAT; manipulate Tetris blocks; keep eyes on a cross during fixation.\n  Participants: n = 11; healthy participants; age mean 22.2, sd 2.2, min 20.0, max 26.0; 8 female, 0 male; Quick Inventory for Depressive Symptoms Self-Report (QIDS-SR); QIDS-SR: mean 4.4, SD 1.6, range 2\u20137. Clinical screening was limited to this self-report measure; other psychopathology could not be ruled out.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: mixed models GLM; terms: condition; time; hemisphere\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t2)"
+  }
+ ]
+}

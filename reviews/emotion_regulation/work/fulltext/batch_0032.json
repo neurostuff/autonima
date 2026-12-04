@@ -1,0 +1,308 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0032",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0032.out.jsonl",
+ "items": [
+  {
+   "pmid": "21907809",
+   "title": "Cognitive reappraisal in trauma-exposed women with borderline personality disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/21907809/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/21907809/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "21907809-Ub7bT3cv3M5G",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "HC: Up > Maintain",
+     "description": "Analysis 21907809-Ub7bT3cv3M5G: HC: Up > Maintain\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-003)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "21907809-kSbE4Gd7UgMP",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "HC: Up > Maintain",
+     "description": "Analysis 21907809-kSbE4Gd7UgMP: HC: Up > Maintain\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-003)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "21907809-qmMJxWaUFgXn",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "HC: Down > Maintain",
+     "description": "Analysis 21907809-qmMJxWaUFgXn: HC: Down > Maintain\n  No features were extracted for this analysis.\n  Reported peaks: 13 (Table s1-table-003)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "21907809-DpWPx4vNvorF",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Non-PTSD: Up > Maintain",
+     "description": "Analysis 21907809-DpWPx4vNvorF: Non-PTSD: Up > Maintain\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-003)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "21907809-6Nnsj2xHcPrk",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Non-PTSD: Down > Maintain",
+     "description": "Analysis 21907809-6Nnsj2xHcPrk: Non-PTSD: Down > Maintain\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-003)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "21907809-fqYC7LbCSH79",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "BPD: Up > Maintain",
+     "description": "Analysis 21907809-fqYC7LbCSH79: BPD: Up > Maintain\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-003)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "21907809-DBgHHWmTEVrd",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "BPD: Down > Maintain",
+     "description": "Analysis 21907809-DBgHHWmTEVrd: BPD: Down > Maintain\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-003)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "21907809-wQ94spxTzJ5Q",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "HC vs BPD",
+     "description": "Analysis 21907809-wQ94spxTzJ5Q: HC vs BPD\n  Contrast: HC; DOWN (healthy participants) > BPD; M (patients) [interaction, between-group]\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; cluster extent 10; voxel-level\n  Regions: dorsolateral PFC; dorsomedial PFC; orbitofrontal cortex; ACC; parietal cortex; amygdala (+1 more) (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Three standardized negative and three neutral scripts from the Affective Norms for English Text (ANET), presented as first-person narratives of 3–4 sentences; Visual instructions: enhance, distancing, maintain; instructions: Enhance, distance from, or maintain emotional responses to the scripts; rate current affect after each trial and relax before...\n  Participants: n = 29; patients and healthy participants; age mean 24.73; 27.21, sd 5.64; 7.66; 29 female, 0 male; DSM-IV; DSM-IV-TR; Structured Clinical Interviews for DSM-IV Axis I and Axis II Disorders (SCID-I); BDI 1.87±2.20; CTQ 8.86±2.19.; BDI 12.64±11.97; CTQ 12.75±5.73. Axes I and II comorbidity was present; details are in unavailable Table S2.\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Pairwise between-group comparisons using t-tests; whole-brain voxel-based general linear model; terms: group; condition; interval\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t0010)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "21907809-T2ja59GiZ5ou",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "HC vs. non-PTSD",
+     "description": "Analysis 21907809-T2ja59GiZ5ou: HC vs. non-PTSD\n  Contrast: HC; DOWN (healthy participants) > non-PTSD; M (patients) [interaction, between-group]\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; cluster extent 10; voxel-level\n  Regions: dorsolateral PFC; dorsomedial PFC; orbitofrontal cortex; ACC; parietal cortex; amygdala (+1 more) (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Three standardized negative and three neutral scripts from the Affective Norms for English Text (ANET), presented as first-person narratives of 3–4 sentences; Visual instructions: enhance, distancing, maintain; instructions: Enhance, distance from, or maintain emotional responses to the scripts; rate current affect after each trial and relax before...\n  Participants: n = 30; patients and healthy participants; age mean 24.73; 29.33, sd 5.64; 7.7; 30 female, 0 male; DSM-IV; Structured Clinical Interviews for DSM-IV Axis I and Axis II Disorders (SCID-I); BDI 1.87±2.20; CTQ 8.86±2.19.; BDI 3.87±5.77; CTQ 11.08±3.89.\n  Medical condition: Trauma-exposed without PTSD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Pairwise between-group comparisons using t-tests; whole-brain voxel-based general linear model; terms: group; condition; interval\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t0010)",
+     "n_points": 7
+    }
+   ]
+  },
+  {
+   "pmid": "21922013",
+   "title": "A test for the implementation-maintenance model of reappraisal.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/21922013/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/21922013/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "21922013-6MNDdVMW3rD3",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "main effect of threat",
+     "description": "Analysis 21922013-6MNDdVMW3rD3: main effect of threat\n  Contrast: T; T/NR; T/R > NT; NT/NR; NT/R [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Gaussian random field theory, FWE small volume correction; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21922013-jrd6Lw7YoQqA",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "main effect of reappraisal",
+     "description": "Analysis 21922013-jrd6Lw7YoQqA: main effect of reappraisal\n  Contrast: R; NT/R; T/R > NR; NT/NR; T/NR [contrast, within-group]\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Gaussian random field theory, FWE small volume correction; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 5",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "21922013-ZgV4v536P6N7",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "threat by reappraisal interaction: linearly decreasing responses",
+     "description": "Analysis 21922013-ZgV4v536P6N7: threat by reappraisal interaction: linearly decreasing responses\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21922013-8jJPX9GjrQad",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "inverse threat by reappraisal interaction",
+     "description": "Analysis 21922013-8jJPX9GjrQad: inverse threat by reappraisal interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21922013-VCBBb3gi6Udm",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "decreasing response",
+     "description": "Analysis 21922013-VCBBb3gi6Udm: decreasing response\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21922013-A56eKRG3h29J",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "increasing response",
+     "description": "Analysis 21922013-A56eKRG3h29J: increasing response\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21922013-9ADBrJAZnGws",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "tonic reappraisal main effect",
+     "description": "Analysis 21922013-9ADBrJAZnGws: tonic reappraisal main effect\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21922013-sQFHb2HmuGj8",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "MAIN EFFECT OF THREAT (T-NT): [-1 -1 1 1]",
+     "description": "Analysis 21922013-sQFHb2HmuGj8: MAIN EFFECT OF THREAT (T-NT): [-1 -1 1 1]\n  Contrast: T; T/NR; T/R > NT; NT/NR; NT/R [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 17 (Table t1)",
+     "n_points": 17
+    },
+    {
+     "analysis_id": "21922013-RedEny844ZtG",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "MAIN EFFECT OF REAPPRAISAL (R-NR): [-1 1 -1 1]",
+     "description": "Analysis 21922013-RedEny844ZtG: MAIN EFFECT OF REAPPRAISAL (R-NR): [-1 1 -1 1]\n  Contrast: R; NT/R; T/R > NR; NT/NR; T/NR [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 18 (Table t1)",
+     "n_points": 18
+    },
+    {
+     "analysis_id": "21922013-uV4wksUCuayW",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "INTERACTION DOWN-REGULATION OF ANXIETY (T-NT)NR-(T-NT)R: [-1 1 1 -1]",
+     "description": "Analysis 21922013-uV4wksUCuayW: INTERACTION DOWN-REGULATION OF ANXIETY (T-NT)NR-(T-NT)R: [-1 1 1 -1]\n  Contrast: T; T/NR; T/R; NR; NT/NR > NT; NT/NR; NT/R; R; T/R [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t1)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "21922013-kPmFyc9cdp8e",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "MAIN EFFECT OF THREAT (T-NT): [-1 -1 1 1]",
+     "description": "Analysis 21922013-kPmFyc9cdp8e: MAIN EFFECT OF THREAT (T-NT): [-1 -1 1 1]\n  Contrast: T; T/NR; T/R > NT; NT/NR; NT/R [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "21922013-ffQJHdyAn2eu",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "MAIN EFFECT OF REAPPRAISAL (R-NR): [-1 1 -1 1]",
+     "description": "Analysis 21922013-ffQJHdyAn2eu: MAIN EFFECT OF REAPPRAISAL (R-NR): [-1 1 -1 1]\n  Contrast: R; NT/R; T/R > NR; NT/NR; T/NR [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 16 (Table t2)",
+     "n_points": 16
+    },
+    {
+     "analysis_id": "21922013-2xrPwHi5nm27",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "INTERACTION DOWN-REGULATION OF ANXIETY (T-NT)NR-(T-NT)R: [-1 1 1 -1]",
+     "description": "Analysis 21922013-2xrPwHi5nm27: INTERACTION DOWN-REGULATION OF ANXIETY (T-NT)NR-(T-NT)R: [-1 1 1 -1]\n  Contrast: T; T/NR; T/R; NR; NT/NR > NT; NT/NR; NT/R; R; T/R [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t2)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "21922013-vdWoTwvspTHZ",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "MAIN EFFECT OF THREAT (T-NT): [-1 -1 1 1]",
+     "description": "Analysis 21922013-vdWoTwvspTHZ: MAIN EFFECT OF THREAT (T-NT): [-1 -1 1 1]\n  Contrast: T; T/NR; T/R > NT; NT/NR; NT/R [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "21922013-jPnzbTij2b4A",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "MAIN EFFECT OF REAPPRAISAL (R-NR): [-1 1 -1 1]",
+     "description": "Analysis 21922013-jPnzbTij2b4A: MAIN EFFECT OF REAPPRAISAL (R-NR): [-1 1 -1 1]\n  Contrast: R; NT/R; T/R > NR; NT/NR; T/NR [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t3)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "21907809": "67f36d0a3bf0da8c",
+  "21922013": "bc22c3adcef02767"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0032.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "21907809": "4b213ec4a7e64867",
+  "21922013": "b956589d31fa11ce"
+ }
+}

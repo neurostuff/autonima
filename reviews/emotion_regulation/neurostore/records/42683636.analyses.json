@@ -1,0 +1,340 @@
+{
+ "neurostore": {
+  "base_study_id": "jThf3hV9QeAZ",
+  "version_id": "RULpURxTSfHa",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:43:01.541512+00:00"
+ },
+ "analyses": [
+  {
+   "key": "Q78daG8BECbo",
+   "name": "operculum",
+   "description": null,
+   "table_id": "table-004",
+   "points": [
+    {
+     "coordinates": [
+      36.0,
+      -14.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      36.0,
+      -32.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 42683636-Q78daG8BECbo: operculum\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table table-004)"
+  },
+  {
+   "key": "CQMiKEZHMob4",
+   "name": "TAS",
+   "description": null,
+   "table_id": "table-004",
+   "points": [
+    {
+     "coordinates": [
+      -50.0,
+      -46.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -40.0,
+      -52.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 42683636-CQMiKEZHMob4: TAS\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table table-004)"
+  },
+  {
+   "key": "VyvchQ5KTMaq",
+   "name": "L ACC",
+   "description": null,
+   "table_id": "table-004",
+   "points": [
+    {
+     "coordinates": [
+      -2.0,
+      -70.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      2.0,
+      -60.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -58.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -50.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -52.0,
+      -58.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -46.0,
+      -64.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 42683636-VyvchQ5KTMaq: L ACC\n  Contrast: fibromyalgia (patients) > controls (healthy participants) [contrast, between-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left ACC\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation-based cluster-level FWE correction; p uncorrected < 0.001; cluster-level\n  Regions: left ACC (defined by prior literature)\n  Task: Emotion Regulation Task; design: block; stimuli: Neutral, positive and negative pictures from the International Affective Picture System; Fixation cross; Visual analogue scales; instructions: Attend, reappraise or suppress the emotional response to the pictures; rate arousal, affective state and physical pain on 0\u201310 visual analogue scales.\n  Participants: n = 57; patients and healthy participants; age mean 41.56; 41.2, sd 6.48; 6.22; 57 female, 0 male; American College of Rheumatology 1990 and 2016 criteria; Time since diagnosis 4.10 (SD 4.75); time since symptoms 8.26 (SD 10.69). FIQ 32.01 (SD 9.58); TAS 55.33 (SD 20.30); HAMD 14.67 (SD 6.52); HAMA 20.63 (SD 7.02).; Five controls reported pain during the interview due to high physical activity in...\n  Medical condition: primary: fibromyalgia; Fibromyalgia\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain multiple linear regression; terms: group; TAS total; group-by-TAS interaction\n  Coordinate space: MNI\n  Reported peaks: 6 (Table table-004)"
+  },
+  {
+   "key": "jjBHcsgxFy34",
+   "name": "A. Brain activation \u2014 Group",
+   "description": null,
+   "table_id": "table-3",
+   "points": [
+    {
+     "coordinates": [
+      -48.0,
+      6.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.29,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      14.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.29,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      24.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.92,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42683636-jjBHcsgxFy34: A. Brain activation \u2014 Group\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table table-3)"
+  },
+  {
+   "key": "iNGP3FLUVBki",
+   "name": "B. Task-related functional connectivity \u2014 L Amy \u2014 Group",
+   "description": null,
+   "table_id": "table-3",
+   "points": [
+    {
+     "coordinates": [
+      56.0,
+      -50.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.73,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      -48.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.76,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42683636-iNGP3FLUVBki: B. Task-related functional connectivity \u2014 L Amy \u2014 Group\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table table-3)"
+  },
+  {
+   "key": "32XtaANjk74k",
+   "name": "B. Task-related functional connectivity \u2014 R Amy \u2014 TAS",
+   "description": null,
+   "table_id": "table-3",
+   "points": [
+    {
+     "coordinates": [
+      16.0,
+      -58.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.72,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      -54.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.57,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      -42.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.89,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42683636-32XtaANjk74k: B. Task-related functional connectivity \u2014 R Amy \u2014 TAS\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table table-3)"
+  },
+  {
+   "key": "GufFDAE88sCj",
+   "name": "B. Task-related functional connectivity \u2014 R Amy \u2014 Interaction",
+   "description": null,
+   "table_id": "table-3",
+   "points": [
+    {
+     "coordinates": [
+      -16.0,
+      -54.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.47,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      -58.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.45,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      -42.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.09,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42683636-GufFDAE88sCj: B. Task-related functional connectivity \u2014 R Amy \u2014 Interaction\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table table-3)"
+  },
+  {
+   "key": "K3CojVSqvnkx",
+   "name": "B. Task-related functional connectivity \u2014 L Alns \u2014 Group",
+   "description": null,
+   "table_id": "table-3",
+   "points": [
+    {
+     "coordinates": [
+      48.0,
+      -4.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.53,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42683636-K3CojVSqvnkx: B. Task-related functional connectivity \u2014 L Alns \u2014 Group\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table table-3)"
+  }
+ ]
+}

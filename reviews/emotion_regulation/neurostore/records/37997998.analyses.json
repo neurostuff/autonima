@@ -1,0 +1,210 @@
+{
+ "neurostore": {
+  "base_study_id": "bRqjVYo3yGnG",
+  "version_id": "DMuCUeb7e9JV",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:59:55.746750+00:00"
+ },
+ "analyses": [
+  {
+   "key": "7zeTPhQQ3WEK",
+   "name": "Main Effect of Neurofeedback",
+   "description": null,
+   "table_id": "biology-12-01399-t003",
+   "points": [
+    {
+     "coordinates": [
+      -28.0,
+      12.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 137.12,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -20.0,
+      -74.0,
+      -36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 108.83,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      -86.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 108.13,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -50.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 104.23,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      -34.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 97.14,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -80.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 96.35,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      26.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 97.66,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      -74.0,
+      -34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 77.71,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -46.0,
+      -36.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 74.45,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      56.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 73.38,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      -4.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 68.21,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      18.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 63.95,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37997998-7zeTPhQQ3WEK: Main Effect of Neurofeedback\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.001; cluster extent 152; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: The word \u201chappy\u201d; Red AMYHIPPO activity bar and static blue target bar; Numbers for count-backward; instructions: Recall happy memories to increase AMYHIPPO activity; change the memory if it is not effective. Count backward by three from 300 during CB. Participants were informed of a 2-second delay between effortful imagination and visible feedback.\n  Participants: n = 53; patients and healthy participants; age mean 16.35; 16.11, sd 1.23; 1.25; 36 female, 17 male; Kiddie Schedule for Affective Disorders and Schizophrenia\u2014Present and Lifetime Version; K-SADS-PL; CDRS mean 19.21 (SD 3.56); median 18 (IQR 2.5).; CDRS mean 49.85 (SD 16.14); median 48.5 (IQR 28.5).\n  Medical condition: primary: depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: full factorial general linear model (GLM); terms: condition; diagnosis; IQ\n  Coordinate space: MNI\n  Reported peaks: 12 (Table biology-12-01399-t003)"
+  },
+  {
+   "key": "AzirHxwSLUJk",
+   "name": "Group by Condition Interaction",
+   "description": null,
+   "table_id": "biology-12-01399-t003",
+   "points": [
+    {
+     "coordinates": [
+      54.0,
+      -48.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 17.67,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37997998-AzirHxwSLUJk: Group by Condition Interaction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.001; cluster extent 152; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: The word \u201chappy\u201d; Red AMYHIPPO activity bar and static blue target bar; Numbers for count-backward; instructions: Recall happy memories to increase AMYHIPPO activity; change the memory if it is not effective. Count backward by three from 300 during CB. Participants were informed of a 2-second delay between effortful imagination and visible feedback.\n  Participants: n = 53; patients and healthy participants; age mean 16.35; 16.11, sd 1.23; 1.25; 36 female, 17 male; Kiddie Schedule for Affective Disorders and Schizophrenia\u2014Present and Lifetime Version; K-SADS-PL; CDRS mean 19.21 (SD 3.56); median 18 (IQR 2.5).; CDRS mean 49.85 (SD 16.14); median 48.5 (IQR 28.5).\n  Medical condition: primary: depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: full factorial general linear model (GLM); terms: condition; diagnosis; IQ\n  Coordinate space: MNI\n  Reported peaks: 1 (Table biology-12-01399-t003)"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "neurostore": {
+  "base_study_id": "s6tFq6L53vMt",
+  "version_id": "tASod2HYxSTq",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:11:13.689697+00:00"
+ },
+ "analyses": [
+  {
+   "key": "e8FvkE7LGt3M",
+   "name": "feedback + self-face > count-backward + other-face",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      34.0,
+      -34.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -36.0,
+      -26.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31733523-e8FvkE7LGt3M: feedback + self-face > count-backward + other-face\n  Contrast: feedback + self-face; feedback > count-backward + other-face; count-backwards [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: small-volume correction; p < 0.001; voxel-level\n  Regions: bilateral amygdala and hippocampus (defined by anatomical a priori)\n  Task: Neurofeedback Training; design: block; stimuli: Participant's own happy face; Unfamiliar teen happy face; Colored bar displaying amygdala and hippocampus activity; instructions: Increase amygdala and hippocampus activity; recall happy autobiographical memories and try to feel what you felt then. Count backwards from 100 during the control condition.\n  Participants: n = 53; patients and healthy participants; age mean 16.35; 16.11, sd 1.23; 1.25; 36 female, 17 male; Kiddie Schedule for Affective Disorders and Schizophrenia for School-age Children \u2013 Present and Lifetime version (K-SADS-PL); CDRS mean 19.21, SD 3.56; no suicide attempters.; 15 suicide attempters; CDRS mean 49.85, SD 16.14. Diagnostic counts: MDD 14, MDD with psychotic features 1, dysthymia 4, me...\n  Medical condition: primary: depressive disorder; Depressive Disorder; major depressive disorder; dysthymic disorder; Mood Disorder; melancholia (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: One-sample t-tests including diagnosis, IQ and gender as predictors; general linear model; terms: diagnosis; IQ; gender; Emotion Self-Other Morph Neurofeedback condition; movement-related signal modulation; outlier time points (+3 more)\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "K36iqmhpudTX",
+   "name": "Whole-Brain Results",
+   "description": null,
+   "table_id": "tbl0020",
+   "points": [
+    {
+     "coordinates": [
+      2.0,
+      46.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.55,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      22.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.41,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      -72.0,
+      -42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.37,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      6.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.17,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      64.0,
+      -42.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.02,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31733523-K36iqmhpudTX: Whole-Brain Results\n  Contrast: ESOM Pre; self > ESOM Post; other [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Old/New Recognition Memory Task; design: block; stimuli: 112 faces with high or low percentages of self-features across Happy, Neutral, or Sad expressions; instructions: Indicate self versus other faces via button press.\n  Participants: n = 53; patients and healthy participants; age mean 16.35; 16.11, sd 1.23; 1.25; 36 female, 17 male; Kiddie Schedule for Affective Disorders and Schizophrenia for School-age Children \u2013 Present and Lifetime version (K-SADS-PL); CDRS mean 19.21, SD 3.56; no suicide attempters.; 15 suicide attempters; CDRS mean 49.85, SD 16.14. Diagnostic counts: MDD 14, MDD with psychotic features 1, dysthymia 4, me...\n  Medical condition: primary: depressive disorder; Depressive Disorder; major depressive disorder; dysthymic disorder; Mood Disorder; melancholia (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: general linear model; terms: self versus other face recognition; movement-related signal modulation; outlier time points; mean signal for the session; discrete cosine transform basis set; realignment and censoring regressors (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0020)"
+  },
+  {
+   "key": "Thy3ddDiHsTH",
+   "name": "Whole-Brain Results",
+   "description": null,
+   "table_id": "tbl0025",
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      26.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      36.0,
+      24.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -16.0,
+      -72.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31733523-Thy3ddDiHsTH: Whole-Brain Results\n  Contrast: feedback; ESOM Pre; self > count-backwards; ESOM Post; other [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Neurofeedback Training; Old/New Recognition Memory Task; design: block; stimuli: Participant's own happy face; Unfamiliar teen happy face; Colored bar displaying amygdala and hippocampus activity; 112 faces with high or low percentages of self-features across Happy, Neutral, or Sad expressions; instructions: Increase amygdala and hippocampus activity; recall happy autobiographical memories and try...\n  Participants: n = 53; patients and healthy participants; age mean 16.35; 16.11, sd 1.23; 1.25; 36 female, 17 male; Kiddie Schedule for Affective Disorders and Schizophrenia for School-age Children \u2013 Present and Lifetime version (K-SADS-PL); CDRS mean 19.21, SD 3.56; no suicide attempters.; 15 suicide attempters; CDRS mean 49.85, SD 16.14. Diagnostic counts: MDD 14, MDD with psychotic features 1, dysthymia 4, me...\n  Medical condition: primary: depressive disorder; Depressive Disorder; major depressive disorder; dysthymic disorder; Mood Disorder; melancholia (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: conjunction analysis testing for the conjunction null; general linear model; paired t-tests; terms: Emotion Self-Other Morph Neurofeedback condition; movement-related signal modulation; outlier time points; mean signal for the session; discrete cosine transform basis set; realignment and censoring regressors (+6 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl0025)"
+  }
+ ]
+}

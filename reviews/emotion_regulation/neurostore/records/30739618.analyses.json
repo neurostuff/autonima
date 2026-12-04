@@ -1,0 +1,186 @@
+{
+ "neurostore": {
+  "base_study_id": "HcLZu644ZTvb",
+  "version_id": "dEj7Uz5ymY6K",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:10:15.851191+00:00"
+ },
+ "analyses": [
+  {
+   "key": "BxADRrk5k2FY",
+   "name": "MDD group emotional reactivity at time 1",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -48.0,
+      6.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.65,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      33.0,
+      -54.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.72,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -52.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.06,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30739618-BxADRrk5k2FY: MDD group emotional reactivity at time 1\n  Contrast: Look Negative > Look Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; z < 3.1; cluster-level\n  Task: Affective Picture Viewing Task; design: event related; stimuli: 72 negative and 36 neutral IAPS images; 15 additional negative images for training; LOOK and DISTANCE instruction cue words; instructions: LOOK: look at and respond naturally to the image. DISTANCE: consider the image as a detached, objective, impartial observer, or imagine the pictured events occurred far away or a long time ago. Kee...\n  Participants: n = 32; patients; DSM-IV; Structured Clinical Interview (SCID) for DSM-IV; Mean BDI 28.1 \u00b1 7.6; mean HDRS-17 19.1 \u00b1 4.4. Twelve participants had comorbid anxiety disorders and nine had comorbid personality disorders.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; comorbid: anxiety disorder; personality disorder; Personality Disorders\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: FLAME stage 1 and stage 2; Fixed Effects GLM; general linear model (GLM); terms: scan site; trial type; cue phase; valence rating epochs; outlier volume indicator regressors\n  Coordinate space: MNI\n  Reported peaks: 3"
+  },
+  {
+   "key": "JCDeNFrPuxtH",
+   "name": "emotional reactivity contrast predicting poorer treatment outcome (HDRS-17)",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      34.0,
+      -4.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.19,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      -18.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.26,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30739618-JCDeNFrPuxtH: emotional reactivity contrast predicting poorer treatment outcome (HDRS-17)\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "yNJTFPyZV5p6",
+   "name": "emotional reactivity contrast predicting BDI",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      18.0,
+      -38.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.47,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30739618-yNJTFPyZV5p6: emotional reactivity contrast predicting BDI\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "EQ3EbBPC25bo",
+   "name": "increase in emotion regulation-related deactivation from pre-treatment to post-treatment associated with better clinical outcome (BDI) in MDD group",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      32.0,
+      28.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.63,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      8.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.08,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      -72.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.18,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -58.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.22,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30739618-EQ3EbBPC25bo: increase in emotion regulation-related deactivation from pre-treatment to post-treatment associated with better clinical outcome (BDI) in MDD group\n  No features were extracted for this analysis.\n  Reported peaks: 4"
+  }
+ ]
+}

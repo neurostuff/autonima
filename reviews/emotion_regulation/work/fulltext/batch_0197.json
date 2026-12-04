@@ -1,0 +1,137 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0197",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0197.out.jsonl",
+ "items": [
+  {
+   "pmid": "39862537",
+   "title": "Neural indices of cognitive reappraisal impact the association between childhood trauma and suicide risk in adulthood.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/39862537/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/39862537/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "39862537-KfKNr9VWi5hM",
+     "table_id": "tbl0001",
+     "table_label": "tbl0001",
+     "table_caption": "",
+     "name": "Positive contrast",
+     "description": "Analysis 39862537-KfKNr9VWi5hM: Positive contrast\n  Contrast: Reappraise Negative > Look Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dFWHMx and 3dClustSim, an adaptation of AlphaSim in AFNI; mixed autocorrelation function (ACF); p < 0.05; cluster extent 38; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Negative and neutral images from the International Affective Picture System; instructions: Look naturally at neutral or negative images without changing emotional response, or reinterpret negative scenarios in a less negative way to reduce negative affect.\n  Participants: n = 80; patients; age mean 28.14, sd 10.8; 46 female, 0 male; DSM-5; Structured Clinical Interview for DSM-5 Disorders (SCID-5); Lifetime MDD 76.3%; current MDD 35.5%; lifetime PTSD 27.6%. Past-week Beck SSI 12.78 (5.6); SCS-R 25.89 (12.5); CTQ-SF total 47.13 (16.1).\n  Medical condition: primary: major depressive disorder; Depressive Disorder; generalized anxiety disorder; social phobia; Social Phobia; panic disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; general linear model (GLM); terms: task condition; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0001)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "39862537-JhBEzVqXc44g",
+     "table_id": "tbl0001",
+     "table_label": "tbl0001",
+     "table_caption": "",
+     "name": "Negative contrast",
+     "description": "Analysis 39862537-JhBEzVqXc44g: Negative contrast\n  Contrast: Look Negative > Reappraise Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dFWHMx and 3dClustSim, an adaptation of AlphaSim in AFNI; mixed autocorrelation function (ACF); p < 0.05; cluster extent 38; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Negative and neutral images from the International Affective Picture System; instructions: Look naturally at neutral or negative images without changing emotional response, or reinterpret negative scenarios in a less negative way to reduce negative affect.\n  Participants: n = 80; patients; age mean 28.14, sd 10.8; 46 female, 0 male; DSM-5; Structured Clinical Interview for DSM-5 Disorders (SCID-5); Lifetime MDD 76.3%; current MDD 35.5%; lifetime PTSD 27.6%. Past-week Beck SSI 12.78 (5.6); SCS-R 25.89 (12.5); CTQ-SF total 47.13 (16.1).\n  Medical condition: primary: major depressive disorder; Depressive Disorder; generalized anxiety disorder; social phobia; Social Phobia; panic disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; general linear model (GLM); terms: task condition; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0001)",
+     "n_points": 5
+    }
+   ]
+  },
+  {
+   "pmid": "39933999",
+   "title": "Maternal depression during the perinatal period and its relationship with emotion regulation in young adulthood: An fMRI study in a prenatal birth cohort.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/39933999/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/39933999/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "39933999-oDyjqn2HjVYz",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "maternal depression x offspring sex interaction: negative regulate > negative observe",
+     "description": "Analysis 39933999-oDyjqn2HjVYz: maternal depression x offspring sex interaction: negative regulate > negative observe\n  Contrast: women (but not men); negative regulate > negative observe [interaction, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: Affective Picture Viewing Task; design: event related; stimuli: 66 negative and neutral images from the IAPS database, selected based on ratings of evoked affect; instructions: Observe the images during observation trials; regulate the emotions evoked by the image during negative regulate trials; rate discomfort and relax between trials.\n  Participants: n = 163; age min 28.0, max 30.0; 80 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: multiple regression; general linear model (GLM); terms: EPDS mid-pregnancy; EPDS 2 weeks after birth; EPDS 6 months after birth; EPDS 18 months after birth; offspring sex; EPDS mid-pregnancy × sex (+9 more)\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "39933999-iAD3GBSUHa2a",
+     "table_id": "s1-table-005",
+     "table_label": "s1-table-005",
+     "table_caption": "",
+     "name": "Brain response during the observe negative vs. neutral contrast (FWEp<0.05).",
+     "description": "Analysis 39933999-iAD3GBSUHa2a: Brain response during the observe negative vs. neutral contrast (FWEp<0.05).\n  No features were extracted for this analysis.\n  Reported peaks: 14 (Table s1-table-005)",
+     "n_points": 14
+    },
+    {
+     "analysis_id": "39933999-zAHy3ds4b2ZU",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "regulate negative vs. observe negative",
+     "description": "Analysis 39933999-zAHy3ds4b2ZU: regulate negative vs. observe negative\n  No features were extracted for this analysis.\n  Reported peaks: 17 (Table s1-table-006)",
+     "n_points": 17
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "39862537": "17c625d2ed3465d2",
+  "39933999": "e9ef745852c9d0c8"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0197.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "39862537": "ce5ec6ca18366168",
+  "39933999": "0c5fc525d9cf5c83"
+ }
+}

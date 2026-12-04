@@ -1,0 +1,281 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0199",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0199.out.jsonl",
+ "items": [
+  {
+   "pmid": "40325978",
+   "title": "Therapeutic Benefits of a 16-Week Compassion Focused Therapy for Overeating Are Associated With Positive Autonomic Changes and Putamen Responses.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/40325978/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/40325978/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "40325978-Bf62K5PWPU7u",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Avoidance",
+     "description": "Analysis 40325978-Bf62K5PWPU7u: Avoidance\n  Contrast: post-intervention > pre-intervention [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Voxel threshold p<0.001 with cluster correction for 10 or more continuous voxels; specific correction method not stated.; p < 0.001; cluster extent 10; voxel with cluster extent threshold-level\n  Task: emotion; design: block; stimuli: 4-second audio files representing cognitive strategies; Images of food or body; Fixation cross; instructions: Repeat the sentence and engage with the strategy for 26 seconds while viewing an image of food or body; select the predominant emotion and rate engagement performance.\n  Participants: n = 15; patients; age mean 32.73, sd 9.96; 15 female, 0 male; DSM-5; Structured Clinical Interview for DSM-5 (SCID-5-RV); Grazing behavior question; Eating patterns question; Mean BMI 40.96 (SD 4.80). Three participants dropped out because of work schedule conflicts; 15 completed assessments. Mean attendance was 14 of 16 sessions (SD 2.24).\n  Medical condition: primary: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: Random Effects Analysis; terms: scan occasion\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40325978-ZQ6bGSdB4MpT",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Avoidance (inverse)",
+     "description": "Analysis 40325978-ZQ6bGSdB4MpT: Avoidance (inverse)\n  Contrast: pre-intervention > post-intervention [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Voxel threshold p<0.001 with cluster correction for 10 or more continuous voxels; specific correction method not stated.; p < 0.001; cluster extent 10; voxel with cluster extent threshold-level\n  Task: emotion; design: block; stimuli: 4-second audio files representing cognitive strategies; Images of food or body; Fixation cross; instructions: Repeat the sentence and engage with the strategy for 26 seconds while viewing an image of food or body; select the predominant emotion and rate engagement performance.\n  Participants: n = 15; patients; age mean 32.73, sd 9.96; 15 female, 0 male; DSM-5; Structured Clinical Interview for DSM-5 (SCID-5-RV); Grazing behavior question; Eating patterns question; Mean BMI 40.96 (SD 4.80). Three participants dropped out because of work schedule conflicts; 15 completed assessments. Mean attendance was 14 of 16 sessions (SD 2.24).\n  Medical condition: primary: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: Random Effects Analysis; terms: scan occasion\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "40325978-sw4hGfuYvpXr",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Rumination",
+     "description": "Analysis 40325978-sw4hGfuYvpXr: Rumination\n  Contrast: pre-intervention > post-intervention [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Voxel threshold p<0.001 with cluster correction for 10 or more continuous voxels; specific correction method not stated.; p < 0.001; cluster extent 10; voxel with cluster extent threshold-level\n  Task: emotion; design: block; stimuli: 4-second audio files representing cognitive strategies; Images of food or body; Fixation cross; instructions: Repeat the sentence and engage with the strategy for 26 seconds while viewing an image of food or body; select the predominant emotion and rate engagement performance.\n  Participants: n = 15; patients; age mean 32.73, sd 9.96; 15 female, 0 male; DSM-5; Structured Clinical Interview for DSM-5 (SCID-5-RV); Grazing behavior question; Eating patterns question; Mean BMI 40.96 (SD 4.80). Three participants dropped out because of work schedule conflicts; 15 completed assessments. Mean attendance was 14 of 16 sessions (SD 2.24).\n  Medical condition: primary: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: Random Effects Analysis; terms: scan occasion\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "40325978-R8pPphvevDwE",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Self-criticism",
+     "description": "Analysis 40325978-R8pPphvevDwE: Self-criticism\n  Contrast: post-intervention > pre-intervention [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Voxel threshold p<0.001 with cluster correction for 10 or more continuous voxels; specific correction method not stated.; p < 0.001; cluster extent 10; voxel with cluster extent threshold-level\n  Task: emotion; design: block; stimuli: 4-second audio files representing cognitive strategies; Images of food or body; Fixation cross; instructions: Repeat the sentence and engage with the strategy for 26 seconds while viewing an image of food or body; select the predominant emotion and rate engagement performance.\n  Participants: n = 15; patients; age mean 32.73, sd 9.96; 15 female, 0 male; DSM-5; Structured Clinical Interview for DSM-5 (SCID-5-RV); Grazing behavior question; Eating patterns question; Mean BMI 40.96 (SD 4.80). Three participants dropped out because of work schedule conflicts; 15 completed assessments. Mean attendance was 14 of 16 sessions (SD 2.24).\n  Medical condition: primary: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: Random Effects Analysis; terms: scan occasion\n  Coordinate space: MNI\n  Reported peaks: 4 (Table 3)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "40325978-YVU5Fa96HVaJ",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Self-criticism (inverse)",
+     "description": "Analysis 40325978-YVU5Fa96HVaJ: Self-criticism (inverse)\n  Contrast: pre-intervention > post-intervention [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Voxel threshold p<0.001 with cluster correction for 10 or more continuous voxels; specific correction method not stated.; p < 0.001; cluster extent 10; voxel with cluster extent threshold-level\n  Task: emotion; design: block; stimuli: 4-second audio files representing cognitive strategies; Images of food or body; Fixation cross; instructions: Repeat the sentence and engage with the strategy for 26 seconds while viewing an image of food or body; select the predominant emotion and rate engagement performance.\n  Participants: n = 15; patients; age mean 32.73, sd 9.96; 15 female, 0 male; DSM-5; Structured Clinical Interview for DSM-5 (SCID-5-RV); Grazing behavior question; Eating patterns question; Mean BMI 40.96 (SD 4.80). Three participants dropped out because of work schedule conflicts; 15 completed assessments. Mean attendance was 14 of 16 sessions (SD 2.24).\n  Medical condition: primary: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: Random Effects Analysis; terms: scan occasion\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "40325978-vQidJaL9sejg",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Self-reassurance",
+     "description": "Analysis 40325978-vQidJaL9sejg: Self-reassurance\n  Contrast: post-intervention > pre-intervention [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Voxel threshold p<0.001 with cluster correction for 10 or more continuous voxels; specific correction method not stated.; p < 0.001; cluster extent 10; voxel with cluster extent threshold-level\n  Task: emotion; design: block; stimuli: 4-second audio files representing cognitive strategies; Images of food or body; Fixation cross; instructions: Repeat the sentence and engage with the strategy for 26 seconds while viewing an image of food or body; select the predominant emotion and rate engagement performance.\n  Participants: n = 15; patients; age mean 32.73, sd 9.96; 15 female, 0 male; DSM-5; Structured Clinical Interview for DSM-5 (SCID-5-RV); Grazing behavior question; Eating patterns question; Mean BMI 40.96 (SD 4.80). Three participants dropped out because of work schedule conflicts; 15 completed assessments. Mean attendance was 14 of 16 sessions (SD 2.24).\n  Medical condition: primary: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: Random Effects Analysis; terms: scan occasion\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "40325978-TbCPP5b6bMRx",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Self-reassurance (inverse)",
+     "description": "Analysis 40325978-TbCPP5b6bMRx: Self-reassurance (inverse)\n  Contrast: pre-intervention > post-intervention [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Voxel threshold p<0.001 with cluster correction for 10 or more continuous voxels; specific correction method not stated.; p < 0.001; cluster extent 10; voxel with cluster extent threshold-level\n  Task: emotion; design: block; stimuli: 4-second audio files representing cognitive strategies; Images of food or body; Fixation cross; instructions: Repeat the sentence and engage with the strategy for 26 seconds while viewing an image of food or body; select the predominant emotion and rate engagement performance.\n  Participants: n = 15; patients; age mean 32.73, sd 9.96; 15 female, 0 male; DSM-5; Structured Clinical Interview for DSM-5 (SCID-5-RV); Grazing behavior question; Eating patterns question; Mean BMI 40.96 (SD 4.80). Three participants dropped out because of work schedule conflicts; 15 completed assessments. Mean attendance was 14 of 16 sessions (SD 2.24).\n  Medical condition: primary: obesity disorder; Obesity\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: Random Effects Analysis; terms: scan occasion\n  Coordinate space: MNI\n  Reported peaks: 8 (Table 3)",
+     "n_points": 8
+    }
+   ]
+  },
+  {
+   "pmid": "40401354",
+   "title": "Brain-wide connectivity changes due to social-emotional regulation during a naturalistic fMRI task.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/40401354/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/40401354/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "40401354-qV4ieRzCqGuB",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "E01",
+     "description": "Analysis 40401354-qV4ieRzCqGuB: E01\n  Contrast: omnibus, within-group\n  Result: multivariate\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE with threshold-free cluster enhancement (TFCE); voxel-level\n  Task: emotion; design: continuous; stimuli: 24 videos made by eight actors from two ethnic groups, four White and four Black, with two males and two females per ethnicity; eight emotion videos selected for this study; Fixation crosshair; THINK POSITIVE on-screen cue; instructions: Carefully attend to each video and report valence, arousal, and video content afterward. At Visit 2, use reappraisal strateg...\n  Participants: n = 62; patients; age mean 24.3, sd 5.9, min 18.0, max 40.0; 36 female, 26 male; DSM-5; Structured Clinical Interview for DSM-5; Estimated full-scale IQ 110.6 (SD 11.7).\n  Medical condition: Typically developed; nonclinical sample\n  Measure: bold derived metric (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: 2×2 factorial general linear model (GLM) analysis; terms: Emotion; Regulation\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40401354-ZScgmZadXsXZ",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "E02",
+     "description": "Analysis 40401354-ZScgmZadXsXZ: E02\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table 2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40401354-qDMBmbfUFxtk",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "E03",
+     "description": "Analysis 40401354-qDMBmbfUFxtk: E03\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table 2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40401354-s6bBrkm3X49e",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "E04",
+     "description": "Analysis 40401354-s6bBrkm3X49e: E04\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table 2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40401354-u5uicSWBYX86",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "E05",
+     "description": "Analysis 40401354-u5uicSWBYX86: E05\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table 2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40401354-BWLvELyKohGU",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "E06",
+     "description": "Analysis 40401354-BWLvELyKohGU: E06\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table 2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40401354-ak449tPCjKUs",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "E07",
+     "description": "Analysis 40401354-ak449tPCjKUs: E07\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table 2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40401354-ZzZtgAvDSPxt",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "E08",
+     "description": "Analysis 40401354-ZzZtgAvDSPxt: E08\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table 2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40401354-qseYTcvsRysb",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "E09",
+     "description": "Analysis 40401354-qseYTcvsRysb: E09\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table 2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40401354-WmGkW95jNkJF",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "E10",
+     "description": "Analysis 40401354-WmGkW95jNkJF: E10\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table 2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40401354-6Gzi9npKg4q8",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "R01",
+     "description": "Analysis 40401354-6Gzi9npKg4q8: R01\n  Contrast: omnibus, within-group\n  Result: multivariate\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE with threshold-free cluster enhancement (TFCE); voxel-level\n  Task: emotion; design: continuous; stimuli: 24 videos made by eight actors from two ethnic groups, four White and four Black, with two males and two females per ethnicity; eight emotion videos selected for this study; Fixation crosshair; THINK POSITIVE on-screen cue; instructions: Carefully attend to each video and report valence, arousal, and video content afterward. At Visit 2, use reappraisal strateg...\n  Participants: n = 62; patients; age mean 24.3, sd 5.9, min 18.0, max 40.0; 36 female, 26 male; DSM-5; Structured Clinical Interview for DSM-5; Estimated full-scale IQ 110.6 (SD 11.7).\n  Medical condition: Typically developed; nonclinical sample\n  Measure: bold derived metric (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: 2×2 factorial general linear model (GLM) analysis; terms: Emotion; Regulation\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40401354-yGyHMk6pXtGf",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "R02",
+     "description": "Analysis 40401354-yGyHMk6pXtGf: R02\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table 3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40401354-dQHMnbVe8spa",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "R03",
+     "description": "Analysis 40401354-dQHMnbVe8spa: R03\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table 3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40401354-KwQhL4SDNLKV",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "R04",
+     "description": "Analysis 40401354-KwQhL4SDNLKV: R04\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table 3)",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "40325978": "696953a2d478d679",
+  "40401354": "1f081881f557e182"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0199.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "40325978": "7d42dd91856619e9",
+  "40401354": "4d438e5ae86bc8ba"
+ }
+}

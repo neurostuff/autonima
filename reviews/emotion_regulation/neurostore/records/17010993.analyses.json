@@ -1,0 +1,287 @@
+{
+ "neurostore": {
+  "base_study_id": "4KmKkuS8Yn6H",
+  "version_id": "jXee83ocWDWN",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:19:28.901158+00:00"
+ },
+ "analyses": [
+  {
+   "key": "UiEtPrx9oZmC",
+   "name": "exp.neg. > exp.neut.",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      18.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.72,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17010993-UiEtPrx9oZmC: exp.neg. > exp.neut.\n  Contrast: exp.neg.; negative expectation > exp.neut.; neutral expectation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Extent threshold correction; small volume corrections for amygdala/SLEA; p < 0.001; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: 45 pictures from the international affective picture system (IAPS); Smiling, non-smiling and neutral smiley symbols; instructions: Expect a positive, negative or neutral picture corresponding to the cue and attentively perceive the following picture and its emotional content.\n  Participants: n = 12; healthy participants; age mean 40.7, min 23.0, max 54.0; 12 female, 0 male; Average to low levels of anxiety.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; general linear model; terms: condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "TuZigtFR68Pi",
+   "name": "exp.neg. > pres.neg.",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -9.0,
+      36.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.29,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17010993-TuZigtFR68Pi: exp.neg. > pres.neg.\n  Contrast: exp.neg.; negative expectation > pres.neg.; negative presentation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Extent threshold correction; small volume corrections for amygdala/SLEA; p < 0.001; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: 45 pictures from the international affective picture system (IAPS); Smiling, non-smiling and neutral smiley symbols; instructions: Expect a positive, negative or neutral picture corresponding to the cue and attentively perceive the following picture and its emotional content.\n  Participants: n = 12; healthy participants; age mean 40.7, min 23.0, max 54.0; 12 female, 0 male; Average to low levels of anxiety.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; general linear model; terms: condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "Bq99FCQkZKoT",
+   "name": "exp.neg. > exp.neut. in patients",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -9.0,
+      15.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.64,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17010993-Bq99FCQkZKoT: exp.neg. > exp.neut. in patients\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "9FafbDWEbtsf",
+   "name": "Expectation negative vs. neutral stimuli",
+   "description": null,
+   "table_id": "tbl3",
+   "points": [
+    {
+     "coordinates": [
+      -21.0,
+      0.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.78,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      27.0,
+      -3.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.24,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17010993-9FafbDWEbtsf: Expectation negative vs. neutral stimuli\n  Contrast: Depressed patients; Expectation negative; negative expectation (patients) > Healthy subjects; neutral stimuli; neutral expectation (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Extent threshold correction; small volume corrections for amygdala/SLEA; p < 0.001; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: 45 pictures from the international affective picture system (IAPS); Smiling, non-smiling and neutral smiley symbols; instructions: Expect a positive, negative or neutral picture corresponding to the cue and attentively perceive the following picture and its emotional content.\n  Participants: n = 24; patients and healthy participants; age mean 41.2; 40.7, min 23.0, max 51.0; 54.0; 25 female, 0 male; ICD-10: F32.1, F32.2, F33.1 or F33.2; Psychiatric interview; Sub- or postacute depression 2\u20136 weeks after admission, except one subject at 12 weeks. One patient excluded after a first hypomanic episode. Three patients had HAMD scores below 13 but still manifest symptoms on MADRS and BDI; on...\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects model; two-sample t-tests; general linear model; terms: group; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl3)"
+  },
+  {
+   "key": "7xhd7Vni36pj",
+   "name": "Expectation negative vs. positive stimuli",
+   "description": null,
+   "table_id": "tbl3",
+   "points": [
+    {
+     "coordinates": [
+      -3.0,
+      -6.0,
+      69.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.15,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -51.0,
+      21.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.85,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -3.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.83,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17010993-7xhd7Vni36pj: Expectation negative vs. positive stimuli\n  Contrast: Depressed patients; Expectation negative; negative expectation (patients) > Healthy subjects; positive stimuli; positive expectation (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Extent threshold correction; small volume corrections for amygdala/SLEA; p < 0.001; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: 45 pictures from the international affective picture system (IAPS); Smiling, non-smiling and neutral smiley symbols; instructions: Expect a positive, negative or neutral picture corresponding to the cue and attentively perceive the following picture and its emotional content.\n  Participants: n = 24; patients and healthy participants; age mean 41.2; 40.7, min 23.0, max 51.0; 54.0; 25 female, 0 male; ICD-10: F32.1, F32.2, F33.1 or F33.2; Psychiatric interview; Sub- or postacute depression 2\u20136 weeks after admission, except one subject at 12 weeks. One patient excluded after a first hypomanic episode. Three patients had HAMD scores below 13 but still manifest symptoms on MADRS and BDI; on...\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects model; two-sample t-tests; general linear model; terms: group; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl3)"
+  },
+  {
+   "key": "gdwxZh62FZjb",
+   "name": "Presentation negative vs. neutral stimuli",
+   "description": null,
+   "table_id": "tbl3",
+   "points": [
+    {
+     "coordinates": [
+      12.0,
+      21.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.05,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17010993-gdwxZh62FZjb: Presentation negative vs. neutral stimuli\n  Contrast: Depressed patients; Presentation negative; negative presentation (patients) > Healthy subjects; neutral stimuli; neutral presentation (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Extent threshold correction; small volume corrections for amygdala/SLEA; p < 0.001; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: 45 pictures from the international affective picture system (IAPS); Smiling, non-smiling and neutral smiley symbols; instructions: Expect a positive, negative or neutral picture corresponding to the cue and attentively perceive the following picture and its emotional content.\n  Participants: n = 24; patients and healthy participants; age mean 41.2; 40.7, min 23.0, max 51.0; 54.0; 25 female, 0 male; ICD-10: F32.1, F32.2, F33.1 or F33.2; Psychiatric interview; Sub- or postacute depression 2\u20136 weeks after admission, except one subject at 12 weeks. One patient excluded after a first hypomanic episode. Three patients had HAMD scores below 13 but still manifest symptoms on MADRS and BDI; on...\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects model; two-sample t-tests; general linear model; terms: group; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl3)"
+  },
+  {
+   "key": "j3KMnrMqWPnj",
+   "name": "Presentation positive vs. neutral stimuli",
+   "description": null,
+   "table_id": "tbl3",
+   "points": [
+    {
+     "coordinates": [
+      -3.0,
+      24.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.38,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17010993-j3KMnrMqWPnj: Presentation positive vs. neutral stimuli\n  Contrast: Depressed patients; Presentation positive; positive presentation (patients) > Healthy subjects; neutral stimuli; neutral presentation (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Extent threshold correction; small volume corrections for amygdala/SLEA; p < 0.001; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: 45 pictures from the international affective picture system (IAPS); Smiling, non-smiling and neutral smiley symbols; instructions: Expect a positive, negative or neutral picture corresponding to the cue and attentively perceive the following picture and its emotional content.\n  Participants: n = 24; patients and healthy participants; age mean 41.2; 40.7, min 23.0, max 51.0; 54.0; 25 female, 0 male; ICD-10: F32.1, F32.2, F33.1 or F33.2; Psychiatric interview; Sub- or postacute depression 2\u20136 weeks after admission, except one subject at 12 weeks. One patient excluded after a first hypomanic episode. Three patients had HAMD scores below 13 but still manifest symptoms on MADRS and BDI; on...\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects model; two-sample t-tests; general linear model; terms: group; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl3)"
+  },
+  {
+   "key": "TH96PDTvhgZX",
+   "name": "HAMD: positive correlation",
+   "description": null,
+   "table_id": "tbl4",
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      3.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.14,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -21.0,
+      -6.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.87,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17010993-TH96PDTvhgZX: HAMD: positive correlation\n  Contrast: Expectation of Negative Stimuli; negative expectation [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Extent threshold correction; small volume corrections for amygdala/SLEA; p < 0.001; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: 45 pictures from the international affective picture system (IAPS); Smiling, non-smiling and neutral smiley symbols; instructions: Expect a positive, negative or neutral picture corresponding to the cue and attentively perceive the following picture and its emotional content.\n  Participants: n = 12; patients; age mean 41.2, min 23.0, max 51.0; 13 female, 0 male; ICD-10: F32.1, F32.2, F33.1 or F33.2; Psychiatric interview; Sub- or postacute depression 2\u20136 weeks after admission, except one subject at 12 weeks. One patient excluded after a first hypomanic episode. Three patients had HAMD scores below 13 but still manifest symptoms on MADRS and BDI; one was recovering after two weeks of s...\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Regression analyses at the second level; general linear model; terms: HAMD; mean of brain activation; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl4)"
+  },
+  {
+   "key": "xf4aG3HGEYZE",
+   "name": "ERQ/reappraisal: negative correlation",
+   "description": null,
+   "table_id": "tbl4",
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      3.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.53,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      -3.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.58,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17010993-xf4aG3HGEYZE: ERQ/reappraisal: negative correlation\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table tbl4)"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0106",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0106.out.jsonl",
+ "items": [
+  {
+   "pmid": "29154365",
+   "title": "Is Neural Processing of Negative Stimuli Altered in Addiction Independent of Drug Effects? Findings From Drug-Naïve Youth with Internet Gaming Disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/29154365/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/29154365/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "29154365-qTYJGte7sTZX",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "Group by condition interaction",
+     "description": "Analysis 29154365-qTYJGte7sTZX: Group by condition interaction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System negative and neutral images; LOOK and DECREASE cues; instructions: Respond naturally and maintain the emotional response for LOOK; decrease the emotional response via cognitive reappraisal for DECREASE. Rate how negative you feel on a five-point Likert scale.\n  Participants: n = 47; patients and healthy participants; 0 female, 47 male; DSM-5 suggested criteria; IGD clinical interview; revised version of Young's online Internet addiction test (IAT); Higher self-reported impulsivity, depression, and anxiety than controls.\n  Medical condition: Internet gaming disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: general-linear model (GLM); Subject-level models; terms: group; condition; motion parameters from realignment\n  Coordinate space: MNI\n  Reported peaks: 5 (Table 2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "29154365-H2X5z3Qgbj7s",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "Independent components (task-relatedness)",
+     "description": "Analysis 29154365-H2X5z3Qgbj7s: Independent components (task-relatedness)\n  Contrast: omnibus, between-group\n  Result: multivariate\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System negative and neutral images; LOOK and DECREASE cues; instructions: Respond naturally and maintain the emotional response for LOOK; decrease the emotional response via cognitive reappraisal for DECREASE. Rate how negative you feel on a five-point Likert scale.\n  Participants: n = 47; patients and healthy participants; 0 female, 47 male; DSM-5 suggested criteria; IGD clinical interview; revised version of Young's online Internet addiction test (IAT); Higher self-reported impulsivity, depression, and anxiety than controls.\n  Medical condition: Internet gaming disorder\n  Measure: component loading (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Independent Component Analysis; terms: task condition\n  Coordinate space: MNI\n  Reported peaks: 7 (Table 2)",
+     "n_points": 7
+    }
+   ]
+  },
+  {
+   "pmid": "29162186",
+   "title": "The association between early life stress and prefrontal cortex activation during implicit emotion regulation is moderated by sex in early adolescence.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/29162186/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/29162186/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "29162186-YucgWSZmuhEb",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative correlation with ELS severity, controlling for chronological age",
+     "description": "Analysis 29162186-YucgWSZmuhEb: negative correlation with ELS severity, controlling for chronological age\n  Contrast: positive/label; negative/label > positive/match; negative/match [cross subject regression, between-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based correction (Worsley, 2001); Z < 2.3; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: NimStim facial displays from ten actors, five female and five male; Positive displays: happy, excited, surprised, calm; Negative displays: sad, angry, fearful; Shapes; instructions: For label conditions, indicate whether the appropriate label is at the bottom left or bottom right; for match conditions, indicate whether the top target is more similar...\n  Participants: n = 137; age mean 12.018; 11.146, sd 0.925; 1.033; 78 female, 59 male; ELS severity 6.864 (SD 5.265); YSR Internalizing Problems 11.220 (SD 8.413).; ELS severity 5.987 (SD 4.768); YSR Internalizing Problems 13.150 (SD 10.276).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding assessor blind\n  Model: whole-brain correlational analyses; fixed-effects model; voxel-wise general linear model; terms: ELS severity; chronological age; block condition; temporal derivatives; Twelve motion correction parameters; excessive motion indicator\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29162186-85nhesAyUujG",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "males > females, controlling for chronological age",
+     "description": "Analysis 29162186-85nhesAyUujG: males > females, controlling for chronological age\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29162186-8eykEMYXnZyb",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "ELS x sex interaction",
+     "description": "Analysis 29162186-8eykEMYXnZyb: ELS x sex interaction\n  Contrast: positive/label; negative/label > positive/match; negative/match [interaction, between-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-based correction (Worsley, 2001); Z < 2.3; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: NimStim facial displays from ten actors, five female and five male; Positive displays: happy, excited, surprised, calm; Negative displays: sad, angry, fearful; Shapes; instructions: For label conditions, indicate whether the appropriate label is at the bottom left or bottom right; for match conditions, indicate whether the top target is more similar...\n  Participants: n = 137; age mean 12.018; 11.146, sd 0.925; 1.033; 78 female, 59 male; ELS severity 6.864 (SD 5.265); YSR Internalizing Problems 11.220 (SD 8.413).; ELS severity 5.987 (SD 4.768); YSR Internalizing Problems 13.150 (SD 10.276).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding assessor blind\n  Model: whole brain interaction model; fixed-effects model; voxel-wise general linear model; terms: ELS severity; sex; ELS severity × sex; chronological age; block condition; temporal derivatives (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 3",
+     "n_points": 3
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "29154365": "94b9cc8911c02055",
+  "29162186": "6e8dd78f636443fd"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0106.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "29154365": "907452b73ed124c8",
+  "29162186": "cd494a529731eca1"
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "pmid": "36054343",
+ "tables": [
+  {
+   "table_id": "acps13488-tbl-0003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "36054343-doKKwq285TxT",
+   "table_id": "acps13488-tbl-0003",
+   "table_label": "acps13488-tbl-0003",
+   "table_caption": "",
+   "name": "Main effect of group HC > BD",
+   "description": "Analysis 36054343-doKKwq285TxT: Main effect of group HC > BD\n  Contrast: HC; dampen negative (healthy participants) > BD; passive view negative (patients) [interaction, between-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian Random Field (GRF) theory; Z < 2.57; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 24 neutral and 48 unpleasant International Affective Picture System (IAPS) images; Fixation cross on a blank screen; instructions: View the images in passive view conditions; dampen emotions in dampen negative conditions. Rate unpleasantness from 1 (not at all unpleasant) to 5 (very unpleasant).\n  Participants: n = 81; patients and healthy participants; age mean 26.69; 29.95; 49 female, 0 male; ICD-10; Schedules for Clinical Assessment in Neuropsychiatry (SCAN); Full or partial remission; baseline HDRS 4.64 (0.57), YMRS 2.12 (0.43).; Baseline HDRS 0.82 (0.18), YMRS 0.55 (0.20).\n  Medical condition: primary: bipolar disorder; Bipolar Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: three-level FEAT analysis; fixed-effect analysis; subject (1st level) analysis general linear model (GLM); terms: group; condition; six standard motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table acps13488-tbl-0003)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -2.0,
+      14.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      16.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.04
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "1a692615be9a42ee",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/36054343.analyses.json",
+  "sha256": "c2e05f431852faad"
+ }
+}

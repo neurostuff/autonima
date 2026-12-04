@@ -1,0 +1,196 @@
+{
+ "neurostore": {
+  "base_study_id": "JHiVf9kJHo8c",
+  "version_id": "G4h25c7pcZAc",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:05:18.053580+00:00"
+ },
+ "analyses": [
+  {
+   "key": "qTYJGte7sTZX",
+   "name": "Group by condition interaction",
+   "description": null,
+   "table_id": "2",
+   "points": [
+    {
+     "coordinates": [
+      12.0,
+      -63.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 42.14,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      -15.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 31.89,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      39.0,
+      39.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 27.57,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -33.0,
+      42.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 31.67,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      60.0,
+      -18.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 23.39,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29154365-qTYJGte7sTZX: Group by condition interaction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System negative and neutral images; LOOK and DECREASE cues; instructions: Respond naturally and maintain the emotional response for LOOK; decrease the emotional response via cognitive reappraisal for DECREASE. Rate how negative you feel on a five-point Likert scale.\n  Participants: n = 47; patients and healthy participants; 0 female, 47 male; DSM-5 suggested criteria; IGD clinical interview; revised version of Young's online Internet addiction test (IAT); Higher self-reported impulsivity, depression, and anxiety than controls.\n  Medical condition: Internet gaming disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: general-linear model (GLM); Subject-level models; terms: group; condition; motion parameters from realignment\n  Coordinate space: MNI\n  Reported peaks: 5 (Table 2)"
+  },
+  {
+   "key": "H2X5z3Qgbj7s",
+   "name": "Independent components (task-relatedness)",
+   "description": null,
+   "table_id": "2",
+   "points": [
+    {
+     "coordinates": [
+      -60.0,
+      -27.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.32,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      27.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.02,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      57.0,
+      -39.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.81,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -3.0,
+      60.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.26,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      48.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.47,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      6.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.42,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      9.0,
+      9.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.0,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29154365-H2X5z3Qgbj7s: Independent components (task-relatedness)\n  Contrast: omnibus, between-group\n  Result: multivariate\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System negative and neutral images; LOOK and DECREASE cues; instructions: Respond naturally and maintain the emotional response for LOOK; decrease the emotional response via cognitive reappraisal for DECREASE. Rate how negative you feel on a five-point Likert scale.\n  Participants: n = 47; patients and healthy participants; 0 female, 47 male; DSM-5 suggested criteria; IGD clinical interview; revised version of Young's online Internet addiction test (IAT); Higher self-reported impulsivity, depression, and anxiety than controls.\n  Medical condition: Internet gaming disorder\n  Measure: component loading (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Independent Component Analysis; terms: task condition\n  Coordinate space: MNI\n  Reported peaks: 7 (Table 2)"
+  }
+ ]
+}

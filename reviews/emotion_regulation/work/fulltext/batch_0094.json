@@ -1,0 +1,281 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0094",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0094.out.jsonl",
+ "items": [
+  {
+   "pmid": "27647695",
+   "title": "The neurobiology of emotion regulation in posttraumatic stress disorder: Amygdala downregulation via real-time fMRI neurofeedback.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/27647695/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/27647695/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "27647695-4DVGFzkJSoQV",
+     "table_id": "table-ii",
+     "table_label": "table-ii",
+     "table_caption": "",
+     "name": "Main Effect of Run, Across Training Runs",
+     "description": "Analysis 27647695-4DVGFzkJSoQV: Main Effect of Run, Across Training Runs\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: FDR; cluster extent 10; cluster-level\n  Regions: PFC mask (defined by prior literature)\n  Task: Neurofeedback Training; design: block; stimuli: Personalized trauma words; Personalized neutral words; Two thermometers displaying amygdala BOLD signal; Fixation cross; instructions: Regulate the feeling center of the brain; decrease the thermometer bars during regulate trials. No specific regulatory strategy was provided. Focus on the word and view the thermometers peripherally.\n  Participants: n = 10; patients; age mean 49.6, sd 6.5; 6 female, 0 male; DSM-IV; CAPS severity 32.2±9.6; CTQ 56.7±25.8; BDI 27.1±14.4; MDI-DENG 15.1±5.0; MDI-DEPR 11.1±7.0; MDI-DERL 11.6±6.6; MDI-ECON 13.3±5.0; MDI-MEMD 11.8±5.8; MDI-DDIS 9±5.8.\n  Medical condition: posttraumatic stress disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: one-way ANOVA; First level analysis; terms: run; condition; instruction phase and initial baseline; ART nuisance variables\n  Coordinate space: MNI\n  Reported peaks: 3 (Table table-ii)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "27647695-BGYRDXT8okYw",
+     "table_id": "table-ii",
+     "table_label": "table-ii",
+     "table_caption": "",
+     "name": "Main Effect of Run, Across Training Runs and Transfer",
+     "description": "Analysis 27647695-BGYRDXT8okYw: Main Effect of Run, Across Training Runs and Transfer\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: FDR; cluster extent 10; cluster-level\n  Regions: PFC mask (defined by prior literature)\n  Task: Neurofeedback Training; design: block; stimuli: Personalized trauma words; Personalized neutral words; Two thermometers displaying amygdala BOLD signal; Fixation cross; instructions: Regulate the feeling center of the brain; decrease the thermometer bars during regulate trials. No specific regulatory strategy was provided. Focus on the word and view the thermometers peripherally.\n  Participants: n = 10; patients; age mean 49.6, sd 6.5; 6 female, 0 male; DSM-IV; CAPS severity 32.2±9.6; CTQ 56.7±25.8; BDI 27.1±14.4; MDI-DENG 15.1±5.0; MDI-DEPR 11.1±7.0; MDI-DERL 11.6±6.6; MDI-ECON 13.3±5.0; MDI-MEMD 11.8±5.8; MDI-DDIS 9±5.8.\n  Medical condition: posttraumatic stress disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: one-way ANOVA; First level analysis; terms: run; condition; instruction phase and initial baseline; ART nuisance variables\n  Coordinate space: MNI\n  Reported peaks: 2 (Table table-ii)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "27647695-GGJZkXU8KkaF",
+     "table_id": "table-iii",
+     "table_label": "table-iii",
+     "table_caption": "",
+     "name": "Run 3 > Run1",
+     "description": "Analysis 27647695-GGJZkXU8KkaF: Run 3 > Run1\n  Contrast: Run 3; regulate > Run 1; view [interaction, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: FDR; cluster extent 10; cluster-level\n  Regions: PFC mask (defined by prior literature)\n  Task: Neurofeedback Training; design: block; stimuli: Personalized trauma words; Personalized neutral words; Two thermometers displaying amygdala BOLD signal; Fixation cross; instructions: Regulate the feeling center of the brain; decrease the thermometer bars during regulate trials. No specific regulatory strategy was provided. Focus on the word and view the thermometers peripherally.\n  Participants: n = 10; patients; age mean 49.6, sd 6.5; 6 female, 0 male; DSM-IV; CAPS severity 32.2±9.6; CTQ 56.7±25.8; BDI 27.1±14.4; MDI-DENG 15.1±5.0; MDI-DEPR 11.1±7.0; MDI-DERL 11.6±6.6; MDI-ECON 13.3±5.0; MDI-MEMD 11.8±5.8; MDI-DDIS 9±5.8.\n  Medical condition: posttraumatic stress disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: one-way ANOVA; First level analysis; terms: run; condition; instruction phase and initial baseline; ART nuisance variables\n  Coordinate space: MNI\n  Reported peaks: 3 (Table table-iii)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "27647695-bvqCAjXfDriM",
+     "table_id": "table-iv",
+     "table_label": "table-iv",
+     "table_caption": "",
+     "name": "Dissociation — Negative Correlation, Transfer Run",
+     "description": "Analysis 27647695-bvqCAjXfDriM: Dissociation — Negative Correlation, Transfer Run\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table table-iv)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "27647695-B2asiw8Tb5Vf",
+     "table_id": "table-v",
+     "table_label": "table-v",
+     "table_caption": "",
+     "name": "Condition × Run Interaction",
+     "description": "Analysis 27647695-B2asiw8Tb5Vf: Condition × Run Interaction\n  Contrast: omnibus, within-group\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Thresholding: FDR; cluster extent 10; cluster-level\n  Regions: right amygdala (defined by atlas)\n  Task: Neurofeedback Training; design: block; stimuli: Personalized trauma words; Personalized neutral words; Two thermometers displaying amygdala BOLD signal; Fixation cross; instructions: Regulate the feeling center of the brain; decrease the thermometer bars during regulate trials. No specific regulatory strategy was provided. Focus on the word and view the thermometers peripherally.\n  Participants: n = 10; patients; age mean 49.6, sd 6.5; 6 female, 0 male; DSM-IV; CAPS severity 32.2±9.6; CTQ 56.7±25.8; BDI 27.1±14.4; MDI-DENG 15.1±5.0; MDI-DEPR 11.1±7.0; MDI-DERL 11.6±6.6; MDI-ECON 13.3±5.0; MDI-MEMD 11.8±5.8; MDI-DDIS 9±5.8.\n  Medical condition: posttraumatic stress disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: 3 (run) × 3 (condition) repeated measures ANOVA; First level gPPI analysis; terms: run; condition-specific interaction terms; psychological task regressor; right amygdala signal time course; movement\n  Coordinate space: MNI\n  Reported peaks: 8 (Table table-v)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "27647695-Nqb3zj4koMzb",
+     "table_id": "table-vi",
+     "table_label": "table-vi",
+     "table_caption": "",
+     "name": "Left Amygdala Regulate> View",
+     "description": "Analysis 27647695-Nqb3zj4koMzb: Left Amygdala Regulate> View\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table table-vi)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "27647695-vDmYfiagtjw8",
+     "table_id": "table-vi",
+     "table_label": "table-vi",
+     "table_caption": "",
+     "name": "Right Amygdala Regulate> View",
+     "description": "Analysis 27647695-vDmYfiagtjw8: Right Amygdala Regulate> View\n  Contrast: regulate > view [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: region of interest\n  Thresholding: FDR; cluster extent 10; cluster-level\n  Regions: FDR-corrected clusters identified in the right amygdala ANOVA; right amygdala (defined by same study analysis; atlas)\n  Task: Neurofeedback Training; design: block; stimuli: Personalized trauma words; Personalized neutral words; Two thermometers displaying amygdala BOLD signal; Fixation cross; instructions: Regulate the feeling center of the brain; decrease the thermometer bars during regulate trials. No specific regulatory strategy was provided. Focus on the word and view the thermometers peripherally.\n  Participants: n = 10; patients; age mean 49.6, sd 6.5; 6 female, 0 male; DSM-IV; CAPS severity 32.2±9.6; CTQ 56.7±25.8; BDI 27.1±14.4; MDI-DENG 15.1±5.0; MDI-DEPR 11.1±7.0; MDI-DERL 11.6±6.6; MDI-ECON 13.3±5.0; MDI-MEMD 11.8±5.8; MDI-DDIS 9±5.8.\n  Medical condition: posttraumatic stress disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: 3 (run) × 3 (condition) repeated measures ANOVA; First level gPPI analysis; terms: run; condition-specific interaction terms; psychological task regressor; right amygdala signal time course; movement\n  Coordinate space: MNI\n  Reported peaks: 1 (Table table-vi)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "27665000",
+   "title": "When opposites lead to the same: a direct comparison of explicit and implicit disgust regulation via fMRI.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/27665000/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/27665000/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "27665000-JTmbQiVVQy89",
+     "table_id": "nsw144-t1",
+     "table_label": "nsw144-t1",
+     "table_caption": "",
+     "name": "Passive Viewing >Placebo",
+     "description": "Analysis 27665000-JTmbQiVVQy89: Passive Viewing >Placebo\n  Contrast: Passive Viewing; Disgust > Placebo; Placebo Administration; Neutral [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; uncorrected p < 0.001; cluster extent 5; voxel-level\n  Task: Affective Picture Viewing Task; design: block; stimuli: 90 disgusting and 90 neutral images; International Affective Picture System; Schienle et al., 2002b picture set; Newly developed pictures; Scrambled versions of disgust images; instructions: Passive viewing: allow all affective responses. Placebo: take the purported disgust-reducing medication. Reappraisal: imagine the stimuli were created by...\n  Participants: n = 45; healthy participants; age mean 22.91, sd 3.21; 45 female, 0 male; Brief Symptom Inventory; Participants reported no history of mental and neurological disorders.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding Participants were unaware that the pill was inert until final debriefing.\n  Model: analysis of variance (flexible factorial); first level design matrix; terms: Condition; Emotion; realign parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table nsw144-t1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "27665000-7xXujz8Asj7Z",
+     "table_id": "nsw144-t1",
+     "table_label": "nsw144-t1",
+     "table_caption": "",
+     "name": "Reappraisal > Passive Viewing",
+     "description": "Analysis 27665000-7xXujz8Asj7Z: Reappraisal > Passive Viewing\n  Contrast: Reappraisal; Cognitive Reappraisal; Disgust > Passive Viewing; Neutral [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; uncorrected p < 0.001; cluster extent 5; voxel-level\n  Task: Affective Picture Viewing Task; design: block; stimuli: 90 disgusting and 90 neutral images; International Affective Picture System; Schienle et al., 2002b picture set; Newly developed pictures; Scrambled versions of disgust images; instructions: Passive viewing: allow all affective responses. Placebo: take the purported disgust-reducing medication. Reappraisal: imagine the stimuli were created by...\n  Participants: n = 45; healthy participants; age mean 22.91, sd 3.21; 45 female, 0 male; Brief Symptom Inventory; Participants reported no history of mental and neurological disorders.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding Participants were unaware that the pill was inert until final debriefing.\n  Model: analysis of variance (flexible factorial); first level design matrix; terms: Condition; Emotion; realign parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table nsw144-t1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "27665000-DHJBXqybFUZ8",
+     "table_id": "nsw144-t1",
+     "table_label": "nsw144-t1",
+     "table_caption": "",
+     "name": "Reappraisal > Placebo",
+     "description": "Analysis 27665000-DHJBXqybFUZ8: Reappraisal > Placebo\n  Contrast: Reappraisal; Cognitive Reappraisal; Disgust > Placebo; Placebo Administration; Neutral [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; uncorrected p < 0.001; cluster extent 5; voxel-level\n  Task: Affective Picture Viewing Task; design: block; stimuli: 90 disgusting and 90 neutral images; International Affective Picture System; Schienle et al., 2002b picture set; Newly developed pictures; Scrambled versions of disgust images; instructions: Passive viewing: allow all affective responses. Placebo: take the purported disgust-reducing medication. Reappraisal: imagine the stimuli were created by...\n  Participants: n = 45; healthy participants; age mean 22.91, sd 3.21; 45 female, 0 male; Brief Symptom Inventory; Participants reported no history of mental and neurological disorders.\n  Measure: bold response (functional bold)\n  Design: assignment structure crossover; blinding Participants were unaware that the pill was inert until final debriefing.\n  Model: analysis of variance (flexible factorial); first level design matrix; terms: Condition; Emotion; realign parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table nsw144-t1)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "27665000-eZP4MFU7uiSn",
+     "table_id": "nsw144-t2",
+     "table_label": "nsw144-t2",
+     "table_caption": "",
+     "name": "Passive Viewing > Placebo — insula left",
+     "description": "Analysis 27665000-eZP4MFU7uiSn: Passive Viewing > Placebo — insula left\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table nsw144-t2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "27665000-MgexZbpjGZW7",
+     "table_id": "nsw144-t2",
+     "table_label": "nsw144-t2",
+     "table_caption": "",
+     "name": "Passive Viewing > Placebo — DLPFC right",
+     "description": "Analysis 27665000-MgexZbpjGZW7: Passive Viewing > Placebo — DLPFC right\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table nsw144-t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27665000-2zmvK5BDXwoU",
+     "table_id": "nsw144-t2",
+     "table_label": "nsw144-t2",
+     "table_caption": "",
+     "name": "Placebo > Passive Viewing — amygdala left",
+     "description": "Analysis 27665000-2zmvK5BDXwoU: Placebo > Passive Viewing — amygdala left\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table nsw144-t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27665000-SVhp7gpi8mQj",
+     "table_id": "nsw144-t2",
+     "table_label": "nsw144-t2",
+     "table_caption": "",
+     "name": "Placebo > Passive Viewing — amygdala right",
+     "description": "Analysis 27665000-SVhp7gpi8mQj: Placebo > Passive Viewing — amygdala right\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table nsw144-t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27665000-HoGGEtT6yL9S",
+     "table_id": "nsw144-t2",
+     "table_label": "nsw144-t2",
+     "table_caption": "",
+     "name": "Reappraisal > Passive Viewing — amygdala right",
+     "description": "Analysis 27665000-HoGGEtT6yL9S: Reappraisal > Passive Viewing — amygdala right\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table nsw144-t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27665000-VbbHroYdwefT",
+     "table_id": "nsw144-t2",
+     "table_label": "nsw144-t2",
+     "table_caption": "",
+     "name": "Reappraisal > Passive Viewing — DLPFC right",
+     "description": "Analysis 27665000-VbbHroYdwefT: Reappraisal > Passive Viewing — DLPFC right\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table nsw144-t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27665000-yENP66AJdBQR",
+     "table_id": "nsw144-t2",
+     "table_label": "nsw144-t2",
+     "table_caption": "",
+     "name": "Passive Viewing > Reappraisal — insula right",
+     "description": "Analysis 27665000-yENP66AJdBQR: Passive Viewing > Reappraisal — insula right\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table nsw144-t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27665000-g5iDGSozM24r",
+     "table_id": "nsw144-t2",
+     "table_label": "nsw144-t2",
+     "table_caption": "",
+     "name": "Reappraisal > Placebo — DLPFC right",
+     "description": "Analysis 27665000-g5iDGSozM24r: Reappraisal > Placebo — DLPFC right\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table nsw144-t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27665000-ovRAPpSZ8Pmd",
+     "table_id": "nsw144-t2",
+     "table_label": "nsw144-t2",
+     "table_caption": "",
+     "name": "Reappraisal > Placebo — amygdala right",
+     "description": "Analysis 27665000-ovRAPpSZ8Pmd: Reappraisal > Placebo — amygdala right\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table nsw144-t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27665000-JXkqGQ8KPDSu",
+     "table_id": "nsw144-t2",
+     "table_label": "nsw144-t2",
+     "table_caption": "",
+     "name": "Reappraisal > Placebo — OFC left",
+     "description": "Analysis 27665000-JXkqGQ8KPDSu: Reappraisal > Placebo — OFC left\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table nsw144-t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27665000-9oBEaoa9LkhS",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Main effect of emotion (Disgust > Neutral)",
+     "description": "Analysis 27665000-9oBEaoa9LkhS: Main effect of emotion (Disgust > Neutral)\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-001)",
+     "n_points": 8
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "27647695": "05e2b47960440478",
+  "27665000": "e12912cd8bc4b3a4"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0094.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "27647695": "0a30c7841445bbae",
+  "27665000": "5f945c61628db90a"
+ }
+}

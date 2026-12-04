@@ -1,0 +1,279 @@
+{
+ "pmid": "34256777",
+ "tables": [
+  {
+   "table_id": "tab2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 13,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 13
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "34256777-y8P7PgzW6vSB",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "PD group: NNEG-DESC > NEG-DESC",
+   "description": "Analysis 34256777-y8P7PgzW6vSB: PD group: NNEG-DESC > NEG-DESC\n  Contrast: NNEG-DESC > NEG-DESC [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; cluster extent 162; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative pictures from the International Affective Picture System; Pixel-level dislocated versions of each picture; Negative and neutral/positive Chinese descriptions; instructions: Simply watch and do not think otherwise; rate emotional valence from 1 (none too negative) to 4 (extremely negative) using the keyboard.\n  Participants: n = 26; patients; age mean 35.6, sd 8.0; 13 female, 13 male; DSM-5; Two patients had generalized anxiety disorder, four social anxiety disorder, and three depressive disorder. HAM-A 15.3 (6.3), HAM-D 10.8 (5.2), PDSS 10.3 (5.0), PASS 8.5 (4.7).\n  Medical condition: primary: panic disorder; Panic Disorder; generalized anxiety disorder; social phobia; Social Phobia; depressive disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t-test across participants; Individual-level whole-brain general linear model; terms: condition; viewing picture descriptions; head movement; linear trend; quadratic trend\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tab2)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -40.0,
+      -20.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -86.0,
+      -40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.63
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34256777-UEgtVUaYkF9p",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "HC group: NNEG-DESC > NEG-DESC",
+   "description": "Analysis 34256777-UEgtVUaYkF9p: HC group: NNEG-DESC > NEG-DESC\n  Contrast: NNEG-DESC > NEG-DESC [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; cluster extent 162; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative pictures from the International Affective Picture System; Pixel-level dislocated versions of each picture; Negative and neutral/positive Chinese descriptions; instructions: Simply watch and do not think otherwise; rate emotional valence from 1 (none too negative) to 4 (extremely negative) using the keyboard.\n  Participants: n = 25; healthy participants; age mean 35.2, sd 6.7; 13 female, 12 male; DSM-5; HAM-A 2.3 (2.1); HAM-D 3.5 (1.8).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t-test across participants; Individual-level whole-brain general linear model; terms: condition; viewing picture descriptions; head movement; linear trend; quadratic trend\n  Coordinate space: MNI\n  Reported peaks: 7 (Table tab2)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      -43.0,
+      20.0,
+      41.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      43.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -80.0,
+      -37.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      -74.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      62.0,
+      -44.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      37.0,
+      55.0,
+      -23.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      -65.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.64
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34256777-R5n5jdqpAqBW",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "HC group: NEG-DESC > NNEG-DESC",
+   "description": "Analysis 34256777-R5n5jdqpAqBW: HC group: NEG-DESC > NNEG-DESC\n  Contrast: NEG-DESC > NNEG-DESC [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; cluster extent 162; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative pictures from the International Affective Picture System; Pixel-level dislocated versions of each picture; Negative and neutral/positive Chinese descriptions; instructions: Simply watch and do not think otherwise; rate emotional valence from 1 (none too negative) to 4 (extremely negative) using the keyboard.\n  Participants: n = 25; healthy participants; age mean 35.2, sd 6.7; 13 female, 12 male; DSM-5; HAM-A 2.3 (2.1); HAM-D 3.5 (1.8).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t-test across participants; Individual-level whole-brain general linear model; terms: condition; viewing picture descriptions; head movement; linear trend; quadratic trend\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      47.0,
+      -29.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.92
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34256777-kXEZaz3YpEj6",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "Interaction effects: HC(NNEG-DESC > NEG-DESC) > PD (NNEG-DESC > NEG-DESC)",
+   "description": "Analysis 34256777-kXEZaz3YpEj6: Interaction effects: HC(NNEG-DESC > NEG-DESC) > PD (NNEG-DESC > NEG-DESC)\n  Contrast: HC; NNEG-DESC (healthy participants) > PD; NEG-DESC (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; cluster extent 162; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative pictures from the International Affective Picture System; Pixel-level dislocated versions of each picture; Negative and neutral/positive Chinese descriptions; instructions: Simply watch and do not think otherwise; rate emotional valence from 1 (none too negative) to 4 (extremely negative) using the keyboard.\n  Participants: n = 51; patients and healthy participants; age mean 35.6; 35.2, sd 8.0; 6.7; 26 female, 25 male; DSM-5; Two patients had generalized anxiety disorder, four social anxiety disorder, and three depressive disorder. HAM-A 15.3 (6.3), HAM-D 10.8 (5.2), PDSS 10.3 (5.0), PASS 8.5 (4.7).; HAM-A 2.3 (2.1); HAM-D 3.5 (1.8).\n  Medical condition: primary: panic disorder; Panic Disorder; generalized anxiety disorder; social phobia; Social Phobia; depressive disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t-test across participants; Individual-level whole-brain general linear model; terms: group; condition; viewing picture descriptions; head movement; linear trend; quadratic trend\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      20.0,
+      -51.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.33
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34256777-tjE3a25nyKYb",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "Interaction effects: HC(NNEG-DESC > NEG-DESC) > PD (NNEG-DESC > NEG-DESC) (inverse)",
+   "description": "Analysis 34256777-tjE3a25nyKYb: Interaction effects: HC(NNEG-DESC > NEG-DESC) > PD (NNEG-DESC > NEG-DESC) (inverse)\n  Contrast: HC; NNEG-DESC (healthy participants) > PD; NEG-DESC (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; cluster extent 162; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative pictures from the International Affective Picture System; Pixel-level dislocated versions of each picture; Negative and neutral/positive Chinese descriptions; instructions: Simply watch and do not think otherwise; rate emotional valence from 1 (none too negative) to 4 (extremely negative) using the keyboard.\n  Participants: n = 51; patients and healthy participants; age mean 35.6; 35.2, sd 8.0; 6.7; 26 female, 25 male; DSM-5; Two patients had generalized anxiety disorder, four social anxiety disorder, and three depressive disorder. HAM-A 15.3 (6.3), HAM-D 10.8 (5.2), PDSS 10.3 (5.0), PASS 8.5 (4.7).; HAM-A 2.3 (2.1); HAM-D 3.5 (1.8).\n  Medical condition: primary: panic disorder; Panic Disorder; generalized anxiety disorder; social phobia; Social Phobia; depressive disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t-test across participants; Individual-level whole-brain general linear model; terms: group; condition; viewing picture descriptions; head movement; linear trend; quadratic trend\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tab2)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      11.0,
+      27.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      19.0,
+      51.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.22
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "3eeb7a6074093725",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/34256777.analyses.json",
+  "sha256": "f25d6e9a83e1aad7"
+ }
+}

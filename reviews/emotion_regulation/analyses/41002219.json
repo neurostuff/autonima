@@ -1,0 +1,428 @@
+{
+ "pmid": "41002219",
+ "tables": [
+  {
+   "table_id": "nsaf100-t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 16,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 16
+  },
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "41002219-JEEVcWZuqY2Q",
+   "table_id": "nsaf100-t2",
+   "table_label": "nsaf100-t2",
+   "table_caption": "",
+   "name": "Effects across groups",
+   "description": "Analysis 41002219-JEEVcWZuqY2Q: Effects across groups\n  Contrast: Disgust > Neutral [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; voxel-peaks-level\n  Regions: insula; putamen; pallidum; hippocampus; VLPFC; ACC (defined by prior literature)\n  Task: emotion; design: event related; stimuli: 30 validated disgusting images; 30 neutral pixelated images; Fixation cross; instructions: Rate the intensity of experienced disgust verbally using the intercom system.\n  Participants: n = 146; healthy participants; 151 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: Second-level independent t-tests; First-level event-related analysis; terms: GROUP; PICTURE CATEGORY; rating scales; six motion parameters and their first derivative\n  Coordinate space: MNI\n  Reported peaks: 11 (Table nsaf100-t2)",
+   "n_points": 11,
+   "points": [
+    {
+     "xyz": [
+      -37.0,
+      5.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 19.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      8.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 18.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -29.0,
+      -25.0,
+      -19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 22.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -25.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 20.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -29.0,
+      -13.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 21.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      19.0,
+      5.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 17.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      -10.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 16.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      -5.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 15.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      15.0,
+      -1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 14.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      15.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      18.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 15.38
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "41002219-5wHWU6DPuoTU",
+   "table_id": "nsaf100-t2",
+   "table_label": "nsaf100-t2",
+   "table_caption": "",
+   "name": "Nondeceptive placebo-encouragement",
+   "description": "Analysis 41002219-5wHWU6DPuoTU: Nondeceptive placebo-encouragement\n  Contrast: NDP; Disgust (healthy participants) > Encouragement; Neutral (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; voxel-peaks-level\n  Regions: insula; putamen; pallidum; hippocampus; VLPFC; ACC (defined by prior literature)\n  Task: emotion; design: event related; stimuli: 30 validated disgusting images; 30 neutral pixelated images; Fixation cross; instructions: Rate the intensity of experienced disgust verbally using the intercom system.\n  Participants: n = 100; healthy participants; 104 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: Second-level independent t-tests; First-level event-related analysis; terms: GROUP; PICTURE CATEGORY; rating scales; six motion parameters and their first derivative\n  Coordinate space: MNI\n  Reported peaks: 3 (Table nsaf100-t2)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -19.0,
+      -35.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -28.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      13.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.33
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "41002219-t2JZ7gM3nP2Z",
+   "table_id": "nsaf100-t2",
+   "table_label": "nsaf100-t2",
+   "table_caption": "",
+   "name": "Passive viewing-encouragement",
+   "description": "Analysis 41002219-t2JZ7gM3nP2Z: Passive viewing-encouragement\n  Contrast: PV; Disgust (healthy participants) > Encouragement; Neutral (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; voxel-peaks-level\n  Regions: insula; putamen; pallidum; hippocampus; VLPFC; ACC (defined by prior literature)\n  Task: emotion; design: event related; stimuli: 30 validated disgusting images; 30 neutral pixelated images; Fixation cross; instructions: Rate the intensity of experienced disgust verbally using the intercom system.\n  Participants: n = 97; healthy participants; 100 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: Second-level independent t-tests; First-level event-related analysis; terms: GROUP; PICTURE CATEGORY; rating scales; six motion parameters and their first derivative\n  Coordinate space: MNI\n  Reported peaks: 1 (Table nsaf100-t2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -19.0,
+      -35.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.14
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "41002219-QCZ2CsXEHa5N",
+   "table_id": "nsaf100-t2",
+   "table_label": "nsaf100-t2",
+   "table_caption": "",
+   "name": "Nondeceptive placebo-passive viewing",
+   "description": "Analysis 41002219-QCZ2CsXEHa5N: Nondeceptive placebo-passive viewing\n  Contrast: NDP; Disgust (healthy participants) > PV; Neutral (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; voxel-peaks-level\n  Regions: insula; putamen; pallidum; hippocampus; VLPFC; ACC (defined by prior literature)\n  Task: emotion; design: event related; stimuli: 30 validated disgusting images; 30 neutral pixelated images; Fixation cross; instructions: Rate the intensity of experienced disgust verbally using the intercom system.\n  Participants: n = 95; healthy participants; 98 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: Second-level independent t-tests; First-level event-related analysis; terms: GROUP; PICTURE CATEGORY; rating scales; six motion parameters and their first derivative\n  Coordinate space: MNI\n  Reported peaks: 1 (Table nsaf100-t2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      56.0,
+      33.0,
+      7.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.86
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "41002219-EuuVhUvZAYaL",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Disgust > Neutral",
+   "description": "Analysis 41002219-EuuVhUvZAYaL: Disgust > Neutral\n  Contrast: Disgust > Neutral [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; voxel-peaks-level\n  Task: emotion; design: event related; stimuli: 30 validated disgusting images; 30 neutral pixelated images; Fixation cross; instructions: Rate the intensity of experienced disgust verbally using the intercom system.\n  Participants: n = 146; healthy participants; 151 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: Second-level independent t-tests; First-level event-related analysis; terms: GROUP; PICTURE CATEGORY; rating scales; six motion parameters and their first derivative\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -39.0,
+      -53.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 35.82
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "41002219-dGQfWYf58cNm",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Seed: left putamen",
+   "description": "Analysis 41002219-dGQfWYf58cNm: Seed: left putamen\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      59.0,
+      18.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.17
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "41002219-KzYAP2RdkzAq",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Seed: left hippocampus",
+   "description": "Analysis 41002219-KzYAP2RdkzAq: Seed: left hippocampus\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -14.0,
+      3.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.99
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "41002219-PPicbUzEWqw8",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Seed: right hippocampus",
+   "description": "Analysis 41002219-PPicbUzEWqw8: Seed: right hippocampus\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -22.0,
+      -23.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.78
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "5bf51d9b0cd4cea1",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/41002219.analyses.json",
+  "sha256": "6f1f9dc28ef06e9e"
+ }
+}

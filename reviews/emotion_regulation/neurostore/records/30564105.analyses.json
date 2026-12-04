@@ -1,0 +1,98 @@
+{
+ "neurostore": {
+  "base_study_id": "pBU4zGi2ppdj",
+  "version_id": "8wZmbbfg5Vdj",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:39:41.021507+00:00"
+ },
+ "analyses": [
+  {
+   "key": "kmcK338P8KsN",
+   "name": "YP minus RA",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      -30.0,
+      -55.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.09,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -51.0,
+      -22.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.69,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      60.0,
+      -19.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.32,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30564105-kmcK338P8KsN: YP minus RA\n  Contrast: YP; EE > RA; EN [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 20; voxel-level\n  Task: Facial Emotion Recognition Task; design: block; stimuli: I am Sam (2001); The Champ (1979); Schindler\u2019s List (1993); Two clips of people laughing; Six silent nature scenes; instructions: Focus on emotions during the pre-MRI sensitizing period; rate happiness, sadness and anger after each clip, with 0 indicating no emotional response and 8 a very strong emotional response.\n  Participants: n = 31; age mean 35.89; 32.58, sd 11.51; 9.13; 22 female, 9 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group, second-level, t-tests; Subject-wise, first-level general linear model; terms: Group; Condition\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t5)"
+  },
+  {
+   "key": "bEpGMdevTc8H",
+   "name": "RA minus YP",
+   "description": null,
+   "table_id": "t6",
+   "points": [
+    {
+     "coordinates": [
+      42.0,
+      20.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.35,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -64.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.91,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30564105-bEpGMdevTc8H: RA minus YP\n  Contrast: RA; EE > YP; EN [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 20; voxel-level\n  Task: Facial Emotion Recognition Task; design: block; stimuli: I am Sam (2001); The Champ (1979); Schindler\u2019s List (1993); Two clips of people laughing; Six silent nature scenes; instructions: Focus on emotions during the pre-MRI sensitizing period; rate happiness, sadness and anger after each clip, with 0 indicating no emotional response and 8 a very strong emotional response.\n  Participants: n = 31; age mean 35.89; 32.58, sd 11.51; 9.13; 22 female, 9 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group, second-level, t-tests; Subject-wise, first-level general linear model; terms: Group; Condition\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t6)"
+  }
+ ]
+}

@@ -1,0 +1,511 @@
+{
+ "pmid": "32111579",
+ "tables": [
+  {
+   "table_id": "tbl1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 10,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 10
+  },
+  {
+   "table_id": "tbl2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 17,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 17
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "32111579-Ug9yG8ybRBwf",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "Negative Decrease > Negative Look",
+   "description": "Analysis 32111579-Ug9yG8ybRBwf: Negative Decrease > Negative Look\n  Contrast: negative decrease > negative look [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 64 positive, 64 negative, and 20 neutral photographs from the International Affective Picture System; instructions: Half of positive and negative pictures required cognitive reappraisal to decrease emotional responses; the other half required looking and fully experiencing emotional responses. Neutral pictures required looking only. Decrease...\n  Participants: n = 40; patients and healthy participants; age mean 24.2; 24.0, sd 6.31; 4.38; 28 female, 12 male; DSM-IV; Beck Depression Inventory II; Structural Clinical Interview for DSM-IV II; BDI-II mean 35.40, SD 9.73; moderate to severe MDD.; BDI-II mean 2.20, SD 3.62.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxelwise multiple linear regression; terms: condition; instructions; null events; six motion parameters and their derivatives; eroded cerebrospinal fluid mask signal\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table tbl1)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      16.0,
+      46.0,
+      36.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      -58.0,
+      33.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -21.0,
+      48.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -53.0,
+      -56.0,
+      38.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.01
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32111579-DuNDVfLpdZFD",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "Negative Look > Negative Decrease",
+   "description": "Analysis 32111579-DuNDVfLpdZFD: Negative Look > Negative Decrease\n  Contrast: negative look > negative decrease [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 64 positive, 64 negative, and 20 neutral photographs from the International Affective Picture System; instructions: Half of positive and negative pictures required cognitive reappraisal to decrease emotional responses; the other half required looking and fully experiencing emotional responses. Neutral pictures required looking only. Decrease...\n  Participants: n = 40; patients and healthy participants; age mean 24.2; 24.0, sd 6.31; 4.38; 28 female, 12 male; DSM-IV; Beck Depression Inventory II; Structural Clinical Interview for DSM-IV II; BDI-II mean 35.40, SD 9.73; moderate to severe MDD.; BDI-II mean 2.20, SD 3.62.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxelwise multiple linear regression; terms: condition; instructions; null events; six motion parameters and their derivatives; eroded cerebrospinal fluid mask signal\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table tbl1)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      11.0,
+      -63.0,
+      6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      -23.0,
+      58.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      -58.0,
+      11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -13.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -13.0,
+      41.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      41.0,
+      -6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.6
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32111579-PFcXvzkzWCo8",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Negative Decrease > Negative Look (Control Subjects)",
+   "description": "Analysis 32111579-PFcXvzkzWCo8: Negative Decrease > Negative Look (Control Subjects)\n  Contrast: negative decrease > negative look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 64 positive, 64 negative, and 20 neutral photographs from the International Affective Picture System; instructions: Half of positive and negative pictures required cognitive reappraisal to decrease emotional responses; the other half required looking and fully experiencing emotional responses. Neutral pictures required looking only. Decrease...\n  Participants: n = 20; healthy participants; age mean 24.0, sd 4.38; 14 female, 6 male; Beck Depression Inventory II; Structural Clinical Interview for DSM-IV II; BDI-II mean 2.20, SD 3.62.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxelwise multiple linear regression; terms: condition; instructions; null events; six motion parameters and their derivatives; eroded cerebrospinal fluid mask signal\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table tbl2)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -26.0,
+      41.0,
+      21.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      -58.0,
+      33.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -43.0,
+      6.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.92
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -41.0,
+      51.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.34
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32111579-bM58voZsQJDy",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Negative Look > Negative Decrease (Control Subjects)",
+   "description": "Analysis 32111579-bM58voZsQJDy: Negative Look > Negative Decrease (Control Subjects)\n  Contrast: negative look > negative decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 64 positive, 64 negative, and 20 neutral photographs from the International Affective Picture System; instructions: Half of positive and negative pictures required cognitive reappraisal to decrease emotional responses; the other half required looking and fully experiencing emotional responses. Neutral pictures required looking only. Decrease...\n  Participants: n = 20; healthy participants; age mean 24.0, sd 4.38; 14 female, 6 male; Beck Depression Inventory II; Structural Clinical Interview for DSM-IV II; BDI-II mean 2.20, SD 3.62.\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxelwise multiple linear regression; terms: condition; instructions; null events; six motion parameters and their derivatives; eroded cerebrospinal fluid mask signal\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table tbl2)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -61.0,
+      -28.0,
+      23.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      23.0,
+      -76.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      -11.0,
+      28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      -66.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      -33.0,
+      51.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.4
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32111579-5GnEVwB6eEs2",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Negative Decrease > Negative Look (Patients With MDD)",
+   "description": "Analysis 32111579-5GnEVwB6eEs2: Negative Decrease > Negative Look (Patients With MDD)\n  Contrast: negative decrease > negative look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 64 positive, 64 negative, and 20 neutral photographs from the International Affective Picture System; instructions: Half of positive and negative pictures required cognitive reappraisal to decrease emotional responses; the other half required looking and fully experiencing emotional responses. Neutral pictures required looking only. Decrease...\n  Participants: n = 20; patients; age mean 24.2, sd 6.31; 14 female, 6 male; DSM-IV; Beck Depression Inventory II; Structural Clinical Interview for DSM-IV II; BDI-II mean 35.40, SD 9.73; moderate to severe MDD.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxelwise multiple linear regression; terms: condition; instructions; null events; six motion parameters and their derivatives; eroded cerebrospinal fluid mask signal\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table tbl2)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      18.0,
+      48.0,
+      33.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      13.0,
+      53.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      1.0,
+      28.0,
+      46.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.66
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32111579-fBvX4hRaMiPs",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Negative Look > Negative Decrease (Patients With MDD)",
+   "description": "Analysis 32111579-fBvX4hRaMiPs: Negative Look > Negative Decrease (Patients With MDD)\n  Contrast: negative look > negative decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 64 positive, 64 negative, and 20 neutral photographs from the International Affective Picture System; instructions: Half of positive and negative pictures required cognitive reappraisal to decrease emotional responses; the other half required looking and fully experiencing emotional responses. Neutral pictures required looking only. Decrease...\n  Participants: n = 20; patients; age mean 24.2, sd 6.31; 14 female, 6 male; DSM-IV; Beck Depression Inventory II; Structural Clinical Interview for DSM-IV II; BDI-II mean 35.40, SD 9.73; moderate to severe MDD.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxelwise multiple linear regression; terms: condition; instructions; null events; six motion parameters and their derivatives; eroded cerebrospinal fluid mask signal\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table tbl2)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      11.0,
+      -58.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      -23.0,
+      58.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -43.0,
+      -68.0,
+      -3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -23.0,
+      -63.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -13.0,
+      6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.61
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "e86aa23ace693fee",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/32111579.analyses.json",
+  "sha256": "24426fd7f7becc98"
+ }
+}

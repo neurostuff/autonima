@@ -1,0 +1,155 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0179",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0179.out.jsonl",
+ "items": [
+  {
+   "pmid": "37032933",
+   "title": "Social reappraisal of emotions is linked with the social presence effect in the default mode network.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/37032933/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/37032933/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "37032933-PzuG3dHpXyU5",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "social > non-social",
+     "description": "Analysis 37032933-PzuG3dHpXyU5: social > non-social\n  Contrast: social > non-social [contrast, within-group]\n  Result: connectivity\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; p < 0.005; cluster extent 47; cluster-level\n  Regions: aDMN (defined by same study analysis)\n  Task: Rest Task; design: continuous; instructions: Lie still with their eyes closed and not fall asleep.\n  Participants: n = 22; healthy participants; age mean 24.95, sd 2.3; 22 female, 0 male; No reported history of mental or neurological disorders; normal or corrected-to-normal vision.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: two-step principal component analysis followed by group-independent component analysis; terms: social presence condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "37032933-wKcKLPLKZT2T",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Social > Non-Social",
+     "description": "Analysis 37032933-wKcKLPLKZT2T: Social > Non-Social\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "37032933-bw6D8CtXaZNM",
+     "table_id": "s1-table-2",
+     "table_label": "s1-table-2",
+     "table_caption": "",
+     "name": "IAPS Picture Presentation: Social Reappraisal > Social No-Reappraisal",
+     "description": "Analysis 37032933-bw6D8CtXaZNM: IAPS Picture Presentation: Social Reappraisal > Social No-Reappraisal\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-2)",
+     "n_points": 5
+    }
+   ]
+  },
+  {
+   "pmid": "37041416",
+   "title": "Resilience to substance use disorder following childhood maltreatment: association with peripheral biomarkers of endocannabinoid function and neural indices of emotion regulation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/37041416/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/37041416/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "37041416-8gX9xmu92rgv",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "CM x SUD interaction",
+     "description": "Analysis 37041416-8gX9xmu92rgv: CM x SUD interaction\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "37041416-EkNASqkdywC2",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "CM x SUD interaction",
+     "description": "Analysis 37041416-EkNASqkdywC2: CM x SUD interaction\n  Contrast: omnibus, between-group\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left anterior insula (AI)\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI multiple-comparison correction, clustering method 2; p < 0.002; voxel-level\n  Regions: left anterior insula (AI) (defined by same study analysis)\n  Task: Rest Task; design: continuous\n  Participants: n = 91; patients; age mean 28.9; 27.5; 28.3, sd 3.5; 3.9; 3.3; 5.2; 57 female, 0 male; Prospective childhood maltreatment assessment; Lifetime SUD assessment; MINI; 13 participants had ongoing SUD/AUD on MINI; one had positive urine drug screens at all visits. Current psychiatric diagnoses were present in 23 participants.; No lifetime SUD; 9 participants had a current psychiatric diagnosis on MINI...\n  Medical condition: Childhood maltreatment; Lifetime substance use disorder; Current SUD/AUD in 13 participants; Current SUD in 6 participants; Current AUD in 11 participants; Current psychiatric diagnoses in 9 participants (+4 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2x2 LME analysis; regression analysis; terms: CM; SUD; AI seed time course\n  Coordinate space: MNI\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "37041416-KPU6Pk52B6xd",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "CMXSUD interaction",
+     "description": "Analysis 37041416-KPU6Pk52B6xd: CMXSUD interaction\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "37041416-CMQpRTCaeoLu",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Emotional conflict task",
+     "description": "Analysis 37041416-CMQpRTCaeoLu: Emotional conflict task\n  No features were extracted for this analysis.\n  Reported peaks: 35 (Table s1-table-002)",
+     "n_points": 35
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "37032933": "83f9e63c77b7e4e7",
+  "37041416": "80b33bb6df8514ad"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0179.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "37032933": "f6058f71d4eb09ef",
+  "37041416": "c2f67e7997e122bf"
+ }
+}

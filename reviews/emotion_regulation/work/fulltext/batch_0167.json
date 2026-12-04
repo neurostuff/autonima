@@ -1,0 +1,326 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0167",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0167.out.jsonl",
+ "items": [
+  {
+   "pmid": "35193926",
+   "title": "Emotion Downregulation Targets Interoceptive Brain Regions While Emotion Upregulation Targets Other Affective Brain Regions.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/35193926/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/35193926/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "35193926-5LMekv7Xs9hG",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Diminish > view clusters(Harvard-Oxford Structural Atlas)",
+     "description": "Analysis 35193926-5LMekv7Xs9hG: Diminish > view clusters(Harvard-Oxford Structural Atlas)\n  Contrast: diminish-negative; diminish-positive > view-negative; view-positive; view-neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: six sets, each containing 18 negative, 18 positive, and 6 neutral images; each participant viewed 42 images from one set in randomized order; instructions: Intensify, diminish, or view image-induced emotion; use reappraisal strategies devised during practice, adjusting emotional intensity in the moment...\n  Participants: n = 105; age mean 22.8, sd 2.69, min 18.0, max 31.0; 51 female, 54 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: FSL's mixed-effects model (FLAME 1); Individual whole-brain BOLD time series modeled with a linear combination of seven emotion-regulation regressors; terms: emotion-regulation condition; temporal derivatives\n  Coordinate space: MNI\n  Reported peaks: 22 (Table table-2)",
+     "n_points": 22
+    },
+    {
+     "analysis_id": "35193926-5Sv82aXZ7ph8",
+     "table_id": "table-3",
+     "table_label": "table-3",
+     "table_caption": "",
+     "name": "Intensify > view clusters(Harvard-Oxford Structural Atlas)",
+     "description": "Analysis 35193926-5Sv82aXZ7ph8: Intensify > view clusters(Harvard-Oxford Structural Atlas)\n  Contrast: intensify-negative; intensify-positive > view-negative; view-positive; view-neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: six sets, each containing 18 negative, 18 positive, and 6 neutral images; each participant viewed 42 images from one set in randomized order; instructions: Intensify, diminish, or view image-induced emotion; use reappraisal strategies devised during practice, adjusting emotional intensity in the moment...\n  Participants: n = 105; age mean 22.8, sd 2.69, min 18.0, max 31.0; 51 female, 54 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: FSL's mixed-effects model (FLAME 1); Individual whole-brain BOLD time series modeled with a linear combination of seven emotion-regulation regressors; terms: emotion-regulation condition; temporal derivatives\n  Coordinate space: MNI\n  Reported peaks: 62 (Table table-3)",
+     "n_points": 62
+    },
+    {
+     "analysis_id": "35193926-TkQmdQiuHHcz",
+     "table_id": "table-3-2",
+     "table_label": "table-3-2",
+     "table_caption": "",
+     "name": "Intensify > view clusters(Harvard-Oxford Structural Atlas)",
+     "description": "Analysis 35193926-TkQmdQiuHHcz: Intensify > view clusters(Harvard-Oxford Structural Atlas)\n  No features were extracted for this analysis.\n  Reported peaks: 18 (Table table-3-2)",
+     "n_points": 18
+    },
+    {
+     "analysis_id": "35193926-iwRCdQqnUm5p",
+     "table_id": "table-4",
+     "table_label": "table-4",
+     "table_caption": "",
+     "name": "View > diminish clusters(Harvard-Oxford Structural Atlas)",
+     "description": "Analysis 35193926-iwRCdQqnUm5p: View > diminish clusters(Harvard-Oxford Structural Atlas)\n  Contrast: view-negative; view-positive; view-neutral > diminish-negative; diminish-positive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: six sets, each containing 18 negative, 18 positive, and 6 neutral images; each participant viewed 42 images from one set in randomized order; instructions: Intensify, diminish, or view image-induced emotion; use reappraisal strategies devised during practice, adjusting emotional intensity in the moment...\n  Participants: n = 105; age mean 22.8, sd 2.69, min 18.0, max 31.0; 51 female, 54 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: FSL's mixed-effects model (FLAME 1); Individual whole-brain BOLD time series modeled with a linear combination of seven emotion-regulation regressors; terms: emotion-regulation condition; temporal derivatives\n  Coordinate space: MNI\n  Reported peaks: 20 (Table table-4)",
+     "n_points": 20
+    },
+    {
+     "analysis_id": "35193926-hUdAcrSxEvhd",
+     "table_id": "table-5",
+     "table_label": "table-5",
+     "table_caption": "",
+     "name": "View > intensify clusters(Harvard-Oxford Structural Atlas)",
+     "description": "Analysis 35193926-hUdAcrSxEvhd: View > intensify clusters(Harvard-Oxford Structural Atlas)\n  Contrast: view-negative; view-positive; view-neutral > intensify-negative; intensify-positive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: six sets, each containing 18 negative, 18 positive, and 6 neutral images; each participant viewed 42 images from one set in randomized order; instructions: Intensify, diminish, or view image-induced emotion; use reappraisal strategies devised during practice, adjusting emotional intensity in the moment...\n  Participants: n = 105; age mean 22.8, sd 2.69, min 18.0, max 31.0; 51 female, 54 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: FSL's mixed-effects model (FLAME 1); Individual whole-brain BOLD time series modeled with a linear combination of seven emotion-regulation regressors; terms: emotion-regulation condition; temporal derivatives\n  Coordinate space: MNI\n  Reported peaks: 20 (Table table-5)",
+     "n_points": 20
+    },
+    {
+     "analysis_id": "35193926-AcQjSyTtxrE2",
+     "table_id": "table-7",
+     "table_label": "table-7",
+     "table_caption": "",
+     "name": "Regions positively correlated with ratings during diminish",
+     "description": "Analysis 35193926-AcQjSyTtxrE2: Regions positively correlated with ratings during diminish\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: six sets, each containing 18 negative, 18 positive, and 6 neutral images; each participant viewed 42 images from one set in randomized order; instructions: Intensify, diminish, or view image-induced emotion; use reappraisal strategies devised during practice, adjusting emotional intensity in the moment...\n  Participants: n = 96; age mean 22.8, sd 2.69, min 18.0, max 31.0; 51 female, 54 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: FSL's FLAME1; individual-level analysis with normalized rating scores weighting the two emotion-regulation regressors; terms: emotion-regulation condition; normalized diminish rating scores; normalized intensify rating scores; temporal derivatives\n  Coordinate space: MNI\n  Reported peaks: 13 (Table table-7)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "35193926-DpmUrEykZEZ3",
+     "table_id": "table-8",
+     "table_label": "table-8",
+     "table_caption": "",
+     "name": "Regions positively correlated with ratings during intensify",
+     "description": "Analysis 35193926-DpmUrEykZEZ3: Regions positively correlated with ratings during intensify\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: six sets, each containing 18 negative, 18 positive, and 6 neutral images; each participant viewed 42 images from one set in randomized order; instructions: Intensify, diminish, or view image-induced emotion; use reappraisal strategies devised during practice, adjusting emotional intensity in the moment...\n  Participants: n = 96; age mean 22.8, sd 2.69, min 18.0, max 31.0; 51 female, 54 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: FSL's FLAME1; individual-level analysis with normalized rating scores weighting the two emotion-regulation regressors; terms: emotion-regulation condition; normalized diminish rating scores; normalized intensify rating scores; temporal derivatives\n  Coordinate space: MNI\n  Reported peaks: 60 (Table table-8)",
+     "n_points": 60
+    },
+    {
+     "analysis_id": "35193926-PejB42RBFEJS",
+     "table_id": "table-9",
+     "table_label": "table-9",
+     "table_caption": "",
+     "name": "Regions negatively correlated with ratings during intensify",
+     "description": "Analysis 35193926-PejB42RBFEJS: Regions negatively correlated with ratings during intensify\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: six sets, each containing 18 negative, 18 positive, and 6 neutral images; each participant viewed 42 images from one set in randomized order; instructions: Intensify, diminish, or view image-induced emotion; use reappraisal strategies devised during practice, adjusting emotional intensity in the moment...\n  Participants: n = 96; age mean 22.8, sd 2.69, min 18.0, max 31.0; 51 female, 54 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: FSL's FLAME1; individual-level analysis with normalized rating scores weighting the two emotion-regulation regressors; terms: emotion-regulation condition; normalized diminish rating scores; normalized intensify rating scores; temporal derivatives\n  Coordinate space: MNI\n  Reported peaks: 9 (Table table-9)",
+     "n_points": 9
+    }
+   ]
+  },
+  {
+   "pmid": "35260119",
+   "title": "Transdiagnostic alterations in neural emotion regulation circuits - neural substrates of cognitive reappraisal in patients with depression and post-traumatic stress disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/35260119/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/35260119/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "35260119-SQ3LXGHKtjkv",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HC > MDD + PTSD",
+     "description": "Analysis 35260119-SQ3LXGHKtjkv: HC > MDD + PTSD\n  Contrast: HC; reappraise (healthy participants) > MDD; PTSD; view (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; stimuli: 19 pictures from the International Affective Picture System (IAPS) with negative valence; instructions: Maintain negative emotion during view; use cognitive reappraisal during reappraise. Keep eyes open and focus on the fixation cross.\n  Participants: n = 89; patients and healthy participants; age mean 39.38; 37.34; 43.4, sd 12.1; 13.5; 13.0; 0 female, 45 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Most individuals were treated on the ward.; Relatively mild symptoms; a high percentage was treated in an outpatient clinic.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effect group analysis; whole-brain first-level analysis based on General Linear Models; terms: group; condition; Head motion parameters and their temporal derivatives\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35260119-NFQGD3wQJhLf",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HC > MDD",
+     "description": "Analysis 35260119-NFQGD3wQJhLf: HC > MDD\n  Contrast: HC; reappraise (healthy participants) > MDD; view (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; stimuli: 19 pictures from the International Affective Picture System (IAPS) with negative valence; instructions: Maintain negative emotion during view; use cognitive reappraisal during reappraise. Keep eyes open and focus on the fixation cross.\n  Participants: n = 69; patients and healthy participants; age mean 39.38; 37.34, sd 12.1; 13.5; 0 female, 35 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Most individuals were treated on the ward.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effect group analysis; whole-brain first-level analysis based on General Linear Models; terms: group; condition; Head motion parameters and their temporal derivatives\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35260119-mmyxxAZMfafQ",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HC vs PTSD",
+     "description": "Analysis 35260119-mmyxxAZMfafQ: HC vs PTSD\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35260119-Fvp6KCJCrXEm",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "reappraise > view, HCs",
+     "description": "Analysis 35260119-Fvp6KCJCrXEm: reappraise > view, HCs\n  No features were extracted for this analysis.\n  Reported peaks: 5",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "35260119-ikJJ4Z3g3npb",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "reappraise > view, MDD patients",
+     "description": "Analysis 35260119-ikJJ4Z3g3npb: reappraise > view, MDD patients\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35260119-2dyF8n29EH9y",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "rIFG seed: increased FC in MDD patients",
+     "description": "Analysis 35260119-2dyF8n29EH9y: rIFG seed: increased FC in MDD patients\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35260119-eTnKymRvwaEB",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "rIFG seed: reduced FC in MDD patients",
+     "description": "Analysis 35260119-eTnKymRvwaEB: rIFG seed: reduced FC in MDD patients\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35260119-XVzRRVL2Enac",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "rIFG seed: increased FC in PTSD patients",
+     "description": "Analysis 35260119-XVzRRVL2Enac: rIFG seed: increased FC in PTSD patients\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "35260119-pYfbr4rjqBTB",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "HC (activation)",
+     "description": "Analysis 35260119-pYfbr4rjqBTB: HC (activation)\n  No features were extracted for this analysis.\n  Reported peaks: 19 (Table s1-table-001)",
+     "n_points": 19
+    },
+    {
+     "analysis_id": "35260119-CkhLsM3p88YM",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "HC (deactivation)",
+     "description": "Analysis 35260119-CkhLsM3p88YM: HC (deactivation)\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-001)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "35260119-VGCKcfG6mvBb",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "MDD (activation)",
+     "description": "Analysis 35260119-VGCKcfG6mvBb: MDD (activation)\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-001)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "35260119-iZ2fHosH5Cgn",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "MDD (deactivation)",
+     "description": "Analysis 35260119-iZ2fHosH5Cgn: MDD (deactivation)\n  No features were extracted for this analysis.\n  Reported peaks: 10 (Table s1-table-001)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "35260119-w5kMmc9jEkTW",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "PTSD (activation)",
+     "description": "Analysis 35260119-w5kMmc9jEkTW: PTSD (activation)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35260119-ijLqC5CuvxS5",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "HC > PTSD",
+     "description": "Analysis 35260119-ijLqC5CuvxS5: HC > PTSD\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-002)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "35260119-WVXjMpU5gvYj",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "HC > MDD",
+     "description": "Analysis 35260119-WVXjMpU5gvYj: HC > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-002)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "35260119-6nyHJg8ykQ9B",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "PTSD > MDD",
+     "description": "Analysis 35260119-6nyHJg8ykQ9B: PTSD > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-002)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "35260119-5kheD4APxUxA",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "PTSD > HC",
+     "description": "Analysis 35260119-5kheD4APxUxA: PTSD > HC\n  Contrast: PTSD; reappraise (patients) > HC; view (healthy participants) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right inferior frontal gyrus (pars triangularis and opercularis)\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p uncorrected < 0.005; cluster-level\n  Regions: right inferior frontal gyrus (pars triangularis and opercularis) (defined by same study analysis)\n  Task: Emotion Regulation Task; stimuli: 19 pictures from the International Affective Picture System (IAPS) with negative valence; instructions: Maintain negative emotion during view; use cognitive reappraisal during reappraise. Keep eyes open and focus on the fixation cross.\n  Participants: n = 54; patients and healthy participants; age mean 43.4; 39.38, sd 13.0; 12.1; 0 female, 27 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Relatively mild symptoms; a high percentage was treated in an outpatient clinic.\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: between-group connectivity estimates; generalized psychophysiological interaction (gPPI); terms: group; condition; right IFG seed signal; gPPI\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35260119-KqrTZx4bVgSQ",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "PTSD > MDD",
+     "description": "Analysis 35260119-KqrTZx4bVgSQ: PTSD > MDD\n  Contrast: PTSD; reappraise (patients) > MDD; view (patients) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right inferior frontal gyrus (pars triangularis and opercularis)\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p uncorrected < 0.005; cluster-level\n  Regions: right inferior frontal gyrus (pars triangularis and opercularis) (defined by same study analysis)\n  Task: Emotion Regulation Task; stimuli: 19 pictures from the International Affective Picture System (IAPS) with negative valence; instructions: Maintain negative emotion during view; use cognitive reappraisal during reappraise. Keep eyes open and focus on the fixation cross.\n  Participants: n = 55; patients; age mean 43.4; 37.34, sd 13.0; 13.5; 0 female, 28 male; DSM-IV-TR; Structured Clinical Interview for assessment of DSM-IV-TR criteria (SCID-I); Relatively mild symptoms; a high percentage was treated in an outpatient clinic.; Most individuals were treated on the ward.\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder; major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: between-group connectivity estimates; generalized psychophysiological interaction (gPPI); terms: group; condition; right IFG seed signal; gPPI\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tab2)",
+     "n_points": 3
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "35193926": "0f1c9a91cf7c28fc",
+  "35260119": "25bc85529230b7ed"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0167.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "35193926": "378cc35e6485cf70",
+  "35260119": "b6a3d41354c3cfa1"
+ }
+}

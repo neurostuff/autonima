@@ -1,0 +1,6442 @@
+{
+ "pmid": "27998996",
+ "tables": [
+  {
+   "table_id": "nsw169-t1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 66,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 66
+  },
+  {
+   "table_id": "nsw169-t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 80,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 80
+  },
+  {
+   "table_id": "nsw169-t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 61,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 61
+  },
+  {
+   "table_id": "nsw169-t4",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 54,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 54
+  },
+  {
+   "table_id": "nsw169-t5",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 63,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 63
+  },
+  {
+   "table_id": "s1-table-001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 32,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 32
+  },
+  {
+   "table_id": "s1-table-002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 42,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 42
+  },
+  {
+   "table_id": "s1-table-003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 9,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 9
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "27998996-EzCyDyTpgDAw",
+   "table_id": "nsw169-t1",
+   "table_label": "nsw169-t1",
+   "table_caption": "",
+   "name": "‘Increase+Decrease>Look Negative’",
+   "description": "Analysis 27998996-EzCyDyTpgDAw: ‘Increase+Decrease>Look Negative’\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table nsw169-t1)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      -15.0,
+      11.0,
+      70.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      11.0,
+      70.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      2.0,
+      61.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -52.0,
+      28.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -1.0,
+      64.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      26.0,
+      7.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      26.0,
+      7.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.75
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-gRvahDGPFKEG",
+   "table_id": "nsw169-t1",
+   "table_label": "nsw169-t1",
+   "table_caption": "",
+   "name": "‘Look Negative > Increase + Decrease’",
+   "description": "Analysis 27998996-gRvahDGPFKEG: ‘Look Negative > Increase + Decrease’\n  Contrast: Look-Negative > Increase; Decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 95; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects general linear model; terms: task condition; Instruction; Rating\n  Coordinate space: Talairach\n  Reported peaks: 59 (Table nsw169-t1)",
+   "n_points": 59,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      65.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -13.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -22.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -31.0,
+      13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      35.0,
+      25.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -61.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      11.0,
+      40.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -63.0,
+      -19.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -28.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -22.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -61.0,
+      34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -28.0,
+      40.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      29.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -10.0,
+      22.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -34.0,
+      46.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      -28.0,
+      22.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      14.0,
+      61.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      -61.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -13.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -13.0,
+      49.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -37.0,
+      46.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      53.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -37.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.08
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      -37.0,
+      58.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      68.0,
+      13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -34.0,
+      67.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -4.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      -46.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      8.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -52.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -67.0,
+      22.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -1.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -31.0,
+      61.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -37.0,
+      40.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      66.0,
+      -13.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      41.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -22.0,
+      -5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -34.0,
+      55.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      -43.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      -13.0,
+      40.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      17.0,
+      34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -1.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -58.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -61.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      23.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      66.0,
+      -7.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      11.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -66.0,
+      -19.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      -25.0,
+      34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      -16.0,
+      46.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      50.0,
+      25.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -7.0,
+      46.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -79.0,
+      22.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      47.0,
+      13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.47
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      -58.0,
+      37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -79.0,
+      13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -22.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -97.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -28.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.22
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-oGKHarx9t5zY",
+   "table_id": "nsw169-t2",
+   "table_label": "nsw169-t2",
+   "table_caption": "",
+   "name": "‘Decrease>Look Negative’",
+   "description": "Analysis 27998996-oGKHarx9t5zY: ‘Decrease>Look Negative’\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table nsw169-t2)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -45.0,
+      23.0,
+      10.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      38.0,
+      1.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      11.0,
+      67.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      -1.0,
+      73.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      -55.0,
+      19.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.61
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-hRkm6D3s4tEa",
+   "table_id": "nsw169-t2",
+   "table_label": "nsw169-t2",
+   "table_caption": "",
+   "name": "‘Look Negative >Decrease’",
+   "description": "Analysis 27998996-hRkm6D3s4tEa: ‘Look Negative >Decrease’\n  No features were extracted for this analysis.\n  Reported peaks: 75 (Table nsw169-t2)",
+   "n_points": 75,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      65.0,
+      16.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -97.0,
+      -11.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -25.0,
+      19.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -10.0,
+      25.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -63.0,
+      -22.0,
+      19.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      -28.0,
+      22.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      20.0,
+      13.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -22.0,
+      31.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -31.0,
+      16.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -25.0,
+      31.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -25.0,
+      16.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -37.0,
+      67.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -70.0,
+      10.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -61.0,
+      13.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -40.0,
+      37.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      11.0,
+      7.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      20.0,
+      31.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.47
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -34.0,
+      -5.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.4
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      8.0,
+      28.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -52.0,
+      10.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -7.0,
+      49.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -61.0,
+      10.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      26.0,
+      7.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      -37.0,
+      4.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -61.0,
+      34.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      20.0,
+      43.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -7.0,
+      10.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -37.0,
+      49.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      -25.0,
+      37.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -34.0,
+      46.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      35.0,
+      25.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -13.0,
+      49.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -25.0,
+      40.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      -28.0,
+      -17.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -40.0,
+      64.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -22.0,
+      37.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -25.0,
+      -23.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -1.0,
+      -8.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -43.0,
+      34.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      -34.0,
+      64.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      -37.0,
+      58.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      47.0,
+      1.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      -34.0,
+      43.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      -52.0,
+      67.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -28.0,
+      64.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -49.0,
+      10.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      47.0,
+      13.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -100.0,
+      -2.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -34.0,
+      37.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -67.0,
+      31.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      8.0,
+      43.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -49.0,
+      25.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -79.0,
+      1.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -43.0,
+      10.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -52.0,
+      13.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.38
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -1.0,
+      -2.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -1.0,
+      10.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -94.0,
+      1.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -97.0,
+      -14.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -4.0,
+      31.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      5.0,
+      31.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -10.0,
+      25.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -85.0,
+      19.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -100.0,
+      -11.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      47.0,
+      28.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -61.0,
+      -8.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      14.0,
+      61.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -64.0,
+      64.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      50.0,
+      13.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -58.0,
+      49.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -10.0,
+      -11.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -52.0,
+      -5.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -64.0,
+      -8.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -67.0,
+      46.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -79.0,
+      22.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.27
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-JbavgJQ5imhM",
+   "table_id": "nsw169-t3",
+   "table_label": "nsw169-t3",
+   "table_caption": "",
+   "name": "‘Increase>Look Negative’",
+   "description": "Analysis 27998996-JbavgJQ5imhM: ‘Increase>Look Negative’\n  Contrast: Increase > Look-Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 95; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects general linear model; terms: task condition; Instruction; Rating\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table nsw169-t3)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      -42.0,
+      -46.0,
+      25.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      -1.0,
+      61.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      11.0,
+      73.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -4.0,
+      64.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -47.0,
+      37.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -49.0,
+      22.0,
+      11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -47.0,
+      4.0,
+      14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      0.0,
+      14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.36
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-YvDgSFUfaRDX",
+   "table_id": "nsw169-t3",
+   "table_label": "nsw169-t3",
+   "table_caption": "",
+   "name": "‘Look Negative>Increase’",
+   "description": "Analysis 27998996-YvDgSFUfaRDX: ‘Look Negative>Increase’\n  No features were extracted for this analysis.\n  Reported peaks: 53 (Table nsw169-t3)",
+   "n_points": 53,
+   "points": [
+    {
+     "xyz": [
+      66.0,
+      -16.0,
+      28.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      29.0,
+      43.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      8.0,
+      40.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -61.0,
+      40.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -34.0,
+      46.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      11.0,
+      61.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -13.0,
+      4.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -61.0,
+      10.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -25.0,
+      40.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      35.0,
+      22.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      17.0,
+      34.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -22.0,
+      19.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      -58.0,
+      -2.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      -28.0,
+      13.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -37.0,
+      31.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -49.0,
+      -11.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      -37.0,
+      46.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -1.0,
+      31.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -46.0,
+      -2.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      -19.0,
+      10.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -28.0,
+      -23.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -43.0,
+      61.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -31.0,
+      61.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      -46.0,
+      49.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -19.0,
+      49.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      -61.0,
+      4.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -13.0,
+      7.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -60.0,
+      -22.0,
+      34.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -63.0,
+      -19.0,
+      19.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -34.0,
+      13.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -19.0,
+      19.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -28.0,
+      46.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -66.0,
+      -19.0,
+      1.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -55.0,
+      46.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -63.0,
+      8.0,
+      31.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -40.0,
+      58.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -34.0,
+      67.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      62.0,
+      22.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      62.0,
+      22.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      68.0,
+      13.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      65.0,
+      16.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      65.0,
+      28.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      50.0,
+      28.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -28.0,
+      -17.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -58.0,
+      -8.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -46.0,
+      -14.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.08
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -67.0,
+      -5.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -66.0,
+      -55.0,
+      4.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -63.0,
+      -61.0,
+      16.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      -82.0,
+      10.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -97.0,
+      -17.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      17.0,
+      -20.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      20.0,
+      -14.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.23
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-MCQmRQxmCrBV",
+   "table_id": "nsw169-t4",
+   "table_label": "nsw169-t4",
+   "table_caption": "",
+   "name": "‘Decrease > Look Negative with Decrease success as covariate’",
+   "description": "Analysis 27998996-MCQmRQxmCrBV: ‘Decrease > Look Negative with Decrease success as covariate’\n  Contrast: Decrease > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left IFG\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left IFG (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Decrease success; psychological context; left IFG raw time-series; left IFG PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 10 (Table nsw169-t4)",
+   "n_points": 10,
+   "points": [
+    {
+     "xyz": [
+      39.0,
+      -4.0,
+      -23.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -16.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      5.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      14.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      44.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      50.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      5.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      20.0,
+      37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      14.0,
+      37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      5.0,
+      34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.52
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-rqJ3bLRZwRbe",
+   "table_id": "nsw169-t4",
+   "table_label": "nsw169-t4",
+   "table_caption": "",
+   "name": "‘Decrease > Look Negative with Decrease success as covariate’ (inverse)",
+   "description": "Analysis 27998996-rqJ3bLRZwRbe: ‘Decrease > Look Negative with Decrease success as covariate’ (inverse)\n  Contrast: Decrease > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left IFG\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left IFG (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Decrease success; psychological context; left IFG raw time-series; left IFG PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table nsw169-t4)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      18.0,
+      35.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      23.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      44.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      20.0,
+      -23.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      8.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.56
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-nrWWTKdGdm9Y",
+   "table_id": "nsw169-t4",
+   "table_label": "nsw169-t4",
+   "table_caption": "",
+   "name": "‘Increase>Look Negative with Increase success as covariate’",
+   "description": "Analysis 27998996-nrWWTKdGdm9Y: ‘Increase>Look Negative with Increase success as covariate’\n  Contrast: Increase > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left IFG\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left IFG (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Increase success; psychological context; left IFG raw time-series; left IFG PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table nsw169-t4)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -24.0,
+      -7.0,
+      -41.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      8.0,
+      -20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -7.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      5.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      26.0,
+      17.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.57
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-hgkj9vKFfHSr",
+   "table_id": "nsw169-t4",
+   "table_label": "nsw169-t4",
+   "table_caption": "",
+   "name": "‘Increase>Look Negative with Increase success as covariate’ (inverse)",
+   "description": "Analysis 27998996-hgkj9vKFfHSr: ‘Increase>Look Negative with Increase success as covariate’ (inverse)\n  Contrast: Increase > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left IFG\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left IFG (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Increase success; psychological context; left IFG raw time-series; left IFG PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 34 (Table nsw169-t4)",
+   "n_points": 34,
+   "points": [
+    {
+     "xyz": [
+      -12.0,
+      38.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      14.0,
+      25.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      5.0,
+      25.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      53.0,
+      13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      56.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      35.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      20.0,
+      34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      23.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      29.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      8.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -100.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      -7.0,
+      37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      -34.0,
+      34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      -22.0,
+      40.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      -4.0,
+      37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -46.0,
+      25.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -22.0,
+      40.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      -16.0,
+      58.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -28.0,
+      37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -37.0,
+      37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      -46.0,
+      34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -25.0,
+      52.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -34.0,
+      49.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      41.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      20.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      41.0,
+      13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -88.0,
+      28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -91.0,
+      25.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      2.0,
+      37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      66.0,
+      -4.0,
+      -5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      69.0,
+      -10.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      8.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      2.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -10.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.54
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-7XW9kYM9XcJ8",
+   "table_id": "nsw169-t5",
+   "table_label": "nsw169-t5",
+   "table_caption": "",
+   "name": "‘Decrease>Look Negative with Decrease success as covariate’",
+   "description": "Analysis 27998996-7XW9kYM9XcJ8: ‘Decrease>Look Negative with Decrease success as covariate’\n  Contrast: Decrease > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Decrease success; psychological context; left amygdala raw time-series; left amygdala PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 9 (Table nsw169-t5)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      6.0,
+      -88.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -91.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -91.0,
+      -5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -82.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -91.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -76.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -97.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -43.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -34.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.56
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-avphf64wtL6o",
+   "table_id": "nsw169-t5",
+   "table_label": "nsw169-t5",
+   "table_caption": "",
+   "name": "‘Decrease>Look Negative with Decrease success as covariate’ (inverse)",
+   "description": "Analysis 27998996-avphf64wtL6o: ‘Decrease>Look Negative with Decrease success as covariate’ (inverse)\n  Contrast: Decrease > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Decrease success; psychological context; left amygdala raw time-series; left amygdala PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table nsw169-t5)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      30.0,
+      -46.0,
+      52.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -61.0,
+      49.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.54
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-5wKkFxvK5fK2",
+   "table_id": "nsw169-t5",
+   "table_label": "nsw169-t5",
+   "table_caption": "",
+   "name": "‘Increase>Look Negative with Increase success as covariate’",
+   "description": "Analysis 27998996-5wKkFxvK5fK2: ‘Increase>Look Negative with Increase success as covariate’\n  Contrast: Increase > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Increase success; psychological context; left amygdala raw time-series; left amygdala PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 50 (Table nsw169-t5)",
+   "n_points": 50,
+   "points": [
+    {
+     "xyz": [
+      -33.0,
+      17.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -10.0,
+      -5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -25.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      32.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -31.0,
+      22.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      -10.0,
+      25.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -61.0,
+      13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      26.0,
+      13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      -25.0,
+      28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -60.0,
+      -13.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -63.0,
+      -10.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -37.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -37.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      2.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -43.0,
+      13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -58.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      11.0,
+      34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      8.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      38.0,
+      40.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      41.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      26.0,
+      46.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      29.0,
+      37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      38.0,
+      25.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      38.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      63.0,
+      -40.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -16.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -22.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -16.0,
+      22.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      -40.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -34.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -16.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -1.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      66.0,
+      -25.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      66.0,
+      -40.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      -58.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      -13.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -25.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -22.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -22.0,
+      34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      66.0,
+      -25.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -52.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      35.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      50.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      50.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -37.0,
+      70.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -34.0,
+      64.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -28.0,
+      52.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -34.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      -49.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -52.0,
+      13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.55
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-aWQYZEtAVz6J",
+   "table_id": "nsw169-t5",
+   "table_label": "nsw169-t5",
+   "table_caption": "",
+   "name": "‘Increase>Look Negative with Increase success as covariate’ (inverse)",
+   "description": "Analysis 27998996-aWQYZEtAVz6J: ‘Increase>Look Negative with Increase success as covariate’ (inverse)\n  Contrast: Increase > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Increase success; psychological context; left amygdala raw time-series; left amygdala PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table nsw169-t5)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      27.0,
+      53.0,
+      -20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      53.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 0.63
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-oXfvcVpAzSEL",
+   "table_id": "s1-table-001",
+   "table_label": "s1-table-001",
+   "table_caption": "",
+   "name": "Decrease>Look Negative",
+   "description": "Analysis 27998996-oXfvcVpAzSEL: Decrease>Look Negative\n  No features were extracted for this analysis.\n  Reported peaks: 24 (Table s1-table-001)",
+   "n_points": 24,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      -79.0,
+      28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -5.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -79.0,
+      28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -5.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -73.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      -76.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -58.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -55.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -2.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      -61.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -2.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -49.0,
+      25.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -49.0,
+      25.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -49.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -76.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -67.0,
+      28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -49.0,
+      40.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -61.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -49.0,
+      46.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -2.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -34.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -2.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      26.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      26.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      32.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      35.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      35.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      41.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.08
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      35.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -64.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.78
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-xTr89G8RovHr",
+   "table_id": "s1-table-001",
+   "table_label": "s1-table-001",
+   "table_caption": "",
+   "name": "Increase>Look Negative",
+   "description": "Analysis 27998996-xTr89G8RovHr: Increase>Look Negative\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-001)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      45.0,
+      2.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      2.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      -13.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      66.0,
+      -19.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      5.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      5.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      14.0,
+      -20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      23.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.92
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-8wQPZii25AXe",
+   "table_id": "s1-table-002",
+   "table_label": "s1-table-002",
+   "table_caption": "",
+   "name": "Decrease>Look Negative",
+   "description": "Analysis 27998996-8wQPZii25AXe: Decrease>Look Negative\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-002)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      57.0,
+      -13.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      -13.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -4.0,
+      -26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.42
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-nXNfnBMw4xYn",
+   "table_id": "s1-table-002",
+   "table_label": "s1-table-002",
+   "table_caption": "",
+   "name": "Decrease>Look Negative (inverse)",
+   "description": "Analysis 27998996-nXNfnBMw4xYn: Decrease>Look Negative (inverse)\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-002)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      9.0,
+      65.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      65.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      65.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.44
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-Nq5zPFE8jRpT",
+   "table_id": "s1-table-002",
+   "table_label": "s1-table-002",
+   "table_caption": "",
+   "name": "Increase>Look Negative",
+   "description": "Analysis 27998996-Nq5zPFE8jRpT: Increase>Look Negative\n  No features were extracted for this analysis.\n  Reported peaks: 30 (Table s1-table-002)",
+   "n_points": 30,
+   "points": [
+    {
+     "xyz": [
+      3.0,
+      -10.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -10.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -16.0,
+      -5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -13.0,
+      -20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      -22.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      -10.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -22.0,
+      -23.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -28.0,
+      -20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      -4.0,
+      25.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      -13.0,
+      -5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      -16.0,
+      -23.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -10.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      8.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -58.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -1.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      11.0,
+      -23.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      -46.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      14.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      63.0,
+      -28.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      -22.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -37.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      -28.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      11.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -16.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -70.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -70.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -85.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -58.0,
+      70.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -58.0,
+      70.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -46.0,
+      67.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.82
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-J7whom8oYe3x",
+   "table_id": "s1-table-002",
+   "table_label": "s1-table-002",
+   "table_caption": "",
+   "name": "Increase>Look Negative (inverse)",
+   "description": "Analysis 27998996-J7whom8oYe3x: Increase>Look Negative (inverse)\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-002)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      21.0,
+      41.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      41.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      26.0,
+      34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      38.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      38.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      26.0,
+      22.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.55
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27998996-E7QxqGvvJ5Ud",
+   "table_id": "s1-table-003",
+   "table_label": "s1-table-003",
+   "table_caption": "",
+   "name": "FWE p<0.05, k=91 maximum t-value. *indicates cluster peak. Peaks are identified with Talairach coordinates.",
+   "description": "Analysis 27998996-E7QxqGvvJ5Ud: FWE p<0.05, k=91 maximum t-value. *indicates cluster peak. Peaks are identified with Talairach coordinates.\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table s1-table-003)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      10.0,
+      -12.0,
+      65.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.47
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      10.0,
+      -24.0,
+      53.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      -12.0,
+      35.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      -42.0,
+      44.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      -6.0,
+      17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      -6.0,
+      17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      0.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -2.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      15.0,
+      20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -2.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      0.0,
+      38.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -2.44
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "6f4cadd81cd0c6b3",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/27998996.analyses.json",
+  "sha256": "3876ba7d5d4b950a"
+ }
+}

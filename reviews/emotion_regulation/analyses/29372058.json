@@ -1,0 +1,81 @@
+{
+ "pmid": "29372058",
+ "tables": [
+  {
+   "table_id": "tab2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "29372058-z3YmbKwKo7XL",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "Critical Essay Feedback: Provocation paradigm > Baseline",
+   "description": "Analysis 29372058-z3YmbKwKo7XL: Critical Essay Feedback: Provocation paradigm > Baseline\n  Contrast: BPD; Provocation paradigm; feedback (patients) > Control; Baseline; pre-feedback baseline (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; z < 2.3; cluster-level\n  Task: Mood / Emotion Induction; design: block; stimuli: Five insulting essay ratings and total score; Reviewer comment: One of the worst essays I have EVER read!; Fixation cross; instructions: Write a short essay about a time someone angered you; a research assistant will evaluate it and provide feedback in the scanner.\n  Participants: n = 29; patients and healthy participants; age mean 21.23; 21.81, sd 3.3; 4.02; 29 female, 0 male; DSM-IV; Structured clinical interview for the DSM-IV Axis II disorders (SCID-II); 85% reported clinically elevated PAI-BOR symptoms; 10 (77%) endorsed elevated depression risk and 8 (62%) elevated PTSD risk. One participant had recently begun dialectical behavior therapy; most others had prior non-BP...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: top-level, mixed-effects GLM; fixed-effects general linear model; terms: Group; Provocation Task condition; pre-block instructions; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      44.0,
+      30.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.14
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29372058-nJrV6b6AWCQg",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "Directed Rumination Task: Provocation-focused thought > Neutral-focused thought",
+   "description": "Analysis 29372058-nJrV6b6AWCQg: Directed Rumination Task: Provocation-focused thought > Neutral-focused thought\n  Contrast: BPD; Provocation-focused thought; provocation-focus (patients) > Control; Neutral-focused thought; neutral-focus (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; z < 2.3; cluster-level\n  Task: Mood / Emotion Induction; design: block; stimuli: Six rumination statements per block, 15 seconds per statement; Fixation cross; instructions: Read the statements and ruminate about the instructed topic.\n  Participants: n = 29; patients and healthy participants; age mean 21.23; 21.81, sd 3.3; 4.02; 29 female, 0 male; DSM-IV; Structured clinical interview for the DSM-IV Axis II disorders (SCID-II); 85% reported clinically elevated PAI-BOR symptoms; 10 (77%) endorsed elevated depression risk and 8 (62%) elevated PTSD risk. One participant had recently begun dialectical behavior therapy; most others had prior non-BP...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: top-level, mixed-effects GLM; fixed-effects general linear model; terms: Group; DRT condition; Pre-block instructions; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      2.0,
+      48.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.46
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "1896794ad505d1bb",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/29372058.analyses.json",
+  "sha256": "b7819b853cc42fe6"
+ }
+}

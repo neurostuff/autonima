@@ -1,0 +1,175 @@
+{
+ "pmid": "22634856",
+ "tables": [
+  {
+   "table_id": "t0005",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 9,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 9
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "22634856-9LTD52VLc5Ma",
+   "table_id": "t0005",
+   "table_label": "t0005",
+   "table_caption": "",
+   "name": "Regions where voxelwise regression of cEMG regulation success (suppress−maintain) significantly predicted functional connectivity of amygdala (suppress>maintain).",
+   "description": "Analysis 22634856-9LTD52VLc5Ma: Regions where voxelwise regression of cEMG regulation success (suppress−maintain) significantly predicted functional connectivity of amygdala (suppress>maintain).\n  Contrast: cross subject regression, within-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions Bilateral amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Whole-brain Monte Carlo simulation with cluster-size thresholding; p < 0.01; cluster extent 81; cluster-level\n  Regions: Bilateral amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: 84 negative and 42 neutral pictures, matched on valence and arousal; instructions: Use cognitive reappraisal, such as imagining a different outcome or varying personal involvement; avoid breathing, gaze aversion, or outward facial expression.\n  Participants: n = 56; healthy participants; age mean 19.93, sd 1.81; 0 female, 56 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Voxelwise regression; Single-subject GLM; terms: cEMG difference scores (suppress − maintain); Psychophysiological interaction term; Raw amygdala timeseries; Six motion parameters; Regulation condition; Six motion estimate covariates (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 9 (Table t0005)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      -15.0,
+      27.0,
+      46.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -11.0,
+      15.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -45.0,
+      -28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -53.0,
+      -33.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -17.0,
+      49.0,
+      24.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -23.0,
+      -81.0,
+      24.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -23.0,
+      -9.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      35.0,
+      -67.0,
+      -34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      31.0,
+      -4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "e581242461d2cb2a",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/22634856.analyses.json",
+  "sha256": "5b803c1c99a2bec1"
+ }
+}

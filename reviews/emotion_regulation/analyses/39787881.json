@@ -1,0 +1,356 @@
+{
+ "pmid": "39787881",
+ "tables": [
+  {
+   "table_id": "s1-table-003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "s1-table-004",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  },
+  {
+   "table_id": "tbl0002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "tbl0003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "39787881-FfqtL4SdAeGf",
+   "table_id": "s1-table-003",
+   "table_label": "s1-table-003",
+   "table_caption": "",
+   "name": "Healthy Controls: NSSIB = Negative > Neutral = Positive Depressed with NSSI: NSSIB > Neutral = Positive > Negative",
+   "description": "Analysis 39787881-FfqtL4SdAeGf: Healthy Controls: NSSIB = Negative > Neutral = Positive Depressed with NSSI: NSSIB > Neutral = Positive > Negative\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -14.0,
+      -81.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.37
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39787881-pfKGodLftLfi",
+   "table_id": "s1-table-003",
+   "table_label": "s1-table-003",
+   "table_caption": "",
+   "name": "Healthy Controls: Negative > NSSI > Neutral = Positive Depressed with NSSI: NSSIB > Neutral = Positive > Negative",
+   "description": "Analysis 39787881-pfKGodLftLfi: Healthy Controls: Negative > NSSI > Neutral = Positive Depressed with NSSI: NSSIB > Neutral = Positive > Negative\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -65.0,
+      -31.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.11
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39787881-xw44htRQc7op",
+   "table_id": "s1-table-004",
+   "table_label": "s1-table-004",
+   "table_caption": "",
+   "name": "Control Group",
+   "description": "Analysis 39787881-xw44htRQc7op: Control Group\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-004)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -27.0,
+      -77.0,
+      47.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 6.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -67.0,
+      -31.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 5.53
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39787881-YqeHzG5hYe38",
+   "table_id": "s1-table-004",
+   "table_label": "s1-table-004",
+   "table_caption": "",
+   "name": "Depressed Group",
+   "description": "Analysis 39787881-YqeHzG5hYe38: Depressed Group\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-004)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -21.0,
+      -81.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 5.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -60.0,
+      -22.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 7.83
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39787881-9H625YGzhYvT",
+   "table_id": "tbl0002",
+   "table_label": "tbl0002",
+   "table_caption": "",
+   "name": "Effect of image",
+   "description": "Analysis 39787881-9H625YGzhYvT: Effect of image\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala; right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 16.1.13 3dClustSim; p < 0.001; cluster extent 160; cluster-level\n  Regions: left amygdala; right amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures Systems (IAPS) standard negative, neutral and positive images; Self-harm images selected from images freely posted in the internet; instructions: Watch images passively or increase positive affect during positive and neutral images and decrease negative affect during negative blocks. No strategies were suggested.\n  Participants: n = 33; patients and healthy participants; age mean 15.39; 16.03, sd 0.33; 0.27; 28 female, 5 male; Mini International Neuropsychiatric Interview (MINI); Ottawa Self-Injury Inventory; Depression severity 3.42±2.28; suicide ideation 4.17±8.75.; Depression severity 29.95±1.77; suicide ideation 81.50±6.78. Table 1 reports 18 anxiety disorders, 7 PTSD, 8 disruptive behavior disorders and 4 substance u...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; depressive disorder; eating disorder (+4 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2nd level general linear model (GLM); psychophysiological interaction (PPI); general linear model (GLM); terms: group; image content; amygdala seed hemisphere; puberty status; amygdala activity time course; amygdala psychological condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0002)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -10.0,
+      -46.0,
+      47.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 7.95
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39787881-rPSXPq9gvibL",
+   "table_id": "tbl0002",
+   "table_label": "tbl0002",
+   "table_caption": "",
+   "name": "Group by image interaction",
+   "description": "Analysis 39787881-rPSXPq9gvibL: Group by image interaction\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala; right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 16.1.13 3dClustSim; p < 0.001; cluster extent 160; cluster-level\n  Regions: left amygdala; right amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures Systems (IAPS) standard negative, neutral and positive images; Self-harm images selected from images freely posted in the internet; instructions: Watch images passively or increase positive affect during positive and neutral images and decrease negative affect during negative blocks. No strategies were suggested.\n  Participants: n = 33; patients and healthy participants; age mean 15.39; 16.03, sd 0.33; 0.27; 28 female, 5 male; Mini International Neuropsychiatric Interview (MINI); Ottawa Self-Injury Inventory; Depression severity 3.42±2.28; suicide ideation 4.17±8.75.; Depression severity 29.95±1.77; suicide ideation 81.50±6.78. Table 1 reports 18 anxiety disorders, 7 PTSD, 8 disruptive behavior disorders and 4 substance u...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; depressive disorder; eating disorder (+4 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2nd level general linear model (GLM); psychophysiological interaction (PPI); general linear model (GLM); terms: group; image content; amygdala seed hemisphere; puberty status; amygdala activity time course; amygdala psychological condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0002)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -25.0,
+      -77.0,
+      47.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 7.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -63.0,
+      -26.0,
+      45.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 7.33
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39787881-efZhUr99zoiz",
+   "table_id": "tbl0003",
+   "table_label": "tbl0003",
+   "table_caption": "",
+   "name": "Effect of hemisphere",
+   "description": "Analysis 39787881-efZhUr99zoiz: Effect of hemisphere\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left ventral striatum; right ventral striatum\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 16.1.13 3dClustSim; p < 0.001; cluster extent 160; cluster-level\n  Regions: left ventral striatum; right ventral striatum (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures Systems (IAPS) standard negative, neutral and positive images; Self-harm images selected from images freely posted in the internet; instructions: Watch images passively or increase positive affect during positive and neutral images and decrease negative affect during negative blocks. No strategies were suggested.\n  Participants: n = 33; patients and healthy participants; age mean 15.39; 16.03, sd 0.33; 0.27; 28 female, 5 male; Mini International Neuropsychiatric Interview (MINI); Ottawa Self-Injury Inventory; Depression severity 3.42±2.28; suicide ideation 4.17±8.75.; Depression severity 29.95±1.77; suicide ideation 81.50±6.78. Table 1 reports 18 anxiety disorders, 7 PTSD, 8 disruptive behavior disorders and 4 substance u...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; depressive disorder; eating disorder (+4 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2nd level general linear model (GLM); psychophysiological interaction (PPI); general linear model (GLM); terms: group; image content; ventral striatum seed hemisphere; puberty status; ventral striatum activity time course; ventral striatum psychological condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0003)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -34.0,
+      -28.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 18.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      35.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 15.15
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39787881-yPnmhmS9nVTs",
+   "table_id": "tbl0003",
+   "table_label": "tbl0003",
+   "table_caption": "",
+   "name": "Group by image content interaction",
+   "description": "Analysis 39787881-yPnmhmS9nVTs: Group by image content interaction\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left ventral striatum; right ventral striatum\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 16.1.13 3dClustSim; p < 0.001; cluster extent 160; cluster-level\n  Regions: left ventral striatum; right ventral striatum (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures Systems (IAPS) standard negative, neutral and positive images; Self-harm images selected from images freely posted in the internet; instructions: Watch images passively or increase positive affect during positive and neutral images and decrease negative affect during negative blocks. No strategies were suggested.\n  Participants: n = 33; patients and healthy participants; age mean 15.39; 16.03, sd 0.33; 0.27; 28 female, 5 male; Mini International Neuropsychiatric Interview (MINI); Ottawa Self-Injury Inventory; Depression severity 3.42±2.28; suicide ideation 4.17±8.75.; Depression severity 29.95±1.77; suicide ideation 81.50±6.78. Table 1 reports 18 anxiety disorders, 7 PTSD, 8 disruptive behavior disorders and 4 substance u...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; depressive disorder; eating disorder (+4 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2nd level general linear model (GLM); psychophysiological interaction (PPI); general linear model (GLM); terms: group; image content; ventral striatum seed hemisphere; puberty status; ventral striatum activity time course; ventral striatum psychological condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0003)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      14.0,
+      -50.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 7.85
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39787881-G4tbCBADZMYG",
+   "table_id": "tbl0003",
+   "table_label": "tbl0003",
+   "table_caption": "",
+   "name": "Group by hemisphere interaction",
+   "description": "Analysis 39787881-G4tbCBADZMYG: Group by hemisphere interaction\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left ventral striatum; right ventral striatum\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 16.1.13 3dClustSim; p < 0.001; cluster extent 160; cluster-level\n  Regions: left ventral striatum; right ventral striatum (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures Systems (IAPS) standard negative, neutral and positive images; Self-harm images selected from images freely posted in the internet; instructions: Watch images passively or increase positive affect during positive and neutral images and decrease negative affect during negative blocks. No strategies were suggested.\n  Participants: n = 33; patients and healthy participants; age mean 15.39; 16.03, sd 0.33; 0.27; 28 female, 5 male; Mini International Neuropsychiatric Interview (MINI); Ottawa Self-Injury Inventory; Depression severity 3.42±2.28; suicide ideation 4.17±8.75.; Depression severity 29.95±1.77; suicide ideation 81.50±6.78. Table 1 reports 18 anxiety disorders, 7 PTSD, 8 disruptive behavior disorders and 4 substance u...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; depressive disorder; eating disorder (+4 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2nd level general linear model (GLM); psychophysiological interaction (PPI); general linear model (GLM); terms: group; image content; ventral striatum seed hemisphere; puberty status; ventral striatum activity time course; ventral striatum psychological condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0003)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      14.0,
+      -79.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 15.25
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "4ccec183f3ee8f56",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/39787881.analyses.json",
+  "sha256": "b523ed6bf4bd7a1c"
+ }
+}

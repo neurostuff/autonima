@@ -1,0 +1,227 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0211",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0211.out.jsonl",
+ "items": [
+  {
+   "pmid": "42347783",
+   "title": "Childhood threat exposure and poor emotional awareness predict neural correlates of emotion regulation in adolescent girls.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/42347783/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/42347783/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "42347783-tfbGkTqqazEY",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Decrease Negative > Look Negative",
+     "description": "Analysis 42347783-tfbGkTqqazEY: Decrease Negative > Look Negative\n  Contrast: Decrease Negative > Look Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-level correction in FSL; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Similar images normed for children and adolescents; instructions: Look means allow feelings, thoughts, and emotions without trying to change them; Decrease means try to decrease or reduce the emotion. Example reappraisal strategies are provided in the Supplemental Materials.\n  Participants: n = 125; age mean 12.77, sd 1.94, min 9.0, max 17.0; 115 female, 4 male; Recruitment required mental health concerns in the past two years or caregiver-reported prior life stress; these were eligibility criteria, not a uniform diagnosis.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level mixed-effects model; general linear model; terms: threat exposure; deprivation exposure; task condition; 12 motion parameters; High-motion volumes\n  Coordinate space: Montreal Neurological Institute\n  Reported peaks: 6 (Table t3)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "42347783-6nPnuV9jxPGJ",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Threat",
+     "description": "Analysis 42347783-6nPnuV9jxPGJ: Threat\n  Contrast: Decrease Negative > Look Negative [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-level correction in FSL; z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Similar images normed for children and adolescents; instructions: Look means allow feelings, thoughts, and emotions without trying to change them; Decrease means try to decrease or reduce the emotion. Example reappraisal strategies are provided in the Supplemental Materials.\n  Participants: n = 125; age mean 12.77, sd 1.94, min 9.0, max 17.0; 115 female, 4 male; Recruitment required mental health concerns in the past two years or caregiver-reported prior life stress; these were eligibility criteria, not a uniform diagnosis.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level mixed-effects model; general linear model; terms: threat exposure; deprivation exposure; task condition; 12 motion parameters; High-motion volumes\n  Coordinate space: Montreal Neurological Institute\n  Reported peaks: 1 (Table t3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "42347783-tzGNJ3QqXVLj",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "(Amygdala x Decrease Negative) > (Amygdala x Look Negative) — Emotional awareness",
+     "description": "Analysis 42347783-tzGNJ3QqXVLj: (Amygdala x Decrease Negative) > (Amygdala x Look Negative) — Emotional awareness\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t4)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "42347783-6KBLR9oH4otj",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "(Amygdala x Decrease Negative) > (Amygdala x Look Negative) — Emotional awareness x threat, controlling for deprivation",
+     "description": "Analysis 42347783-6KBLR9oH4otj: (Amygdala x Decrease Negative) > (Amygdala x Look Negative) — Emotional awareness x threat, controlling for deprivation\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t4)",
+     "n_points": 2
+    }
+   ]
+  },
+  {
+   "pmid": "42374317",
+   "title": "Patterns of shared and differential neural activity in misophonia and non-misophonic clinical emotional dysregulation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/42374317/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/42374317/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "42374317-ftMbijPVk9ho",
+     "table_id": "tab1",
+     "table_label": "tab1",
+     "table_caption": "",
+     "name": "Downregulate aversive > Listen aversive",
+     "description": "Analysis 42374317-ftMbijPVk9ho: Downregulate aversive > Listen aversive\n  Contrast: Downregulate aversive > Listen aversive [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation testing with TFCE; resulting TFCE T-statistic images thresholded at p=.01; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Top 10 most distressing personalized misophonic sounds; Top 10 personalized aversive sounds; Random selection of 4 neutral sounds; Fixation cross, arrows, and regulation/listening cues; instructions: Fixate on a cross, indicate arrow direction, then downregulate emotional distress or passively listen according to the cue, and rate distress from 0 to...\n  Participants: n = 27; patients; DSM-5; Difficulties in Emotion Regulation Scale (DERS); Structured Clinical Interview for DSM-5 Disorders (SCID-5); High emotion dysregulation served as a transdiagnostic marker of psychopathology.\n  Medical condition: High emotional dysregulation; Transdiagnostic DSM-5 psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain activation analyses; second-level fixed-effects models; general linear model (GLM); terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 10 (Table tab1)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "42374317-p4zYF9mMyKuB",
+     "table_id": "tab1",
+     "table_label": "tab1",
+     "table_caption": "",
+     "name": "Listen misophonic > Listen aversive",
+     "description": "Analysis 42374317-p4zYF9mMyKuB: Listen misophonic > Listen aversive\n  Contrast: Listen misophonic > Listen aversive [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation testing with TFCE; resulting TFCE T-statistic images thresholded at p=.01; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Top 10 most distressing personalized misophonic sounds; Top 10 personalized aversive sounds; Random selection of 4 neutral sounds; Fixation cross, arrows, and regulation/listening cues; instructions: Fixate on a cross, indicate arrow direction, then downregulate emotional distress or passively listen according to the cue, and rate distress from 0 to...\n  Participants: n = 27; patients; DSM-5; Difficulties in Emotion Regulation Scale (DERS); Structured Clinical Interview for DSM-5 Disorders (SCID-5); High emotion dysregulation served as a transdiagnostic marker of psychopathology.\n  Medical condition: High emotional dysregulation; Transdiagnostic DSM-5 psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain activation analyses; second-level fixed-effects models; general linear model (GLM); terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 8 (Table tab1)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "42374317-EqTiJbFLYxiG",
+     "table_id": "tab1",
+     "table_label": "tab1",
+     "table_caption": "",
+     "name": "Listen misophonic > Listen neutral",
+     "description": "Analysis 42374317-EqTiJbFLYxiG: Listen misophonic > Listen neutral\n  Contrast: Listen misophonic > Listen neutral [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation testing with TFCE; resulting TFCE T-statistic images thresholded at p=.01; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Top 10 most distressing personalized misophonic sounds; Top 10 personalized aversive sounds; Random selection of 4 neutral sounds; Fixation cross, arrows, and regulation/listening cues; instructions: Fixate on a cross, indicate arrow direction, then downregulate emotional distress or passively listen according to the cue, and rate distress from 0 to...\n  Participants: n = 27; patients; DSM-5; Difficulties in Emotion Regulation Scale (DERS); Structured Clinical Interview for DSM-5 Disorders (SCID-5); High emotion dysregulation served as a transdiagnostic marker of psychopathology.\n  Medical condition: High emotional dysregulation; Transdiagnostic DSM-5 psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain activation analyses; second-level fixed-effects models; general linear model (GLM); terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 9 (Table tab1)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "42374317-ZFU9LTiooR88",
+     "table_id": "tab1",
+     "table_label": "tab1",
+     "table_caption": "",
+     "name": "Downregulate misophonic > Listen misophonic",
+     "description": "Analysis 42374317-ZFU9LTiooR88: Downregulate misophonic > Listen misophonic\n  Contrast: Downregulate misophonic > Listen misophonic [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation testing with TFCE; resulting TFCE T-statistic images thresholded at p=.01; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Top 10 most distressing personalized misophonic sounds; Top 10 personalized aversive sounds; Random selection of 4 neutral sounds; Fixation cross, arrows, and regulation/listening cues; instructions: Fixate on a cross, indicate arrow direction, then downregulate emotional distress or passively listen according to the cue, and rate distress from 0 to...\n  Participants: n = 27; patients; DSM-5; Difficulties in Emotion Regulation Scale (DERS); Structured Clinical Interview for DSM-5 Disorders (SCID-5); High emotion dysregulation served as a transdiagnostic marker of psychopathology.\n  Medical condition: High emotional dysregulation; Transdiagnostic DSM-5 psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain activation analyses; second-level fixed-effects models; general linear model (GLM); terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "42374317-DewY3KYvx6rw",
+     "table_id": "tab1",
+     "table_label": "tab1",
+     "table_caption": "",
+     "name": "Downregulate misophonic > Downregulate aversive",
+     "description": "Analysis 42374317-DewY3KYvx6rw: Downregulate misophonic > Downregulate aversive\n  Contrast: Downregulate misophonic > Downregulate aversive [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation testing with TFCE; resulting TFCE T-statistic images thresholded at p=.01; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Top 10 most distressing personalized misophonic sounds; Top 10 personalized aversive sounds; Random selection of 4 neutral sounds; Fixation cross, arrows, and regulation/listening cues; instructions: Fixate on a cross, indicate arrow direction, then downregulate emotional distress or passively listen according to the cue, and rate distress from 0 to...\n  Participants: n = 27; patients; DSM-5; Difficulties in Emotion Regulation Scale (DERS); Structured Clinical Interview for DSM-5 Disorders (SCID-5); High emotion dysregulation served as a transdiagnostic marker of psychopathology.\n  Medical condition: High emotional dysregulation; Transdiagnostic DSM-5 psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain activation analyses; second-level fixed-effects models; general linear model (GLM); terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 7 (Table tab1)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "42374317-mkXGfH7vGMnR",
+     "table_id": "tab1",
+     "table_label": "tab1",
+     "table_caption": "",
+     "name": "Downregulate aversive > Downregulate misophonic",
+     "description": "Analysis 42374317-mkXGfH7vGMnR: Downregulate aversive > Downregulate misophonic\n  Contrast: Downregulate aversive > Downregulate misophonic [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation testing with TFCE; resulting TFCE T-statistic images thresholded at p=.01; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Top 10 most distressing personalized misophonic sounds; Top 10 personalized aversive sounds; Random selection of 4 neutral sounds; Fixation cross, arrows, and regulation/listening cues; instructions: Fixate on a cross, indicate arrow direction, then downregulate emotional distress or passively listen according to the cue, and rate distress from 0 to...\n  Participants: n = 27; patients; DSM-5; Difficulties in Emotion Regulation Scale (DERS); Structured Clinical Interview for DSM-5 Disorders (SCID-5); High emotion dysregulation served as a transdiagnostic marker of psychopathology.\n  Medical condition: High emotional dysregulation; Transdiagnostic DSM-5 psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain activation analyses; second-level fixed-effects models; general linear model (GLM); terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tab1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "42374317-hmTZLSTPhqkN",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Downregulate aversive > Listen aversive",
+     "description": "Analysis 42374317-hmTZLSTPhqkN: Downregulate aversive > Listen aversive\n  Contrast: Downregulate aversive > Listen aversive [contrast, within-group]\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions Left insula\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-wise FWE correction; z < 2.3; cluster-level\n  Regions: Left insula (defined by anatomical a priori)\n  Task: Emotion Regulation Task; design: block; stimuli: Top 10 most distressing personalized misophonic sounds; Top 10 personalized aversive sounds; Random selection of 4 neutral sounds; Fixation cross, arrows, and regulation/listening cues; instructions: Fixate on a cross, indicate arrow direction, then downregulate emotional distress or passively listen according to the cue, and rate distress from 0 to...\n  Participants: n = 27; patients; Misophonia Questionnaire (MQ); Significant misophonic severity defined by MQ scores; heightened emotional dysregulation was not an exclusion criterion.\n  Medical condition: Misophonia\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain gPPI analyses; general linear model (GLM); terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tab2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "42374317-9jHDAMn6G3sa",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Listen misophonic > Listen aversive",
+     "description": "Analysis 42374317-9jHDAMn6G3sa: Listen misophonic > Listen aversive\n  Contrast: Listen misophonic > Listen aversive [contrast, within-group]\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions Right insula\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-wise FWE correction; z < 2.3; cluster-level\n  Regions: Right insula (defined by anatomical a priori)\n  Task: Emotion Regulation Task; design: block; stimuli: Top 10 most distressing personalized misophonic sounds; Top 10 personalized aversive sounds; Random selection of 4 neutral sounds; Fixation cross, arrows, and regulation/listening cues; instructions: Fixate on a cross, indicate arrow direction, then downregulate emotional distress or passively listen according to the cue, and rate distress from 0 to...\n  Participants: n = 27; patients; Misophonia Questionnaire (MQ); Significant misophonic severity defined by MQ scores; heightened emotional dysregulation was not an exclusion criterion.\n  Medical condition: Misophonia\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain gPPI analyses; general linear model (GLM); terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tab2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "42374317-7JGpEbLkCETP",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Listen misophonic > Listen neutral",
+     "description": "Analysis 42374317-7JGpEbLkCETP: Listen misophonic > Listen neutral\n  Contrast: Listen misophonic > Listen neutral [contrast, within-group]\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions Right insula\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-wise FWE correction; z < 2.3; cluster-level\n  Regions: Right insula (defined by anatomical a priori)\n  Task: Emotion Regulation Task; design: block; stimuli: Top 10 most distressing personalized misophonic sounds; Top 10 personalized aversive sounds; Random selection of 4 neutral sounds; Fixation cross, arrows, and regulation/listening cues; instructions: Fixate on a cross, indicate arrow direction, then downregulate emotional distress or passively listen according to the cue, and rate distress from 0 to...\n  Participants: n = 27; patients; Misophonia Questionnaire (MQ); Significant misophonic severity defined by MQ scores; heightened emotional dysregulation was not an exclusion criterion.\n  Medical condition: Misophonia\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain gPPI analyses; general linear model (GLM); terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tab2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "42374317-KrZ2M422KAXT",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Downregulate misophonic > Listen misophonic",
+     "description": "Analysis 42374317-KrZ2M422KAXT: Downregulate misophonic > Listen misophonic\n  Contrast: Downregulate misophonic > Listen misophonic [contrast, within-group]\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions Right insula\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-wise FWE correction; z < 2.3; cluster-level\n  Regions: Right insula (defined by anatomical a priori)\n  Task: Emotion Regulation Task; design: block; stimuli: Top 10 most distressing personalized misophonic sounds; Top 10 personalized aversive sounds; Random selection of 4 neutral sounds; Fixation cross, arrows, and regulation/listening cues; instructions: Fixate on a cross, indicate arrow direction, then downregulate emotional distress or passively listen according to the cue, and rate distress from 0 to...\n  Participants: n = 27; patients; Misophonia Questionnaire (MQ); Significant misophonic severity defined by MQ scores; heightened emotional dysregulation was not an exclusion criterion.\n  Medical condition: Misophonia\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain gPPI analyses; general linear model (GLM); terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 21 (Table tab2)",
+     "n_points": 21
+    },
+    {
+     "analysis_id": "42374317-gjqLUYTyqMad",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Downregulate misophonic > Downregulate aversive",
+     "description": "Analysis 42374317-gjqLUYTyqMad: Downregulate misophonic > Downregulate aversive\n  Contrast: Downregulate misophonic > Downregulate aversive [contrast, within-group]\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions Right insula\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-wise FWE correction; z < 2.3; cluster-level\n  Regions: Right insula (defined by anatomical a priori)\n  Task: Emotion Regulation Task; design: block; stimuli: Top 10 most distressing personalized misophonic sounds; Top 10 personalized aversive sounds; Random selection of 4 neutral sounds; Fixation cross, arrows, and regulation/listening cues; instructions: Fixate on a cross, indicate arrow direction, then downregulate emotional distress or passively listen according to the cue, and rate distress from 0 to...\n  Participants: n = 27; patients; Misophonia Questionnaire (MQ); Significant misophonic severity defined by MQ scores; heightened emotional dysregulation was not an exclusion criterion.\n  Medical condition: Misophonia\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain gPPI analyses; general linear model (GLM); terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tab2)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "42347783": "162231cc50da9629",
+  "42374317": "718437a62483431f"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0211.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "42347783": "47461ee8761cf5ea",
+  "42374317": "6e13d10eba77d467"
+ }
+}

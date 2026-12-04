@@ -1,0 +1,237 @@
+{
+ "neurostore": {
+  "base_study_id": "UXydrjKT4EVy",
+  "version_id": "MWB2PTNwx2py",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:57:40.969699+00:00"
+ },
+ "analyses": [
+  {
+   "key": "y8P7PgzW6vSB",
+   "name": "PD group: NNEG-DESC > NEG-DESC",
+   "description": null,
+   "table_id": "tab2",
+   "points": [
+    {
+     "coordinates": [
+      -40.0,
+      -20.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.04,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      -86.0,
+      -40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.63,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34256777-y8P7PgzW6vSB: PD group: NNEG-DESC > NEG-DESC\n  Contrast: NNEG-DESC > NEG-DESC [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; cluster extent 162; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative pictures from the International Affective Picture System; Pixel-level dislocated versions of each picture; Negative and neutral/positive Chinese descriptions; instructions: Simply watch and do not think otherwise; rate emotional valence from 1 (none too negative) to 4 (extremely negative) using the keyboard.\n  Participants: n = 26; patients; age mean 35.6, sd 8.0; 13 female, 13 male; DSM-5; Two patients had generalized anxiety disorder, four social anxiety disorder, and three depressive disorder. HAM-A 15.3 (6.3), HAM-D 10.8 (5.2), PDSS 10.3 (5.0), PASS 8.5 (4.7).\n  Medical condition: primary: panic disorder; Panic Disorder; generalized anxiety disorder; social phobia; Social Phobia; depressive disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t-test across participants; Individual-level whole-brain general linear model; terms: condition; viewing picture descriptions; head movement; linear trend; quadratic trend\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tab2)"
+  },
+  {
+   "key": "UEgtVUaYkF9p",
+   "name": "HC group: NNEG-DESC > NEG-DESC",
+   "description": null,
+   "table_id": "tab2",
+   "points": [
+    {
+     "coordinates": [
+      -43.0,
+      20.0,
+      41.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.8,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      43.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.56,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      15.0,
+      -80.0,
+      -37.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.21,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      -74.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.9,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      62.0,
+      -44.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.34,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      37.0,
+      55.0,
+      -23.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.81,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      -65.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.64,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34256777-UEgtVUaYkF9p: HC group: NNEG-DESC > NEG-DESC\n  Contrast: NNEG-DESC > NEG-DESC [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; cluster extent 162; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative pictures from the International Affective Picture System; Pixel-level dislocated versions of each picture; Negative and neutral/positive Chinese descriptions; instructions: Simply watch and do not think otherwise; rate emotional valence from 1 (none too negative) to 4 (extremely negative) using the keyboard.\n  Participants: n = 25; healthy participants; age mean 35.2, sd 6.7; 13 female, 12 male; DSM-5; HAM-A 2.3 (2.1); HAM-D 3.5 (1.8).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t-test across participants; Individual-level whole-brain general linear model; terms: condition; viewing picture descriptions; head movement; linear trend; quadratic trend\n  Coordinate space: MNI\n  Reported peaks: 7 (Table tab2)"
+  },
+  {
+   "key": "R5n5jdqpAqBW",
+   "name": "HC group: NEG-DESC > NNEG-DESC",
+   "description": null,
+   "table_id": "tab2",
+   "points": [
+    {
+     "coordinates": [
+      47.0,
+      -29.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.92,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34256777-R5n5jdqpAqBW: HC group: NEG-DESC > NNEG-DESC\n  Contrast: NEG-DESC > NNEG-DESC [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; cluster extent 162; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative pictures from the International Affective Picture System; Pixel-level dislocated versions of each picture; Negative and neutral/positive Chinese descriptions; instructions: Simply watch and do not think otherwise; rate emotional valence from 1 (none too negative) to 4 (extremely negative) using the keyboard.\n  Participants: n = 25; healthy participants; age mean 35.2, sd 6.7; 13 female, 12 male; DSM-5; HAM-A 2.3 (2.1); HAM-D 3.5 (1.8).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t-test across participants; Individual-level whole-brain general linear model; terms: condition; viewing picture descriptions; head movement; linear trend; quadratic trend\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab2)"
+  },
+  {
+   "key": "kXEZaz3YpEj6",
+   "name": "Interaction effects: HC(NNEG-DESC > NEG-DESC) > PD (NNEG-DESC > NEG-DESC)",
+   "description": null,
+   "table_id": "tab2",
+   "points": [
+    {
+     "coordinates": [
+      20.0,
+      -51.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.33,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34256777-kXEZaz3YpEj6: Interaction effects: HC(NNEG-DESC > NEG-DESC) > PD (NNEG-DESC > NEG-DESC)\n  Contrast: HC; NNEG-DESC (healthy participants) > PD; NEG-DESC (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; cluster extent 162; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative pictures from the International Affective Picture System; Pixel-level dislocated versions of each picture; Negative and neutral/positive Chinese descriptions; instructions: Simply watch and do not think otherwise; rate emotional valence from 1 (none too negative) to 4 (extremely negative) using the keyboard.\n  Participants: n = 51; patients and healthy participants; age mean 35.6; 35.2, sd 8.0; 6.7; 26 female, 25 male; DSM-5; Two patients had generalized anxiety disorder, four social anxiety disorder, and three depressive disorder. HAM-A 15.3 (6.3), HAM-D 10.8 (5.2), PDSS 10.3 (5.0), PASS 8.5 (4.7).; HAM-A 2.3 (2.1); HAM-D 3.5 (1.8).\n  Medical condition: primary: panic disorder; Panic Disorder; generalized anxiety disorder; social phobia; Social Phobia; depressive disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t-test across participants; Individual-level whole-brain general linear model; terms: group; condition; viewing picture descriptions; head movement; linear trend; quadratic trend\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab2)"
+  },
+  {
+   "key": "tjE3a25nyKYb",
+   "name": "Interaction effects: HC(NNEG-DESC > NEG-DESC) > PD (NNEG-DESC > NEG-DESC) (inverse)",
+   "description": null,
+   "table_id": "tab2",
+   "points": [
+    {
+     "coordinates": [
+      11.0,
+      27.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.82,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      9.0,
+      19.0,
+      51.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.22,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34256777-tjE3a25nyKYb: Interaction effects: HC(NNEG-DESC > NEG-DESC) > PD (NNEG-DESC > NEG-DESC) (inverse)\n  Contrast: HC; NNEG-DESC (healthy participants) > PD; NEG-DESC (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; cluster extent 162; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative pictures from the International Affective Picture System; Pixel-level dislocated versions of each picture; Negative and neutral/positive Chinese descriptions; instructions: Simply watch and do not think otherwise; rate emotional valence from 1 (none too negative) to 4 (extremely negative) using the keyboard.\n  Participants: n = 51; patients and healthy participants; age mean 35.6; 35.2, sd 8.0; 6.7; 26 female, 25 male; DSM-5; Two patients had generalized anxiety disorder, four social anxiety disorder, and three depressive disorder. HAM-A 15.3 (6.3), HAM-D 10.8 (5.2), PDSS 10.3 (5.0), PASS 8.5 (4.7).; HAM-A 2.3 (2.1); HAM-D 3.5 (1.8).\n  Medical condition: primary: panic disorder; Panic Disorder; generalized anxiety disorder; social phobia; Social Phobia; depressive disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t-test across participants; Individual-level whole-brain general linear model; terms: group; condition; viewing picture descriptions; head movement; linear trend; quadratic trend\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tab2)"
+  }
+ ]
+}

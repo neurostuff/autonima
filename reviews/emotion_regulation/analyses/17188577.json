@@ -1,0 +1,384 @@
+{
+ "pmid": "17188577",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "tbl2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 12,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 12
+  },
+  {
+   "table_id": "tbl3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "17188577-ATWksT7d8BFi",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "retrieval of pain-related memories > non-pain memories",
+   "description": "Analysis 17188577-ATWksT7d8BFi: retrieval of pain-related memories > non-pain memories\n  Contrast: P; pain-related > N; non-pain [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: corrected for multiple comparisons; Z < 1.8; cluster-level\n  Task: Autobiographical Memory Task; design: block; stimuli: 24 pain-related words; 24 non-pain words; REST; instructions: Generate an explicit memory to each word including visual mental images, feelings, and an activity; use first- or third-person reference. Free think about the words, and provide specific examples of retrieved episodes after scanning. During REST, relax, clear the mind, and disengage...\n  Participants: n = 14; healthy participants; age mean 23.7, min 20.0, max 32.0; 9 female, 5 male; Healthy, pain-free participants free from neurological or systemic disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding Participants were naive as to the purpose of the experiment.\n  Model: Mixed-effects group analysis (also known as random effects); FILM (FMRIB’s Improved Linear Model); terms: experimental condition\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -2.0,
+      26.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -56.0,
+      8.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.95
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "17188577-H96nWkyMrpEJ",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Regions Preferentially Activated During Autobiographical Memory Retrieval Versus Rest",
+   "description": "Analysis 17188577-H96nWkyMrpEJ: Regions Preferentially Activated During Autobiographical Memory Retrieval Versus Rest\n  Contrast: P; pain-related; N; non-pain [simple effect, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: corrected for multiple comparisons; Z < 1.8; cluster-level\n  Task: Autobiographical Memory Task; design: block; stimuli: 24 pain-related words; 24 non-pain words; REST; instructions: Generate an explicit memory to each word including visual mental images, feelings, and an activity; use first- or third-person reference. Free think about the words, and provide specific examples of retrieved episodes after scanning. During REST, relax, clear the mind, and disengage...\n  Participants: n = 14; healthy participants; age mean 23.7, min 20.0, max 32.0; 9 female, 5 male; Healthy, pain-free participants free from neurological or systemic disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding Participants were naive as to the purpose of the experiment.\n  Model: Mixed-effects group analysis (also known as random effects); FILM (FMRIB’s Improved Linear Model); terms: experimental condition\n  Coordinate space: MNI\n  Reported peaks: 12 (Table tbl2)",
+   "n_points": 12,
+   "points": [
+    {
+     "xyz": [
+      -40.0,
+      6.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      10.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      10.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      8.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      -62.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -8.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      24.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -56.0,
+      -46.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -58.0,
+      -46.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      10.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -46.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -68.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.32
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "17188577-kTz5TRGZ5X7z",
+   "table_id": "tbl3",
+   "table_label": "tbl3",
+   "table_caption": "",
+   "name": "Regions Preferentially Activated During the Contrast of Non-Pain Memory Retrieval Versus Pain-Related Memory Retrieval",
+   "description": "Analysis 17188577-kTz5TRGZ5X7z: Regions Preferentially Activated During the Contrast of Non-Pain Memory Retrieval Versus Pain-Related Memory Retrieval\n  Contrast: N; non-pain > P; pain-related [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: corrected for multiple comparisons; Z < 1.8; cluster-level\n  Task: Autobiographical Memory Task; design: block; stimuli: 24 pain-related words; 24 non-pain words; REST; instructions: Generate an explicit memory to each word including visual mental images, feelings, and an activity; use first- or third-person reference. Free think about the words, and provide specific examples of retrieved episodes after scanning. During REST, relax, clear the mind, and disengage...\n  Participants: n = 14; healthy participants; age mean 23.7, min 20.0, max 32.0; 9 female, 5 male; Healthy, pain-free participants free from neurological or systemic disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding Participants were naive as to the purpose of the experiment.\n  Model: Mixed-effects group analysis (also known as random effects); FILM (FMRIB’s Improved Linear Model); terms: experimental condition\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tbl3)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      -32.0,
+      -42.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      -78.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      -56.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      -60.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      -48.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      -52.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.29
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "a9d73b1e254efdd5",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/17188577.analyses.json",
+  "sha256": "355ac5bba5347175"
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0172",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0172.out.jsonl",
+ "items": [
+  {
+   "pmid": "35756244",
+   "title": "Emotional Intelligence Not Only Can Make Us Feel Negative, but Can Provide Cognitive Resources to Regulate It Effectively: An fMRI Study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/35756244/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/35756244/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "35756244-U5ufCk9RN7n3",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Negative > Baseline",
+     "description": "Analysis 35756244-U5ufCk9RN7n3: Negative > Baseline\n  Contrast: Negative > Baseline [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: FWE; cluster extent 6\n  Task: Emotion Regulation Task; stimuli: 15 pairs of social-emotional scenarios selected from a standard affective stimulus database, each with negative and neutral captions; instructions: Have a look at the picture and let their emotions flow in response to the stimulus.\n  Participants: n = 40; healthy participants; age mean 21.03, sd 2.1; 0 female, 19 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t test; first-level, subject-wise analysis using a general linear model; terms: EI Total scores; condition\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t2)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "35756244-eAWvzyfXvK4X",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Neutral > Baseline",
+     "description": "Analysis 35756244-eAWvzyfXvK4X: Neutral > Baseline\n  Contrast: Neutral > Baseline [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: FWE; cluster extent 6\n  Task: Emotion Regulation Task; stimuli: 15 pairs of social-emotional scenarios selected from a standard affective stimulus database, each with negative and neutral captions; instructions: Have a look at the picture and let their emotions flow in response to the stimulus.\n  Participants: n = 40; healthy participants; age mean 21.03, sd 2.1; 0 female, 19 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t test; first-level, subject-wise analysis using a general linear model; terms: EI Total scores; condition\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "35756244-wjMp4AP6f23i",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Negative > Neutral",
+     "description": "Analysis 35756244-wjMp4AP6f23i: Negative > Neutral\n  Contrast: Negative > Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: FWE; cluster extent 6\n  Task: Emotion Regulation Task; stimuli: 15 pairs of social-emotional scenarios selected from a standard affective stimulus database, each with negative and neutral captions; instructions: Have a look at the picture and let their emotions flow in response to the stimulus.\n  Participants: n = 40; healthy participants; age mean 21.03, sd 2.1; 0 female, 19 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t test; first-level, subject-wise analysis using a general linear model; terms: EI Total scores; condition\n  Coordinate space: MNI\n  Reported peaks: 9 (Table t2)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "35756244-haTEVrWAqRJs",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Neutral > Negative",
+     "description": "Analysis 35756244-haTEVrWAqRJs: Neutral > Negative\n  No features were extracted for this analysis.\n  Reported peaks: 10 (Table t2)",
+     "n_points": 10
+    }
+   ]
+  },
+  {
+   "pmid": "35770132",
+   "title": "Prefrontal-amygdala emotion regulation and depression in multiple sclerosis.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/35770132/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/35770132/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "35770132-iybQBHygo3bD",
+     "table_id": "fcac152-t2",
+     "table_label": "fcac152-t2",
+     "table_caption": "",
+     "name": "Emotion regulation",
+     "description": "Analysis 35770132-iybQBHygo3bD: Emotion regulation\n  Contrast: negative regulate > negative permit [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Permutation maximum-statistic FWE correction; voxel-level\n  Regions: PFC\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 images from the International Affective Picture System; Cue words permit and regulate; Fixation cross; instructions: Permit induced emotions for negative permit and neutral permit; for negative regulate imagine that stimuli are just pictures, that depicted events will never be experienced, that events are unrelated to you, or that picture...\n  Participants: n = 42; patients; age mean 47.9; 47.3, sd 11.8; 11.7; 28 female, 14 male; McDonald 2010 criteria for multiple sclerosis; MADRS ≥7 for depression classification; McDonald 2010 criteria for multiple sclerosis; MADRS <7 for non-depressed classification; Montgomery-Asberg Depression Rating Scale; MADRS 17.6 ± 6.46; EDSS 2.5, range 1.0–6.0; disease duration 15.2 ± 10.3 years.; MADRS 1.31 ± 1.19; EDSS 2...\n  Medical condition: primary: relapsing-remitting multiple sclerosis; Multiple Sclerosis; comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-tests; linear regression model; terms: Whole-brain lesion load; disease duration; age; sex; condition; Head motion parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table fcac152-t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35770132-K9fCjfxaZNpF",
+     "table_id": "fcac152-t2",
+     "table_label": "fcac152-t2",
+     "table_caption": "",
+     "name": "Emotion regulation (inverse)",
+     "description": "Analysis 35770132-K9fCjfxaZNpF: Emotion regulation (inverse)\n  Contrast: negative permit > negative regulate [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Permutation maximum-statistic FWE correction; voxel-level\n  Regions: all 41 bihemispheric amygdala voxels\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 images from the International Affective Picture System; Cue words permit and regulate; Fixation cross; instructions: Permit induced emotions for negative permit and neutral permit; for negative regulate imagine that stimuli are just pictures, that depicted events will never be experienced, that events are unrelated to you, or that picture...\n  Participants: n = 42; patients; age mean 47.9; 47.3, sd 11.8; 11.7; 28 female, 14 male; McDonald 2010 criteria for multiple sclerosis; MADRS ≥7 for depression classification; McDonald 2010 criteria for multiple sclerosis; MADRS <7 for non-depressed classification; Montgomery-Asberg Depression Rating Scale; MADRS 17.6 ± 6.46; EDSS 2.5, range 1.0–6.0; disease duration 15.2 ± 10.3 years.; MADRS 1.31 ± 1.19; EDSS 2...\n  Medical condition: primary: relapsing-remitting multiple sclerosis; Multiple Sclerosis; comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-tests; linear regression model; terms: Whole-brain lesion load; disease duration; age; sex; condition; Head motion parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table fcac152-t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35770132-dUdCXJRBEXbH",
+     "table_id": "fcac152-t2",
+     "table_label": "fcac152-t2",
+     "table_caption": "",
+     "name": "Depression",
+     "description": "Analysis 35770132-dUdCXJRBEXbH: Depression\n  Contrast: PwMSD; negative regulate (patients) > PwMS; negative permit (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Permutation maximum-statistic FWE correction; voxel-level\n  Regions: all 41 bihemispheric amygdala voxels\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 images from the International Affective Picture System; Cue words permit and regulate; Fixation cross; instructions: Permit induced emotions for negative permit and neutral permit; for negative regulate imagine that stimuli are just pictures, that depicted events will never be experienced, that events are unrelated to you, or that picture...\n  Participants: n = 42; patients; age mean 47.9; 47.3, sd 11.8; 11.7; 28 female, 14 male; McDonald 2010 criteria for multiple sclerosis; MADRS ≥7 for depression classification; McDonald 2010 criteria for multiple sclerosis; MADRS <7 for non-depressed classification; Montgomery-Asberg Depression Rating Scale; MADRS 17.6 ± 6.46; EDSS 2.5, range 1.0–6.0; disease duration 15.2 ± 10.3 years.; MADRS 1.31 ± 1.19; EDSS 2...\n  Medical condition: primary: relapsing-remitting multiple sclerosis; Multiple Sclerosis; comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: regression model; linear regression model; terms: depression; Strategic LL; Depression × Strategic LL; sex; age; disease duration (+3 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table fcac152-t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35770132-tf2HDWrD8dER",
+     "table_id": "fcac152-t2",
+     "table_label": "fcac152-t2",
+     "table_caption": "",
+     "name": "Depression × Strategic LL",
+     "description": "Analysis 35770132-tf2HDWrD8dER: Depression × Strategic LL\n  Contrast: PwMSD [interaction, between-group]\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Permutation maximum-statistic FWE correction; voxel-level\n  Regions: all 41 bihemispheric amygdala voxels\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 images from the International Affective Picture System; Cue words permit and regulate; Fixation cross; instructions: Permit induced emotions for negative permit and neutral permit; for negative regulate imagine that stimuli are just pictures, that depicted events will never be experienced, that events are unrelated to you, or that picture...\n  Participants: n = 42; patients; age mean 47.9; 47.3, sd 11.8; 11.7; 28 female, 14 male; McDonald 2010 criteria for multiple sclerosis; MADRS ≥7 for depression classification; McDonald 2010 criteria for multiple sclerosis; MADRS <7 for non-depressed classification; Montgomery-Asberg Depression Rating Scale; MADRS 17.6 ± 6.46; EDSS 2.5, range 1.0–6.0; disease duration 15.2 ± 10.3 years.; MADRS 1.31 ± 1.19; EDSS 2...\n  Medical condition: primary: relapsing-remitting multiple sclerosis; Multiple Sclerosis; comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: regression model; linear regression model; terms: depression; Strategic LL; Depression × Strategic LL; sex; age; disease duration (+3 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table fcac152-t2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "35770132-PeKDbcgmaVGA",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Emotional responsivity",
+     "description": "Analysis 35770132-PeKDbcgmaVGA: Emotional responsivity\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-002)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "35770132-j3LnJhLCBfRx",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Depression × Strategic LL",
+     "description": "Analysis 35770132-j3LnJhLCBfRx: Depression × Strategic LL\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-002)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "35770132-eqrbRgdCgMTN",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Emotion regulation — Depression",
+     "description": "Analysis 35770132-eqrbRgdCgMTN: Emotion regulation — Depression\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35770132-6hh8LHrSBt9z",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Emotion regulation — Depression × Strategic LL",
+     "description": "Analysis 35770132-6hh8LHrSBt9z: Emotion regulation — Depression × Strategic LL\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "35756244": "9990fb69e13b7434",
+  "35770132": "ef278cf1357f4801"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0172.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "35756244": "5f7f7fa929be3268",
+  "35770132": "001e26694919b6fe"
+ }
+}

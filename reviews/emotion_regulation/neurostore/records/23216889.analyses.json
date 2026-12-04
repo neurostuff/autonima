@@ -1,0 +1,98 @@
+{
+ "neurostore": {
+  "base_study_id": "oS6osAHn2747",
+  "version_id": "a6zHv8aKGBT7",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:05:39.352402+00:00"
+ },
+ "analyses": [
+  {
+   "key": "zvb3JqmeGyym",
+   "name": "look negative > look neutral",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -20.0,
+      -6.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.73,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      -4.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.0,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23216889-zvb3JqmeGyym: look negative > look neutral\n  Contrast: look negative; decrease negative > look neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Regions: bilateral amygdala ROI mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 30 negative and 15 neutral photographs from the International Affective Picture System (IAPS) database; instructions: Look: maintain attention and allow the emotional reaction. Decrease: reduce the emotional response through cognitive reappraisal. Rate emotional reactions from 1 (neutral) to 5 (strongly negative).\n  Participants: n = 97; age mean 42.78, sd 7.37, min 30.0, max 54.0; 48 female, 0 male; DSM-IV; Mini-International Neuropsychiatric Interview (MINI); Good general health; evaluated for current DSM-IV Axis I disorders using the MINI and excluded only for history of psychosis.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects models; general linear model; terms: emotional valence; instruction; artifacts\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "vMFUDcYK8Z5V",
+   "name": "positive correlation with regulatory success based on subjective responses to IAPS photographs",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      10.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.32,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      8.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.11,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -58.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.98,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23216889-vMFUDcYK8Z5V: positive correlation with regulatory success based on subjective responses to IAPS photographs\n  No features were extracted for this analysis.\n  Reported peaks: 3"
+  }
+ ]
+}

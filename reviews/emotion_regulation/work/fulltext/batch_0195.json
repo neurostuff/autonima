@@ -1,0 +1,335 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0195",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0195.out.jsonl",
+ "items": [
+  {
+   "pmid": "39701470",
+   "title": "Neural evidence of implicit emotion regulation deficits: An explorative study of comparing PTSD with and without alcohol dependence.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/39701470/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/39701470/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "39701470-MUjHio6RdNji",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI1",
+     "description": "Analysis 39701470-MUjHio6RdNji: ROI1\n  Contrast: Faces Only > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI1 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-MWjuNTBm5nZ8",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI2",
+     "description": "Analysis 39701470-MWjuNTBm5nZ8: ROI2\n  Contrast: Faces Only > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI2 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-SjrpC7TPu4hE",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI3",
+     "description": "Analysis 39701470-SjrpC7TPu4hE: ROI3\n  Contrast: Faces Only > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI3 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-2qwRwbEwYPL3",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI4",
+     "description": "Analysis 39701470-2qwRwbEwYPL3: ROI4\n  Contrast: Faces Only > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI4 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-Kq2Wgb24f4wf",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI5",
+     "description": "Analysis 39701470-Kq2Wgb24f4wf: ROI5\n  Contrast: Faces Only > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI5 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-EajxVTvwGEG6",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI6",
+     "description": "Analysis 39701470-EajxVTvwGEG6: ROI6\n  Contrast: Faces Only > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI6 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-4F8pmz7eLf2z",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI7",
+     "description": "Analysis 39701470-4F8pmz7eLf2z: ROI7\n  Contrast: Male/Female > Faces Only [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI7 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-cwoETR7jL4FL",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI8",
+     "description": "Analysis 39701470-cwoETR7jL4FL: ROI8\n  Contrast: Faces Only > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI8 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-GHJXu6xzJEX2",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI9",
+     "description": "Analysis 39701470-GHJXu6xzJEX2: ROI9\n  Contrast: Like/Dislike > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI9 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-4bJF3ZdTHqz8",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI10",
+     "description": "Analysis 39701470-4bJF3ZdTHqz8: ROI10\n  Contrast: Indoor/Outdoor > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI10 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-umCJM8iNp57D",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI11",
+     "description": "Analysis 39701470-umCJM8iNp57D: ROI11\n  Contrast: Indoor/Outdoor > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI11 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-EgPB7ssTRL76",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI12",
+     "description": "Analysis 39701470-EgPB7ssTRL76: ROI12\n  Contrast: Like/Dislike > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI12 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-RjPhoNTxLoVH",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI13",
+     "description": "Analysis 39701470-RjPhoNTxLoVH: ROI13\n  Contrast: Indoor/Outdoor > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI13 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-2xKeby28WyKr",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI14",
+     "description": "Analysis 39701470-2xKeby28WyKr: ROI14\n  Contrast: Like/Dislike > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI14 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-VDmrZ6VsJTi7",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI15",
+     "description": "Analysis 39701470-VDmrZ6VsJTi7: ROI15\n  Contrast: Like/Dislike > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI15 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-kvYVLqkPdsD8",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI16",
+     "description": "Analysis 39701470-kvYVLqkPdsD8: ROI16\n  Contrast: Like/Dislike > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI16 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-8iGkm6YU5M2v",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI17",
+     "description": "Analysis 39701470-8iGkm6YU5M2v: ROI17\n  Contrast: Like/Dislike > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI17 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39701470-2Yq7Cmvdtjcq",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "ROI18",
+     "description": "Analysis 39701470-2Yq7Cmvdtjcq: ROI18\n  Contrast: Like/Dislike > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory correction; p < 0.005; cluster-level\n  Regions: ROI18 (defined by same study analysis)\n  Task: Episodic Encoding / Subsequent Memory Task; stimuli: Composite images of neutral and threatening (fearful and angry) faces superimposed on indoor and outdoor scenes; instructions: Keep the head fixed, stay awake, and complete SEAT according to on-screen prompts.\n  Participants: n = 54; patients; age mean 20.83; 21.78, sd 2.145; 3.474; 0 female, 18 male; Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5); Alcohol Use Disorders Identification Test (AUDIT); PCL-5 mean 44.5, SD 10.14; AUDIT 0; GAD-7 mean 10.64, SD 5.30; PHQ-9 mean 14.31, SD 5.44.; PCL-5 mean 41.72, SD 10.20; AUDIT mean 10.72, SD 5.60; GAD-7 mean 10.67, SD 3.93; PHQ-9 mean 12.89, SD 5.06.\n  Medical condition: primary: alcohol dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test in PTSD subjects; first-level analysis; terms: gender; SEAT condition; All motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "39787881",
+   "title": "Emotion regulation in self-injurious youth: A tale of two circuits.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/39787881/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/39787881/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "39787881-FfqtL4SdAeGf",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Healthy Controls: NSSIB = Negative > Neutral = Positive Depressed with NSSI: NSSIB > Neutral = Positive > Negative",
+     "description": "Analysis 39787881-FfqtL4SdAeGf: Healthy Controls: NSSIB = Negative > Neutral = Positive Depressed with NSSI: NSSIB > Neutral = Positive > Negative\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39787881-pfKGodLftLfi",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Healthy Controls: Negative > NSSI > Neutral = Positive Depressed with NSSI: NSSIB > Neutral = Positive > Negative",
+     "description": "Analysis 39787881-pfKGodLftLfi: Healthy Controls: Negative > NSSI > Neutral = Positive Depressed with NSSI: NSSIB > Neutral = Positive > Negative\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39787881-xw44htRQc7op",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Control Group",
+     "description": "Analysis 39787881-xw44htRQc7op: Control Group\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-004)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "39787881-YqeHzG5hYe38",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Depressed Group",
+     "description": "Analysis 39787881-YqeHzG5hYe38: Depressed Group\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-004)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "39787881-9H625YGzhYvT",
+     "table_id": "tbl0002",
+     "table_label": "tbl0002",
+     "table_caption": "",
+     "name": "Effect of image",
+     "description": "Analysis 39787881-9H625YGzhYvT: Effect of image\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala; right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 16.1.13 3dClustSim; p < 0.001; cluster extent 160; cluster-level\n  Regions: left amygdala; right amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures Systems (IAPS) standard negative, neutral and positive images; Self-harm images selected from images freely posted in the internet; instructions: Watch images passively or increase positive affect during positive and neutral images and decrease negative affect during negative blocks. No strategies were suggested.\n  Participants: n = 33; patients and healthy participants; age mean 15.39; 16.03, sd 0.33; 0.27; 28 female, 5 male; Mini International Neuropsychiatric Interview (MINI); Ottawa Self-Injury Inventory; Depression severity 3.42±2.28; suicide ideation 4.17±8.75.; Depression severity 29.95±1.77; suicide ideation 81.50±6.78. Table 1 reports 18 anxiety disorders, 7 PTSD, 8 disruptive behavior disorders and 4 substance u...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; depressive disorder; eating disorder (+4 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2nd level general linear model (GLM); psychophysiological interaction (PPI); general linear model (GLM); terms: group; image content; amygdala seed hemisphere; puberty status; amygdala activity time course; amygdala psychological condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0002)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39787881-rPSXPq9gvibL",
+     "table_id": "tbl0002",
+     "table_label": "tbl0002",
+     "table_caption": "",
+     "name": "Group by image interaction",
+     "description": "Analysis 39787881-rPSXPq9gvibL: Group by image interaction\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala; right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 16.1.13 3dClustSim; p < 0.001; cluster extent 160; cluster-level\n  Regions: left amygdala; right amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures Systems (IAPS) standard negative, neutral and positive images; Self-harm images selected from images freely posted in the internet; instructions: Watch images passively or increase positive affect during positive and neutral images and decrease negative affect during negative blocks. No strategies were suggested.\n  Participants: n = 33; patients and healthy participants; age mean 15.39; 16.03, sd 0.33; 0.27; 28 female, 5 male; Mini International Neuropsychiatric Interview (MINI); Ottawa Self-Injury Inventory; Depression severity 3.42±2.28; suicide ideation 4.17±8.75.; Depression severity 29.95±1.77; suicide ideation 81.50±6.78. Table 1 reports 18 anxiety disorders, 7 PTSD, 8 disruptive behavior disorders and 4 substance u...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; depressive disorder; eating disorder (+4 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2nd level general linear model (GLM); psychophysiological interaction (PPI); general linear model (GLM); terms: group; image content; amygdala seed hemisphere; puberty status; amygdala activity time course; amygdala psychological condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0002)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "39787881-efZhUr99zoiz",
+     "table_id": "tbl0003",
+     "table_label": "tbl0003",
+     "table_caption": "",
+     "name": "Effect of hemisphere",
+     "description": "Analysis 39787881-efZhUr99zoiz: Effect of hemisphere\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left ventral striatum; right ventral striatum\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 16.1.13 3dClustSim; p < 0.001; cluster extent 160; cluster-level\n  Regions: left ventral striatum; right ventral striatum (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures Systems (IAPS) standard negative, neutral and positive images; Self-harm images selected from images freely posted in the internet; instructions: Watch images passively or increase positive affect during positive and neutral images and decrease negative affect during negative blocks. No strategies were suggested.\n  Participants: n = 33; patients and healthy participants; age mean 15.39; 16.03, sd 0.33; 0.27; 28 female, 5 male; Mini International Neuropsychiatric Interview (MINI); Ottawa Self-Injury Inventory; Depression severity 3.42±2.28; suicide ideation 4.17±8.75.; Depression severity 29.95±1.77; suicide ideation 81.50±6.78. Table 1 reports 18 anxiety disorders, 7 PTSD, 8 disruptive behavior disorders and 4 substance u...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; depressive disorder; eating disorder (+4 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2nd level general linear model (GLM); psychophysiological interaction (PPI); general linear model (GLM); terms: group; image content; ventral striatum seed hemisphere; puberty status; ventral striatum activity time course; ventral striatum psychological condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0003)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "39787881-yPnmhmS9nVTs",
+     "table_id": "tbl0003",
+     "table_label": "tbl0003",
+     "table_caption": "",
+     "name": "Group by image content interaction",
+     "description": "Analysis 39787881-yPnmhmS9nVTs: Group by image content interaction\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left ventral striatum; right ventral striatum\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 16.1.13 3dClustSim; p < 0.001; cluster extent 160; cluster-level\n  Regions: left ventral striatum; right ventral striatum (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures Systems (IAPS) standard negative, neutral and positive images; Self-harm images selected from images freely posted in the internet; instructions: Watch images passively or increase positive affect during positive and neutral images and decrease negative affect during negative blocks. No strategies were suggested.\n  Participants: n = 33; patients and healthy participants; age mean 15.39; 16.03, sd 0.33; 0.27; 28 female, 5 male; Mini International Neuropsychiatric Interview (MINI); Ottawa Self-Injury Inventory; Depression severity 3.42±2.28; suicide ideation 4.17±8.75.; Depression severity 29.95±1.77; suicide ideation 81.50±6.78. Table 1 reports 18 anxiety disorders, 7 PTSD, 8 disruptive behavior disorders and 4 substance u...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; depressive disorder; eating disorder (+4 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2nd level general linear model (GLM); psychophysiological interaction (PPI); general linear model (GLM); terms: group; image content; ventral striatum seed hemisphere; puberty status; ventral striatum activity time course; ventral striatum psychological condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0003)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39787881-G4tbCBADZMYG",
+     "table_id": "tbl0003",
+     "table_label": "tbl0003",
+     "table_caption": "",
+     "name": "Group by hemisphere interaction",
+     "description": "Analysis 39787881-G4tbCBADZMYG: Group by hemisphere interaction\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left ventral striatum; right ventral striatum\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 16.1.13 3dClustSim; p < 0.001; cluster extent 160; cluster-level\n  Regions: left ventral striatum; right ventral striatum (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures Systems (IAPS) standard negative, neutral and positive images; Self-harm images selected from images freely posted in the internet; instructions: Watch images passively or increase positive affect during positive and neutral images and decrease negative affect during negative blocks. No strategies were suggested.\n  Participants: n = 33; patients and healthy participants; age mean 15.39; 16.03, sd 0.33; 0.27; 28 female, 5 male; Mini International Neuropsychiatric Interview (MINI); Ottawa Self-Injury Inventory; Depression severity 3.42±2.28; suicide ideation 4.17±8.75.; Depression severity 29.95±1.77; suicide ideation 81.50±6.78. Table 1 reports 18 anxiety disorders, 7 PTSD, 8 disruptive behavior disorders and 4 substance u...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; depressive disorder; eating disorder (+4 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2nd level general linear model (GLM); psychophysiological interaction (PPI); general linear model (GLM); terms: group; image content; ventral striatum seed hemisphere; puberty status; ventral striatum activity time course; ventral striatum psychological condition (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0003)",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "39701470": "abdbcaabd3888e1e",
+  "39787881": "4ccec183f3ee8f56"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0195.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "39701470": "364bda9c491c8102",
+  "39787881": "5a7da2dd08019856"
+ }
+}

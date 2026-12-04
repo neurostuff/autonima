@@ -1,0 +1,209 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0198",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0198.out.jsonl",
+ "items": [
+  {
+   "pmid": "40081594",
+   "title": "The neural mechanisms subserving the adaptiveness of emotion regulation flexibility and its link to depression.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/40081594/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/40081594/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "40081594-AhoRJcConZks",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "CSC Positive",
+     "description": "Analysis 40081594-AhoRJcConZks: CSC Positive\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-003)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "40081594-eE2dyR9xUtSA",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "CSC Negative",
+     "description": "Analysis 40081594-eE2dyR9xUtSA: CSC Negative\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-003)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "40081594-934gRizfBP22",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "CGC Positive",
+     "description": "Analysis 40081594-934gRizfBP22: CGC Positive\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-003)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "40081594-WA2LjxJuHUsw",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "CGC Negative",
+     "description": "Analysis 40081594-WA2LjxJuHUsw: CGC Negative\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-003)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "40081594-V4x6waCssqS3",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "CSC > CNC",
+     "description": "Analysis 40081594-V4x6waCssqS3: CSC > CNC\n  Contrast: CSC > CNC [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 21; peak-level\n  Task: Evaluative / Valence Judgment Task; design: event related; stimuli: 30 negative disgust pictures, including vomit and feces; 30 negative fear pictures, including snakes and spiders; 30 neutral pictures, including wood and cars; instructions: React according to the goal at the top of the picture: □ for emotion regulation and △ for memory; rate affective state on a 9-point SAM after each trial.\n  Participants: n = 106; healthy participants; age mean 22.4, sd 3.03, min 18.0, max 27.0; 54 female, 0 male; BDI-II depressive risk scores: 18.35 ± 7.12.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random-effect analysis; general linear model; terms: condition; six translational and rotational head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t0005)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "40081594-83caj3Lj9s3x",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "CNC > CSC",
+     "description": "Analysis 40081594-83caj3Lj9s3x: CNC > CSC\n  Contrast: CNC > CSC [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 21; peak-level\n  Task: Evaluative / Valence Judgment Task; design: event related; stimuli: 30 negative disgust pictures, including vomit and feces; 30 negative fear pictures, including snakes and spiders; 30 neutral pictures, including wood and cars; instructions: React according to the goal at the top of the picture: □ for emotion regulation and △ for memory; rate affective state on a 9-point SAM after each trial.\n  Participants: n = 106; healthy participants; age mean 22.4, sd 3.03, min 18.0, max 27.0; 54 female, 0 male; BDI-II depressive risk scores: 18.35 ± 7.12.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random-effect analysis; general linear model; terms: condition; six translational and rotational head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t0005)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "40081594-Tuok7BAYF9QL",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "CGC > CNC",
+     "description": "Analysis 40081594-Tuok7BAYF9QL: CGC > CNC\n  Contrast: CGC > CNC [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 21; peak-level\n  Task: Evaluative / Valence Judgment Task; design: event related; stimuli: 30 negative disgust pictures, including vomit and feces; 30 negative fear pictures, including snakes and spiders; 30 neutral pictures, including wood and cars; instructions: React according to the goal at the top of the picture: □ for emotion regulation and △ for memory; rate affective state on a 9-point SAM after each trial.\n  Participants: n = 106; healthy participants; age mean 22.4, sd 3.03, min 18.0, max 27.0; 54 female, 0 male; BDI-II depressive risk scores: 18.35 ± 7.12.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random-effect analysis; general linear model; terms: condition; six translational and rotational head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t0005)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "40081594-RK7s4LMq2t3f",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "CNC > CGC",
+     "description": "Analysis 40081594-RK7s4LMq2t3f: CNC > CGC\n  Contrast: CNC > CGC [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 21; peak-level\n  Task: Evaluative / Valence Judgment Task; design: event related; stimuli: 30 negative disgust pictures, including vomit and feces; 30 negative fear pictures, including snakes and spiders; 30 neutral pictures, including wood and cars; instructions: React according to the goal at the top of the picture: □ for emotion regulation and △ for memory; rate affective state on a 9-point SAM after each trial.\n  Participants: n = 106; healthy participants; age mean 22.4, sd 3.03, min 18.0, max 27.0; 54 female, 0 male; BDI-II depressive risk scores: 18.35 ± 7.12.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random-effect analysis; general linear model; terms: condition; six translational and rotational head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0005)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "40180885",
+   "title": "Twenty-Four Hour Rest-Activity Rhythm Disturbances and Neural Alterations Associated With Emotion Regulation in Shift Workers.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/40180885/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/40180885/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "40180885-ofWdS2nLy4jG",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "SW > CON: negative pictures > neutral pictures",
+     "description": "Analysis 40180885-ofWdS2nLy4jG: SW > CON: negative pictures > neutral pictures\n  Contrast: SW; negative pictures (healthy participants) > CON; neutral pictures (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: small volume correction (SVC); p < 0.005; cluster extent 22; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Korean Social Affective Visual Stimuli (K-SAVS): 36 negative socio-affective pictures and 18 neutral pictures; Fixation cross and fixation dot; Emotion regulation cue; instructions: Suppress emotional responses to negative pictures in the suppress condition; maintain responses to negative and neutral pictures in the maintain condition; rate...\n  Participants: n = 108; healthy participants; age mean 30.8; 31.69, sd 6.94; 7.86; 78 female, 0 male; DSM-IV; International Classification of Sleep Disorders-3; Structured Clinical Interview for the DSM-IV; nocturnal laboratory polysomnography; Mean shift work exposure 63.91 ± 53.77 months; approximately 70% were nurses, with the remainder working as medical staff, security personnel, engineers or in unspecified...\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxel-wise whole-brain t-tests; terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40180885-ScoPgyBF96T6",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "SW < CON during emotion regulation",
+     "description": "Analysis 40180885-ScoPgyBF96T6: SW < CON during emotion regulation\n  Contrast: CON; emotion regulation of negative emotions; suppress (healthy participants) > SW; looking at negative pictures; negative pictures (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: small volume correction (SVC); p < 0.005; cluster extent 24; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Korean Social Affective Visual Stimuli (K-SAVS): 36 negative socio-affective pictures and 18 neutral pictures; Fixation cross and fixation dot; Emotion regulation cue; instructions: Suppress emotional responses to negative pictures in the suppress condition; maintain responses to negative and neutral pictures in the maintain condition; rate...\n  Participants: n = 108; healthy participants; age mean 30.8; 31.69, sd 6.94; 7.86; 78 female, 0 male; DSM-IV; International Classification of Sleep Disorders-3; Structured Clinical Interview for the DSM-IV; nocturnal laboratory polysomnography; Mean shift work exposure 63.91 ± 53.77 months; approximately 70% were nurses, with the remainder working as medical staff, security personnel, engineers or in unspecified...\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxel-wise whole-brain t-tests; terms: group; task condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40180885-UBweXzaNbevr",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "right AI seed: SW < CON, functional connectivity with dMPFC",
+     "description": "Analysis 40180885-UBweXzaNbevr: right AI seed: SW < CON, functional connectivity with dMPFC\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40180885-pxDNzw4ZZxmY",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "SW > CON when viewing negative pictures vs. viewing neutral pictures",
+     "description": "Analysis 40180885-pxDNzw4ZZxmY: SW > CON when viewing negative pictures vs. viewing neutral pictures\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-002)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "40180885-a9Lu5nVKjuog",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "SW < CON while regulating negative emotions (vs. viewing negative pictures)",
+     "description": "Analysis 40180885-a9Lu5nVKjuog: SW < CON while regulating negative emotions (vs. viewing negative pictures)\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-003)",
+     "n_points": 5
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "40081594": "f0249ee98b5a483e",
+  "40180885": "5ff9596effd71569"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0198.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "40081594": "7f750b10311577df",
+  "40180885": "a5cc9f43457fe0f9"
+ }
+}

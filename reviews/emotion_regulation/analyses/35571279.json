@@ -1,0 +1,60 @@
+{
+ "pmid": "35571279",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "35571279-SLgeVfbU8Y8L",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Distraction > Watch and Reappraisal > Watch",
+   "description": "Analysis 35571279-SLgeVfbU8Y8L: Distraction > Watch and Reappraisal > Watch\n  Contrast: Watch > Distraction; Reappraisal [contrast, within-group]\n  Model fit over: region of interest\n  Thresholding: FDR\n  Regions: amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 256 negative pictures; 22 neutral pictures; International Affective Picture System (IAPS); GAPED collection; Emotional Picture System (EmoPicS); Stanford Psychophysiology Lab; instructions: Implement the cued distraction, reappraisal, watch, or view instruction throughout picture presentation; rate negative experience from 1 (not negative at...\n  Participants: n = 15; healthy participants; age mean 25.4, sd 2.02, min 21.0, max 29.0; 8 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: multi-subject random effects (RFX) GLM; General Linear Model (GLM); terms: regulatory instructions; Movement parameters; white matter mean signal; ventricles mean signal\n  Coordinate space: Talairach\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      21.0,
+      -12.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -23.0,
+      -12.0,
+      -7.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "2ff004fd4c988b58",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/35571279.analyses.json",
+  "sha256": "fca795c8a7e86a70"
+ }
+}

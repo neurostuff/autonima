@@ -1,0 +1,1123 @@
+{
+ "neurostore": {
+  "base_study_id": "7yqSjGocw7nm",
+  "version_id": "4CU4mBesQhay",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:32:40.842523+00:00"
+ },
+ "analyses": [
+  {
+   "key": "bUiGxx4AeRZm",
+   "name": "BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] masked by BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] > BPD-C [t 1 (MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)]",
+   "description": null,
+   "table_id": "html-table-3",
+   "points": [
+    {
+     "coordinates": [
+      51.0,
+      -55.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.9,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      63.0,
+      -52.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.71,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -60.0,
+      -55.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.45,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27091455-bUiGxx4AeRZm: BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] masked by BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] > BPD-C [t 1 (MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)]\n  Contrast: BPD + DBT; t1; memorize; MEMORIZE-NEGATIVE; MEMORIZE-NEUTRAL; negative (+1 more) (patients) > BPD-C; t2; view; VIEW-NEGATIVE; VIEW-NEUTRAL; neutral (+1 more) (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: Five consonants, e.g. XZKVT; International Affective Picture System; Emotional Picture Set; Probe letters and O response cue; instructions: Look at or memorize five consonants; in MEMORIZE indicate whether the probe letter appeared in the preceding string, and in VIEW press the indicated button as fast as possible.\n  Participants: n = 46; patients; age mean 28.17; 25.73, sd 7.47; 5.9; 46 female, 0 male; DSM-IV; International Personality Disorder Examination (IPDE); Mean number of Axis I comorbidities 1.68 (SD 1.12).; Mean number of Axis I comorbidities 1.93 (SD 0.96).\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: full factorial model; general linear model (GLM) per time point; terms: Group; Time; Task; Valence; experimental condition; probe types (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table html-table-3)"
+  },
+  {
+   "key": "pqXLsQVgmpqi",
+   "name": "BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] masked by BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] > HC [t 1 (MEMORIZE-VIEW) - t 2 (MEMORIZE-VIEW)]",
+   "description": null,
+   "table_id": "html-table-3",
+   "points": [
+    {
+     "coordinates": [
+      63.0,
+      -52.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.74,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27091455-pqXLsQVgmpqi: BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] masked by BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] > HC [t 1 (MEMORIZE-VIEW) - t 2 (MEMORIZE-VIEW)]\n  Contrast: BPD + DBT; t1; memorize; MEMORIZE-NEGATIVE; MEMORIZE-NEUTRAL; negative (+1 more) (patients) > HC; t2; view; VIEW-NEGATIVE; VIEW-NEUTRAL; neutral (+1 more) (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: Five consonants, e.g. XZKVT; International Affective Picture System; Emotional Picture Set; Probe letters and O response cue; instructions: Look at or memorize five consonants; in MEMORIZE indicate whether the probe letter appeared in the preceding string, and in VIEW press the indicated button as fast as possible.\n  Participants: n = 53; patients and healthy participants; age mean 28.17; 27.95, sd 7.47; 8.34; 53 female, 0 male; DSM-IV; International Personality Disorder Examination (IPDE); Structured Clinical Interview for DSM-IV (SCID-I); Mean number of Axis I comorbidities 1.68 (SD 1.12).\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: full factorial model; general linear model (GLM) per time point; terms: Group; Time; Task; Valence; experimental condition; probe types (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table html-table-3)"
+  },
+  {
+   "key": "529nmx5xXCBd",
+   "name": "DBT responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)] masked by DBT responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)] > DBT non-responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)]",
+   "description": null,
+   "table_id": "html-table-3",
+   "points": [
+    {
+     "coordinates": [
+      6.0,
+      -58.0,
+      -38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.48,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      35.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.39,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      9.0,
+      23.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.25,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27091455-529nmx5xXCBd: DBT responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)] masked by DBT responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)] > DBT non-responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)]\n  Contrast: DBT responders; t2; memorize; MEMORIZE-NEGATIVE; MEMORIZE-NEUTRAL; negative (+1 more) (patients) > DBT non-responders; t1; view; VIEW-NEGATIVE; VIEW-NEUTRAL; neutral (+1 more) (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: Five consonants, e.g. XZKVT; International Affective Picture System; Emotional Picture Set; Probe letters and O response cue; instructions: Look at or memorize five consonants; in MEMORIZE indicate whether the probe letter appeared in the preceding string, and in VIEW press the indicated button as fast as possible.\n  Participants: n = 31; patients; DSM-IV; International Personality Disorder Examination (IPDE); Zanarini Rating Scale for borderline personality disorder (ZAN-BPD); \u0394ZAN-BPD = -12.00 \u00b1 5.72 SD.; \u0394ZAN-BPD = -1.13 \u00b1 2.97 SD.\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: Responder analysis; general linear model (GLM) per time point; terms: DBT response group; Time; Task; Valence; experimental condition; probe types (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table html-table-3)"
+  },
+  {
+   "key": "Qw2UYu4zDH2J",
+   "name": "correlation with symptom severity (BSL, ZAN-BPD, DERS)",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      63.0,
+      -52.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.412,
+       "kind": "correlation"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27091455-Qw2UYu4zDH2J: correlation with symptom severity (BSL, ZAN-BPD, DERS)\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "cXEUxY4QsfgT",
+   "name": "VIEW negative > VIEW neutral",
+   "description": null,
+   "table_id": "s1-table-007",
+   "points": [
+    {
+     "coordinates": [
+      54.0,
+      -73.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.45,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      51.0,
+      -67.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.42,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      39.0,
+      -52.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.4,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      3.0,
+      50.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.62,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      9.0,
+      62.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.1,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      56.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.42,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      62.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.66,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      17.0,
+      67.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.67,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -3.0,
+      17.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.18,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      38.0,
+      55.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.15,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      66.0,
+      -25.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.98,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      63.0,
+      -25.0,
+      49.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.78,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -63.0,
+      -28.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.82,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -60.0,
+      -28.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.24,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27091455-cXEUxY4QsfgT: VIEW negative > VIEW neutral\n  No features were extracted for this analysis.\n  Reported peaks: 14 (Table s1-table-007)"
+  },
+  {
+   "key": "LFc3AoeCNSSa",
+   "name": "MEMORIZE negative > VIEW negative",
+   "description": null,
+   "table_id": "s1-table-007",
+   "points": [
+    {
+     "coordinates": [
+      -9.0,
+      5.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.13,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      11.0,
+      13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.73,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      17.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.69,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -43.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.11,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      -55.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.5,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      -61.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.34,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      -46.0,
+      49.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.37,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      39.0,
+      -55.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.61,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      60.0,
+      -55.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.39,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      -28.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.34,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      -19.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.97,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      21.0,
+      -67.0,
+      -50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.31,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      35.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.19,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      45.0,
+      44.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.97,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      56.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.79,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      33.0,
+      26.0,
+      1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.12,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -33.0,
+      -58.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.99,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      -40.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.89,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      39.0,
+      -64.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.81,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -64.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.62,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -36.0,
+      50.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.37,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      2.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.35,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27091455-LFc3AoeCNSSa: MEMORIZE negative > VIEW negative\n  No features were extracted for this analysis.\n  Reported peaks: 22 (Table s1-table-007)"
+  },
+  {
+   "key": "hJo63GnRMuNq",
+   "name": "VIEW negative > MEMORIZE negative",
+   "description": null,
+   "table_id": "s1-table-007",
+   "points": [
+    {
+     "coordinates": [
+      57.0,
+      -61.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.93,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -82.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.74,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -40.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.74,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      3.0,
+      47.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.53,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -3.0,
+      53.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.19,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -9.0,
+      35.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.51,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -33.0,
+      -34.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.38,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -45.0,
+      -79.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.26,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -33.0,
+      -46.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.11,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -9.0,
+      62.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.07,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -15.0,
+      38.0,
+      55.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.93,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      9.0,
+      65.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.33,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -21.0,
+      -82.0,
+      -35.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.91,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      -73.0,
+      -44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.2,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      69.0,
+      -25.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.83,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -57.0,
+      5.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.62,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -27.0,
+      -4.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.44,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      20.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.12,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -21.0,
+      -43.0,
+      -44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.56,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      27.0,
+      35.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.48,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      32.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.56,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      -55.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.46,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -52.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.87,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -49.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.74,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -79.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.03,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      27.0,
+      -46.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.98,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      21.0,
+      -55.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.93,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      27.0,
+      -40.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.74,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      21.0,
+      38.0,
+      55.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.79,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      21.0,
+      29.0,
+      61.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.29,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      35.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.47,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 27091455-hJo63GnRMuNq: VIEW negative > MEMORIZE negative\n  No features were extracted for this analysis.\n  Reported peaks: 31 (Table s1-table-007)"
+  }
+ ]
+}

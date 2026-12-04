@@ -1,0 +1,70 @@
+{
+ "neurostore": {
+  "base_study_id": "T6qdCuW7XPpM",
+  "version_id": "Q3mHYeGy8BtJ",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:47:07.385974+00:00"
+ },
+ "analyses": [
+  {
+   "key": "TqxUvMVHh92C",
+   "name": "Slope \u00d7 Arm interaction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      40.0,
+      12.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.64,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      20.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.42,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 38775085-TqxUvMVHh92C: Slope \u00d7 Arm interaction\n  Contrast: CBT [interaction, between-group]\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: 3dClustSim simulation using the autocorrelation function estimated with 3dFWHMx; p < 0.005; cluster extent 271; cluster-level\n  Regions: a priori fronto-temporal mask (defined by prior literature)\n  Task: Emotion Regulation Task; design: block; stimuli: Neutral or negative images from the International Affective Picture System (IAPS); Fixation cross; instructions: Look Neutral, Look Negative, or Reappraise Negative; reappraisal training used thinking about the image in more positive terms or rationalizing its content.\n  Participants: n = 45; patients; DSM-5; Structured Clinical Interview for DSM-5; Other diagnostic comorbidity was allowed; comorbid SAD was excluded.; Other diagnostic comorbidity was allowed; comorbid MDD was excluded.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding assessor blind\n  Model: full factorial analyses; terms: diagnosis-specific symptom slope; Arm; Slope \u00d7 Arm; age; ethnicity; baseline diagnosis-specific symptoms\n  Reported peaks: 2"
+  },
+  {
+   "key": "7bMPz9t2p8Gm",
+   "name": "main effect of reappraisal slope on baseline activation",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -42.0,
+      40.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.92,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 38775085-7bMPz9t2p8Gm: main effect of reappraisal slope on baseline activation\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  }
+ ]
+}

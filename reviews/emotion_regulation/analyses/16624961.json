@@ -1,0 +1,440 @@
+{
+ "pmid": "16624961",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  },
+  {
+   "table_id": "table-1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 19,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 19
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "16624961-QM4fexh4syyj",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "decrease-attend",
+   "description": "Analysis 16624961-QM4fexh4syyj: decrease-attend\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI Alpha Sim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System digital color photographs: 72 negative and 24 neutral photographs across two sets; Auditory regulation instructions; Fixation cross and tone; instructions: Increase, decrease, or attend to the picture according to the auditory instruction; rate success on a four-point scale when cued.\n  Participants: n = 17; patients; age mean 62.9, sd 0.4, min 62.0, max 64.0; 9 female, 8 male; Cognistat 80.05 ± 2.33; BDI 3.09 ± 4.11; STAI 31.41 ± 7.43. Psychiatric interviews were not conducted.\n  Medical condition: Intact cognitive performance relative to norms for healthy individuals ages 60–64 years; Normal-range depressive and anxious symptomatology on questionnaire measures\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; Single-subject general linear models using full deconvolution; terms: left amygdala decrease-attend signal difference; condition; normative ratings of unpleasantness; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      5.0,
+      37.0,
+      -12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -5.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -23.0,
+      43.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.79
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16624961-C3bKFy9xkZxz",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "inverse across-subjects correlation with the left amygdala",
+   "description": "Analysis 16624961-C3bKFy9xkZxz: inverse across-subjects correlation with the left amygdala\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -23.0,
+      43.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      5.0,
+      37.0,
+      -12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -5.28
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16624961-W4bcSAUauxxg",
+   "table_id": "table-1",
+   "table_label": "table-1",
+   "table_caption": "",
+   "name": "Increase > attend and decrease",
+   "description": "Analysis 16624961-W4bcSAUauxxg: Increase > attend and decrease\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI Alpha Sim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System digital color photographs: 72 negative and 24 neutral photographs across two sets; Auditory regulation instructions; Fixation cross and tone; instructions: Increase, decrease, or attend to the picture according to the auditory instruction; rate success on a four-point scale when cued.\n  Participants: n = 17; patients; age mean 62.9, sd 0.4, min 62.0, max 64.0; 9 female, 8 male; Cognistat 80.05 ± 2.33; BDI 3.09 ± 4.11; STAI 31.41 ± 7.43. Psychiatric interviews were not conducted.\n  Medical condition: Intact cognitive performance relative to norms for healthy individuals ages 60–64 years; Normal-range depressive and anxious symptomatology on questionnaire measures\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise repeated-measures ANOVA; Single-subject general linear models using full deconvolution; terms: condition; normative ratings of unpleasantness; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 17 (Table table-1)",
+   "n_points": 17,
+   "points": [
+    {
+     "xyz": [
+      -5.0,
+      -47.0,
+      28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 31.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -41.0,
+      -53.0,
+      14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 30.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      41.0,
+      -61.0,
+      -12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 24.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      39.0,
+      36.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 14.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      -9.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 20.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      -51.0,
+      -12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 20.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -19.0,
+      -83.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 16.92
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      -53.0,
+      -16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 17.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      7.0,
+      -81.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 13.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      11.0,
+      -61.0,
+      -26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 19.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      11.0,
+      1.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 16.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      29.0,
+      -75.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 13.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -57.0,
+      6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 18.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -37.0,
+      -13.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 19.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      11.0,
+      22.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 18.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      39.0,
+      36.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 14.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      37.0,
+      -45.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 15.45
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16624961-nTjW72j5XeQd",
+   "table_id": "table-1",
+   "table_label": "table-1",
+   "table_caption": "",
+   "name": "Increase > attend > decrease",
+   "description": "Analysis 16624961-nTjW72j5XeQd: Increase > attend > decrease\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI Alpha Sim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System digital color photographs: 72 negative and 24 neutral photographs across two sets; Auditory regulation instructions; Fixation cross and tone; instructions: Increase, decrease, or attend to the picture according to the auditory instruction; rate success on a four-point scale when cued.\n  Participants: n = 17; patients; age mean 62.9, sd 0.4, min 62.0, max 64.0; 9 female, 8 male; Cognistat 80.05 ± 2.33; BDI 3.09 ± 4.11; STAI 31.41 ± 7.43. Psychiatric interviews were not conducted.\n  Medical condition: Intact cognitive performance relative to norms for healthy individuals ages 60–64 years; Normal-range depressive and anxious symptomatology on questionnaire measures\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise repeated-measures ANOVA; Single-subject general linear models using full deconvolution; terms: condition; normative ratings of unpleasantness; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table table-1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -3.0,
+      63.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 13.06
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16624961-EbG3ERhkHFys",
+   "table_id": "table-1",
+   "table_label": "table-1",
+   "table_caption": "",
+   "name": "Increase and decrease > attend",
+   "description": "Analysis 16624961-EbG3ERhkHFys: Increase and decrease > attend\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI Alpha Sim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System digital color photographs: 72 negative and 24 neutral photographs across two sets; Auditory regulation instructions; Fixation cross and tone; instructions: Increase, decrease, or attend to the picture according to the auditory instruction; rate success on a four-point scale when cued.\n  Participants: n = 17; patients; age mean 62.9, sd 0.4, min 62.0, max 64.0; 9 female, 8 male; Cognistat 80.05 ± 2.33; BDI 3.09 ± 4.11; STAI 31.41 ± 7.43. Psychiatric interviews were not conducted.\n  Medical condition: Intact cognitive performance relative to norms for healthy individuals ages 60–64 years; Normal-range depressive and anxious symptomatology on questionnaire measures\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise repeated-measures ANOVA; Single-subject general linear models using full deconvolution; terms: condition; normative ratings of unpleasantness; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table table-1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -3.0,
+      -7.0,
+      58.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 14.41
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "1a493b3f379f676b",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/16624961.analyses.json",
+  "sha256": "daf98f318602cc3a"
+ }
+}

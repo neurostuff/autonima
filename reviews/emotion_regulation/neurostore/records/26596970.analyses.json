@@ -1,0 +1,274 @@
+{
+ "neurostore": {
+  "base_study_id": "Qyg6fTBgQMWN",
+  "version_id": "tDGpcG6AixMd",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:03:37.346864+00:00"
+ },
+ "analyses": [
+  {
+   "key": "AXaeXbAbcMXD",
+   "name": "reappraise > look-negative",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -8.0,
+      10.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 26596970-AXaeXbAbcMXD: reappraise > look-negative\n  Contrast: reappraise > look-negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; FDR-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 64 negative and 32 neutral pictures containing complex imagery of people, selected from IAPS, the Empathy Picture System database, and online sources; instructions: Look at images without altering affect, or reduce negative affect using reappraisal; rate how bad you feel after each block.\n  Participants: n = 78; healthy participants; age mean 19.91, sd 2.78, min 15.0, max 25.0; 44 female, 0 male; SCID-non patient version\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t tests; first-level time-series analysis; terms: task condition\n  Coordinate space: International Consortium for Brain Mapping template\n  Reported peaks: 1"
+  },
+  {
+   "key": "mqbqkQaY4PVy",
+   "name": "look-negative > reappraise",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -36.0,
+      -68.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.32,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 26596970-mqbqkQaY4PVy: look-negative > reappraise\n  Contrast: look-negative > reappraise [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions right amygdala; target regions left fusiform gyrus; left dorsolateral prefrontal cortex (dlPFC)\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FDR small-volume correction; FDR-corrected p < 0.05; voxel-level\n  Regions: right amygdala; left fusiform gyrus; left dorsolateral prefrontal cortex (dlPFC) (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: 64 negative and 32 neutral pictures containing complex imagery of people, selected from IAPS, the Empathy Picture System database, and online sources; instructions: Look at images without altering affect, or reduce negative affect using reappraisal; rate how bad you feel after each block.\n  Participants: n = 78; healthy participants; age mean 19.91, sd 2.78, min 15.0, max 25.0; 44 female, 0 male; SCID-non patient version\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: psychophysiological interactions (PPI) analysis; terms: PPI task condition\n  Coordinate space: International Consortium for Brain Mapping template\n  Reported peaks: 1"
+  },
+  {
+   "key": "xLFRoUNsmJkJ",
+   "name": "amygdala-fusiform decoupling during reappraisal, modulated by age",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -46.0,
+      -76.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.07,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 26596970-xLFRoUNsmJkJ: amygdala-fusiform decoupling during reappraisal, modulated by age\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "RDTy3QkNPAdT",
+   "name": "Reap > Look Neg",
+   "description": null,
+   "table_id": "table-i",
+   "points": [
+    {
+     "coordinates": [
+      -48.0,
+      -52.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.69,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      -88.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.33,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      -78.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.04,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      -72.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.81,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      -86.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.61,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -74.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.53,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      -70.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.77,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      52.0,
+      -12.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.63,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      -10.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.6,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      20.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.43,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      -70.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.57,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -68.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.54,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 26596970-RDTy3QkNPAdT: Reap > Look Neg\n  No features were extracted for this analysis.\n  Reported peaks: 12 (Table table-i)"
+  },
+  {
+   "key": "MGisAjP5MA7s",
+   "name": "Look Neg > Reap",
+   "description": null,
+   "table_id": "table-i",
+   "points": [
+    {
+     "coordinates": [
+      14.0,
+      -2.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.67,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 26596970-MGisAjP5MA7s: Look Neg > Reap\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table table-i)"
+  }
+ ]
+}

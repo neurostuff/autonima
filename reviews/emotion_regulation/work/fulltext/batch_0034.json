@@ -1,0 +1,137 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0034",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0034.out.jsonl",
+ "items": [
+  {
+   "pmid": "21998031",
+   "title": "Intentional social distance regulation alters affective responses towards victims of violence: an FMRI study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/21998031/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/21998031/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "21998031-7wqjzYJHzH9T",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "victim–offender scenes > neutral scenes",
+     "description": "Analysis 21998031-7wqjzYJHzH9T: victim–offender scenes > neutral scenes\n  Contrast: negative; pre-regulation viewing of victim–offender scenes > neutral; pre-regulation viewing of neutral scenes [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Three sets of 12 violent victim–offender pictures and one set of 12 neutral pictures from the International Affective Picture System and the internet; Disengage, view, and engage instruction words; Red fixation cross-hair; 50 ms white-noise startle probe; instructions: Disengage, view, or engage according to the instruction; always view scen...\n  Participants: n = 24; healthy participants; age mean 24.1, min 18.0, max 33.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: one-sample T-test; general linear model; terms: pre-regulation viewing; regulation condition; instruction presentation; viewing of neutral scenes; rating phase; startle probe\n  Coordinate space: MNI\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "21998031-JpVVSdahV74Z",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "linear modulation by social distance modulation",
+     "description": "Analysis 21998031-JpVVSdahV74Z: linear modulation by social distance modulation\n  Contrast: engage > view; disengage [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Three sets of 12 violent victim–offender pictures and one set of 12 neutral pictures from the International Affective Picture System and the internet; Disengage, view, and engage instruction words; Red fixation cross-hair; 50 ms white-noise startle probe; instructions: Disengage, view, or engage according to the instruction; always view scen...\n  Participants: n = 24; healthy participants; age mean 24.1, min 18.0, max 33.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: one-way repeated measures ANOVA; general linear model; terms: pre-regulation viewing; regulation condition; instruction presentation; viewing of neutral scenes; rating phase; startle probe\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21998031-f38WDv9BASx8",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "linear increase of activity with increasing disengagement",
+     "description": "Analysis 21998031-f38WDv9BASx8: linear increase of activity with increasing disengagement\n  Contrast: disengage > view; engage [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Three sets of 12 violent victim–offender pictures and one set of 12 neutral pictures from the International Affective Picture System and the internet; Disengage, view, and engage instruction words; Red fixation cross-hair; 50 ms white-noise startle probe; instructions: Disengage, view, or engage according to the instruction; always view scen...\n  Participants: n = 24; healthy participants; age mean 24.1, min 18.0, max 33.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: one-way repeated measures ANOVA; general linear model; terms: pre-regulation viewing; regulation condition; instruction presentation; viewing of neutral scenes; rating phase; startle probe\n  Coordinate space: MNI\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "21998031-AENQYwMxfQKz",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with self-reported success",
+     "description": "Analysis 21998031-AENQYwMxfQKz: positive correlation with self-reported success\n  Contrast: engage > view [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Three sets of 12 violent victim–offender pictures and one set of 12 neutral pictures from the International Affective Picture System and the internet; Disengage, view, and engage instruction words; Red fixation cross-hair; 50 ms white-noise startle probe; instructions: Disengage, view, or engage according to the instruction; always view scen...\n  Participants: n = 24; healthy participants; age mean 24.1, min 18.0, max 33.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects regression; general linear model; terms: average success rating during engagement; pre-regulation viewing; regulation condition; instruction presentation; viewing of neutral scenes; rating phase (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    }
+   ]
+  },
+  {
+   "pmid": "22015853",
+   "title": "Don't look back in anger: neural correlates of reappraisal, analytical rumination, and angry rumination during recall of an anger-inducing autobiographical memory.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/22015853/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/22015853/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "22015853-gM4be4CtPPjw",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Results from conjunction analysis showing regions commonly active during reappraisal, analytical rumination, and angry rumination in comparison to baseline.",
+     "description": "Analysis 22015853-gM4be4CtPPjw: Results from conjunction analysis showing regions commonly active during reappraisal, analytical rumination, and angry rumination in comparison to baseline.\n  Contrast: reappraisal; analytical rumination; angry rumination > relaxation baseline [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo simulation; p < 0.01; cluster extent 25; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Written instructions and six randomized guiding statements per condition; Green circle and the word relax; instructions: Recall the anger-inducing memory selected at the initial session and think about it from the perspective specified by each condition's instructions and guiding statements.\n  Participants: n = 21; healthy participants; age mean 21.0, sd 3.19; 11 female, 10 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random effects general linear model (GLM) group analyses; terms: task condition\n  Coordinate space: Talairach\n  Reported peaks: 17 (Table t0005)",
+     "n_points": 17
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "21998031": "757c920be63a2957",
+  "22015853": "a50db6d121f9c715"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0034.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "21998031": "a855382f71fd6d2c",
+  "22015853": "9536090d6c287978"
+ }
+}

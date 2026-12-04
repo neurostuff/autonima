@@ -1,0 +1,407 @@
+{
+ "pmid": "28501740",
+ "tables": [
+  {
+   "table_id": "t0010",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 23,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 23
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "28501740-4mdDRPYcYEus",
+   "table_id": "t0010",
+   "table_label": "t0010",
+   "table_caption": "",
+   "name": "Main effect of Group",
+   "description": "Analysis 28501740-4mdDRPYcYEus: Main effect of Group\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim simulation-based cluster correction; p < 0.001; cluster extent 60; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 64 negative and 32 neutral images from the International Affective Picture System (IAPS); White fixation cross on a black background; instructions: Reappraise negative affect using a cognitive strategy, attend to the emotional state elicited by negative images, or view neutral images. Rate how negative you feel after each block on a five-point scale...\n  Participants: n = 60; patients and healthy participants; age mean 27.2; 25.43, sd 7.57; 10.02; 41 female, 0 male; DSM-IV; Structured Clinical Interview for the DSM-IV (SCID-IV); Comorbidities: social anxiety disorder n=13, major depressive disorder n=6, panic disorder n=3, specific phobia n=3, PTSD n=2, OCD n=2. HAM-A 14.70 (7.24); HAM-D 10.63 (3.59); PSWQ 66.73 (7.16).; HAM-A 0.87 (1.53); HAM-D 0.73 (1.20); PS...\n  Medical condition: primary: generalized anxiety disorder; social phobia; Social Phobia; major depressive disorder; Depressive Disorder; panic disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (Group: HC, GAD) × 2 (Condition: emotional reactivity, emotion regulation) mixed measures ANOVA; general linear model; terms: Group; Condition; motion realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 10 (Table t0010)",
+   "n_points": 10,
+   "points": [
+    {
+     "xyz": [
+      -50.0,
+      6.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      16.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      -64.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      52.0,
+      24.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      26.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      30.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -60.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      52.0,
+      2.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      -62.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -20.0,
+      -78.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.49
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "28501740-Fb8KgNmet3bV",
+   "table_id": "t0010",
+   "table_label": "t0010",
+   "table_caption": "",
+   "name": "Main effect of Condition",
+   "description": "Analysis 28501740-Fb8KgNmet3bV: Main effect of Condition\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim simulation-based cluster correction; p < 0.001; cluster extent 60; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 64 negative and 32 neutral images from the International Affective Picture System (IAPS); White fixation cross on a black background; instructions: Reappraise negative affect using a cognitive strategy, attend to the emotional state elicited by negative images, or view neutral images. Rate how negative you feel after each block on a five-point scale...\n  Participants: n = 60; patients and healthy participants; age mean 27.2; 25.43, sd 7.57; 10.02; 41 female, 0 male; DSM-IV; Structured Clinical Interview for the DSM-IV (SCID-IV); Comorbidities: social anxiety disorder n=13, major depressive disorder n=6, panic disorder n=3, specific phobia n=3, PTSD n=2, OCD n=2. HAM-A 14.70 (7.24); HAM-D 10.63 (3.59); PSWQ 66.73 (7.16).; HAM-A 0.87 (1.53); HAM-D 0.73 (1.20); PS...\n  Medical condition: primary: generalized anxiety disorder; social phobia; Social Phobia; major depressive disorder; Depressive Disorder; panic disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (Group: HC, GAD) × 2 (Condition: emotional reactivity, emotion regulation) mixed measures ANOVA; general linear model; terms: Group; Condition; motion realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t0010)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      30.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      -76.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      -6.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -4.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      0.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -58.0,
+      -40.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -56.0,
+      -38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -46.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.5
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "28501740-TjohMboD73UU",
+   "table_id": "t0010",
+   "table_label": "t0010",
+   "table_caption": "",
+   "name": "Group × Condition Interaction",
+   "description": "Analysis 28501740-TjohMboD73UU: Group × Condition Interaction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim simulation-based cluster correction; p < 0.001; cluster extent 60; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 64 negative and 32 neutral images from the International Affective Picture System (IAPS); White fixation cross on a black background; instructions: Reappraise negative affect using a cognitive strategy, attend to the emotional state elicited by negative images, or view neutral images. Rate how negative you feel after each block on a five-point scale...\n  Participants: n = 60; patients and healthy participants; age mean 27.2; 25.43, sd 7.57; 10.02; 41 female, 0 male; DSM-IV; Structured Clinical Interview for the DSM-IV (SCID-IV); Comorbidities: social anxiety disorder n=13, major depressive disorder n=6, panic disorder n=3, specific phobia n=3, PTSD n=2, OCD n=2. HAM-A 14.70 (7.24); HAM-D 10.63 (3.59); PSWQ 66.73 (7.16).; HAM-A 0.87 (1.53); HAM-D 0.73 (1.20); PS...\n  Medical condition: primary: generalized anxiety disorder; social phobia; Social Phobia; major depressive disorder; Depressive Disorder; panic disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (Group: HC, GAD) × 2 (Condition: emotional reactivity, emotion regulation) mixed measures ANOVA; general linear model; terms: Group; Condition; motion realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t0010)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -26.0,
+      -4.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      -86.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -20.0,
+      34.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      14.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -20.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.64
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "0d7f20ca594412a3",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/28501740.analyses.json",
+  "sha256": "474ed7807201a6d4"
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "pmid": "21373973",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "table-3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "21373973-4jU4MawmsmWk",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "positive correlation with interindividual brooding scores: happy/no-go > sad/no-go",
+   "description": "Analysis 21373973-4jU4MawmsmWk: positive correlation with interindividual brooding scores: happy/no-go > sad/no-go\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      39.0,
+      35.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21373973-EtYWRr76MNyY",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "negative correlation with behavioral difference in accuracy in inhibiting-negative-inhibiting-positive information",
+   "description": "Analysis 21373973-EtYWRr76MNyY: negative correlation with behavioral difference in accuracy in inhibiting-negative-inhibiting-positive information\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      42.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21373973-ZP8XGBN2dJG5",
+   "table_id": "table-3",
+   "table_label": "table-3",
+   "table_caption": "",
+   "name": "correct no-go > null event",
+   "description": "Analysis 21373973-ZP8XGBN2dJG5: correct no-go > null event\n  Contrast: correct no-go; happy/no-go; sad/no-go > null event; null events [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE\n  Task: Go/No-Go Task; design: event related; stimuli: 45 faces (25 female and 20 male actors) from the Karolinska Directed Emotional Faces data set (KDEF), each shown with happy and sad expressions, matched on arousal; Blank screens; instructions: Look continuously at the center of the screen and press a button with the right thumb as quickly and accurately as possible for the facial expression that appe...\n  Participants: n = 34; healthy participants; age mean 21.56, sd 2.35; 25 female, 9 male; BDI-II mean 5.53, SD 3.95; range 0–14.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analysis; general linear model; terms: go blocks; no-go events; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 8 (Table table-3)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      -60.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 7.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      18.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 7.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      14.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 7.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      21.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 7.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -11.0,
+      -18.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      11.0,
+      67.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -42.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -14.0,
+      4.0,
+      7.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.29
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "755074ada08b9055",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/21373973.analyses.json",
+  "sha256": "2330ff290dec9510"
+ }
+}

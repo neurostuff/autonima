@@ -1,0 +1,100 @@
+{
+ "neurostore": {
+  "base_study_id": "4j4eEJzt3bBy",
+  "version_id": "fYcbvX9c2ovr",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:35:09.014958+00:00"
+ },
+ "analyses": [
+  {
+   "key": "5gaCGSzcHyrH",
+   "name": "repeated-reappraise negative > repeated-look negative",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      27.0,
+      -9.0,
+      -27.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 26231911-5gaCGSzcHyrH: repeated-reappraise negative > repeated-look negative\n  Contrast: repeated-look negative > repeated-reappraise negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction using AlphaSim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 108 International Affective Picture System images: 90 previously presented and 18 novel negative images; instructions: Simply view the images, keeping their eyes on them the entire time; no instruction cues were presented.\n  Participants: n = 17; age mean 24.1; 12 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects general linear model; terms: trial type; six motion parameter estimates\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "iQN27LJMsrTj",
+   "name": "repeated-reappraise negative < single-reappraise negative",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      -6.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 26231911-iQN27LJMsrTj: repeated-reappraise negative < single-reappraise negative\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "Shhh5H84EzCF",
+   "name": "2 \u00d7 2 interaction: (repeated-reappraise negative - repeated-look negative) - (single-reappraise negative - single-look negative)",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      27.0,
+      -9.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 26231911-Shhh5H84EzCF: 2 \u00d7 2 interaction: (repeated-reappraise negative - repeated-look negative) - (single-reappraise negative - single-look negative)\n  Contrast: repeated-reappraise negative; single-look negative > repeated-look negative; single-reappraise negative [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction using AlphaSim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 108 International Affective Picture System images: 90 previously presented and 18 novel negative images; instructions: Simply view the images, keeping their eyes on them the entire time; no instruction cues were presented.\n  Participants: n = 17; age mean 24.1; 12 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects general linear model; terms: trial type; six motion parameter estimates\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "YJ9vmNRsimCu",
+   "name": "repeated-reappraise negative < all other negative trial types",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      30.0,
+      -3.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 26231911-YJ9vmNRsimCu: repeated-reappraise negative < all other negative trial types\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "Yha73K5Gk7Ki",
+   "name": "conjunction of long-term effects of repeated reappraisal and concurrent effects of reappraisal during active regulation",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      -9.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 26231911-Yha73K5Gk7Ki: conjunction of long-term effects of repeated reappraisal and concurrent effects of reappraisal during active regulation\n  Contrast: repeated-look negative; single-reappraise negative; single-look negative; novel negative > repeated-reappraise negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction using AlphaSim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 108 International Affective Picture System images: 90 previously presented and 18 novel negative images; 180 International Affective Picture System images; instructions: Simply view the images, keeping their eyes on them the entire time; no instruction cues were presented.; LOOK: look at and respond naturally to the image. DECREASE: reapprai...\n  Participants: n = 17; age mean 24.1; 12 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: conjunction analysis; random-effects general linear model; terms: trial type; six motion parameter estimates\n  Coordinate space: MNI\n  Reported peaks: 1"
+  }
+ ]
+}

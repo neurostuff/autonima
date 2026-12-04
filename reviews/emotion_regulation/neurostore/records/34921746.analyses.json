@@ -1,0 +1,695 @@
+{
+ "neurostore": {
+  "base_study_id": "9LSqgK3DY5HZ",
+  "version_id": "rgFCA979YMe2",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:38:46.613684+00:00"
+ },
+ "analyses": [
+  {
+   "key": "hzH6dRX4JDz5",
+   "name": "Group \u00d7 condition \u00d7 run interaction",
+   "description": null,
+   "table_id": "brb32441-tbl-0002",
+   "points": [
+    {
+     "coordinates": [
+      44.0,
+      38.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.56,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-hzH6dRX4JDz5: Group \u00d7 condition \u00d7 run interaction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 10; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: 10 personalized trauma/stressful words; 10 personalized neutral words; Two thermometers displaying PCC activation; Fixation cross; instructions: Regulate an area of the brain related to emotional experience by decreasing PCC activation; no specific regulatory strategy was provided. Focus on the word and view thermometers peripherally.\n  Participants: n = 29; patients and healthy participants; age mean 49.5; 37.73, sd 5.11; 12.86; 16 female, 13 male; DSM-5; Clinician-Administered PTSD Scale (CAPS-5); Structured Clinical Interview for DSM-5 (SCID); CAPS total 43.21 \u00b1 8.26; BDI total 32.14 \u00b1 12.55. Current MDD 9, past MDD 2; current agoraphobia 1; current panic disorder 1; current somatization disorder 3. One participant excluded for falling asle...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; agoraphobia; Phobia; panic disorder; Panic Disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: split-plot full factorial 2 (group) by 3 (condition) by 3 (NFB training run) ANOVA; First-level block model; terms: group; NFB training run; condition; other modeled events; ART nuisance regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table brb32441-tbl-0002)"
+  },
+  {
+   "key": "5GMAe4yWHUR4",
+   "name": "PTSD Reg < View",
+   "description": null,
+   "table_id": "brb32441-tbl-0003",
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      -33.0,
+      76.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.16,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      32.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.72,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      46.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.39,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      52.0,
+      10.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.49,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      -14.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.27,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -45.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.24,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      -16.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.08,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      64.0,
+      -42.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.86,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-5GMAe4yWHUR4: PTSD Reg < View\n  Contrast: View > Reg; regulate [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 10; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: 10 personalized trauma/stressful words; 10 personalized neutral words; Two thermometers displaying PCC activation; Fixation cross; instructions: Regulate an area of the brain related to emotional experience by decreasing PCC activation; no specific regulatory strategy was provided. Focus on the word and view thermometers peripherally.\n  Participants: n = 14; patients; age mean 49.5, sd 5.11; 6 female, 8 male; DSM-5; Clinician-Administered PTSD Scale (CAPS-5); Structured Clinical Interview for DSM-5 (SCID); CAPS total 43.21 \u00b1 8.26; BDI total 32.14 \u00b1 12.55. Current MDD 9, past MDD 2; current agoraphobia 1; current panic disorder 1; current somatization disorder 3. One participant excluded for falling asleep during transfer.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; agoraphobia; Phobia; panic disorder; Panic Disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: split-plot full factorial 2 (group) by 3 (condition) by 3 (NFB training run) ANOVA; First-level block model; terms: group; NFB training run; condition; other modeled events; ART nuisance regressors\n  Coordinate space: MNI\n  Reported peaks: 8 (Table brb32441-tbl-0003)"
+  },
+  {
+   "key": "oBhmwRhRknt3",
+   "name": "Healthy controls Reg < View",
+   "description": null,
+   "table_id": "brb32441-tbl-0003",
+   "points": [
+    {
+     "coordinates": [
+      40.0,
+      -14.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.16,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      -62.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.9,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -36.0,
+      -26.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.75,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      60.0,
+      -8.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.12,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -62.0,
+      -20.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.97,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-oBhmwRhRknt3: Healthy controls Reg < View\n  Contrast: View > Reg; regulate [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 10; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: 10 personalized trauma/stressful words; 10 personalized neutral words; Two thermometers displaying PCC activation; Fixation cross; instructions: Regulate an area of the brain related to emotional experience by decreasing PCC activation; no specific regulatory strategy was provided. Focus on the word and view thermometers peripherally.\n  Participants: n = 15; healthy participants; age mean 37.73, sd 12.86; 10 female, 5 male; CAPS total 0 \u00b1 0; BDI total 1.2 \u00b1 2.46; no current or past MDD, agoraphobia, panic disorder, or somatization disorder.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: split-plot full factorial 2 (group) by 3 (condition) by 3 (NFB training run) ANOVA; First-level block model; terms: group; NFB training run; condition; other modeled events; ART nuisance regressors\n  Coordinate space: MNI\n  Reported peaks: 5 (Table brb32441-tbl-0003)"
+  },
+  {
+   "key": "JqERNFBRRguG",
+   "name": "Healthy controls Reg > View",
+   "description": null,
+   "table_id": "brb32441-tbl-0003",
+   "points": [
+    {
+     "coordinates": [
+      32.0,
+      34.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.09,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-JqERNFBRRguG: Healthy controls Reg > View\n  Contrast: Reg; regulate > View [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 10; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: 10 personalized trauma/stressful words; 10 personalized neutral words; Two thermometers displaying PCC activation; Fixation cross; instructions: Regulate an area of the brain related to emotional experience by decreasing PCC activation; no specific regulatory strategy was provided. Focus on the word and view thermometers peripherally.\n  Participants: n = 15; healthy participants; age mean 37.73, sd 12.86; 10 female, 5 male; CAPS total 0 \u00b1 0; BDI total 1.2 \u00b1 2.46; no current or past MDD, agoraphobia, panic disorder, or somatization disorder.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: split-plot full factorial 2 (group) by 3 (condition) by 3 (NFB training run) ANOVA; First-level block model; terms: group; NFB training run; condition; other modeled events; ART nuisance regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table brb32441-tbl-0003)"
+  },
+  {
+   "key": "AqckxHXMzpCr",
+   "name": "Healthy controls > PTSD Reg > View",
+   "description": null,
+   "table_id": "brb32441-tbl-0003",
+   "points": [
+    {
+     "coordinates": [
+      32.0,
+      52.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.26,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-AqckxHXMzpCr: Healthy controls > PTSD Reg > View\n  Contrast: Healthy controls; Reg; regulate (healthy participants) > PTSD; View (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.001; cluster extent 10; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: 10 personalized trauma/stressful words; 10 personalized neutral words; Two thermometers displaying PCC activation; Fixation cross; instructions: Regulate an area of the brain related to emotional experience by decreasing PCC activation; no specific regulatory strategy was provided. Focus on the word and view thermometers peripherally.\n  Participants: n = 29; patients and healthy participants; age mean 49.5; 37.73, sd 5.11; 12.86; 16 female, 13 male; DSM-5; Clinician-Administered PTSD Scale (CAPS-5); Structured Clinical Interview for DSM-5 (SCID); CAPS total 43.21 \u00b1 8.26; BDI total 32.14 \u00b1 12.55. Current MDD 9, past MDD 2; current agoraphobia 1; current panic disorder 1; current somatization disorder 3. One participant excluded for falling asle...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; agoraphobia; Phobia; panic disorder; Panic Disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: split-plot full factorial 2 (group) by 3 (condition) by 3 (NFB training run) ANOVA; First-level block model; terms: group; NFB training run; condition; other modeled events; ART nuisance regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table brb32441-tbl-0003)"
+  },
+  {
+   "key": "KXYtaxzpnsb7",
+   "name": "Healthy controls Reg < View",
+   "description": null,
+   "table_id": "brb32441-tbl-0004",
+   "points": [
+    {
+     "coordinates": [
+      -8.0,
+      -60.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.67,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      -18.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.21,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-KXYtaxzpnsb7: Healthy controls Reg < View\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table brb32441-tbl-0004)"
+  },
+  {
+   "key": "3DpwGu3mBxK5",
+   "name": "PTSD severity scores (CAPS total) \u2014 View > Reg \u2014 Positive",
+   "description": null,
+   "table_id": "brb32441-tbl-0005",
+   "points": [
+    {
+     "coordinates": [
+      -36.0,
+      14.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.44,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -56.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.9,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-3DpwGu3mBxK5: PTSD severity scores (CAPS total) \u2014 View > Reg \u2014 Positive\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table brb32441-tbl-0005)"
+  },
+  {
+   "key": "noaba5oAcaV3",
+   "name": "PTSD severity scores (CAPS total) \u2014 Reg > View \u2014 Negative",
+   "description": null,
+   "table_id": "brb32441-tbl-0005",
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      44.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.11,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-noaba5oAcaV3: PTSD severity scores (CAPS total) \u2014 Reg > View \u2014 Negative\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table brb32441-tbl-0005)"
+  },
+  {
+   "key": "AYGWsJtNrEbu",
+   "name": "Intrusion symptoms (CAPS Cluster B) \u2014 View > Reg \u2014 Positive",
+   "description": null,
+   "table_id": "brb32441-tbl-0005",
+   "points": [
+    {
+     "coordinates": [
+      34.0,
+      -50.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.77,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-AYGWsJtNrEbu: Intrusion symptoms (CAPS Cluster B) \u2014 View > Reg \u2014 Positive\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table brb32441-tbl-0005)"
+  },
+  {
+   "key": "ZgsAYsW4Mzox",
+   "name": "Intrusion symptoms (CAPS Cluster B) \u2014 Reg > View \u2014 Negative",
+   "description": null,
+   "table_id": "brb32441-tbl-0005",
+   "points": [
+    {
+     "coordinates": [
+      36.0,
+      44.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.38,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-ZgsAYsW4Mzox: Intrusion symptoms (CAPS Cluster B) \u2014 Reg > View \u2014 Negative\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table brb32441-tbl-0005)"
+  },
+  {
+   "key": "EZMJeDUxNgib",
+   "name": "Negative alterations in cognitions and mood (CAPS Cluster D) \u2014 View > Reg \u2014 Positive",
+   "description": null,
+   "table_id": "brb32441-tbl-0005",
+   "points": [
+    {
+     "coordinates": [
+      -34.0,
+      14.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.76,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -52.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.17,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-EZMJeDUxNgib: Negative alterations in cognitions and mood (CAPS Cluster D) \u2014 View > Reg \u2014 Positive\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table brb32441-tbl-0005)"
+  },
+  {
+   "key": "rCWWspbQNZJF",
+   "name": "Negative alterations in cognitions and mood (CAPS Cluster D) \u2014 Reg > View \u2014 Negative",
+   "description": null,
+   "table_id": "brb32441-tbl-0005",
+   "points": [
+    {
+     "coordinates": [
+      36.0,
+      44.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.33,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-rCWWspbQNZJF: Negative alterations in cognitions and mood (CAPS Cluster D) \u2014 Reg > View \u2014 Negative\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table brb32441-tbl-0005)"
+  },
+  {
+   "key": "grJSpzSdJwPp",
+   "name": "Arousal and reactivity symptoms (CAPS Cluster E) \u2014 View > Reg \u2014 Positive",
+   "description": null,
+   "table_id": "brb32441-tbl-0005",
+   "points": [
+    {
+     "coordinates": [
+      -36.0,
+      14.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.94,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      18.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.19,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-grJSpzSdJwPp: Arousal and reactivity symptoms (CAPS Cluster E) \u2014 View > Reg \u2014 Positive\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table brb32441-tbl-0005)"
+  },
+  {
+   "key": "vuABdHz3wcz9",
+   "name": "Arousal and reactivity symptoms (CAPS Cluster E) \u2014 Reg > View \u2014 Negative",
+   "description": null,
+   "table_id": "brb32441-tbl-0005",
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      44.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.54,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-vuABdHz3wcz9: Arousal and reactivity symptoms (CAPS Cluster E) \u2014 Reg > View \u2014 Negative\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table brb32441-tbl-0005)"
+  },
+  {
+   "key": "hV6HE4zFmJDe",
+   "name": "Difficulty in emotion regulation (DERS total) \u2014 View > Reg \u2014 Positive",
+   "description": null,
+   "table_id": "brb32441-tbl-0005",
+   "points": [
+    {
+     "coordinates": [
+      36.0,
+      20.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.64,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-hV6HE4zFmJDe: Difficulty in emotion regulation (DERS total) \u2014 View > Reg \u2014 Positive\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table brb32441-tbl-0005)"
+  },
+  {
+   "key": "YQFb8cK6eUSd",
+   "name": "Difficulty in emotion regulation (DERS total) \u2014 Reg > View \u2014 Negative",
+   "description": null,
+   "table_id": "brb32441-tbl-0005",
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      44.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.17,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-YQFb8cK6eUSd: Difficulty in emotion regulation (DERS total) \u2014 Reg > View \u2014 Negative\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table brb32441-tbl-0005)"
+  },
+  {
+   "key": "iDJrEf2dbNX9",
+   "name": "View > Neutral",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      -40.0,
+      26.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.91,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -76.0,
+      -38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.18,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      -48.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.05,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -76.0,
+      -36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.95,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      48.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.89,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -46.0,
+      -68.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.63,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -36.0,
+      -60.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.62,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34921746-iDJrEf2dbNX9: View > Neutral\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-002)"
+  }
+ ]
+}

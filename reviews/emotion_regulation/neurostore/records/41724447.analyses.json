@@ -1,0 +1,112 @@
+{
+ "neurostore": {
+  "base_study_id": "2pnDM46gFNMv",
+  "version_id": "tHGmDTqysTFo",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:18:19.336353+00:00"
+ },
+ "analyses": [
+  {
+   "key": "YmBBCjcA5iFZ",
+   "name": "Enhanced Activity (BD > HC)",
+   "description": null,
+   "table_id": "tbl0015",
+   "points": [
+    {
+     "coordinates": [
+      12.0,
+      -54.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.283,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      56.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.186,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 41724447-YmBBCjcA5iFZ: Enhanced Activity (BD > HC)\n  Contrast: BD; sad-Go (patients) > HC; happy-Go (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Task: Go/No-Go Task; design: block; stimuli: Images from the classic expression collection [23]; instructions: Press a key when a target face appears and withhold the response when a non-target face appears.\n  Participants: n = 61; patients and healthy participants; 33 female, 28 male; DSM-5; Kiddie Schedule for Affective Disorders and Schizophrenia Present and Lifetime Version (K-SADS-PL); BP-I/BP-II: 28/15; onset age median 14 years (13, 15). Mood-state subgroup analysis was not possible.\n  Medical condition: primary: bipolar disorder; Bipolar Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: general linear model with age and gender as covariates; general linear model; terms: group; age; gender; task conditions; Head motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0015)"
+  },
+  {
+   "key": "fpvGpRM6NCxY",
+   "name": "Reduced Activity (BD < HC)",
+   "description": null,
+   "table_id": "tbl0015",
+   "points": [
+    {
+     "coordinates": [
+      64.0,
+      -40.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.472,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      -58.0,
+      -34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.57,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -20.0,
+      -82.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.091,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      2.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.191,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 41724447-fpvGpRM6NCxY: Reduced Activity (BD < HC)\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table tbl0015)"
+  }
+ ]
+}

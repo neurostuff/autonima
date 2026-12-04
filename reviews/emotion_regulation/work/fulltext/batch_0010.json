@@ -1,0 +1,182 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0010",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0010.out.jsonl",
+ "items": [
+  {
+   "pmid": "17493834",
+   "title": "Gaze fixations predict brain activation during the voluntary regulation of picture-induced negative affect.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/17493834/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/17493834/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "17493834-9yFJxeN5ZNSi",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "increase>attend>decrease",
+     "description": "Analysis 17493834-9yFJxeN5ZNSi: increase>attend>decrease\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI AlphaSim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) digital color pictures: 72 negative and 24 neutral photos per set; Auditory enhance, attend, suppress and relax instructions; Fixation cross and tone; instructions: Increase or decrease emotional responses to negative pictures, or attend without changing affect. Watch the pictures throughout, avo...\n  Participants: n = 29; age min 61.0, max 65.0; 18 female, 0 male\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: voxelwise one-way mixed-effect ANOVAs; single-subject GLMs; terms: instruction; motion\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table tbl1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "17493834-miLqVrhAycek",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "increase>decrease> attend",
+     "description": "Analysis 17493834-miLqVrhAycek: increase>decrease> attend\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI AlphaSim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) digital color pictures: 72 negative and 24 neutral photos per set; Auditory enhance, attend, suppress and relax instructions; Fixation cross and tone; instructions: Increase or decrease emotional responses to negative pictures, or attend without changing affect. Watch the pictures throughout, avo...\n  Participants: n = 29; age min 61.0, max 65.0; 18 female, 0 male\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: voxelwise one-way mixed-effect ANOVAs; single-subject GLMs; terms: instruction; motion\n  Coordinate space: Talairach\n  Reported peaks: 17 (Table tbl1)",
+     "n_points": 17
+    },
+    {
+     "analysis_id": "17493834-NyRVKhKrpM4y",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "increase>decrease=attend",
+     "description": "Analysis 17493834-NyRVKhKrpM4y: increase>decrease=attend\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI AlphaSim; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) digital color pictures: 72 negative and 24 neutral photos per set; Auditory enhance, attend, suppress and relax instructions; Fixation cross and tone; instructions: Increase or decrease emotional responses to negative pictures, or attend without changing affect. Watch the pictures throughout, avo...\n  Participants: n = 29; age min 61.0, max 65.0; 18 female, 0 male\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: voxelwise one-way mixed-effect ANOVAs; single-subject GLMs; terms: instruction; motion\n  Coordinate space: Talairach\n  Reported peaks: 9 (Table tbl1)",
+     "n_points": 9
+    }
+   ]
+  },
+  {
+   "pmid": "17588776",
+   "title": "Modulation of anticipatory emotion and perception processing by cognitive control.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/17588776/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/17588776/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "17588776-8qgXJQkbvN5v",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "(a) Expectation negative>neutral, rfx p<0.005",
+     "description": "Analysis 17588776-8qgXJQkbvN5v: (a) Expectation negative>neutral, rfx p<0.005\n  Contrast: negative; negative expectation > neutral; neutral expectation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 135; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Smiling ∪, non-smiling ∩, neutral – and unknown ∣ cues; International Affective Picture System (IAPS) pictures of pleasant, unpleasant and neutral content; instructions: Basic group: expect emotional stimuli, be aware of their indicated valence and look at the following picture. Cognitive control group: repeatedly evaluate the realistic cont...\n  Participants: n = 14; healthy participants; age mean 28.9, min 21.0, max 37.0; 9 female, 5 male; Subthreshold ratings of depressiveness, anxiety, neuroticism and extraversion.\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel\n  Model: second level random effects analyses; general linear model; terms: condition\n  Coordinate space: Talairach\n  Reported peaks: 11 (Table tbl2)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "17588776-f7UKRFT3a6tf",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "(b) Expectation unknown>neutral, rfx p<0.005",
+     "description": "Analysis 17588776-f7UKRFT3a6tf: (b) Expectation unknown>neutral, rfx p<0.005\n  Contrast: unknown; unknown expectation > neutral; neutral expectation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 135; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Smiling ∪, non-smiling ∩, neutral – and unknown ∣ cues; International Affective Picture System (IAPS) pictures of pleasant, unpleasant and neutral content; instructions: Basic group: expect emotional stimuli, be aware of their indicated valence and look at the following picture. Cognitive control group: repeatedly evaluate the realistic cont...\n  Participants: n = 14; healthy participants; age mean 28.9, min 21.0, max 37.0; 9 female, 5 male; Subthreshold ratings of depressiveness, anxiety, neuroticism and extraversion.\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel\n  Model: second level random effects analyses; general linear model; terms: condition\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table tbl2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "17588776-mSaTGDAW3jkJ",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "(c) Expectation positive>neutral, rfx p<0.005",
+     "description": "Analysis 17588776-mSaTGDAW3jkJ: (c) Expectation positive>neutral, rfx p<0.005\n  Contrast: positive; pleasant expectation > neutral; neutral expectation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 135; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Smiling ∪, non-smiling ∩, neutral – and unknown ∣ cues; International Affective Picture System (IAPS) pictures of pleasant, unpleasant and neutral content; instructions: Basic group: expect emotional stimuli, be aware of their indicated valence and look at the following picture. Cognitive control group: repeatedly evaluate the realistic cont...\n  Participants: n = 14; healthy participants; age mean 28.9, min 21.0, max 37.0; 9 female, 5 male; Subthreshold ratings of depressiveness, anxiety, neuroticism and extraversion.\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel\n  Model: second level random effects analyses; general linear model; terms: condition\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table tbl2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "17588776-b5UJkZJtGPH5",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "(a) Control>no-control/expectation negative>neutral",
+     "description": "Analysis 17588776-b5UJkZJtGPH5: (a) Control>no-control/expectation negative>neutral\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table tbl3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "17588776-CxB6LmiSuFSF",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "(a) Control>no-control/expectation negative>neutral (inverse)",
+     "description": "Analysis 17588776-CxB6LmiSuFSF: (a) Control>no-control/expectation negative>neutral (inverse)\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table tbl3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "17588776-uJWP2kW82ZBg",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "(b) Control>no-control/expectation unknown>neutral",
+     "description": "Analysis 17588776-uJWP2kW82ZBg: (b) Control>no-control/expectation unknown>neutral\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table tbl3)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "17588776-JNSxNePDjGsW",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "(c) Control>no-control/expectation positive>neutral",
+     "description": "Analysis 17588776-JNSxNePDjGsW: (c) Control>no-control/expectation positive>neutral\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table tbl3)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "17493834": "5d6debd13a68e00f",
+  "17588776": "6bab2dc0776af07b"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0010.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "17493834": "b4e0e51502e18aa6",
+  "17588776": "ee615a201993c677"
+ }
+}

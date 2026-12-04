@@ -1,0 +1,60 @@
+{
+ "pmid": "24603024",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "24603024-eg6tVesmxYqh",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "positive correlation with stimulus intensity during reappraisal",
+   "description": "Analysis 24603024-eg6tVesmxYqh: positive correlation with stimulus intensity during reappraisal\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 20; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Neutral images; Negative images classified as high- or low-intensity emotional responses; Instructional cues; Fixation cross; Negative affect rating screen; instructions: On reappraisal trials, re-interpret the possible antecedents, outcomes and/or reality of the events so that the emotional response is decreased. Do not look away or distrac...\n  Participants: n = 30; age mean 21.97; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: follow-up parametric analysis; First-level GLM; terms: mean ratings of emotional intensity; trial type; trial portion\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -36.0,
+      37.0,
+      17.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      -53.0,
+      59.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "adc9878436586fc2",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/24603024.analyses.json",
+  "sha256": "7552fbcb7063e697"
+ }
+}

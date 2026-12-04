@@ -1,0 +1,96 @@
+{
+ "pmid": "42676679",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "42676679-jWeH5msYcPwN",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "time × condition effect",
+   "description": "Analysis 42676679-jWeH5msYcPwN: time × condition effect\n  Contrast: omnibus, between-group\n  Result: contrast\n  Thresholding: FWE; cluster-level\n  Task: Emotion Regulation Task; stimuli: Negative and positive images; instructions: Regulate or attend to negative and positive images.\n  Participants: patients; age mean 36.364; 35.44, sd 9.892; 12.49, min 21.0; 18.0, max 55.0; 36 female, 11 male; DSM-IV; At least two MDEs in the past five years; remission 2–24 months. Mean lifetime MDEs 6.727 (SD 9.696). No recurrence at T1.; At least two MDEs in the past five years; remission 2–24 months. Mean lifetime MDEs 6.200 (SD 9.657). Four participants experienced recurrence at T1.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding open label\n  Model: linear mixed effects model; terms: condition; time; valence\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      3.0,
+      44.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 16.78
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "42676679-G8hXmbTgoqFt",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "time × condition interaction during upregulation of positive emotions (vs. attending)",
+   "description": "Analysis 42676679-G8hXmbTgoqFt: time × condition interaction during upregulation of positive emotions (vs. attending)\n  Contrast: omnibus, between-group\n  Result: contrast\n  Thresholding: FWE; cluster-level\n  Task: Emotion Regulation Task; stimuli: Negative and positive images; instructions: Regulate or attend to negative and positive images.\n  Participants: patients; age mean 36.364; 35.44, sd 9.892; 12.49, min 21.0; 18.0, max 55.0; 36 female, 11 male; DSM-IV; At least two MDEs in the past five years; remission 2–24 months. Mean lifetime MDEs 6.727 (SD 9.696). No recurrence at T1.; At least two MDEs in the past five years; remission 2–24 months. Mean lifetime MDEs 6.200 (SD 9.657). Four participants experienced recurrence at T1.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding open label\n  Model: linear mixed effects model; terms: condition; time\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      23.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 19.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -1.0,
+      68.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 29.21
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "0c861f2438f55c4e",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/42676679.analyses.json",
+  "sha256": "ca2574ae569ca4b9"
+ }
+}

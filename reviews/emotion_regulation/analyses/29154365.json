@@ -1,0 +1,231 @@
+{
+ "pmid": "29154365",
+ "tables": [
+  {
+   "table_id": "2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 12,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 12
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "29154365-qTYJGte7sTZX",
+   "table_id": "2",
+   "table_label": "2",
+   "table_caption": "",
+   "name": "Group by condition interaction",
+   "description": "Analysis 29154365-qTYJGte7sTZX: Group by condition interaction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System negative and neutral images; LOOK and DECREASE cues; instructions: Respond naturally and maintain the emotional response for LOOK; decrease the emotional response via cognitive reappraisal for DECREASE. Rate how negative you feel on a five-point Likert scale.\n  Participants: n = 47; patients and healthy participants; 0 female, 47 male; DSM-5 suggested criteria; IGD clinical interview; revised version of Young's online Internet addiction test (IAT); Higher self-reported impulsivity, depression, and anxiety than controls.\n  Medical condition: Internet gaming disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: general-linear model (GLM); Subject-level models; terms: group; condition; motion parameters from realignment\n  Coordinate space: MNI\n  Reported peaks: 5 (Table 2)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      -63.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 42.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -15.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 31.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      39.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 27.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      42.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 31.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -18.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 23.39
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29154365-H2X5z3Qgbj7s",
+   "table_id": "2",
+   "table_label": "2",
+   "table_caption": "",
+   "name": "Independent components (task-relatedness)",
+   "description": "Analysis 29154365-H2X5z3Qgbj7s: Independent components (task-relatedness)\n  Contrast: omnibus, between-group\n  Result: multivariate\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System negative and neutral images; LOOK and DECREASE cues; instructions: Respond naturally and maintain the emotional response for LOOK; decrease the emotional response via cognitive reappraisal for DECREASE. Rate how negative you feel on a five-point Likert scale.\n  Participants: n = 47; patients and healthy participants; 0 female, 47 male; DSM-5 suggested criteria; IGD clinical interview; revised version of Young's online Internet addiction test (IAT); Higher self-reported impulsivity, depression, and anxiety than controls.\n  Medical condition: Internet gaming disorder\n  Measure: component loading (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Independent Component Analysis; terms: task condition\n  Coordinate space: MNI\n  Reported peaks: 7 (Table 2)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      -60.0,
+      -27.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 9.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      27.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      -39.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      60.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 9.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      48.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.47
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      6.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      9.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.0
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "94b9cc8911c02055",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/29154365.analyses.json",
+  "sha256": "73130128489cad28"
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "pmid": "41121740",
+ "tables": [
+  {
+   "table_id": "brb370895-tbl-0008",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "brb370895-tbl-0009",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "41121740-ymrsnUZrdJrP",
+   "table_id": "brb370895-tbl-0008",
+   "table_label": "brb370895-tbl-0008",
+   "table_caption": "",
+   "name": "Main effect EMOTION",
+   "description": "Analysis 41121740-ymrsnUZrdJrP: Main effect EMOTION\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; DPABI AlphaSim FWER correction; p < 0.001; cluster extent 30; cluster-level\n  Task: Eriksen Flanker Task; design: event related; stimuli: 80 Danish words translated from the Leipzig Affective Norms for German, matched for letter and syllable length; Red and green word colors; Fixation cross; instructions: Identify the ink color of the middle word while ignoring the colors of the flanker words; press the corresponding button using the index and middle fingers.\n  Participants: n = 23; patients; age mean 10.5, sd 1.3, min 8.5, max 12.5; 10 female, 0 male; Most participants were between prepubertal and midpubertal stages; two girls reached postpubertal status.\n  Medical condition: Neurotypical\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design; general linear model (GLM); terms: EMOTION; CONFLICT; task condition; six FIACH realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table brb370895-tbl-0008)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      6.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 19.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      22.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 16.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      28.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 13.74
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "41121740-D93hHMsgNmUs",
+   "table_id": "brb370895-tbl-0008",
+   "table_label": "brb370895-tbl-0008",
+   "table_caption": "",
+   "name": "Main effect CONFLICT",
+   "description": "Analysis 41121740-D93hHMsgNmUs: Main effect CONFLICT\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; DPABI AlphaSim FWER correction; p < 0.001; cluster extent 30; cluster-level\n  Task: Eriksen Flanker Task; design: event related; stimuli: 80 Danish words translated from the Leipzig Affective Norms for German, matched for letter and syllable length; Red and green word colors; Fixation cross; instructions: Identify the ink color of the middle word while ignoring the colors of the flanker words; press the corresponding button using the index and middle fingers.\n  Participants: n = 23; patients; age mean 10.5, sd 1.3, min 8.5, max 12.5; 10 female, 0 male; Most participants were between prepubertal and midpubertal stages; two girls reached postpubertal status.\n  Medical condition: Neurotypical\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design; general linear model (GLM); terms: EMOTION; CONFLICT; task condition; six FIACH realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table brb370895-tbl-0008)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      32.0,
+      -56.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 18.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -86.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 14.81
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "41121740-E923W3tnPsL7",
+   "table_id": "brb370895-tbl-0009",
+   "table_label": "brb370895-tbl-0009",
+   "table_caption": "",
+   "name": "Main effect of EMOTION",
+   "description": "Analysis 41121740-E923W3tnPsL7: Main effect of EMOTION\n  Contrast: omnibus, within-group\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left ventral anterior insula (lvAI)\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; DPABI AlphaSim FWER correction; p < 0.001; cluster extent 30; cluster-level\n  Regions: left ventral anterior insula (lvAI) (defined by same study analysis)\n  Task: Eriksen Flanker Task; design: event related; stimuli: 80 Danish words translated from the Leipzig Affective Norms for German, matched for letter and syllable length; Red and green word colors; Fixation cross; instructions: Identify the ink color of the middle word while ignoring the colors of the flanker words; press the corresponding button using the index and middle fingers.\n  Participants: n = 23; patients; age mean 10.5, sd 1.3, min 8.5, max 12.5; 10 female, 0 male; Most participants were between prepubertal and midpubertal stages; two girls reached postpubertal status.\n  Medical condition: Neurotypical\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design; terms: EMOTION; CONFLICT\n  Coordinate space: MNI\n  Reported peaks: 2 (Table brb370895-tbl-0009)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      2.0,
+      62.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      54.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.32
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "41121740-aKr8hCe9KprV",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "main effect EMOTION: lvAI seed connectivity",
+   "description": "Analysis 41121740-aKr8hCe9KprV: main effect EMOTION: lvAI seed connectivity\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      2.0,
+      62.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 4.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      54.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 4.32
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "d28b044529da2f3d",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/41121740.analyses.json",
+  "sha256": "08d758a47be8e4e7"
+ }
+}

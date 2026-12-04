@@ -1,0 +1,455 @@
+{
+ "pmid": "30594682",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "tbl1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 19,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 19
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "30594682-7Px8onQ9kUJh",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "group x condition interaction",
+   "description": "Analysis 30594682-7Px8onQ9kUJh: group x condition interaction\n  Contrast: regulation; regulation-positive; regulation-neutral; positive; viewing-positive > viewing; viewing-positive; viewing-neutral; neutral; regulation-neutral [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: peak-level FWE small volume correction; uncorrected p < 0.005; peak-level\n  Task: Emotion Regulation Task; design: block; stimuli: 112 positive-social photographs and 112 neutral photographs from IAPS, NAPS and GAPED; instructions: View or regulate according to the 4-second instruction; focus on image content during viewing and imagine first-person engagement during regulation. Breathe steadily and remain still.\n  Participants: n = 23; healthy participants; age mean 27.7, sd 6.2; 11 female, 12 male; No prior history of neurological or psychiatric diseases; normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain group level analysis without age and gender covariates; general linear models; terms: task; stimuli; head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -60.0,
+      -58.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.35
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30594682-qNed8oZxmDck",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "regulation > viewing",
+   "description": "Analysis 30594682-qNed8oZxmDck: regulation > viewing\n  Contrast: regulation; regulation-positive; regulation-neutral > viewing; viewing-positive; viewing-neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: peak-level FWE small volume correction; uncorrected p < 0.005; peak-level\n  Task: Emotion Regulation Task; design: block; stimuli: 112 positive-social photographs and 112 neutral photographs from IAPS, NAPS and GAPED; instructions: View or regulate according to the 4-second instruction; focus on image content during viewing and imagine first-person engagement during regulation. Breathe steadily and remain still.\n  Participants: n = 23; healthy participants; age mean 27.7, sd 6.2; 11 female, 12 male; No prior history of neurological or psychiatric diseases; normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain group level analysis without age and gender covariates; general linear models; terms: task; stimuli; head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -12.0,
+      54.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.81
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30594682-CJDsJWk5KSix",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "positive > neutral",
+   "description": "Analysis 30594682-CJDsJWk5KSix: positive > neutral\n  Contrast: positive; viewing-positive; regulation-positive > neutral; viewing-neutral; regulation-neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 112 positive-social photographs and 112 neutral photographs from IAPS, NAPS and GAPED; instructions: View or regulate according to the 4-second instruction; focus on image content during viewing and imagine first-person engagement during regulation. Breathe steadily and remain still.\n  Participants: n = 23; healthy participants; age mean 27.7, sd 6.2; 11 female, 12 male; No prior history of neurological or psychiatric diseases; normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain group level analysis without age and gender covariates; general linear models; terms: task; stimuli; head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      6.0,
+      50.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      58.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -8.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.21
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30594682-BpXVZCCdi3VE",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "Interaction task × stimuli regulation > viewing",
+   "description": "Analysis 30594682-BpXVZCCdi3VE: Interaction task × stimuli regulation > viewing\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table tbl1)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -58.0,
+      -56.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -14.0,
+      56.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.91
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30594682-Vi56WjiaVgUX",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "positive > neutral",
+   "description": "Analysis 30594682-Vi56WjiaVgUX: positive > neutral\n  Contrast: positive; viewing-positive; regulation-positive > neutral; viewing-neutral; regulation-neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 112 positive-social photographs and 112 neutral photographs from IAPS, NAPS and GAPED; instructions: View or regulate according to the 4-second instruction; focus on image content during viewing and imagine first-person engagement during regulation. Breathe steadily and remain still.\n  Participants: n = 23; healthy participants; age mean 27.7, sd 6.2; 11 female, 12 male; No prior history of neurological or psychiatric diseases; normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: factorial 2-way ANOVA; general linear models; terms: age; gender; task; stimuli; head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 17 (Table tbl1)",
+   "n_points": 17,
+   "points": [
+    {
+     "xyz": [
+      -42.0,
+      -54.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      -56.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      50.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      58.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -8.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -6.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -72.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -74.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 16.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      -102.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      -96.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -52.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      -52.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 13.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      -58.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -68.0,
+      -12.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      -10.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      12.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      16.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.33
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "820ebb51ca2effd9",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/30594682.analyses.json",
+  "sha256": "0aaac46465852ce7"
+ }
+}

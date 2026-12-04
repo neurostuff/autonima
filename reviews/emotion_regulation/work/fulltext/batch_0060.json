@@ -1,0 +1,254 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0060",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0060.out.jsonl",
+ "items": [
+  {
+   "pmid": "24493837",
+   "title": "Effects of valence and divided attention on cognitive reappraisal processes.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24493837/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24493837/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24493837-GvCf7DVavUW5",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "divided attention > full attention",
+     "description": "Analysis 24493837-GvCf7DVavUW5: divided attention > full attention\n  Contrast: Divided Attention; successful regulation > Full Attention [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.005; cluster extent 15; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 105 images from the International Affective Picture System (IAPS): 45 positive, 45 negative and 15 neutral; Hard auditory sound patterns adapted from Kensinger et al., 2003; instructions: INCREASE or DECREASE the intensity of the emotional reaction to the image, or VIEW the image without intentionally altering its emotional intensity. Divide...\n  Participants: n = 34; 18 female, 16 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel\n  Model: one-way analysis of variance (ANOVA); Block-design fMRI data analysis; terms: attention group; successful regulation; successful trial type; unsuccessful trials; linear trend regressors\n  Coordinate space: MNI\n  Reported peaks: 5",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "24493837-9Hegq6oE5zJJ",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "decrease-negative > view-negative, full attention group",
+     "description": "Analysis 24493837-9Hegq6oE5zJJ: decrease-negative > view-negative, full attention group\n  Contrast: decrease-negative; negative decrease > view-negative; negative view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.005; cluster extent 15; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 105 images from the International Affective Picture System (IAPS): 45 positive, 45 negative and 15 neutral; Hard auditory sound patterns adapted from Kensinger et al., 2003; instructions: INCREASE or DECREASE the intensity of the emotional reaction to the image, or VIEW the image without intentionally altering its emotional intensity. Divide...\n  Participants: n = 16; 9 female, 7 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel\n  Coordinate space: MNI\n  Reported peaks: 4",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24493837-CM2DHS8hTbbh",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "decrease-negative > view-neutral",
+     "description": "Analysis 24493837-CM2DHS8hTbbh: decrease-negative > view-neutral\n  Contrast: negative increase; negative decrease; positive increase; positive decrease > neutral view [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.005; cluster extent 15; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 105 images from the International Affective Picture System (IAPS): 45 positive, 45 negative and 15 neutral; Hard auditory sound patterns adapted from Kensinger et al., 2003; instructions: INCREASE or DECREASE the intensity of the emotional reaction to the image, or VIEW the image without intentionally altering its emotional intensity. Divide...\n  Participants: n = 34; 18 female, 16 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel\n  Model: 2 (Positive or Negative Valence) × 2 (Full or Divided Attention) ANOVA; Block-design fMRI data analysis; terms: Valence; Group; successful trial type; unsuccessful trials; linear trend regressors\n  Coordinate space: MNI\n  Reported peaks: 5",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "24493837-kGgGtZE3o39M",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Divided Attention condition",
+     "description": "Analysis 24493837-kGgGtZE3o39M: Divided Attention condition\n  Contrast: Divided Attention > Full Attention [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.005; cluster extent 15; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 105 images from the International Affective Picture System (IAPS): 45 positive, 45 negative and 15 neutral; Hard auditory sound patterns adapted from Kensinger et al., 2003; instructions: INCREASE or DECREASE the intensity of the emotional reaction to the image, or VIEW the image without intentionally altering its emotional intensity. Divide...\n  Participants: n = 34; 18 female, 16 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel\n  Model: 2 (Positive or Negative Valence) × 2 (Full or Divided Attention) ANOVA; Block-design fMRI data analysis; terms: Valence; Group; successful trial type; unsuccessful trials; linear trend regressors\n  Coordinate space: MNI\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24493837-x7GgtzwwHDyM",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "regulation of positive images > negative images",
+     "description": "Analysis 24493837-x7GgtzwwHDyM: regulation of positive images > negative images\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24493837-GvrFVV6wh6yY",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "divided attention > full attention during regulation of negative images",
+     "description": "Analysis 24493837-GvrFVV6wh6yY: divided attention > full attention during regulation of negative images\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24493837-nzb4pEqpTVGb",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "valence x attention interaction",
+     "description": "Analysis 24493837-nzb4pEqpTVGb: valence x attention interaction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.005; cluster extent 15; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 105 images from the International Affective Picture System (IAPS): 45 positive, 45 negative and 15 neutral; Hard auditory sound patterns adapted from Kensinger et al., 2003; instructions: INCREASE or DECREASE the intensity of the emotional reaction to the image, or VIEW the image without intentionally altering its emotional intensity. Divide...\n  Participants: n = 34; 18 female, 16 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel\n  Model: second-level ANOVA; Block-design fMRI data analysis; terms: Valence; Attention; successful trial type; unsuccessful trials; linear trend regressors\n  Coordinate space: MNI\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24493837-T3Hs4ECXCQtF",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Full Attention > Divided Attention",
+     "description": "Analysis 24493837-T3Hs4ECXCQtF: Full Attention > Divided Attention\n  Contrast: Full Attention > Divided Attention [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.005; cluster extent 15; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 105 images from the International Affective Picture System (IAPS): 45 positive, 45 negative and 15 neutral; Hard auditory sound patterns adapted from Kensinger et al., 2003; instructions: INCREASE or DECREASE the intensity of the emotional reaction to the image, or VIEW the image without intentionally altering its emotional intensity. Divide...\n  Participants: n = 34; 18 female, 16 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel\n  Model: second-level ANOVA; Block-design fMRI data analysis; terms: Valence; Attention; successful trial type; unsuccessful trials; linear trend regressors\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "24493847",
+   "title": "The neural bases of uninstructed negative emotion modulation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24493847/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24493847/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24493847-BqRUKdb7UKr5",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "MNI coordinates",
+     "description": "Analysis 24493847-BqRUKdb7UKr5: MNI coordinates\n  Contrast: look negative; look/negative > look neutral; look/neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim FWE; p < 0.005; cluster extent 277; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Set: 48 negative images and 24 neutral images; Geometric instructional cues; Fixation cross; instructions: Respond naturally on look trials; on reappraisal trials, re-interpret the possible antecedents, outcomes and/or reality of the events to decrease the emotional response. Do not look away or distract yours...\n  Participants: n = 30; healthy participants; age mean 21.97; 13 female, 0 male; general health questionnaire; Normal or corrected vision; no history of diagnosed psychiatric or medical illness by self-report on a general health questionnaire.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects analysis; First-level boxcar regressors convolved with a canonical hemodynamic response function; terms: trial type; Motion parameters; high-pass filter parameters\n  Coordinate space: MNI\n  Reported peaks: 20 (Table 1)",
+     "n_points": 20
+    },
+    {
+     "analysis_id": "24493847-4bj8JYJoBcA3",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "MNI coordinates (inverse)",
+     "description": "Analysis 24493847-4bj8JYJoBcA3: MNI coordinates (inverse)\n  Contrast: look neutral; look/neutral > look negative; look/negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim FWE; p < 0.005; cluster extent 277; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Set: 48 negative images and 24 neutral images; Geometric instructional cues; Fixation cross; instructions: Respond naturally on look trials; on reappraisal trials, re-interpret the possible antecedents, outcomes and/or reality of the events to decrease the emotional response. Do not look away or distract yours...\n  Participants: n = 30; healthy participants; age mean 21.97; 13 female, 0 male; general health questionnaire; Normal or corrected vision; no history of diagnosed psychiatric or medical illness by self-report on a general health questionnaire.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects analysis; First-level boxcar regressors convolved with a canonical hemodynamic response function; terms: trial type; Motion parameters; high-pass filter parameters\n  Coordinate space: MNI\n  Reported peaks: 13 (Table 1)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "24493847-Nbb3CNCBvxws",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "Reappraise/negative > Look/negative",
+     "description": "Analysis 24493847-Nbb3CNCBvxws: Reappraise/negative > Look/negative\n  Contrast: reappraise/negative > look/negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim FWE; p < 0.005; cluster extent 290; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Set: 48 negative images and 24 neutral images; Geometric instructional cues; Fixation cross; instructions: Respond naturally on look trials; on reappraisal trials, re-interpret the possible antecedents, outcomes and/or reality of the events to decrease the emotional response. Do not look away or distract yours...\n  Participants: n = 30; healthy participants; age mean 21.97; 13 female, 0 male; general health questionnaire; Normal or corrected vision; no history of diagnosed psychiatric or medical illness by self-report on a general health questionnaire.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects analysis; First-level boxcar regressors convolved with a canonical hemodynamic response function; terms: trial type; Motion parameters; high-pass filter parameters\n  Coordinate space: MNI\n  Reported peaks: 44 (Table 2)",
+     "n_points": 44
+    },
+    {
+     "analysis_id": "24493847-6BrYeYUWUrDx",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "Regions associated with less negative affect during reappraisal",
+     "description": "Analysis 24493847-6BrYeYUWUrDx: Regions associated with less negative affect during reappraisal\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim FWE; p < 0.005; cluster extent 160; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Set: 48 negative images and 24 neutral images; Geometric instructional cues; Fixation cross; instructions: Respond naturally on look trials; on reappraisal trials, re-interpret the possible antecedents, outcomes and/or reality of the events to decrease the emotional response. Do not look away or distract yours...\n  Participants: n = 30; healthy participants; age mean 21.97; 13 female, 0 male; general health questionnaire; Normal or corrected vision; no history of diagnosed psychiatric or medical illness by self-report on a general health questionnaire.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: instructed regulation parametric analysis; First-level boxcar regressors convolved with a canonical hemodynamic response function; terms: trial-by-trial reports of negative affect; trial type; Motion parameters; high-pass filter parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table 2)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "24493847-T8foYbZ9KWf6",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "Regions associated with more negative affect during reappraisal",
+     "description": "Analysis 24493847-T8foYbZ9KWf6: Regions associated with more negative affect during reappraisal\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim FWE; p < 0.005; cluster extent 160; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Set: 48 negative images and 24 neutral images; Geometric instructional cues; Fixation cross; instructions: Respond naturally on look trials; on reappraisal trials, re-interpret the possible antecedents, outcomes and/or reality of the events to decrease the emotional response. Do not look away or distract yours...\n  Participants: n = 30; healthy participants; age mean 21.97; 13 female, 0 male; general health questionnaire; Normal or corrected vision; no history of diagnosed psychiatric or medical illness by self-report on a general health questionnaire.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: instructed regulation parametric analysis; First-level boxcar regressors convolved with a canonical hemodynamic response function; terms: trial-by-trial reports of negative affect; trial type; Motion parameters; high-pass filter parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table 2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "24493847-TBPYGPM26rcD",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Regions associated with less negative affect",
+     "description": "Analysis 24493847-TBPYGPM26rcD: Regions associated with less negative affect\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim FWE; p < 0.005; cluster extent 65; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Set: 48 negative images and 24 neutral images; Geometric instructional cues; Fixation cross; instructions: Respond naturally on look trials; on reappraisal trials, re-interpret the possible antecedents, outcomes and/or reality of the events to decrease the emotional response. Do not look away or distract yours...\n  Participants: n = 30; healthy participants; age mean 21.97; 13 female, 0 male; general health questionnaire; Normal or corrected vision; no history of diagnosed psychiatric or medical illness by self-report on a general health questionnaire.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: within-participants contrast; First-level boxcar regressors convolved with a canonical hemodynamic response function; terms: trial-by-trial self-reports of negative affect; trial type; Motion parameters; high-pass filter parameters\n  Coordinate space: MNI\n  Reported peaks: 7 (Table 3)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "24493847-cwXfVz4UpRLh",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Regions associated with more negative affect",
+     "description": "Analysis 24493847-cwXfVz4UpRLh: Regions associated with more negative affect\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim FWE; p < 0.005; cluster extent 65; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Set: 48 negative images and 24 neutral images; Geometric instructional cues; Fixation cross; instructions: Respond naturally on look trials; on reappraisal trials, re-interpret the possible antecedents, outcomes and/or reality of the events to decrease the emotional response. Do not look away or distract yours...\n  Participants: n = 30; healthy participants; age mean 21.97; 13 female, 0 male; general health questionnaire; Normal or corrected vision; no history of diagnosed psychiatric or medical illness by self-report on a general health questionnaire.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: within-participants contrast; First-level boxcar regressors convolved with a canonical hemodynamic response function; terms: trial-by-trial self-reports of negative affect; trial type; Motion parameters; high-pass filter parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24493847-ReBgpSLprHP6",
+     "table_id": "4",
+     "table_label": "4",
+     "table_caption": "",
+     "name": "Regions associated with less negative affect, masked by emotion regulation map",
+     "description": "Analysis 24493847-ReBgpSLprHP6: Regions associated with less negative affect, masked by emotion regulation map\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim FWE; p < 0.005; cluster extent 16; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Set: 48 negative images and 24 neutral images; Geometric instructional cues; Fixation cross; instructions: Respond naturally on look trials; on reappraisal trials, re-interpret the possible antecedents, outcomes and/or reality of the events to decrease the emotional response. Do not look away or distract yours...\n  Participants: n = 30; healthy participants; age mean 21.97; 13 female, 0 male; general health questionnaire; Normal or corrected vision; no history of diagnosed psychiatric or medical illness by self-report on a general health questionnaire.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: within-participants contrast; First-level boxcar regressors convolved with a canonical hemodynamic response function; terms: trial-by-trial self-reports of negative affect; trial type; Motion parameters; high-pass filter parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table 4)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "24493847-owgqCrNgsQbz",
+     "table_id": "4",
+     "table_label": "4",
+     "table_caption": "",
+     "name": "Regions associated with more negative affect, masked by emotion generation map",
+     "description": "Analysis 24493847-owgqCrNgsQbz: Regions associated with more negative affect, masked by emotion generation map\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim FWE; p < 0.005; cluster extent 7; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Set: 48 negative images and 24 neutral images; Geometric instructional cues; Fixation cross; instructions: Respond naturally on look trials; on reappraisal trials, re-interpret the possible antecedents, outcomes and/or reality of the events to decrease the emotional response. Do not look away or distract yours...\n  Participants: n = 30; healthy participants; age mean 21.97; 13 female, 0 male; general health questionnaire; Normal or corrected vision; no history of diagnosed psychiatric or medical illness by self-report on a general health questionnaire.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: within-participants contrast; First-level boxcar regressors convolved with a canonical hemodynamic response function; terms: trial-by-trial self-reports of negative affect; trial type; Motion parameters; high-pass filter parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 4)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24493847-uxn6Azfjumqy",
+     "table_id": "5",
+     "table_label": "5",
+     "table_caption": "",
+     "name": "Regions associated with less negative affect",
+     "description": "Analysis 24493847-uxn6Azfjumqy: Regions associated with less negative affect\n  Contrast: look/negative > look/neutral [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim FWE; p < 0.005; cluster extent 77; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Set: 48 negative images and 24 neutral images; Geometric instructional cues; Fixation cross; instructions: Respond naturally on look trials; on reappraisal trials, re-interpret the possible antecedents, outcomes and/or reality of the events to decrease the emotional response. Do not look away or distract yours...\n  Participants: n = 30; healthy participants; age mean 21.97; 13 female, 0 male; general health questionnaire; Normal or corrected vision; no history of diagnosed psychiatric or medical illness by self-report on a general health questionnaire.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: robust correlation; First-level boxcar regressors convolved with a canonical hemodynamic response function; terms: average difference in self-reported negative affect; trial type; Motion parameters; high-pass filter parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 5)",
+     "n_points": 3
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "24493837": "195c1f02b1ea379e",
+  "24493847": "7fd26e2a0abb01f9"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0060.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "24493837": "e4742d917d903aad",
+  "24493847": "7e5e96f96e4ed3bc"
+ }
+}

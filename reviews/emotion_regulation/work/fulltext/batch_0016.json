@@ -1,0 +1,308 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0016",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0016.out.jsonl",
+ "items": [
+  {
+   "pmid": "19589502",
+   "title": "A functional magnetic resonance imaging study of deliberate emotion regulation in resilience and posttraumatic stress disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/19589502/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/19589502/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "19589502-3az3z4RFPGNc",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "diminish > maintain across groups",
+     "description": "Analysis 19589502-3az3z4RFPGNc: diminish > maintain across groups\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "19589502-5TFg29j5GU3E",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "enhance > maintain across groups",
+     "description": "Analysis 19589502-5TFg29j5GU3E: enhance > maintain across groups\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "19589502-8aWe9k2xfcVt",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "maintain > diminish",
+     "description": "Analysis 19589502-8aWe9k2xfcVt: maintain > diminish\n  Contrast: maintain; negative-maintain > diminish; negative-diminish [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p, uncorrected < 0.01; cluster extent 100; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Neutral and negative pictures from the International Affective Picture Set (IAPS), depicting human content but not specifically sexual assault; Auditory regulation instructions via headphones; instructions: Diminish, enhance, or maintain responses to negative pictures; maintain responses to neutral pictures. Rate emotional experience on a fi...\n  Participants: n = 42; patients and healthy participants; age mean 31.7; 38.5; 38.7, sd 10.3; 10.8; 11.2, min 20.0; 23.0, max 53.0; 55.0; 42 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV; BDI 0.8 (0.9); CAPS 5.9 (4.9).; Years since trauma exposure: 9.0 (SD 5.9); BDI 2.1 (3.2); CAPS 5.9 (4.9).; Years since trauma exposure: 12.2 (SD 9.9); CAPS 69.1 (17.6); BDI 21.2 (12.5).\n  Medical condition: Posttraumatic stress disorder; Depression secondary to PTSD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analyses for both within-group averaging and cross-group comparison; whole-brain voxel-based GLM at the single-subject level; terms: group; condition; six motion parameters; fixation period before the image; initial picture periods; sound instructions (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "19589502-zAzcw78DoMkD",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "group differences in diminishment of responses to negative pictures",
+     "description": "Analysis 19589502-zAzcw78DoMkD: group differences in diminishment of responses to negative pictures\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "19589502-E5TcZSdK7KH2",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "group differences in enhance and diminish conditions",
+     "description": "Analysis 19589502-E5TcZSdK7KH2: group differences in enhance and diminish conditions\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "19589502-VDrtUtYofZii",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Diminish minus Maintain",
+     "description": "Analysis 19589502-VDrtUtYofZii: Diminish minus Maintain\n  No features were extracted for this analysis.\n  Reported peaks: 29 (Table s1-table-003)",
+     "n_points": 29
+    },
+    {
+     "analysis_id": "19589502-sgiknNSQt27V",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Enhance minus Maintain",
+     "description": "Analysis 19589502-sgiknNSQt27V: Enhance minus Maintain\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-003)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "19589502-mqXnsFLMDTeK",
+     "table_id": "s1-table-2",
+     "table_label": "s1-table-2",
+     "table_caption": "",
+     "name": "Control Subjects",
+     "description": "Analysis 19589502-mqXnsFLMDTeK: Control Subjects\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "19589502-sefYcYBimd2k",
+     "table_id": "s1-table-2",
+     "table_label": "s1-table-2",
+     "table_caption": "",
+     "name": "Trauma Non-PTSD Subjects",
+     "description": "Analysis 19589502-sefYcYBimd2k: Trauma Non-PTSD Subjects\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "19589502-fxiLHuT2vjaT",
+     "table_id": "s1-table-2",
+     "table_label": "s1-table-2",
+     "table_caption": "",
+     "name": "PTSD Subjects",
+     "description": "Analysis 19589502-fxiLHuT2vjaT: PTSD Subjects\n  No features were extracted for this analysis.\n  Reported peaks: 10 (Table s1-table-2)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "19589502-XybS8SGACPQh",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Diminish Minus Maintain",
+     "description": "Analysis 19589502-XybS8SGACPQh: Diminish Minus Maintain\n  No features were extracted for this analysis.\n  Reported peaks: 24 (Table tbl2)",
+     "n_points": 24
+    },
+    {
+     "analysis_id": "19589502-AxRpD8GUpfag",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Enhance Minus Maintain",
+     "description": "Analysis 19589502-AxRpD8GUpfag: Enhance Minus Maintain\n  Contrast: PTSD; Enhance; negative-enhance (patients) > Non-PTSD; Maintain; negative-maintain (healthy participants) [interaction, between-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p, uncorrected < 0.01; cluster extent 100; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Neutral and negative pictures from the International Affective Picture Set (IAPS), depicting human content but not specifically sexual assault; Auditory regulation instructions via headphones; instructions: Diminish, enhance, or maintain responses to negative pictures; maintain responses to neutral pictures. Rate emotional experience on a fi...\n  Participants: n = 28; patients and healthy participants; age mean 38.5; 38.7, sd 10.8; 11.2, min 20.0; 23.0, max 55.0; 28 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV; Years since trauma exposure: 9.0 (SD 5.9); BDI 2.1 (3.2); CAPS 5.9 (4.9).; Years since trauma exposure: 12.2 (SD 9.9); CAPS 69.1 (17.6); BDI 21.2 (12.5).\n  Medical condition: Posttraumatic stress disorder; Depression secondary to PTSD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analyses for both within-group averaging and cross-group comparison; whole-brain voxel-based GLM at the single-subject level; terms: group; condition; six motion parameters; fixation period before the image; initial picture periods; sound instructions (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 13 (Table tbl2)",
+     "n_points": 13
+    }
+   ]
+  },
+  {
+   "pmid": "19651401",
+   "title": "Neural correlates of the use of psychological distancing to regulate responses to negative social cues: a study of patients with borderline personality disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/19651401/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/19651401/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "19651401-RUFSGnTpb53x",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Healthy Controls > Borderline Patients",
+     "description": "Analysis 19651401-RUFSGnTpb53x: Healthy Controls > Borderline Patients\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-002)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "19651401-WAR8BLJWtsKE",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Borderline Patients > Healthy Controls",
+     "description": "Analysis 19651401-WAR8BLJWtsKE: Borderline Patients > Healthy Controls\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-002)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "19651401-pRKjm2xWxcv2",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Healthy Controls — Distance > Look",
+     "description": "Analysis 19651401-pRKjm2xWxcv2: Healthy Controls — Distance > Look\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-003)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "19651401-dv4QRZpHgqnZ",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Healthy Controls — Look > Distance",
+     "description": "Analysis 19651401-dv4QRZpHgqnZ: Healthy Controls — Look > Distance\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-003)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "19651401-oZCPNM7JbDgN",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Borderline Patients — Distance > Look",
+     "description": "Analysis 19651401-oZCPNM7JbDgN: Borderline Patients — Distance > Look\n  No features were extracted for this analysis.\n  Reported peaks: 12 (Table s1-table-003)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "19651401-5YkvgEQbYU6q",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Borderline Patients — Look > Distance",
+     "description": "Analysis 19651401-5YkvgEQbYU6q: Borderline Patients — Look > Distance\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-003)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "19651401-h2mayngcS7b8",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Healthy Control Subjects > Borderline Patients",
+     "description": "Analysis 19651401-h2mayngcS7b8: Healthy Control Subjects > Borderline Patients\n  Contrast: Healthy Control Subjects; Negative; negative-look (healthy participants) > Borderline Patients; Neutral; neutral-look (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 85; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: International Affective Picture System (IAPS) pictures depicting aversive and neutral interpersonal situations; Auditory maintain and suppress instructions; instructions: Apply distancing to suppress emotional reactions; look while responding naturally and not diminishing emotional reactions. Do not look away or close the eyes.\n  Participants: n = 34; patients and healthy participants; age mean 31.8; 32.6, sd 7.7; 10.4; 19 female, 15 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I Disorders-Patient Edition (SCID-I/P); Structured Interview for DSM-IV Personality (SIDP-IV); ALS 20.3 ± 16.0; HAM-D 1.9 ± 1.7; BIS-II 51.1 ± 9.7; STAI-Trait 45.3 ± 2.9; STAI-State 47.6 ± 3.5; STAXI-Trait 14.8 ± 4.5; STAXI-State 10.1 ± .4.; No cur...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; comorbid: generalized anxiety disorder; post-traumatic stress disorder; Post-Traumatic Stress Disorder; major depressive disorder; Depressive Disorder; panic disorder (+2 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random-effects group contrast analysis; General linear modeling (GLM); terms: group; picture viewing; instruction cue; valence rating\n  Coordinate space: MNI\n  Reported peaks: 7 (Table tbl2)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "19651401-yGDg4Ms6KSL8",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Borderline Patients > Healthy Control Subjects",
+     "description": "Analysis 19651401-yGDg4Ms6KSL8: Borderline Patients > Healthy Control Subjects\n  Contrast: Borderline Patients; Negative; negative-look (patients) > Healthy Control Subjects; Neutral; neutral-look (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 85; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: International Affective Picture System (IAPS) pictures depicting aversive and neutral interpersonal situations; Auditory maintain and suppress instructions; instructions: Apply distancing to suppress emotional reactions; look while responding naturally and not diminishing emotional reactions. Do not look away or close the eyes.\n  Participants: n = 34; patients and healthy participants; age mean 32.6; 31.8, sd 10.4; 7.7; 19 female, 15 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I Disorders-Patient Edition (SCID-I/P); Structured Interview for DSM-IV Personality (SIDP-IV); No current major depressive disorder. ALS 94.9 ± 23.7; HAM-D 11.6 ± 4.3; BIS-II 77.9 ± 8.7; STAI-Trait 47.9 ± 1.6; STAI-State 42.8 ± 6.7; STAXI-Trait 24....\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; comorbid: generalized anxiety disorder; post-traumatic stress disorder; Post-Traumatic Stress Disorder; major depressive disorder; Depressive Disorder; panic disorder (+2 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random-effects group contrast analysis; General linear modeling (GLM); terms: group; picture viewing; instruction cue; valence rating\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "19651401-MqdLaMnSnDJG",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Distance > Look",
+     "description": "Analysis 19651401-MqdLaMnSnDJG: Distance > Look\n  Contrast: Distance; negative-distance > Look; negative-look [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 85; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: International Affective Picture System (IAPS) pictures depicting aversive and neutral interpersonal situations; Auditory maintain and suppress instructions; instructions: Apply distancing to suppress emotional reactions; look while responding naturally and not diminishing emotional reactions. Do not look away or close the eyes.\n  Participants: n = 34; patients and healthy participants; age mean 32.6; 31.8, sd 10.4; 7.7; 19 female, 15 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I Disorders-Patient Edition (SCID-I/P); Structured Interview for DSM-IV Personality (SIDP-IV); No current major depressive disorder. ALS 94.9 ± 23.7; HAM-D 11.6 ± 4.3; BIS-II 77.9 ± 8.7; STAI-Trait 47.9 ± 1.6; STAI-State 42.8 ± 6.7; STAXI-Trait 24....\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; comorbid: generalized anxiety disorder; post-traumatic stress disorder; Post-Traumatic Stress Disorder; major depressive disorder; Depressive Disorder; panic disorder (+2 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random-effects group conjunction; General linear modeling (GLM); terms: picture viewing; instruction cue; valence rating\n  Coordinate space: MNI\n  Reported peaks: 11 (Table tbl3)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "19651401-KiWL9SMURG98",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Look > Distance",
+     "description": "Analysis 19651401-KiWL9SMURG98: Look > Distance\n  Contrast: Look; negative-look > Distance; negative-distance [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 85; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: International Affective Picture System (IAPS) pictures depicting aversive and neutral interpersonal situations; Auditory maintain and suppress instructions; instructions: Apply distancing to suppress emotional reactions; look while responding naturally and not diminishing emotional reactions. Do not look away or close the eyes.\n  Participants: n = 34; patients and healthy participants; age mean 32.6; 31.8, sd 10.4; 7.7; 19 female, 15 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I Disorders-Patient Edition (SCID-I/P); Structured Interview for DSM-IV Personality (SIDP-IV); No current major depressive disorder. ALS 94.9 ± 23.7; HAM-D 11.6 ± 4.3; BIS-II 77.9 ± 8.7; STAI-Trait 47.9 ± 1.6; STAI-State 42.8 ± 6.7; STAXI-Trait 24....\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; comorbid: generalized anxiety disorder; post-traumatic stress disorder; Post-Traumatic Stress Disorder; major depressive disorder; Depressive Disorder; panic disorder (+2 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random-effects group conjunction; General linear modeling (GLM); terms: picture viewing; instruction cue; valence rating\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl3)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "19651401-gzGE3VXbBKiy",
+     "table_id": "tbl4",
+     "table_label": "tbl4",
+     "table_caption": "",
+     "name": "Healthy Control Subjects > Borderline Patients",
+     "description": "Analysis 19651401-gzGE3VXbBKiy: Healthy Control Subjects > Borderline Patients\n  Contrast: Healthy Control Subjects; Distance; negative-distance (healthy participants) > Borderline Patients; Look; negative-look (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 85; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: International Affective Picture System (IAPS) pictures depicting aversive and neutral interpersonal situations; Auditory maintain and suppress instructions; instructions: Apply distancing to suppress emotional reactions; look while responding naturally and not diminishing emotional reactions. Do not look away or close the eyes.\n  Participants: n = 34; patients and healthy participants; age mean 31.8; 32.6, sd 7.7; 10.4; 19 female, 15 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I Disorders-Patient Edition (SCID-I/P); Structured Interview for DSM-IV Personality (SIDP-IV); ALS 20.3 ± 16.0; HAM-D 1.9 ± 1.7; BIS-II 51.1 ± 9.7; STAI-Trait 45.3 ± 2.9; STAI-State 47.6 ± 3.5; STAXI-Trait 14.8 ± 4.5; STAXI-State 10.1 ± .4.; No cur...\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; comorbid: generalized anxiety disorder; post-traumatic stress disorder; Post-Traumatic Stress Disorder; major depressive disorder; Depressive Disorder; panic disorder (+2 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: SPM interaction maps of the double differences in BOLD activation; General linear modeling (GLM); terms: group; picture viewing; instruction cue; valence rating\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tbl4)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "19651401-8kdnwenbARPT",
+     "table_id": "tbl4",
+     "table_label": "tbl4",
+     "table_caption": "",
+     "name": "Borderline Patients > Healthy Control Subjects",
+     "description": "Analysis 19651401-8kdnwenbARPT: Borderline Patients > Healthy Control Subjects\n  Contrast: Borderline Patients; Distance; negative-distance (patients) > Healthy Control Subjects; Look; negative-look (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 85; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: International Affective Picture System (IAPS) pictures depicting aversive and neutral interpersonal situations; Auditory maintain and suppress instructions; instructions: Apply distancing to suppress emotional reactions; look while responding naturally and not diminishing emotional reactions. Do not look away or close the eyes.\n  Participants: n = 34; patients and healthy participants; age mean 32.6; 31.8, sd 10.4; 7.7; 19 female, 15 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I Disorders-Patient Edition (SCID-I/P); Structured Interview for DSM-IV Personality (SIDP-IV); No current major depressive disorder. ALS 94.9 ± 23.7; HAM-D 11.6 ± 4.3; BIS-II 77.9 ± 8.7; STAI-Trait 47.9 ± 1.6; STAI-State 42.8 ± 6.7; STAXI-Trait 24....\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; comorbid: generalized anxiety disorder; post-traumatic stress disorder; Post-Traumatic Stress Disorder; major depressive disorder; Depressive Disorder; panic disorder (+2 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: SPM interaction maps of the double differences in BOLD activation; General linear modeling (GLM); terms: group; picture viewing; instruction cue; valence rating\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl4)",
+     "n_points": 4
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "19589502": "3b3e67955d507c21",
+  "19651401": "c4285d275b2bc5cd"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0016.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "19589502": "92c664870f7b2985",
+  "19651401": "ed78ef1ccddd4b8b"
+ }
+}

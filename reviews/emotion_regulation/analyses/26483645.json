@@ -1,0 +1,1718 @@
+{
+ "pmid": "26483645",
+ "tables": [
+  {
+   "table_id": "t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "t4",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 156,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 156
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "26483645-c969io9z2fwy",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Regression vs. ARBS",
+   "description": "Analysis 26483645-c969io9z2fwy: Regression vs. ARBS\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation-based cluster-size threshold; global family-wise error correction; p < 0.01; cluster extent 349; cluster-level\n  Task: Go/No-Go Task; design: event related; stimuli: Square or circle Go/NoGo stimuli; 100 aversive and 104 neutral International Affective Pictures System (IAPS) images; Central fixation dot; instructions: Ignore the distractors, press a button on Go trials, withhold the button press on NoGo trials, and perform each trial quickly and accurately.\n  Participants: n = 21; patients; age mean 16.0, sd 1.1, min 14.8, max 17.7; 13 female, 8 male; ARBS risk score 15.6 ± 4.6, range 9–23; BIS impulsivity score 67.6 ± 16.1, range 44–95. Six of seven clinic participants reported psychiatric symptoms; one reported no psychiatric diagnosis.\n  Medical condition: primary: depressive disorder; Depressive Disorder; personality disorder; Personality Disorders; learning disability; mood disorder (+3 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level linear regression; first-level, within-subjects general linear model; terms: ARBS scores; trial type; error trials; constant run offset; linear drift; cosine (+4 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      66.0,
+      -49.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.29
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26483645-KuqL33UkCTsY",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Regression vs. BIS",
+   "description": "Analysis 26483645-KuqL33UkCTsY: Regression vs. BIS\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      66.0,
+      -49.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.76
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26483645-CE3UbKCfrWfJ",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "Corr ARBS Inhib",
+   "description": "Analysis 26483645-CE3UbKCfrWfJ: Corr ARBS Inhib\n  No features were extracted for this analysis.\n  Reported peaks: 26 (Table t4)",
+   "n_points": 26,
+   "points": [
+    {
+     "xyz": [
+      -24.0,
+      54.0,
+      8.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      53.0,
+      9.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      2.0,
+      1.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      4.0,
+      1.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      20.0,
+      57.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      19.0,
+      58.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -37.0,
+      20.0,
+      43.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      20.0,
+      44.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -49.0,
+      30.0,
+      10.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      29.0,
+      9.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      16.0,
+      16.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      17.0,
+      17.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      -11.0,
+      51.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      35.0,
+      -10.0,
+      51.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      44.0,
+      -17.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      43.0,
+      -18.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      22.0,
+      -13.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      21.0,
+      -14.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      38.0,
+      22.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      38.0,
+      23.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      18.0,
+      26.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      20.0,
+      25.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      24.0,
+      -16.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      24.0,
+      -15.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      20.0,
+      5.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      19.0,
+      6.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26483645-F9kbrmBstaSh",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "Corr ARBS Emot",
+   "description": "Analysis 26483645-F9kbrmBstaSh: Corr ARBS Emot\n  No features were extracted for this analysis.\n  Reported peaks: 26 (Table t4)",
+   "n_points": 26,
+   "points": [
+    {
+     "xyz": [
+      -24.0,
+      54.0,
+      8.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      53.0,
+      9.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      2.0,
+      1.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      4.0,
+      1.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      20.0,
+      57.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      19.0,
+      58.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -37.0,
+      20.0,
+      43.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      20.0,
+      44.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -49.0,
+      30.0,
+      10.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      29.0,
+      9.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      16.0,
+      16.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      17.0,
+      17.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      -11.0,
+      51.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      35.0,
+      -10.0,
+      51.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      44.0,
+      -17.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      43.0,
+      -18.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      22.0,
+      -13.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      21.0,
+      -14.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      38.0,
+      22.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      38.0,
+      23.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      18.0,
+      26.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      20.0,
+      25.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      24.0,
+      -16.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      24.0,
+      -15.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      20.0,
+      5.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      19.0,
+      6.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26483645-5i3VoiB2JXwk",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "Corr ARBS Inter",
+   "description": "Analysis 26483645-5i3VoiB2JXwk: Corr ARBS Inter\n  No features were extracted for this analysis.\n  Reported peaks: 26 (Table t4)",
+   "n_points": 26,
+   "points": [
+    {
+     "xyz": [
+      -24.0,
+      54.0,
+      8.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      53.0,
+      9.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      2.0,
+      1.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      4.0,
+      1.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      20.0,
+      57.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      19.0,
+      58.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -37.0,
+      20.0,
+      43.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      20.0,
+      44.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -49.0,
+      30.0,
+      10.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      29.0,
+      9.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      16.0,
+      16.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      17.0,
+      17.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      -11.0,
+      51.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      35.0,
+      -10.0,
+      51.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      44.0,
+      -17.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      43.0,
+      -18.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      22.0,
+      -13.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      21.0,
+      -14.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      38.0,
+      22.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      38.0,
+      23.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      18.0,
+      26.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      20.0,
+      25.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      24.0,
+      -16.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      24.0,
+      -15.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      20.0,
+      5.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      19.0,
+      6.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26483645-PsxJt2RHD98w",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "Corr BIS Inhib",
+   "description": "Analysis 26483645-PsxJt2RHD98w: Corr BIS Inhib\n  No features were extracted for this analysis.\n  Reported peaks: 26 (Table t4)",
+   "n_points": 26,
+   "points": [
+    {
+     "xyz": [
+      -24.0,
+      54.0,
+      8.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      53.0,
+      9.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      2.0,
+      1.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      4.0,
+      1.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      20.0,
+      57.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      19.0,
+      58.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -37.0,
+      20.0,
+      43.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      20.0,
+      44.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -49.0,
+      30.0,
+      10.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      29.0,
+      9.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      16.0,
+      16.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      17.0,
+      17.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      -11.0,
+      51.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      35.0,
+      -10.0,
+      51.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      44.0,
+      -17.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      43.0,
+      -18.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      22.0,
+      -13.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      21.0,
+      -14.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      38.0,
+      22.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      38.0,
+      23.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      18.0,
+      26.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      20.0,
+      25.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      24.0,
+      -16.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      24.0,
+      -15.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      20.0,
+      5.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      19.0,
+      6.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26483645-kVm5yu4zUcky",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "Corr BIS Emot",
+   "description": "Analysis 26483645-kVm5yu4zUcky: Corr BIS Emot\n  No features were extracted for this analysis.\n  Reported peaks: 26 (Table t4)",
+   "n_points": 26,
+   "points": [
+    {
+     "xyz": [
+      -24.0,
+      54.0,
+      8.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      53.0,
+      9.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      2.0,
+      1.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      4.0,
+      1.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      20.0,
+      57.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      19.0,
+      58.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -37.0,
+      20.0,
+      43.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      20.0,
+      44.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -49.0,
+      30.0,
+      10.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      29.0,
+      9.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      16.0,
+      16.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      17.0,
+      17.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      -11.0,
+      51.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      35.0,
+      -10.0,
+      51.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      44.0,
+      -17.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      43.0,
+      -18.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      22.0,
+      -13.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      21.0,
+      -14.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      38.0,
+      22.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      38.0,
+      23.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      18.0,
+      26.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      20.0,
+      25.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      24.0,
+      -16.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      24.0,
+      -15.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      20.0,
+      5.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      19.0,
+      6.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26483645-Pfh7QV3vp9NA",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "Corr BIS Inter",
+   "description": "Analysis 26483645-Pfh7QV3vp9NA: Corr BIS Inter\n  No features were extracted for this analysis.\n  Reported peaks: 26 (Table t4)",
+   "n_points": 26,
+   "points": [
+    {
+     "xyz": [
+      -24.0,
+      54.0,
+      8.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      53.0,
+      9.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      2.0,
+      1.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      4.0,
+      1.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      20.0,
+      57.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      19.0,
+      58.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -37.0,
+      20.0,
+      43.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      20.0,
+      44.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -49.0,
+      30.0,
+      10.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      29.0,
+      9.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      16.0,
+      16.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      17.0,
+      17.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      -11.0,
+      51.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      35.0,
+      -10.0,
+      51.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      44.0,
+      -17.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      43.0,
+      -18.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      22.0,
+      -13.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      21.0,
+      -14.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      38.0,
+      22.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      38.0,
+      23.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      18.0,
+      26.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      20.0,
+      25.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      24.0,
+      -16.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      24.0,
+      -15.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      20.0,
+      5.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      19.0,
+      6.0
+     ],
+     "space": null,
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "f246d615d3ffe074",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/26483645.analyses.json",
+  "sha256": "57f43cc12208140a"
+ }
+}

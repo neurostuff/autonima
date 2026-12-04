@@ -1,0 +1,236 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0065",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0065.out.jsonl",
+ "items": [
+  {
+   "pmid": "24808872",
+   "title": "Instructions matter: a comparison of baseline conditions for cognitive emotion regulation paradigms.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24808872/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24808872/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24808872-4kAZAAGLpJUD",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "View negative > view neutral",
+     "description": "Analysis 24808872-4kAZAAGLpJUD: View negative > view neutral\n  Contrast: view negative > view neutral [contrast, within-group]\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: four sets of negative pictures and two sets of neutral pictures, 20 pictures per set; instructions: For view conditions, simply view the pictures. For permit negative, take a close look and permit arising emotions; do not reinterpret the situation, voluntarily intensify emotions, or distract yourself.\n  Participants: n = 32; healthy participants; age mean 24.7, sd 5.2, min 18.0, max 48.0; 0 female, 12 male; No reported current medical or prior or current neurological or psychiatric illness or treatment.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level, random-effects analysis; general linear model; terms: experimental condition; early ratings; late ratings\n  Coordinate space: MNI\n  Reported peaks: 15 (Table t1)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "24808872-uuPr3RWFXpKH",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Permit negative > view neutral",
+     "description": "Analysis 24808872-uuPr3RWFXpKH: Permit negative > view neutral\n  Contrast: permit negative > view neutral [contrast, within-group]\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: four sets of negative pictures and two sets of neutral pictures, 20 pictures per set; instructions: For view conditions, simply view the pictures. For permit negative, take a close look and permit arising emotions; do not reinterpret the situation, voluntarily intensify emotions, or distract yourself.\n  Participants: n = 32; healthy participants; age mean 24.7, sd 5.2, min 18.0, max 48.0; 0 female, 12 male; No reported current medical or prior or current neurological or psychiatric illness or treatment.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level, random-effects analysis; general linear model; terms: experimental condition; early ratings; late ratings\n  Coordinate space: MNI\n  Reported peaks: 18 (Table t1)",
+     "n_points": 18
+    },
+    {
+     "analysis_id": "24808872-Kv86GVeLyLLN",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Permit negative > view negative",
+     "description": "Analysis 24808872-Kv86GVeLyLLN: Permit negative > view negative\n  Contrast: permit negative > view negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: four sets of negative pictures and two sets of neutral pictures, 20 pictures per set; instructions: For view conditions, simply view the pictures. For permit negative, take a close look and permit arising emotions; do not reinterpret the situation, voluntarily intensify emotions, or distract yourself.\n  Participants: n = 32; healthy participants; age mean 24.7, sd 5.2, min 18.0, max 48.0; 0 female, 12 male; No reported current medical or prior or current neurological or psychiatric illness or treatment.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level, random-effects analysis; general linear model; terms: experimental condition; early ratings; late ratings\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t1)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "24813437",
+   "title": "Altered emotion regulation capacity in social phobia as a function of comorbidity.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24813437/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24813437/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24813437-uU9Hs5eXeozv",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "omnibus F-test for significant activations within and between each of the four groups during affect labeling",
+     "description": "Analysis 24813437-uU9Hs5eXeozv: omnibus F-test for significant activations within and between each of the four groups during affect labeling\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "24813437-TrnjsCC9EfKj",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HC > gender labeling during affect labeling",
+     "description": "Analysis 24813437-TrnjsCC9EfKj: HC > gender labeling during affect labeling\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24813437-grsoUWEagkkp",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "SPAll > gender labeling during affect labeling",
+     "description": "Analysis 24813437-grsoUWEagkkp: SPAll > gender labeling during affect labeling\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24813437-NfSFYxjiRTxm",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "affect labeling > gender labeling, SPonly",
+     "description": "Analysis 24813437-NfSFYxjiRTxm: affect labeling > gender labeling, SPonly\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24813437-7MDryW8THhtc",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "affect labeling > gender labeling, SPAnx",
+     "description": "Analysis 24813437-7MDryW8THhtc: affect labeling > gender labeling, SPAnx\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "24813437-LDVBDramTQok",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "affect labeling > gender labeling, SPDepr",
+     "description": "Analysis 24813437-LDVBDramTQok: affect labeling > gender labeling, SPDepr\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24813437-gixWRq9yyPtk",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HCs vs SPAll",
+     "description": "Analysis 24813437-gixWRq9yyPtk: HCs vs SPAll\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24813437-yVRw3vZvcCtX",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "SPDepr > HCs during affect labeling",
+     "description": "Analysis 24813437-yVRw3vZvcCtX: SPDepr > HCs during affect labeling\n  Contrast: SPDepr; affect label (patients) > HC; gender label (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim Monte Carlo simulations; p < 0.005; cluster extent 4; voxel with cluster-extent threshold-level\n  Regions: bilateral amygdala (defined by atlas)\n  Task: emotion; design: block; stimuli: NimStim Face Stimulus set: fear, anger and disgust expressions; Geometric shapes; Fixation crosshair and instruction cues; instructions: Complete simple labeling and matching tasks, choosing one of two response options at the bottom of the screen that labels or matches the top target face or shape.\n  Participants: n = 33; patients and healthy participants; DSM-IV; Anxiety Disorders Interview Schedule-IV (ADIS-IV); No current or past psychiatric disorders.; Generally SP plus a comorbid unipolar depressive disorder and at least one additional anxiety disorder; seven had comorbid depression only.\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 × 2 group vs condition ANOVA; fixed-effects model; terms: group; condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24813437-QKx2io8Y3HDr",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "SPAnx > SPonly during affect labeling",
+     "description": "Analysis 24813437-QKx2io8Y3HDr: SPAnx > SPonly during affect labeling\n  Contrast: SPAnx; affect label (patients) > SPOnly; gender label (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim Monte Carlo simulations; p < 0.005; cluster extent 15; voxel with cluster-extent threshold-level\n  Regions: right ventral lateral PFC (RVLPFC) (defined by atlas)\n  Task: emotion; design: block; stimuli: NimStim Face Stimulus set: fear, anger and disgust expressions; Geometric shapes; Fixation crosshair and instruction cues; instructions: Complete simple labeling and matching tasks, choosing one of two response options at the bottom of the screen that labels or matches the top target face or shape.\n  Participants: n = 49; patients; DSM-IV; Anxiety Disorders Interview Schedule-IV (ADIS-IV); No other current psychiatric diagnoses.; Generally SP plus a single comorbid anxiety disorder.\n  Medical condition: primary: social phobia; Social Phobia; comorbid: anxiety disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 × 2 group vs condition ANOVA; fixed-effects model; terms: group; condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24813437-4sqsfoLPV4Eq",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "SPDepr > SPonly during affect labeling",
+     "description": "Analysis 24813437-4sqsfoLPV4Eq: SPDepr > SPonly during affect labeling\n  Contrast: SPDepr; affect label (patients) > SPOnly; gender label (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim Monte Carlo simulations; p < 0.005; cluster extent 15; voxel with cluster-extent threshold-level\n  Regions: right ventral lateral PFC (RVLPFC) (defined by atlas)\n  Task: emotion; design: block; stimuli: NimStim Face Stimulus set: fear, anger and disgust expressions; Geometric shapes; Fixation crosshair and instruction cues; instructions: Complete simple labeling and matching tasks, choosing one of two response options at the bottom of the screen that labels or matches the top target face or shape.\n  Participants: n = 48; patients; DSM-IV; Anxiety Disorders Interview Schedule-IV (ADIS-IV); No other current psychiatric diagnoses.; Generally SP plus a comorbid unipolar depressive disorder and at least one additional anxiety disorder; seven had comorbid depression only.\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 × 2 group vs condition ANOVA; fixed-effects model; terms: group; condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24813437-HoVwGaBGrBui",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HC vs SPonly: RVLPFC activity correlated with amygdala activity",
+     "description": "Analysis 24813437-HoVwGaBGrBui: HC vs SPonly: RVLPFC activity correlated with amygdala activity\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24813437-b5N56fh2pyDb",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HC vs SPAnx: RVLPFC activity correlated with amygdala activity",
+     "description": "Analysis 24813437-b5N56fh2pyDb: HC vs SPAnx: RVLPFC activity correlated with amygdala activity\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24813437-U7H4WHHdVhbV",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "HC vs SPDepr: RVLPFC activity correlated with amygdala activity",
+     "description": "Analysis 24813437-U7H4WHHdVhbV: HC vs SPDepr: RVLPFC activity correlated with amygdala activity\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "24808872": "8c207aaf9c993de1",
+  "24813437": "2f19473ef6481a4c"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0065.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "24808872": "afec45c4711884f8",
+  "24813437": "5e196648359346b6"
+ }
+}

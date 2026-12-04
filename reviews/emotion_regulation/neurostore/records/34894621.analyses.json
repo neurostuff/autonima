@@ -1,0 +1,140 @@
+{
+ "neurostore": {
+  "base_study_id": "MTZKgZbKxHjv",
+  "version_id": "JY2gqHqmdze6",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:16:02.432861+00:00"
+ },
+ "analyses": [
+  {
+   "key": "DHA6RGryHnkS",
+   "name": "Emotion Regulation Task",
+   "description": null,
+   "table_id": "tbl0001",
+   "points": [
+    {
+     "coordinates": [
+      -36.0,
+      26.0,
+      -1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.46,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      51.0,
+      26.0,
+      -1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.91,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      2.0,
+      53.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.54,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      51.0,
+      11.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.03,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34894621-DHA6RGryHnkS: Emotion Regulation Task\n  Contrast: Reappraisal > Look neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Picture System (IAPS) negative and neutral pictures; Look or Reappraise instruction forms; White fixation cross on black background; instructions: Reappraise negative pictures to reduce negative affect, or simply watch negative or neutral pictures; rate current negative feelings on a seven-point scale.\n  Participants: n = 104; patients; age mean 33.31, sd 0.54, min 32.25, max 34.25; 58 female, 0 male; SCID-5-CV German version; At-risk birth cohort; 28 participants had a current mental disorder. One participant reported COVID-19 infection.\n  Medical condition: comorbid: mental disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: random-effects analysis; general linear models; terms: emotion regulation condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl0001)"
+  },
+  {
+   "key": "UPzKaFvgPaP3",
+   "name": "Stop-Signal Task",
+   "description": null,
+   "table_id": "tbl0001",
+   "points": [
+    {
+     "coordinates": [
+      -48.0,
+      41.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.76,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      51.0,
+      38.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.23,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -27.0,
+      29.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.57,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      20.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.48,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 34894621-UPzKaFvgPaP3: Stop-Signal Task\n  Contrast: successful inhibition; correct go-trials > unsuccessful inhibition [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Stop-Signal Task; design: event related; stimuli: Fixation cross; Left, right and upward arrows; instructions: React as quickly and accurately as possible to the arrow; inhibit the response when the upward stop-signal appears.\n  Participants: n = 104; patients; age mean 33.31, sd 0.54, min 32.25, max 34.25; 58 female, 0 male; SCID-5-CV German version; At-risk birth cohort; 28 participants had a current mental disorder. One participant reported COVID-19 infection.\n  Medical condition: comorbid: mental disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: Second-level random effects analyses; general linear models; terms: SST event type; six motion estimation parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl0001)"
+  }
+ ]
+}

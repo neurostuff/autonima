@@ -1,0 +1,112 @@
+{
+ "neurostore": {
+  "base_study_id": "Pdy2EDutDCkE",
+  "version_id": "KAN45J7GjokG",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:27:25.075423+00:00"
+ },
+ "analyses": [
+  {
+   "key": "DSPnxUUxQutU",
+   "name": "Post < baseline for EN",
+   "description": null,
+   "table_id": "tab3",
+   "points": [
+    {
+     "coordinates": [
+      54.0,
+      -52.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.5,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      56.0,
+      -46.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.59,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      -62.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.64,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -10.0,
+      -70.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.04,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      -62.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.85,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42591704-DSPnxUUxQutU: Post < baseline for EN\n  Contrast: baseline > post [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Dual-Task / Divided Attention Paradigm; design: block; stimuli: Auditory instructions, decision prompts, and contextual descriptions of the clinical scenarios; instructions: Listen carefully, imagine themselves in the described scenario, and provide verbal responses.\n  Participants: n = 19; age mean 38.21, sd 4.8, min 30.0, max 50.0; 17 female, 2 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: voxel-by-voxel multiple regression analysis; general linear model (GLM); terms: total distancing scores; age; sex; JART scores; session; auditory fMRI task periods (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tab3)"
+  },
+  {
+   "key": "R8ghzhQfca6e",
+   "name": "Post > baseline for NS",
+   "description": null,
+   "table_id": "tab3",
+   "points": [
+    {
+     "coordinates": [
+      26.0,
+      -80.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.14,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42591704-R8ghzhQfca6e: Post > baseline for NS\n  Contrast: post > baseline [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Dual-Task / Divided Attention Paradigm; design: block; stimuli: Auditory instructions, decision prompts, and contextual descriptions of the clinical scenarios; instructions: Listen carefully, imagine themselves in the described scenario, and provide verbal responses.\n  Participants: n = 14; age mean 21.36, sd 0.5, min 21.0, max 22.0; 13 female, 1 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: voxel-by-voxel multiple regression analysis; general linear model (GLM); terms: total distancing scores; age; sex; JART scores; session; auditory fMRI task periods (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab3)"
+  }
+ ]
+}

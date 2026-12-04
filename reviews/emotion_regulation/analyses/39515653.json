@@ -1,0 +1,197 @@
+{
+ "pmid": "39515653",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  },
+  {
+   "table_id": "tbl0010",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "39515653-QBJj6xsSiiMd",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "negative correlation with perceived efficacy",
+   "description": "Analysis 39515653-QBJj6xsSiiMd: negative correlation with perceived efficacy\n  Contrast: Disgust > Neutral [cross subject regression, within-group]\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; p, uncorrected < 0.001; cluster extent 3; voxel-level\n  Regions: ventrolateral prefrontal cortex (VLPFC); dorsolateral prefrontal cortex (DLPFC); anterior cingulate cortex (ACC); insula; inferior parietal cortex (defined by atlas)\n  Task: Passive Visual Viewing; design: event related; stimuli: 60 images: 30 disgusting and 30 affectively neutral; instructions: Participants were informed about the neurobiological effects of placebos with a focus on affective processing. They were instructed that the OLP is designed to help reduce their emotional reactions to the images; one group received a dextrose capsule and the other imagined tak...\n  Participants: n = 104; healthy participants; age mean 22.55, sd 4.6; 108 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding open label\n  Model: general linear model; First level analyses; terms: perceived efficacy; type of OLP; image categories; rating scales\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -59.0,
+      -45.0,
+      29.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.44
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39515653-twBFbBEssnSB",
+   "table_id": "tbl0010",
+   "table_label": "tbl0010",
+   "table_caption": "",
+   "name": "Negative correlations between the percentage difference score (PDS) and brain activity.",
+   "description": "Analysis 39515653-twBFbBEssnSB: Negative correlations between the percentage difference score (PDS) and brain activity.\n  Contrast: Disgust > Neutral [cross subject regression, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster extent 3; voxel-level\n  Task: Passive Visual Viewing; design: event related; stimuli: 60 images: 30 disgusting and 30 affectively neutral; instructions: Participants were informed about the neurobiological effects of placebos with a focus on affective processing. They were instructed that the OLP is designed to help reduce their emotional reactions to the images; one group received a dextrose capsule and the other imagined tak...\n  Participants: n = 104; healthy participants; age mean 22.55, sd 4.6; 108 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding open label\n  Model: general linear model; First level analyses; terms: percentage difference score (PDS); type of OLP; image categories; rating scales\n  Coordinate space: MNI\n  Reported peaks: 8 (Table tbl0010)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      -2.0,
+      3.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      15.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      -23.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      41.0,
+      -3.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.38
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -47.0,
+      -35.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      -28.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      64.0,
+      -40.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      -8.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.85
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "52c0649f8934f8db",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/39515653.analyses.json",
+  "sha256": "0da78f08a0c81f7d"
+ }
+}

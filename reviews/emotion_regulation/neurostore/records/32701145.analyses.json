@@ -1,0 +1,656 @@
+{
+ "neurostore": {
+  "base_study_id": "ETya6nqkrPL8",
+  "version_id": "vB7favFqesM4",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:33:02.857734+00:00"
+ },
+ "analyses": [
+  {
+   "key": "CPjaAGCCfSec",
+   "name": "EMPATHIC WATCH painful > non-painful (A-B)",
+   "description": null,
+   "table_id": "tb2",
+   "points": [
+    {
+     "coordinates": [
+      50.0,
+      14.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.43,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      2.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.66,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -62.0,
+      -22.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.07,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      16.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.13,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32701145-CPjaAGCCfSec: EMPATHIC WATCH painful > non-painful (A-B)\n  Contrast: A; EMPATHIC WATCH painful; REAPPRAISE painful > B; EMPATHIC WATCH non-painful; REAPPRAISE non-painful [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory; corrected cluster significance; z < 3.1; cluster-level\n  Task: Empathy for Pain Task; design: event related; stimuli: 23 matched colored pictures showing hands and feet in painful and non-painful scenarios; Morphed happy and painful facial expressions from four models matching participant sex, at 40, 50, 60, 70, 80 and 90% intensity; instructions: REAPPRAISE or EMPATHIC WATCH; judge the intensity of the emotion shown in the facial expression on a scale rangin...\n  Participants: n = 31; healthy participants; age mean 24.65, sd 1.76; 19 female, 14 male; Normal or corrected-to-normal vision; screened for neurological or psychiatric history and metal implants that might interfere with scanning.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FLAME stage 1; Time-series model with eight EVs; terms: regulation strategy; scenario; extended motion parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tb2)"
+  },
+  {
+   "key": "qnPdctKiWxea",
+   "name": "REAPPRAISE painful > non-painful (C-D)",
+   "description": null,
+   "table_id": "tb2",
+   "points": [
+    {
+     "coordinates": [
+      -62.0,
+      -42.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.32,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      60.0,
+      -46.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.84,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      24.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.21,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      10.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.93,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32701145-qnPdctKiWxea: REAPPRAISE painful > non-painful (C-D)\n  Contrast: C; EMPATHIC WATCH painful; REAPPRAISE painful > D; EMPATHIC WATCH non-painful; REAPPRAISE non-painful [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory; corrected cluster significance; z < 3.1; cluster-level\n  Task: Empathy for Pain Task; design: event related; stimuli: 23 matched colored pictures showing hands and feet in painful and non-painful scenarios; Morphed happy and painful facial expressions from four models matching participant sex, at 40, 50, 60, 70, 80 and 90% intensity; instructions: REAPPRAISE or EMPATHIC WATCH; judge the intensity of the emotion shown in the facial expression on a scale rangin...\n  Participants: n = 31; healthy participants; age mean 24.65, sd 1.76; 19 female, 14 male; Normal or corrected-to-normal vision; screened for neurological or psychiatric history and metal implants that might interfere with scanning.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FLAME stage 1; Time-series model with eight EVs; terms: regulation strategy; scenario; extended motion parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tb2)"
+  },
+  {
+   "key": "xEVD9n7bSaxh",
+   "name": "EMPATHIC WATCH effect > REAPPRAISE effect [(A-B)-(C-D)]",
+   "description": null,
+   "table_id": "tb3",
+   "points": [
+    {
+     "coordinates": [
+      -30.0,
+      -56.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.72,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -98.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.58,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      -46.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.98,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      -66.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.53,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      -4.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.39,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32701145-xEVD9n7bSaxh: EMPATHIC WATCH effect > REAPPRAISE effect [(A-B)-(C-D)]\n  Contrast: A-B; EMPATHIC WATCH painful; EMPATHIC WATCH non-painful; A and C; REAPPRAISE painful > C-D; REAPPRAISE painful; REAPPRAISE non-painful; B and D; EMPATHIC WATCH non-painful [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory; corrected cluster significance; z < 3.1; cluster-level\n  Task: Empathy for Pain Task; design: event related; stimuli: 23 matched colored pictures showing hands and feet in painful and non-painful scenarios; Morphed happy and painful facial expressions from four models matching participant sex, at 40, 50, 60, 70, 80 and 90% intensity; instructions: REAPPRAISE or EMPATHIC WATCH; judge the intensity of the emotion shown in the facial expression on a scale rangin...\n  Participants: n = 31; healthy participants; age mean 24.65, sd 1.76; 19 female, 14 male; Normal or corrected-to-normal vision; screened for neurological or psychiatric history and metal implants that might interfere with scanning.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FLAME stage 1; Time-series model with eight EVs; terms: regulation strategy; scenario; extended motion parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tb3)"
+  },
+  {
+   "key": "h9ivfBuJewTH",
+   "name": "REAPPRAISE effect > EMPATHIC WATCH effect [(C-D)-(A-B)]",
+   "description": null,
+   "table_id": "tb3",
+   "points": [
+    {
+     "coordinates": [
+      56.0,
+      42.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.12,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32701145-h9ivfBuJewTH: REAPPRAISE effect > EMPATHIC WATCH effect [(C-D)-(A-B)]\n  Contrast: C-D; REAPPRAISE painful; REAPPRAISE non-painful; C and A; EMPATHIC WATCH painful > A-B; EMPATHIC WATCH painful; EMPATHIC WATCH non-painful; D and B; REAPPRAISE non-painful [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory; corrected cluster significance; z < 3.1; cluster-level\n  Task: Empathy for Pain Task; design: event related; stimuli: 23 matched colored pictures showing hands and feet in painful and non-painful scenarios; Morphed happy and painful facial expressions from four models matching participant sex, at 40, 50, 60, 70, 80 and 90% intensity; instructions: REAPPRAISE or EMPATHIC WATCH; judge the intensity of the emotion shown in the facial expression on a scale rangin...\n  Participants: n = 31; healthy participants; age mean 24.65, sd 1.76; 19 female, 14 male; Normal or corrected-to-normal vision; screened for neurological or psychiatric history and metal implants that might interfere with scanning.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FLAME stage 1; Time-series model with eight EVs; terms: regulation strategy; scenario; extended motion parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tb3)"
+  },
+  {
+   "key": "DBfDG9UkRXqH",
+   "name": "Functional connectivity of the IFG during EMPATHIC WATCH condition \u2014 Painful scenario > non-painful scenario",
+   "description": null,
+   "table_id": "tb4",
+   "points": [
+    {
+     "coordinates": [
+      20.0,
+      -50.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.041,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      -50.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.1602,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      -38.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.7229,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -24.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.9896,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      20.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.8075,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      -18.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.8298,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -64.0,
+      4.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.6564,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -20.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.7188,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      -2.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.473,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      -28.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.7528,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      -46.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.6531,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      -4.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.8328,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      -40.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.7157,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32701145-DBfDG9UkRXqH: Functional connectivity of the IFG during EMPATHIC WATCH condition \u2014 Painful scenario > non-painful scenario\n  No features were extracted for this analysis.\n  Reported peaks: 13 (Table tb4)"
+  },
+  {
+   "key": "PxgQnSoazz3N",
+   "name": "Functional connectivity of the IFG during EMPATHIC WATCH condition \u2014 Non-painful scenario > painful scenario",
+   "description": null,
+   "table_id": "tb4",
+   "points": [
+    {
+     "coordinates": [
+      56.0,
+      -34.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -2.9173,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -42.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -2.9378,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      22.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -2.7737,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -10.0,
+      48.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -2.8068,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32701145-PxgQnSoazz3N: Functional connectivity of the IFG during EMPATHIC WATCH condition \u2014 Non-painful scenario > painful scenario\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table tb4)"
+  },
+  {
+   "key": "xhUCvJvnEdti",
+   "name": "Functional connectivity of the IFG during REAPPRAISAL condition \u2014 Painful scenario > non-painful scenario",
+   "description": null,
+   "table_id": "tb4",
+   "points": [
+    {
+     "coordinates": [
+      -48.0,
+      -74.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.0999,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      -88.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.1135,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -60.0,
+      8.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.6958,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      -38.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.5736,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -8.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.8461,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -58.0,
+      -34.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.591,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -60.0,
+      -16.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.5268,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      -64.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.8386,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      -8.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.5674,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32701145-xhUCvJvnEdti: Functional connectivity of the IFG during REAPPRAISAL condition \u2014 Painful scenario > non-painful scenario\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table tb4)"
+  },
+  {
+   "key": "6zDXUizCCCRC",
+   "name": "Functional connectivity of the IFG during REAPPRAISAL condition \u2014 Non-painful scenario > painful scenario",
+   "description": null,
+   "table_id": "tb4",
+   "points": [
+    {
+     "coordinates": [
+      70.0,
+      -40.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -2.7775,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 32701145-6zDXUizCCCRC: Functional connectivity of the IFG during REAPPRAISAL condition \u2014 Non-painful scenario > painful scenario\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table tb4)"
+  }
+ ]
+}

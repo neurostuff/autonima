@@ -1,0 +1,263 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0119",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0119.out.jsonl",
+ "items": [
+  {
+   "pmid": "30341276",
+   "title": "Early effects of exposure-based cognitive behaviour therapy on the neural correlates of anxiety.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/30341276/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/30341276/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "30341276-ruzhqBipJiPW",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Reappraise > Maintain",
+     "description": "Analysis 30341276-ruzhqBipJiPW: Reappraise > Maintain\n  No features were extracted for this analysis.\n  Reported peaks: 5",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "30341276-8RV7Pj7qoP98",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "treated patients < waiting group: picture blocks > fixation screen baseline",
+     "description": "Analysis 30341276-8RV7Pj7qoP98: treated patients < waiting group: picture blocks > fixation screen baseline\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "30341276-NehN5dnvCYek",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Group x Task interaction",
+     "description": "Analysis 30341276-NehN5dnvCYek: Group x Task interaction\n  Contrast: WG; Maintain (patients) > TG; Reappraisal (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: corrected; method not specified; Z < 2.3\n  Task: Emotion Regulation Task; design: block; stimuli: Forty negatively valenced coloured IAPS images, mainly showing panic-related catastrophic expectations, including intensive care scenes and funerals; Grey fixation screen; instructions: Maintain the evoked emotional state in Maintain blocks; down-regulate negative affect using cognitive reappraisal in Reappraisal blocks; rate negative affect after e...\n  Participants: n = 28; patients; age mean 34.8; 37.2, sd 14.6; 11.1; DSM-IV; Structured Clinical Interview for DSM-IV Axis I Disorders; Panic disorder: 4; panic disorder with agoraphobia: 10; social phobia: 2; specific phobia: 2. Baseline CGI-S 4.5 ± 0.8; HADS anxiety 14.4 ± 4.2; HADS depression 8.4 ± 4.6; BSQ 3.4 ± 0.4; ACQ 2.5 ± 0.7.; Panic disorder: 6; panic disorder with agoraphobia: 8; social phobia: 1; spe...\n  Medical condition: primary: panic disorder; Panic Disorder; panic disorder with agoraphobia; social phobia; Social Phobia; specific phobia (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding open label\n  Model: mixed-effects whole-brain analysis; general linear model; terms: Group; Task; instruction periods; rating periods\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "30341276-fw22CDUqNGZZ",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "right amygdala seed: Maintain > Reappraisal, untreated patients",
+     "description": "Analysis 30341276-fw22CDUqNGZZ: right amygdala seed: Maintain > Reappraisal, untreated patients\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30341276-WQvPsGqnD8xi",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "right amygdala seed: picture blocks > baseline, across groups",
+     "description": "Analysis 30341276-WQvPsGqnD8xi: right amygdala seed: picture blocks > baseline, across groups\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30341276-SSBmhPKqCWAF",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "left amygdala seed: picture blocks > baseline, across groups",
+     "description": "Analysis 30341276-SSBmhPKqCWAF: left amygdala seed: picture blocks > baseline, across groups\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "30414987",
+   "title": "The regulation of positive and negative emotions through instructed causal attributions in lifetime depression - A functional magnetic resonance imaging study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/30414987/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/30414987/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "30414987-e3XBs5ic5Bse",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "HC + MDD — Internal>View",
+     "description": "Analysis 30414987-e3XBs5ic5Bse: HC + MDD — Internal>View\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t0015)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "30414987-zExGTnHRRZxj",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "HC + MDD — External>View",
+     "description": "Analysis 30414987-zExGTnHRRZxj: HC + MDD — External>View\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t0015)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30414987-iFynyMsHeQF7",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "HC > MDD — Internal",
+     "description": "Analysis 30414987-iFynyMsHeQF7: HC > MDD — Internal\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t0015)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "30414987-gX5bpEFTAfTU",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "HC > MDD — Internal Positive>External Positive",
+     "description": "Analysis 30414987-gX5bpEFTAfTU: HC > MDD — Internal Positive>External Positive\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t0015)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30414987-H2B3TJiMZGkT",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "MDD > HC — View",
+     "description": "Analysis 30414987-H2B3TJiMZGkT: MDD > HC — View\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t0015)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30414987-y5BWddGN3A9J",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "MDD > HC — Internal",
+     "description": "Analysis 30414987-y5BWddGN3A9J: MDD > HC — Internal\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t0015)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30414987-BkD5iHArmdw6",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "MDD > HC — External",
+     "description": "Analysis 30414987-BkD5iHArmdw6: MDD > HC — External\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t0015)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "30414987-D758hiypwMG8",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "HC — Internal>View",
+     "description": "Analysis 30414987-D758hiypwMG8: HC — Internal>View\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t0015)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "30414987-z8mwwdSio9Yo",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "HC — Internal Positive>External Positive",
+     "description": "Analysis 30414987-z8mwwdSio9Yo: HC — Internal Positive>External Positive\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t0015)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30414987-DJNkj8GKxvkv",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "MDD — External>View",
+     "description": "Analysis 30414987-DJNkj8GKxvkv: MDD — External>View\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t0015)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30414987-R4rFeXfXA4QX",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "MDD — External Negative>Internal Negative",
+     "description": "Analysis 30414987-R4rFeXfXA4QX: MDD — External Negative>Internal Negative\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t0015)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30414987-EQThxRgCWJbp",
+     "table_id": "t0020",
+     "table_label": "t0020",
+     "table_caption": "",
+     "name": "HC",
+     "description": "Analysis 30414987-EQThxRgCWJbp: HC\n  Contrast: cross subject regression, within-group\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left precuneus\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo correction using AFNI 3dClustSim; p < 0.001; cluster-level\n  Regions: left precuneus (defined by same study analysis)\n  Task: Rest Task; design: continuous; stimuli: Fixation cross; instructions: Keep the eyes open, not fall asleep, and let the mind wander.\n  Participants: n = 25; healthy participants; age mean 35.31, sd 11.23, min 22.0, max 54.0; 14 female, 12 male; BDI-II 2.42 (3.20); MASQ 43.92 (9.93); STAI-State 32.04 (5.42); STAI-Trait 33.42 (7.15).\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain simple regression; seed-region approach; terms: HC NEG Internal; HC POS Internal; left precuneus seed time series\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t0020)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "30414987-y4Yz4RQL4oYc",
+     "table_id": "t0020",
+     "table_label": "t0020",
+     "table_caption": "",
+     "name": "MDD",
+     "description": "Analysis 30414987-y4Yz4RQL4oYc: MDD\n  Contrast: cross subject regression, within-group\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left precuneus\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo correction using AFNI 3dClustSim; p < 0.001; cluster-level\n  Regions: left precuneus (defined by same study analysis)\n  Task: Rest Task; design: continuous; stimuli: Fixation cross; instructions: Keep the eyes open, not fall asleep, and let the mind wander.\n  Participants: n = 26; patients; age mean 35.27, sd 11.03, min 22.0, max 55.0; 14 female, 12 male; DSM-IV; 10 current and 16 remitted episodes; 18 recurrent MDE. BDI-II 17.62 (10.33); HRSD 10.6 (7.70); MASQ 67.96 (17.80); STAI-State 40.23 (7.38); STAI-Trait 52.35 (9.93).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain simple regression; seed-region approach; terms: MDD NEG Internal; left precuneus seed time series\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t0020)",
+     "n_points": 4
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "30341276": "055f48f8c8632e47",
+  "30414987": "40a0fcaa99ad1b15"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0119.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "30341276": "b1977782089c054a",
+  "30414987": "4ecb5b4690ea7aa3"
+ }
+}

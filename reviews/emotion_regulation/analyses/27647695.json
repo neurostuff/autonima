@@ -1,0 +1,495 @@
+{
+ "pmid": "27647695",
+ "tables": [
+  {
+   "table_id": "table-ii",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "table-iii",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "table-iv",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  },
+  {
+   "table_id": "table-v",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  },
+  {
+   "table_id": "table-vi",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "27647695-4DVGFzkJSoQV",
+   "table_id": "table-ii",
+   "table_label": "table-ii",
+   "table_caption": "",
+   "name": "Main Effect of Run, Across Training Runs",
+   "description": "Analysis 27647695-4DVGFzkJSoQV: Main Effect of Run, Across Training Runs\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: FDR; cluster extent 10; cluster-level\n  Regions: PFC mask (defined by prior literature)\n  Task: Neurofeedback Training; design: block; stimuli: Personalized trauma words; Personalized neutral words; Two thermometers displaying amygdala BOLD signal; Fixation cross; instructions: Regulate the feeling center of the brain; decrease the thermometer bars during regulate trials. No specific regulatory strategy was provided. Focus on the word and view the thermometers peripherally.\n  Participants: n = 10; patients; age mean 49.6, sd 6.5; 6 female, 0 male; DSM-IV; CAPS severity 32.2±9.6; CTQ 56.7±25.8; BDI 27.1±14.4; MDI-DENG 15.1±5.0; MDI-DEPR 11.1±7.0; MDI-DERL 11.6±6.6; MDI-ECON 13.3±5.0; MDI-MEMD 11.8±5.8; MDI-DDIS 9±5.8.\n  Medical condition: posttraumatic stress disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: one-way ANOVA; First level analysis; terms: run; condition; instruction phase and initial baseline; ART nuisance variables\n  Coordinate space: MNI\n  Reported peaks: 3 (Table table-ii)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -34.0,
+      26.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      58.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      42.0,
+      -7.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.13
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27647695-BGYRDXT8okYw",
+   "table_id": "table-ii",
+   "table_label": "table-ii",
+   "table_caption": "",
+   "name": "Main Effect of Run, Across Training Runs and Transfer",
+   "description": "Analysis 27647695-BGYRDXT8okYw: Main Effect of Run, Across Training Runs and Transfer\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: FDR; cluster extent 10; cluster-level\n  Regions: PFC mask (defined by prior literature)\n  Task: Neurofeedback Training; design: block; stimuli: Personalized trauma words; Personalized neutral words; Two thermometers displaying amygdala BOLD signal; Fixation cross; instructions: Regulate the feeling center of the brain; decrease the thermometer bars during regulate trials. No specific regulatory strategy was provided. Focus on the word and view the thermometers peripherally.\n  Participants: n = 10; patients; age mean 49.6, sd 6.5; 6 female, 0 male; DSM-IV; CAPS severity 32.2±9.6; CTQ 56.7±25.8; BDI 27.1±14.4; MDI-DENG 15.1±5.0; MDI-DEPR 11.1±7.0; MDI-DERL 11.6±6.6; MDI-ECON 13.3±5.0; MDI-MEMD 11.8±5.8; MDI-DDIS 9±5.8.\n  Medical condition: posttraumatic stress disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: one-way ANOVA; First level analysis; terms: run; condition; instruction phase and initial baseline; ART nuisance variables\n  Coordinate space: MNI\n  Reported peaks: 2 (Table table-ii)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      34.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      50.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.57
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27647695-GGJZkXU8KkaF",
+   "table_id": "table-iii",
+   "table_label": "table-iii",
+   "table_caption": "",
+   "name": "Run 3 > Run1",
+   "description": "Analysis 27647695-GGJZkXU8KkaF: Run 3 > Run1\n  Contrast: Run 3; regulate > Run 1; view [interaction, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: FDR; cluster extent 10; cluster-level\n  Regions: PFC mask (defined by prior literature)\n  Task: Neurofeedback Training; design: block; stimuli: Personalized trauma words; Personalized neutral words; Two thermometers displaying amygdala BOLD signal; Fixation cross; instructions: Regulate the feeling center of the brain; decrease the thermometer bars during regulate trials. No specific regulatory strategy was provided. Focus on the word and view the thermometers peripherally.\n  Participants: n = 10; patients; age mean 49.6, sd 6.5; 6 female, 0 male; DSM-IV; CAPS severity 32.2±9.6; CTQ 56.7±25.8; BDI 27.1±14.4; MDI-DENG 15.1±5.0; MDI-DEPR 11.1±7.0; MDI-DERL 11.6±6.6; MDI-ECON 13.3±5.0; MDI-MEMD 11.8±5.8; MDI-DDIS 9±5.8.\n  Medical condition: posttraumatic stress disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: one-way ANOVA; First level analysis; terms: run; condition; instruction phase and initial baseline; ART nuisance variables\n  Coordinate space: MNI\n  Reported peaks: 3 (Table table-iii)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      36.0,
+      58.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      50.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      26.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.83
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27647695-bvqCAjXfDriM",
+   "table_id": "table-iv",
+   "table_label": "table-iv",
+   "table_caption": "",
+   "name": "Dissociation — Negative Correlation, Transfer Run",
+   "description": "Analysis 27647695-bvqCAjXfDriM: Dissociation — Negative Correlation, Transfer Run\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table table-iv)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      2.0,
+      34.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 18.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      -18.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      14.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      28.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.43
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27647695-B2asiw8Tb5Vf",
+   "table_id": "table-v",
+   "table_label": "table-v",
+   "table_caption": "",
+   "name": "Condition × Run Interaction",
+   "description": "Analysis 27647695-B2asiw8Tb5Vf: Condition × Run Interaction\n  Contrast: omnibus, within-group\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Thresholding: FDR; cluster extent 10; cluster-level\n  Regions: right amygdala (defined by atlas)\n  Task: Neurofeedback Training; design: block; stimuli: Personalized trauma words; Personalized neutral words; Two thermometers displaying amygdala BOLD signal; Fixation cross; instructions: Regulate the feeling center of the brain; decrease the thermometer bars during regulate trials. No specific regulatory strategy was provided. Focus on the word and view the thermometers peripherally.\n  Participants: n = 10; patients; age mean 49.6, sd 6.5; 6 female, 0 male; DSM-IV; CAPS severity 32.2±9.6; CTQ 56.7±25.8; BDI 27.1±14.4; MDI-DENG 15.1±5.0; MDI-DEPR 11.1±7.0; MDI-DERL 11.6±6.6; MDI-ECON 13.3±5.0; MDI-MEMD 11.8±5.8; MDI-DDIS 9±5.8.\n  Medical condition: posttraumatic stress disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: 3 (run) × 3 (condition) repeated measures ANOVA; First level gPPI analysis; terms: run; condition-specific interaction terms; psychological task regressor; right amygdala signal time course; movement\n  Coordinate space: MNI\n  Reported peaks: 8 (Table table-v)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      -12.0,
+      44.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -48.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      -56.0,
+      -42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -26.0,
+      38.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      40.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      26.0,
+      -56.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      39.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.92
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -84.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.89
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27647695-Nqb3zj4koMzb",
+   "table_id": "table-vi",
+   "table_label": "table-vi",
+   "table_caption": "",
+   "name": "Left Amygdala Regulate> View",
+   "description": "Analysis 27647695-Nqb3zj4koMzb: Left Amygdala Regulate> View\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table table-vi)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -12.0,
+      42.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      40.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.36
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27647695-vDmYfiagtjw8",
+   "table_id": "table-vi",
+   "table_label": "table-vi",
+   "table_caption": "",
+   "name": "Right Amygdala Regulate> View",
+   "description": "Analysis 27647695-vDmYfiagtjw8: Right Amygdala Regulate> View\n  Contrast: regulate > view [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: region of interest\n  Thresholding: FDR; cluster extent 10; cluster-level\n  Regions: FDR-corrected clusters identified in the right amygdala ANOVA; right amygdala (defined by same study analysis; atlas)\n  Task: Neurofeedback Training; design: block; stimuli: Personalized trauma words; Personalized neutral words; Two thermometers displaying amygdala BOLD signal; Fixation cross; instructions: Regulate the feeling center of the brain; decrease the thermometer bars during regulate trials. No specific regulatory strategy was provided. Focus on the word and view the thermometers peripherally.\n  Participants: n = 10; patients; age mean 49.6, sd 6.5; 6 female, 0 male; DSM-IV; CAPS severity 32.2±9.6; CTQ 56.7±25.8; BDI 27.1±14.4; MDI-DENG 15.1±5.0; MDI-DEPR 11.1±7.0; MDI-DERL 11.6±6.6; MDI-ECON 13.3±5.0; MDI-MEMD 11.8±5.8; MDI-DDIS 9±5.8.\n  Medical condition: posttraumatic stress disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: 3 (run) × 3 (condition) repeated measures ANOVA; First level gPPI analysis; terms: run; condition-specific interaction terms; psychological task regressor; right amygdala signal time course; movement\n  Coordinate space: MNI\n  Reported peaks: 1 (Table table-vi)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      18.0,
+      38.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.12
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "05e2b47960440478",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/27647695.analyses.json",
+  "sha256": "b9efa2485bb77c92"
+ }
+}

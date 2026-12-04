@@ -1,0 +1,620 @@
+{
+ "pmid": "23750133",
+ "tables": [
+  {
+   "table_id": "t1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 23,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 23
+  },
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 12,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 12
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "23750133-DcZHoLtFjavz",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "High Load > Low Load Uncorrected",
+   "description": "Analysis 23750133-DcZHoLtFjavz: High Load > Low Load Uncorrected\n  Contrast: High Load; High Load/Safe; High Load/Threat > Low Load; Low Load/Safe; Low Load/Threat [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; z < 2.3; voxel-level\n  Task: Working Memory Task (unspecified); design: block; stimuli: A box containing one of six letters in one of eight locations, with a random array of letters in the background; Background color indicating Safe or Threat; instructions: Judge whether the box appeared in the same spatial location two or three trials previously and respond with a button press. Safe blocks indicated no possibility of shock;...\n  Participants: n = 18; age mean 25.0, sd 5.0, min 21.0, max 40.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level mixed effect analysis using OLS; fixed effects analysis; First-level GLM; terms: demeaned dichotic listening scores; demeaned belief in receiving a shock; WM Load; Threat; anxiety rating period; six motion parameters\n  Coordinate space: MNI152_T1_2 mm_brain\n  Reported peaks: 7 (Table t1)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      8.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      4.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -50.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      -64.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      -70.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      10.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      53.0,
+      70.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.47
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23750133-XK3PGq9HqB7m",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Threat > Safety",
+   "description": "Analysis 23750133-XK3PGq9HqB7m: Threat > Safety\n  Contrast: Threat; Low Load/Threat; High Load/Threat > Safety; Low Load/Safe; High Load/Safe [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random Field Theory cluster thresholding; z < 2.3; cluster-level\n  Task: Working Memory Task (unspecified); design: block; stimuli: A box containing one of six letters in one of eight locations, with a random array of letters in the background; Background color indicating Safe or Threat; instructions: Judge whether the box appeared in the same spatial location two or three trials previously and respond with a button press. Safe blocks indicated no possibility of shock;...\n  Participants: n = 18; age mean 25.0, sd 5.0, min 21.0, max 40.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level mixed effect analysis using OLS; fixed effects analysis; First-level GLM; terms: demeaned dichotic listening scores; demeaned belief in receiving a shock; WM Load; Threat; anxiety rating period; six motion parameters\n  Coordinate space: MNI152_T1_2 mm_brain\n  Reported peaks: 7 (Table t1)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      22.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      58.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      48.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      14.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      32.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      20.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      64.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.21
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23750133-shjRX7tXUYnn",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Top-down control contrast: WM Load/Threat > Others",
+   "description": "Analysis 23750133-shjRX7tXUYnn: Top-down control contrast: WM Load/Threat > Others\n  Contrast: High Load; High Load/Safe; High Load/Threat; Threat; Low Load/Threat > Low Load; Low Load/Safe; Low Load/Threat; Safe; High Load/Safe [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random Field Theory cluster thresholding; z < 2.3; cluster-level\n  Task: Working Memory Task (unspecified); design: block; stimuli: A box containing one of six letters in one of eight locations, with a random array of letters in the background; Background color indicating Safe or Threat; instructions: Judge whether the box appeared in the same spatial location two or three trials previously and respond with a button press. Safe blocks indicated no possibility of shock;...\n  Participants: n = 18; age mean 25.0, sd 5.0, min 21.0, max 40.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level mixed effect analysis using OLS; fixed effects analysis; First-level GLM; terms: demeaned dichotic listening scores; demeaned belief in receiving a shock; WM Load; Threat; anxiety rating period; six motion parameters\n  Coordinate space: MNI152_T1_2 mm_brain\n  Reported peaks: 7 (Table t1)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      -50.0,
+      18.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -58.0,
+      14.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      34.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      34.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      95.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      30.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      30.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.61
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23750133-o3VrM6f5CUbU",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Emotion modulation: Low Load/Threat > Others (bilateral amygdala mask)",
+   "description": "Analysis 23750133-o3VrM6f5CUbU: Emotion modulation: Low Load/Threat > Others (bilateral amygdala mask)\n  Contrast: Low Load; Low Load/Safe; Low Load/Threat; Threat; High Load/Threat > High Load; High Load/Safe; High Load/Threat; Safe; Low Load/Safe [interaction, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference over: whole brain\n  Thresholding: Random Field Theory cluster thresholding; z < 2.3; cluster-level\n  Regions: bilateral amygdala mask (defined by atlas)\n  Task: Working Memory Task (unspecified); design: block; stimuli: A box containing one of six letters in one of eight locations, with a random array of letters in the background; Background color indicating Safe or Threat; instructions: Judge whether the box appeared in the same spatial location two or three trials previously and respond with a button press. Safe blocks indicated no possibility of shock;...\n  Participants: n = 18; age mean 25.0, sd 5.0, min 21.0, max 40.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level mixed effect analysis using OLS; fixed effects analysis; First-level GLM; terms: demeaned dichotic listening scores; demeaned belief in receiving a shock; WM Load; Threat; anxiety rating period; six motion parameters\n  Coordinate space: MNI152_T1_2 mm_brain\n  Reported peaks: 2 (Table t1)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -22.0,
+      -4.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -6.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.67
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23750133-n42dCNpqgN74",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Dichotic listening: Top-down control contrast regression analysis",
+   "description": "Analysis 23750133-n42dCNpqgN74: Dichotic listening: Top-down control contrast regression analysis\n  Contrast: High Load; High Load/Safe; High Load/Threat; Threat; Low Load/Threat > Low Load; Low Load/Safe; Low Load/Threat; Safe; High Load/Safe [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random Field Theory cluster thresholding; z < 2.3; cluster-level\n  Task: Working Memory Task (unspecified); design: block; stimuli: A box containing one of six letters in one of eight locations, with a random array of letters in the background; Background color indicating Safe or Threat; instructions: Judge whether the box appeared in the same spatial location two or three trials previously and respond with a button press. Safe blocks indicated no possibility of shock;...\n  Participants: n = 18; age mean 25.0, sd 5.0, min 21.0, max 40.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level mixed effect analysis using OLS; fixed effects analysis; First-level GLM; terms: demeaned dichotic listening scores; demeaned belief in receiving a shock; WM Load; Threat; anxiety rating period; six motion parameters\n  Coordinate space: MNI152_T1_2 mm_brain\n  Reported peaks: 12 (Table t2)",
+   "n_points": 12,
+   "points": [
+    {
+     "xyz": [
+      2.0,
+      -80.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -88.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      16.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      26.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -16.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -34.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -30.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -30.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      48.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      22.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      -80.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      -78.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.41
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "1a615c96f8d3564d",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/23750133.analyses.json",
+  "sha256": "4cc76755e0d31c2a"
+ }
+}

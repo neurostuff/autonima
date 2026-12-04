@@ -1,0 +1,71 @@
+{
+ "pmid": "41556979",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "41556979-XzGbwaU2TgsZ",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "positive network",
+   "description": "Analysis 41556979-XzGbwaU2TgsZ: positive network\n  Contrast: cross subject regression, within-group\n  Model fit over: whole brain\n  Thresholding: permutation testing; model prediction-level\n  Task: Monetary Incentive Delay Task; stimuli: monetary rewards and losses\n  Participants: n = 1036; age mean 11.95, sd 0.63, min 10.75, max 13.33; 407 female, 629 male; Mean VGAQ score 11.65 (SD 5.76), range 6–36; severity was predicted continuously rather than used to establish a clinical diagnosis.\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: CPM, positive network only; terms: VGAQ scores; age; sex; race/ethnicity; parental marital status; parental education (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -43.0,
+      -70.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "41556979-3wj7D3AdcoGf",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "negative network",
+   "description": "Analysis 41556979-3wj7D3AdcoGf: negative network\n  Contrast: cross subject regression, within-group\n  Model fit over: whole brain\n  Thresholding: permutation testing; model prediction-level\n  Task: Monetary Incentive Delay Task; stimuli: monetary rewards and losses\n  Participants: n = 1036; age mean 11.95, sd 0.63, min 10.75, max 13.33; 407 female, 629 male; Mean VGAQ score 11.65 (SD 5.76), range 6–36; severity was predicted continuously rather than used to establish a clinical diagnosis.\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: CPM, negative network only; terms: VGAQ scores; age; sex; race/ethnicity; parental marital status; parental education (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      55.0,
+      10.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "dc3d6ee7c6f3538f",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/41556979.analyses.json",
+  "sha256": "859f0dc6f2eb083c"
+ }
+}

@@ -1,0 +1,645 @@
+{
+ "pmid": "29432767",
+ "tables": [
+  {
+   "table_id": "t0010",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  },
+  {
+   "table_id": "t0015",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 15,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 15
+  },
+  {
+   "table_id": "t0020",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 12,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 12
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "29432767-wxFMsPS5xPsi",
+   "table_id": "t0010",
+   "table_label": "t0010",
+   "table_caption": "",
+   "name": "BASEEXP> EXP",
+   "description": "Analysis 29432767-wxFMsPS5xPsi: BASEEXP> EXP\n  Contrast: BASEEXP > EXP [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using AFNI 3dFWHMx and 3dClustSim, family-wise error correction; uncorrected p < 0.005; cluster extent 27; cluster-level\n  Task: Evaluative / Valence Judgment Task; design: event related; stimuli: 180 negative and neutral images, 90 per category, selected from IAPS and additional sources; Scrambled sentences containing emotion-control or neutral words; instructions: View and rate subjective emotional experience on an 8-point scale from Neutral to Extremely negative. During explicit suppression, try to suppress the experienc...\n  Participants: n = 17; healthy participants; age mean 23.38, sd 3.7; 15 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: experimental condition; neutral images; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table t0010)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -23.0,
+      -4.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -8.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      -26.0,
+      -12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.05
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29432767-tGjZKAa8sdCf",
+   "table_id": "t0010",
+   "table_label": "t0010",
+   "table_caption": "",
+   "name": "IMP > EXP",
+   "description": "Analysis 29432767-tGjZKAa8sdCf: IMP > EXP\n  Contrast: IMP > EXP [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using AFNI 3dFWHMx and 3dClustSim, family-wise error correction; uncorrected p < 0.005; cluster extent 27; cluster-level\n  Task: Evaluative / Valence Judgment Task; design: event related; stimuli: 180 negative and neutral images, 90 per category, selected from IAPS and additional sources; Scrambled sentences containing emotion-control or neutral words; instructions: View and rate subjective emotional experience on an 8-point scale from Neutral to Extremely negative. During explicit suppression, try to suppress the experienc...\n  Participants: n = 17; healthy participants; age mean 23.38, sd 3.7; 15 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: experimental condition; neutral images; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table t0010)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      25.0,
+      -4.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -11.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      29.0,
+      -9.0,
+      -3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.34
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29432767-mwpSAnRowQNq",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "BASEEXP> EXP",
+   "description": "Analysis 29432767-mwpSAnRowQNq: BASEEXP> EXP\n  Contrast: BASEEXP; Hits > EXP; Misses [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using AFNI 3dFWHMx and 3dClustSim, family-wise error correction; uncorrected p < 0.005; cluster extent 27; cluster-level\n  Task: Evaluative / Valence Judgment Task; design: event related; stimuli: 180 negative and neutral images, 90 per category, selected from IAPS and additional sources; Scrambled sentences containing emotion-control or neutral words; instructions: View and rate subjective emotional experience on an 8-point scale from Neutral to Extremely negative. During explicit suppression, try to suppress the experienc...\n  Participants: n = 17; healthy participants; age mean 23.38, sd 3.7; 15 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: experimental condition; memory performance; neutral images; trials with no responses; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table t0015)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      47.0,
+      11.0,
+      24.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      47.0,
+      -4.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -23.0,
+      -3.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      -43.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -53.0,
+      -58.0,
+      5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -39.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -37.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -31.0,
+      -56.0,
+      -20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.07
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29432767-VQhWFPiBtWY4",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "IMP > BASEIMP",
+   "description": "Analysis 29432767-VQhWFPiBtWY4: IMP > BASEIMP\n  Contrast: IMP; Hits > BASEIMP; Misses [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using AFNI 3dFWHMx and 3dClustSim, family-wise error correction; uncorrected p < 0.005; cluster extent 27; cluster-level\n  Task: Evaluative / Valence Judgment Task; design: event related; stimuli: 180 negative and neutral images, 90 per category, selected from IAPS and additional sources; Scrambled sentences containing emotion-control or neutral words; instructions: View and rate subjective emotional experience on an 8-point scale from Neutral to Extremely negative. During explicit suppression, try to suppress the experienc...\n  Participants: n = 17; healthy participants; age mean 23.38, sd 3.7; 15 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: experimental condition; memory performance; neutral images; trials with no responses; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t0015)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -31.0,
+      -25.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -18.0,
+      20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -53.0,
+      -15.0,
+      27.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -61.0,
+      -26.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.43
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29432767-XxKaHNQPRNiC",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "IMP > EXP",
+   "description": "Analysis 29432767-XxKaHNQPRNiC: IMP > EXP\n  Contrast: IMP; Hits > EXP; Misses [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using AFNI 3dFWHMx and 3dClustSim, family-wise error correction; uncorrected p < 0.005; cluster extent 27; cluster-level\n  Task: Evaluative / Valence Judgment Task; design: event related; stimuli: 180 negative and neutral images, 90 per category, selected from IAPS and additional sources; Scrambled sentences containing emotion-control or neutral words; instructions: View and rate subjective emotional experience on an 8-point scale from Neutral to Extremely negative. During explicit suppression, try to suppress the experienc...\n  Participants: n = 17; healthy participants; age mean 23.38, sd 3.7; 15 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: experimental condition; memory performance; neutral images; trials with no responses; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table t0015)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -42.0,
+      -3.0,
+      21.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -53.0,
+      12.0,
+      15.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -11.0,
+      17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.33
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29432767-ZhSR2Ht3bMFc",
+   "table_id": "t0020",
+   "table_label": "t0020",
+   "table_caption": "",
+   "name": "BASEEXP> EXP — L AMY seed",
+   "description": "Analysis 29432767-ZhSR2Ht3bMFc: BASEEXP> EXP — L AMY seed\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table t0020)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      18.0,
+      -12.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      17.0,
+      -31.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      17.0,
+      -43.0,
+      -3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -23.0,
+      -8.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -19.0,
+      -34.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -23.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.44
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29432767-mEyn4JUbA5DA",
+   "table_id": "t0020",
+   "table_label": "t0020",
+   "table_caption": "",
+   "name": "BASEEXP> EXP — R IFG seed",
+   "description": "Analysis 29432767-mEyn4JUbA5DA: BASEEXP> EXP — R IFG seed\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t0020)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -31.0,
+      -15.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.47
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      -8.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.72
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29432767-pHW2jKDwfc9i",
+   "table_id": "t0020",
+   "table_label": "t0020",
+   "table_caption": "",
+   "name": "BASEIMP> IMP — L AMY seed",
+   "description": "Analysis 29432767-pHW2jKDwfc9i: BASEIMP> IMP — L AMY seed\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t0020)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -19.0,
+      -11.0,
+      -12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -11.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.85
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29432767-Z2hou5PdR4Ra",
+   "table_id": "t0020",
+   "table_label": "t0020",
+   "table_caption": "",
+   "name": "BASEIMP> IMP — R IFG seed",
+   "description": "Analysis 29432767-Z2hou5PdR4Ra: BASEIMP> IMP — R IFG seed\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t0020)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -23.0,
+      -4.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      25.0,
+      -39.0,
+      -3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.18
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "8e1d24134723f646",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/29432767.analyses.json",
+  "sha256": "e0f523656a014518"
+ }
+}

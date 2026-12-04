@@ -1,0 +1,163 @@
+{
+ "neurostore": {
+  "base_study_id": "nThuJrh2VPXw",
+  "version_id": "R25pEhKMEbQa",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:44:26.309306+00:00"
+ },
+ "analyses": [
+  {
+   "key": "TTuNAPFK6bV4",
+   "name": "main effect of ER direction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      4.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.36,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      2.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 12.51,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30455624-TTuNAPFK6bV4: main effect of ER direction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 pleasant and 36 unpleasant pictures from the International Affective Picture System (IAPS); 12 neutral reference pictures; Equal sign, arrow up, and arrow down instructions; Self-Assessment Manikin valence and arousal rating scales; Fixation cross; instructions: View all pictures attentively, keep eyes open, and do not move the head away...\n  Participants: n = 24; healthy participants; age mean 24.8; 25.3, sd 1.9; 3.2; 12 female, 12 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial model; general linear model; terms: Strategy; Valence; Direction; condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "HuvKRNJaSc8z",
+   "name": "Strategy x Direction x vmHRV interaction during regulating emotions evoked by unpleasant pictures",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      12.0,
+      46.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.59,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30455624-HuvKRNJaSc8z: Strategy x Direction x vmHRV interaction during regulating emotions evoked by unpleasant pictures\n  Contrast: omnibus, between-group\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: dorsomedial PFC (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 pleasant and 36 unpleasant pictures from the International Affective Picture System (IAPS); 12 neutral reference pictures; Equal sign, arrow up, and arrow down instructions; Self-Assessment Manikin valence and arousal rating scales; Fixation cross; instructions: View all pictures attentively, keep eyes open, and do not move the head away...\n  Participants: n = 24; healthy participants; age mean 24.8; 25.3, sd 1.9; 3.2; 12 female, 12 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: repeated measures analysis of variance; general linear model; terms: Strategy; Direction; vmHRV; condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "jeF8YorSrZJE",
+   "name": "Prefrontal clusters showing more pronounced activity during regulation conditions (increasing and decreasing emotions) compared to maintain conditions.",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      -20.0,
+      50.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.8,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      52.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.68,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -56.0,
+      22.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.42,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      38.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.74,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      24.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.53,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      46.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.26,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30455624-jeF8YorSrZJE: Prefrontal clusters showing more pronounced activity during regulation conditions (increasing and decreasing emotions) compared to maintain conditions.\n  Contrast: increase; decrease > maintain [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 pleasant and 36 unpleasant pictures from the International Affective Picture System (IAPS); 12 neutral reference pictures; Equal sign, arrow up, and arrow down instructions; Self-Assessment Manikin valence and arousal rating scales; Fixation cross; instructions: View all pictures attentively, keep eyes open, and do not move the head away...\n  Participants: n = 24; healthy participants; age mean 24.8; 25.3, sd 1.9; 3.2; 12 female, 12 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial model; general linear model; terms: Strategy; Valence; Direction; condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t1)"
+  }
+ ]
+}

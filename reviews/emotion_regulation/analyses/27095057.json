@@ -1,0 +1,794 @@
+{
+ "pmid": "27095057",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  },
+  {
+   "table_id": "s1-table-005",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  },
+  {
+   "table_id": "t0005",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 16,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 16
+  },
+  {
+   "table_id": "t0010",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  },
+  {
+   "table_id": "t0015",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 11,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 11
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "27095057-XS6VJwGZHGjX",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Social-Look > Social-Reg",
+   "description": "Analysis 27095057-XS6VJwGZHGjX: Social-Look > Social-Reg\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -39.0,
+      -1.0,
+      1.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27095057-kjK9PsUimURp",
+   "table_id": "s1-table-005",
+   "table_label": "s1-table-005",
+   "table_caption": "",
+   "name": "Self-Reg > Self-Look",
+   "description": "Analysis 27095057-kjK9PsUimURp: Self-Reg > Self-Look\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-005)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      54.0,
+      -55.0,
+      49.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      20.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -58.0,
+      55.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -60.0,
+      -49.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      26.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      8.0,
+      55.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      38.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      20.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.89
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27095057-FVfPrPQp7DJA",
+   "table_id": "t0005",
+   "table_label": "t0005",
+   "table_caption": "",
+   "name": "Social-Reg>Social-Look",
+   "description": "Analysis 27095057-FVfPrPQp7DJA: Social-Reg>Social-Look\n  Contrast: Social-Reg; Self-Reg > Social-Look; Self-Look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 70; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) aversive pictures; Video clips of a female psychotherapist; Fixation cross; 7-point emotional rating scale; Aversive pictures; instructions: Listen carefully to the psychotherapist's instructions and follow them during picture presentation; entrust her with regulation, do not judge the instructio...\n  Participants: n = 19; healthy participants; age mean 24.95, sd 2.3, min 22.0, max 32.0; 22 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: flexible factorial model; General Linear Model; terms: instruction; task; subject; picture presentation phase; other stimuli; 6 movement parameters\n  Coordinate space: MNI\n  Reported peaks: 16 (Table t0005)",
+   "n_points": 16,
+   "points": [
+    {
+     "xyz": [
+      51.0,
+      -58.0,
+      37.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -61.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      56.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      29.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      47.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      32.0,
+      61.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      53.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      53.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      41.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      53.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      44.0,
+      13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      -70.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      -67.0,
+      37.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -52.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      11.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      23.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.2
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27095057-scTWaRpdeqiw",
+   "table_id": "t0010",
+   "table_label": "t0010",
+   "table_caption": "",
+   "name": "(Reg>Look)Social∩(Reg>Look)Self",
+   "description": "Analysis 27095057-scTWaRpdeqiw: (Reg>Look)Social∩(Reg>Look)Self\n  Contrast: Reg; Social-Reg; Self-Reg > Look; Social-Look; Self-Look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: FWE; p for each contrast < 0.01; cluster extent 266; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) aversive pictures; Video clips of a female psychotherapist; Fixation cross; 7-point emotional rating scale; Aversive pictures; Written cues: Distance and Attend; instructions: Listen carefully to the psychotherapist's instructions and follow them during picture presentation; entrust her with regu...\n  Participants: n = 19; healthy participants; age mean 24.95, sd 2.3, min 22.0, max 32.0; 22 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: flexible factorial model; General Linear Model; terms: instruction; task; subject; picture presentation phase; other stimuli; 6 movement parameters\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t0010)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      51.0,
+      -58.0,
+      37.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      56.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      50.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      32.0,
+      61.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      41.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -61.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      11.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      23.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.2
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27095057-TdFzx2LhUZ49",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "Distinct areas recruited by Social-Reg: (Reg>Look)Social>(Reg>Look)Self∩(Reg>Look)social",
+   "description": "Analysis 27095057-TdFzx2LhUZ49: Distinct areas recruited by Social-Reg: (Reg>Look)Social>(Reg>Look)Self∩(Reg>Look)social\n  Contrast: Reg; Social-Reg; Self-Reg; Social; Social-Look > Look; Social-Look; Self-Look; Self; Self-Reg [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Fisher method of combining p values; p < 0.001; cluster extent 15; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) aversive pictures; Video clips of a female psychotherapist; Fixation cross; 7-point emotional rating scale; Aversive pictures; Written cues: Distance and Attend; instructions: Listen carefully to the psychotherapist's instructions and follow them during picture presentation; entrust her with regu...\n  Participants: n = 19; healthy participants; age mean 24.95, sd 2.3, min 22.0, max 32.0; 22 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: flexible factorial model; General Linear Model; terms: instruction; task; subject; picture presentation phase; other stimuli; 6 movement parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table t0015)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      -55.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -64.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -73.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -55.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -52.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      50.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      59.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      56.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      59.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.7
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27095057-ixvCCR7SZsYS",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "Distinct areas recruited by Self-Reg: (Reg>Look)Self>(Reg>Look)social∩(Reg>Look)Self",
+   "description": "Analysis 27095057-ixvCCR7SZsYS: Distinct areas recruited by Self-Reg: (Reg>Look)Self>(Reg>Look)social∩(Reg>Look)Self\n  Contrast: Reg; Social-Reg; Self-Reg; Self; Self-Look > Look; Social-Look; Self-Look; Social; Social-Reg [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Fisher method of combining p values; p < 0.001; cluster extent 15; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) aversive pictures; Video clips of a female psychotherapist; Fixation cross; 7-point emotional rating scale; Aversive pictures; Written cues: Distance and Attend; instructions: Listen carefully to the psychotherapist's instructions and follow them during picture presentation; entrust her with regu...\n  Participants: n = 19; healthy participants; age mean 24.95, sd 2.3, min 22.0, max 32.0; 22 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: flexible factorial model; General Linear Model; terms: instruction; task; subject; picture presentation phase; other stimuli; 6 movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t0015)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -42.0,
+      26.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -46.0,
+      49.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.11
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "8c5586fc520bd008",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/27095057.analyses.json",
+  "sha256": "6682f25cee371eab"
+ }
+}

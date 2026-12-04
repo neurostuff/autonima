@@ -1,0 +1,884 @@
+{
+ "pmid": "26537018",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  },
+  {
+   "table_id": "table-iii",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 16,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 16
+  },
+  {
+   "table_id": "table-iv",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 13,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 13
+  },
+  {
+   "table_id": "table-vi",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  },
+  {
+   "table_id": "table-vii",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  },
+  {
+   "table_id": "table-viii",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "26537018-qfAt4XEun2MR",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "novice > controls: Increase > Look (film-clips)",
+   "description": "Analysis 26537018-qfAt4XEun2MR: novice > controls: Increase > Look (film-clips)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      6.0,
+      29.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.69
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26537018-LkWypRXtvMcm",
+   "table_id": "table-iii",
+   "table_label": "table-iii",
+   "table_caption": "",
+   "name": "Increase>Look (IAPS)",
+   "description": "Analysis 26537018-LkWypRXtvMcm: Increase>Look (IAPS)\n  Contrast: Increase > Look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 100; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 highly aversive IAPS pictures; 62 high-arousing skydiving and BASE jumping film clips; Car accidents; Mutilation; Attacks; Aimed guns (+5 more); instructions: Apply the cued regulation strategy during the 8-second stimulus phase; Increase and Decrease strategies were trained before scanning.\n  Participants: n = 59; healthy participants; age mean 32.47, sd 11.25; 20 female, 39 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis using a flexible factorial design; first-level fixed effects model; terms: stimulus type; condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 4 (Table table-iii)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      3.0,
+      5.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      -37.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -43.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -55.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.9
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26537018-edAR8JdRDdXM",
+   "table_id": "table-iii",
+   "table_label": "table-iii",
+   "table_caption": "",
+   "name": "Look>Increase (IAPS)",
+   "description": "Analysis 26537018-edAR8JdRDdXM: Look>Increase (IAPS)\n  Contrast: Look > Increase [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 100; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 highly aversive IAPS pictures; 62 high-arousing skydiving and BASE jumping film clips; Car accidents; Mutilation; Attacks; Aimed guns (+5 more); instructions: Apply the cued regulation strategy during the 8-second stimulus phase; Increase and Decrease strategies were trained before scanning.\n  Participants: n = 59; healthy participants; age mean 32.47, sd 11.25; 20 female, 39 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis using a flexible factorial design; first-level fixed effects model; terms: stimulus type; condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 1 (Table table-iii)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      39.0,
+      -61.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.51
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26537018-YJmu6sAk8Ler",
+   "table_id": "table-iii",
+   "table_label": "table-iii",
+   "table_caption": "",
+   "name": "Increase>Look (Film Clips)",
+   "description": "Analysis 26537018-YJmu6sAk8Ler: Increase>Look (Film Clips)\n  Contrast: Increase > Look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 100; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 highly aversive IAPS pictures; 62 high-arousing skydiving and BASE jumping film clips; Car accidents; Mutilation; Attacks; Aimed guns (+5 more); instructions: Apply the cued regulation strategy during the 8-second stimulus phase; Increase and Decrease strategies were trained before scanning.\n  Participants: n = 59; healthy participants; age mean 32.47, sd 11.25; 20 female, 39 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis using a flexible factorial design; first-level fixed effects model; terms: stimulus type; condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 9 (Table table-iii)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      5.0,
+      61.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      23.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -61.0,
+      -29.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -52.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      -58.0,
+      61.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      23.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      20.0,
+      1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.4
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      56.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -1.0,
+      -13.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.09
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26537018-Hohy9pHLQUGH",
+   "table_id": "table-iii",
+   "table_label": "table-iii",
+   "table_caption": "",
+   "name": "Decrease>Look (Film Clips)",
+   "description": "Analysis 26537018-Hohy9pHLQUGH: Decrease>Look (Film Clips)\n  Contrast: Decrease > Look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 100; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 highly aversive IAPS pictures; 62 high-arousing skydiving and BASE jumping film clips; Car accidents; Mutilation; Attacks; Aimed guns (+5 more); instructions: Apply the cued regulation strategy during the 8-second stimulus phase; Increase and Decrease strategies were trained before scanning.\n  Participants: n = 59; healthy participants; age mean 32.47, sd 11.25; 20 female, 39 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis using a flexible factorial design; first-level fixed effects model; terms: stimulus type; condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 2 (Table table-iii)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -48.0,
+      35.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      8.0,
+      61.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.29
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26537018-yHW9kctdMtQK",
+   "table_id": "table-iv",
+   "table_label": "table-iv",
+   "table_caption": "",
+   "name": "Increase>Decrease (Film Clips)",
+   "description": "Analysis 26537018-yHW9kctdMtQK: Increase>Decrease (Film Clips)\n  Contrast: Increase > Decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 100; voxel-level\n  Regions: General Emotion Regulation Network (GERN) (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 highly aversive IAPS pictures; 62 high-arousing skydiving and BASE jumping film clips; Car accidents; Mutilation; Attacks; Aimed guns (+5 more); instructions: Apply the cued regulation strategy during the 8-second stimulus phase; Increase and Decrease strategies were trained before scanning.\n  Participants: n = 59; healthy participants; age mean 32.47, sd 11.25; 20 female, 39 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis using a flexible factorial design; first-level fixed effects model; terms: stimulus type; condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 13 (Table table-iv)",
+   "n_points": 13,
+   "points": [
+    {
+     "xyz": [
+      -51.0,
+      -52.0,
+      31.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      32.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      -1.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      26.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      23.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      66.0,
+      -43.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      -46.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      11.0,
+      13.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -22.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      -19.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      -49.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -73.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      -85.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.49
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26537018-UmJMzqYQqFgM",
+   "table_id": "table-vi",
+   "table_label": "table-vi",
+   "table_caption": "",
+   "name": "IAPS: (Increase>Look)+(Decrease>Look)",
+   "description": "Analysis 26537018-UmJMzqYQqFgM: IAPS: (Increase>Look)+(Decrease>Look)\n  Contrast: Increase; Decrease > Look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 100; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 highly aversive IAPS pictures; 62 high-arousing skydiving and BASE jumping film clips; Car accidents; Mutilation; Attacks; Aimed guns (+5 more); instructions: Apply the cued regulation strategy during the 8-second stimulus phase; Increase and Decrease strategies were trained before scanning.\n  Participants: n = 59; healthy participants; age mean 32.47, sd 11.25; 20 female, 39 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis using a flexible factorial design; first-level fixed effects model; terms: stimulus type; condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 1 (Table table-vi)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      11.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.69
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26537018-CNVs88UJxLau",
+   "table_id": "table-vi",
+   "table_label": "table-vi",
+   "table_caption": "",
+   "name": "Film Clips: (Increase>Look)+(Decrease>Look)",
+   "description": "Analysis 26537018-CNVs88UJxLau: Film Clips: (Increase>Look)+(Decrease>Look)\n  Contrast: Increase; Decrease > Look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 100; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 highly aversive IAPS pictures; 62 high-arousing skydiving and BASE jumping film clips; Car accidents; Mutilation; Attacks; Aimed guns (+5 more); instructions: Apply the cued regulation strategy during the 8-second stimulus phase; Increase and Decrease strategies were trained before scanning.\n  Participants: n = 59; healthy participants; age mean 32.47, sd 11.25; 20 female, 39 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis using a flexible factorial design; first-level fixed effects model; terms: stimulus type; condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 5 (Table table-vi)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      6.0,
+      -82.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      35.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      -64.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      8.0,
+      61.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -43.0,
+      1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.86
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26537018-dWXfJ4ocbSwt",
+   "table_id": "table-vii",
+   "table_label": "table-vii",
+   "table_caption": "",
+   "name": "(Increase>Look)+(Decrease>Look)",
+   "description": "Analysis 26537018-dWXfJ4ocbSwt: (Increase>Look)+(Decrease>Look)\n  Contrast: Increase; Decrease > Look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 100; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 highly aversive IAPS pictures; 62 high-arousing skydiving and BASE jumping film clips; Car accidents; Mutilation; Attacks; Aimed guns (+5 more); instructions: Apply the cued regulation strategy during the 8-second stimulus phase; Increase and Decrease strategies were trained before scanning.\n  Participants: n = 59; healthy participants; age mean 32.47, sd 11.25; 20 female, 39 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis using a flexible factorial design; first-level fixed effects model; terms: stimulus type; condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 6 (Table table-vii)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      -3.0,
+      11.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 13.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      14.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      -64.0,
+      -29.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      -34.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -52.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      14.0,
+      1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.87
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26537018-4eFqStv4wg8T",
+   "table_id": "table-viii",
+   "table_label": "table-viii",
+   "table_caption": "",
+   "name": "(Increase>Decrease)Film Clips > (Increase>Decrease)IAPS",
+   "description": "Analysis 26537018-4eFqStv4wg8T: (Increase>Decrease)Film Clips > (Increase>Decrease)IAPS\n  Contrast: Increase; Film Clips > Decrease; IAPS [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 100; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 highly aversive IAPS pictures; 62 high-arousing skydiving and BASE jumping film clips; Car accidents; Mutilation; Attacks; Aimed guns (+5 more); instructions: Apply the cued regulation strategy during the 8-second stimulus phase; Increase and Decrease strategies were trained before scanning.\n  Participants: n = 59; healthy participants; age mean 32.47, sd 11.25; 20 female, 39 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis using a flexible factorial design; first-level fixed effects model; terms: stimulus type; condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 4 (Table table-viii)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      6.0,
+      35.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      -52.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      20.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      29.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.77
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "22a122ab60621ddd",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/26537018.analyses.json",
+  "sha256": "f0a38cf2cc54fc8d"
+ }
+}

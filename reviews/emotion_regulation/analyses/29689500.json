@@ -1,0 +1,417 @@
+{
+ "pmid": "29689500",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  },
+  {
+   "table_id": "s1-table-001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 9,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 9
+  },
+  {
+   "table_id": "s1-table-002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "29689500-X2jqrJG26CjZ",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "group x condition x time interaction",
+   "description": "Analysis 29689500-X2jqrJG26CjZ: group x condition x time interaction\n  Contrast: MDD; Increase Negative; early (patients) > CTL; Look Neutral; late (healthy participants) [interaction, between-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random-field theory; Z < 3.1; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) negative and neutral images; look, decrease, and increase cue words; Flanker-type arrows; instructions: Look: have whatever thoughts and feelings you would naturally have; decrease: think of the picture in a way that helps you feel less negative; increase: think of something to tell yourself that...\n  Participants: n = 36; patients and healthy participants; age mean 33.7; 32.8, sd 10.6; 11.8; 36 female, 0 male; DSM-IV; Structured Clinical Interview for the DSM-IV; MDD duration 18.4 ± 13.0 years; HDRS-17 16.5 ± 5.2; BDI-II 34.3 ± 7.9. Twelve participants had at least one current comorbid anxiety disorder; all but one reported more than two previous depressive episodes. Six had a history of medication use for...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; social phobia; Social Phobia; generalized anxiety disorder; panic disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects model; fixed effects model; generalized linear model; terms: time; group; condition\n  Coordinate space: MNI\n  Reported peaks: 3",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -4.0,
+      30.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 16.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      -14.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 20.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      -48.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 34.71
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29689500-ST3mpD5ptFG6",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Look Negative > Baseline",
+   "description": "Analysis 29689500-ST3mpD5ptFG6: Look Negative > Baseline\n  Contrast: Look Negative > Baseline [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: corrected voxelwise and cluster thresholds; p < 0.05; cluster-level\n  Regions: bilateral amygdala clusters (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) negative and neutral images; look, decrease, and increase cue words; Flanker-type arrows; instructions: Look: have whatever thoughts and feelings you would naturally have; decrease: think of the picture in a way that helps you feel less negative; increase: think of something to tell yourself that...\n  Participants: n = 36; patients and healthy participants; age mean 33.7; 32.8, sd 10.6; 11.8; 36 female, 0 male; DSM-IV; Structured Clinical Interview for the DSM-IV; MDD duration 18.4 ± 13.0 years; HDRS-17 16.5 ± 5.2; BDI-II 34.3 ± 7.9. Twelve participants had at least one current comorbid anxiety disorder; all but one reported more than two previous depressive episodes. Six had a history of medication use for...\n  Medical condition: primary: major depressive disorder; Depressive Disorder; social phobia; Social Phobia; generalized anxiety disorder; panic disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects model; fixed effects model; generalized linear model; terms: condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      0.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29689500-KBXGBdjfqkcL",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "MDD > CTL: Increase Negative > Look Neutral",
+   "description": "Analysis 29689500-KBXGBdjfqkcL: MDD > CTL: Increase Negative > Look Neutral\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      -56.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 14.83
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29689500-ebBNYmFH7jMq",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Increase Negative > Look Neutral",
+   "description": "Analysis 29689500-ebBNYmFH7jMq: Increase Negative > Look Neutral\n  Contrast: Increase Negative > Look Neutral [contrast, within-group]\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: corrected voxelwise and cluster thresholds; p < 0.05; cluster-level\n  Regions: bilateral amygdala clusters (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) negative and neutral images; look, decrease, and increase cue words; Flanker-type arrows; instructions: Look: have whatever thoughts and feelings you would naturally have; decrease: think of the picture in a way that helps you feel less negative; increase: think of something to tell yourself that...\n  Participants: n = 16; patients; age mean 33.7, sd 10.6; 16 female, 0 male; DSM-IV; Structured Clinical Interview for the DSM-IV; MDD duration 18.4 ± 13.0 years; HDRS-17 16.5 ± 5.2; BDI-II 34.3 ± 7.9. Twelve participants had at least one current comorbid anxiety disorder; all but one reported more than two previous depressive episodes. Six had a history of medication use for MDD.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; social phobia; Social Phobia; generalized anxiety disorder; panic disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects model; fixed effects model; generalized linear model; terms: condition\n  Coordinate space: MNI\n  Reported peaks: 3",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      4.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -14.0,
+      -6.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -8.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29689500-ZYma27uU5Hbt",
+   "table_id": "s1-table-001",
+   "table_label": "s1-table-001",
+   "table_caption": "",
+   "name": "Decrease Negative > Look Negative",
+   "description": "Analysis 29689500-ZYma27uU5Hbt: Decrease Negative > Look Negative\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table s1-table-001)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      24.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -58.0,
+      -64.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      -46.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      -66.0,
+      -34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -60.0,
+      -40.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      52.0,
+      0.0,
+      -38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      -30.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      4.0,
+      -38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      -58.0,
+      -38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.49
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29689500-jwRporGtgdRN",
+   "table_id": "s1-table-002",
+   "table_label": "s1-table-002",
+   "table_caption": "",
+   "name": "Increase Negative > Look Neutral",
+   "description": "Analysis 29689500-jwRporGtgdRN: Increase Negative > Look Neutral\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-002)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      2.0,
+      6.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 9.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      10.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -50.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      -48.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      8.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      22.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "534b3d0cdb79b844",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/29689500.analyses.json",
+  "sha256": "7e105203d01b4a8d"
+ }
+}

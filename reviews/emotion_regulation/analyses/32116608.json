@@ -1,0 +1,604 @@
+{
+ "pmid": "32116608",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 26,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 26
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "32116608-Fkqnrk9MHvDR",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "positive correlation with positive parenting practices (APQ-Pos scale)",
+   "description": "Analysis 32116608-Fkqnrk9MHvDR: positive correlation with positive parenting practices (APQ-Pos scale)\n  Contrast: costly error > both correct [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: AFNI 3dClustSim with -acf; spherical autocorrelation parameters from 3dFWHMx with non-Gaussian filtering; p < 0.005; cluster-level\n  Task: Continuous Performance Task; design: event related; stimuli: Patterns of colored arrows; Feedback messages about both dyad members’ performance; Random 20-letter strings; White screen with black fixation mark; instructions: Complete the task cooperatively with the other dyad member; reconstruct the arrow sequence from memory. Participants were told that an incorrect response by either member would...\n  Participants: n = 25; healthy participants; age mean 42.92, sd 5.73, min 30.0, max 53.0; 23 female, 0 male; Mini International Neuropsychiatric Interview MINI 7.0\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Spearman correlations; general linear regression model; terms: APQ-Pos scores; feedback condition; s-detection trials; pattern display; response period; each run’s signal mean (+2 more)\n  Coordinate space: Talairach\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      1.0,
+      59.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": 0.75
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32116608-kRegD4mjSiRJ",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "positive correlation with positive parenting",
+   "description": "Analysis 32116608-kRegD4mjSiRJ: positive correlation with positive parenting\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      39.0,
+      -8.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": 0.71
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32116608-BynrSfbX5hgB",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "adolescents > parents: partner making a costly error",
+   "description": "Analysis 32116608-BynrSfbX5hgB: adolescents > parents: partner making a costly error\n  Contrast: Adolescents; costly error (healthy participants) > Parents; both correct (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: AFNI 3dClustSim with -acf; spherical autocorrelation parameters from 3dFWHMx with non-Gaussian filtering; p < 0.005; cluster-level\n  Task: Continuous Performance Task; design: event related; stimuli: Patterns of colored arrows; Feedback messages about both dyad members’ performance; Random 20-letter strings; White screen with black fixation mark; instructions: Complete the task cooperatively with the other dyad member; reconstruct the arrow sequence from memory. Participants were told that an incorrect response by either member would...\n  Participants: n = 52; healthy participants; age mean 42.92; 14.89, sd 5.73; 0.89, min 30.0; 14.0, max 53.0; 16.0; 38 female, 0 male; Mini International Neuropsychiatric Interview MINI 7.0; MINI KID 7.0\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group comparison; general linear regression model; terms: group; feedback condition; s-detection trials; pattern display; response period; each run’s signal mean (+2 more)\n  Coordinate space: Talairach\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -17.0,
+      -8.0,
+      -7.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.87
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32116608-6GVrJNivnERj",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "males > females: partner making a costly error",
+   "description": "Analysis 32116608-6GVrJNivnERj: males > females: partner making a costly error\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -1.0,
+      48.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.97
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32116608-ZoqCe9CJtQGe",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "correlation between parents and adolescents during costly error trials (with “both correct” trials as a baseline)",
+   "description": "Analysis 32116608-ZoqCe9CJtQGe: correlation between parents and adolescents during costly error trials (with “both correct” trials as a baseline)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -25.0,
+      25.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": 0.79
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32116608-NjXdqVNEjoUa",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Parents",
+   "description": "Analysis 32116608-NjXdqVNEjoUa: Parents\n  Contrast: costly error > both correct [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim with -acf; spherical autocorrelation parameters from 3dFWHMx with non-Gaussian filtering; p < 0.005; cluster-level\n  Task: Continuous Performance Task; design: event related; stimuli: Patterns of colored arrows; Feedback messages about both dyad members’ performance; Random 20-letter strings; White screen with black fixation mark; instructions: Complete the task cooperatively with the other dyad member; reconstruct the arrow sequence from memory. Participants were told that an incorrect response by either member would...\n  Participants: n = 25; healthy participants; age mean 42.92, sd 5.73, min 30.0, max 53.0; 23 female, 0 male; Mini International Neuropsychiatric Interview MINI 7.0\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Within-group task effects in parents; general linear regression model; terms: feedback condition; s-detection trials; pattern display; response period; each run’s signal mean; linear, quadratic, and cubic signal trends (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 7 (Table t2)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      41.0,
+      20.0,
+      9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 12.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -55.0,
+      18.0,
+      14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      -27.0,
+      0.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      31.0,
+      -59.0,
+      42.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -66.0,
+      39.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -31.0,
+      -50.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      -5.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.71
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32116608-u6kyASPhVDje",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Parents (inverse)",
+   "description": "Analysis 32116608-u6kyASPhVDje: Parents (inverse)\n  Contrast: both correct > costly error [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim with -acf; spherical autocorrelation parameters from 3dFWHMx with non-Gaussian filtering; p < 0.005; cluster-level\n  Task: Continuous Performance Task; design: event related; stimuli: Patterns of colored arrows; Feedback messages about both dyad members’ performance; Random 20-letter strings; White screen with black fixation mark; instructions: Complete the task cooperatively with the other dyad member; reconstruct the arrow sequence from memory. Participants were told that an incorrect response by either member would...\n  Participants: n = 25; healthy participants; age mean 42.92, sd 5.73, min 30.0, max 53.0; 23 female, 0 male; Mini International Neuropsychiatric Interview MINI 7.0\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Within-group task effects in parents; general linear regression model; terms: feedback condition; s-detection trials; pattern display; response period; each run’s signal mean; linear, quadratic, and cubic signal trends (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table t2)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      25.0,
+      -41.0,
+      60.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -90.0,
+      14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      38.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -22.0,
+      20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -17.0,
+      30.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      4.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.92
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32116608-W69VSbawhXie",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Adolescents",
+   "description": "Analysis 32116608-W69VSbawhXie: Adolescents\n  Contrast: costly error > both correct [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim with -acf; spherical autocorrelation parameters from 3dFWHMx with non-Gaussian filtering; p < 0.005; cluster-level\n  Task: Continuous Performance Task; design: event related; stimuli: Patterns of colored arrows; Feedback messages about both dyad members’ performance; Random 20-letter strings; White screen with black fixation mark; instructions: Complete the task cooperatively with the other dyad member; reconstruct the arrow sequence from memory. Participants were told that an incorrect response by either member would...\n  Participants: n = 27; healthy participants; age mean 14.89, sd 0.89, min 14.0, max 16.0; 15 female, 0 male; MINI KID 7.0\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Within-group task effects in adolescents; general linear regression model; terms: feedback condition; s-detection trials; pattern display; response period; each run’s signal mean; linear, quadratic, and cubic signal trends (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 7 (Table t2)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      -29.0,
+      20.0,
+      2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 13.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      18.0,
+      6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 15.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -1.0,
+      17.0,
+      49.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 12.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      41.0,
+      -43.0,
+      37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -62.0,
+      41.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      -40.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -29.0,
+      0.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.28
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32116608-ajXHqTLzFcd2",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Adolescents (inverse)",
+   "description": "Analysis 32116608-ajXHqTLzFcd2: Adolescents (inverse)\n  Contrast: both correct > costly error [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim with -acf; spherical autocorrelation parameters from 3dFWHMx with non-Gaussian filtering; p < 0.005; cluster-level\n  Task: Continuous Performance Task; design: event related; stimuli: Patterns of colored arrows; Feedback messages about both dyad members’ performance; Random 20-letter strings; White screen with black fixation mark; instructions: Complete the task cooperatively with the other dyad member; reconstruct the arrow sequence from memory. Participants were told that an incorrect response by either member would...\n  Participants: n = 27; healthy participants; age mean 14.89, sd 0.89, min 14.0, max 16.0; 15 female, 0 male; MINI KID 7.0\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Within-group task effects in adolescents; general linear regression model; terms: feedback condition; s-detection trials; pattern display; response period; each run’s signal mean; linear, quadratic, and cubic signal trends (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table t2)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      -11.0,
+      -38.0,
+      58.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      59.0,
+      -12.0,
+      11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      -22.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -89.0,
+      14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      34.0,
+      49.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -48.0,
+      -19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.47
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "4559c951cfa433e5",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/32116608.analyses.json",
+  "sha256": "6e59704bb08e887f"
+ }
+}

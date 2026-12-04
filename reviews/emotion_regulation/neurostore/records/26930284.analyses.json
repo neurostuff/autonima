@@ -1,0 +1,135 @@
+{
+ "neurostore": {
+  "base_study_id": "7LXH6n5KWD3w",
+  "version_id": "n9tpFHnVStZr",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:23:27.421682+00:00"
+ },
+ "analyses": [
+  {
+   "key": "FwRh23GcUqMe",
+   "name": "Fear-Neutral",
+   "description": null,
+   "table_id": "pone-0149297-t003",
+   "points": [
+    {
+     "coordinates": [
+      14.0,
+      12.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.95,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 26930284-FwRh23GcUqMe: Fear-Neutral\n  Contrast: HC; Fear; fearful (healthy participants) > SZ; Neutral (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Monte Carlo simulations using 3dClustSim based on AlphaSim; uncorrected p < 0.005; cluster extent 79; cluster-level\n  Regions: Fronto-limbic regions of interest (defined by atlas)\n  Task: N-Back Task; design: event related; stimuli: Letters; Grayscale happy, fearful, or neutral faces from the NimStim dataset, normalized for size and luminance and balanced by gender; instructions: Ignore the emotional distractors and simply focus on completing the cognitive demands of the working memory task.\n  Participants: n = 40; patients and healthy participants; age mean 27.8; 26.5, sd 6.61; 5.82; 0 female, 27 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID); Illness duration 4.85 (SD 3.18) years; 55% in the first 8 years; none experiencing a first episode of psychosis. BPRS total 38.05 (10.42); Global Assessment Scale 54.30 (11.85).; BPRS total 21.90 (1.59); Global Assessment Scale 86.35 (6.67).\n  Medical condition: primary: schizophrenia; Schizophrenia; schizoaffective disorder; Psychotic Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level region of interest models; first-level task models; terms: participant group; age; gender; IQ; race; condition (+3 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table pone-0149297-t003)"
+  },
+  {
+   "key": "c8BnuHzo6WHE",
+   "name": "Happy-Neutral",
+   "description": null,
+   "table_id": "pone-0149297-t003",
+   "points": [
+    {
+     "coordinates": [
+      32.0,
+      24.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.38,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 26930284-c8BnuHzo6WHE: Happy-Neutral\n  Contrast: SZ; Happy (patients) > HC; Neutral (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Monte Carlo simulations using 3dClustSim based on AlphaSim; uncorrected p < 0.005; cluster extent 79; cluster-level\n  Regions: Fronto-limbic regions of interest (defined by atlas)\n  Task: N-Back Task; design: event related; stimuli: Letters; Grayscale happy, fearful, or neutral faces from the NimStim dataset, normalized for size and luminance and balanced by gender; instructions: Ignore the emotional distractors and simply focus on completing the cognitive demands of the working memory task.\n  Participants: n = 40; patients and healthy participants; age mean 27.8; 26.5, sd 6.61; 5.82; 0 female, 27 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID); Illness duration 4.85 (SD 3.18) years; 55% in the first 8 years; none experiencing a first episode of psychosis. BPRS total 38.05 (10.42); Global Assessment Scale 54.30 (11.85).; BPRS total 21.90 (1.59); Global Assessment Scale 86.35 (6.67).\n  Medical condition: primary: schizophrenia; Schizophrenia; schizoaffective disorder; Psychotic Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level region of interest models; first-level task models; terms: participant group; age; gender; IQ; race; condition (+3 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table pone-0149297-t003)"
+  },
+  {
+   "key": "KrusvGSdN4mQ",
+   "name": "Fear-Happy",
+   "description": null,
+   "table_id": "pone-0149297-t003",
+   "points": [
+    {
+     "coordinates": [
+      -14.0,
+      2.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.53,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      40.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.94,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      20.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.37,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      26.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.53,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      30.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.51,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 26930284-KrusvGSdN4mQ: Fear-Happy\n  Contrast: HC; Fear; fearful (healthy participants) > SZ; Happy (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Monte Carlo simulations using 3dClustSim based on AlphaSim; uncorrected p < 0.005; cluster extent 79; cluster-level\n  Regions: Fronto-limbic regions of interest (defined by atlas)\n  Task: N-Back Task; design: event related; stimuli: Letters; Grayscale happy, fearful, or neutral faces from the NimStim dataset, normalized for size and luminance and balanced by gender; instructions: Ignore the emotional distractors and simply focus on completing the cognitive demands of the working memory task.\n  Participants: n = 40; patients and healthy participants; age mean 27.8; 26.5, sd 6.61; 5.82; 0 female, 27 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID); Illness duration 4.85 (SD 3.18) years; 55% in the first 8 years; none experiencing a first episode of psychosis. BPRS total 38.05 (10.42); Global Assessment Scale 54.30 (11.85).; BPRS total 21.90 (1.59); Global Assessment Scale 86.35 (6.67).\n  Medical condition: primary: schizophrenia; Schizophrenia; schizoaffective disorder; Psychotic Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level region of interest models; first-level task models; terms: participant group; age; gender; IQ; race; condition (+3 more)\n  Coordinate space: MNI\n  Reported peaks: 5 (Table pone-0149297-t003)"
+  }
+ ]
+}

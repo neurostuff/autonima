@@ -1,0 +1,270 @@
+{
+ "pmid": "26435254",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "tbl0005",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  },
+  {
+   "table_id": "tbl0010",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "26435254-gMkYCuKiJQdT",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "negative correlation with suppression scores during cognitive reappraisal (reduce vs. maintain)",
+   "description": "Analysis 26435254-gMkYCuKiJQdT: negative correlation with suppression scores during cognitive reappraisal (reduce vs. maintain)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      21.0,
+      60.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26435254-MduX3eKAh9TW",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "conjunction of cognitive reappraisal and negative correlation with suppression scores",
+   "description": "Analysis 26435254-MduX3eKAh9TW: conjunction of cognitive reappraisal and negative correlation with suppression scores\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      21.0,
+      60.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.41
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26435254-StekrxczZvGp",
+   "table_id": "tbl0005",
+   "table_label": "tbl0005",
+   "table_caption": "",
+   "name": "reduce vs. maintain contrast",
+   "description": "Analysis 26435254-StekrxczZvGp: reduce vs. maintain contrast\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table tbl0005)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      54.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      45.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      12.0,
+      45.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      18.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      27.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -87.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -63.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -48.0,
+      63.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.98
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26435254-8bjwEdg2yLXz",
+   "table_id": "tbl0010",
+   "table_label": "tbl0010",
+   "table_caption": "",
+   "name": "Suppression scores correlated to brain regions recruited by cognitive reappraisal.",
+   "description": "Analysis 26435254-8bjwEdg2yLXz: Suppression scores correlated to brain regions recruited by cognitive reappraisal.\n  Contrast: reduce > maintain [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; FDR-corrected p < 0.05; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Thirty pictures from the Native Chinese Affective Picture System (CAPS), selected for valence 2–3.5 and arousal 5–7; Ten practice images; Reduce and maintain cues; instructions: Reduce negative affect by reappraising the picture or maintain emotional responses without changing them; rate current negative affect after each picture.\n  Participants: n = 29; healthy participants; age mean 22.62, sd 1.59; 15 female, 14 male; Trait anxiety 45.10 ± 8.90; depression 4.45 ± 2.81; ERQ suppression 3.37 ± 1.00; ERQ reappraisal 4.88 ± 0.84.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects analysis; general linear model; terms: ERQ suppression scores; gender; trait anxiety; depression; reappraisal; condition (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0010)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      21.0,
+      16.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -6.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      54.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -6.83
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "e1ba10b91b3717a2",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/26435254.analyses.json",
+  "sha256": "4b94d468432fb6a5"
+ }
+}

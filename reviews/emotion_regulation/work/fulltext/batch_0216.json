@@ -1,0 +1,182 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0216",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0216.out.jsonl",
+ "items": [
+  {
+   "pmid": "42683636",
+   "title": "Alexithymia moderates brain function during suppression of negative emotions in fibromyalgia.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/42683636/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/42683636/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "42683636-Q78daG8BECbo",
+     "table_id": "table-004",
+     "table_label": "table-004",
+     "table_caption": "",
+     "name": "operculum",
+     "description": "Analysis 42683636-Q78daG8BECbo: operculum\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table table-004)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "42683636-CQMiKEZHMob4",
+     "table_id": "table-004",
+     "table_label": "table-004",
+     "table_caption": "",
+     "name": "TAS",
+     "description": "Analysis 42683636-CQMiKEZHMob4: TAS\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table table-004)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "42683636-VyvchQ5KTMaq",
+     "table_id": "table-004",
+     "table_label": "table-004",
+     "table_caption": "",
+     "name": "L ACC",
+     "description": "Analysis 42683636-VyvchQ5KTMaq: L ACC\n  Contrast: fibromyalgia (patients) > controls (healthy participants) [contrast, between-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left ACC\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation-based cluster-level FWE correction; p uncorrected < 0.001; cluster-level\n  Regions: left ACC (defined by prior literature)\n  Task: Emotion Regulation Task; design: block; stimuli: Neutral, positive and negative pictures from the International Affective Picture System; Fixation cross; Visual analogue scales; instructions: Attend, reappraise or suppress the emotional response to the pictures; rate arousal, affective state and physical pain on 0–10 visual analogue scales.\n  Participants: n = 57; patients and healthy participants; age mean 41.56; 41.2, sd 6.48; 6.22; 57 female, 0 male; American College of Rheumatology 1990 and 2016 criteria; Time since diagnosis 4.10 (SD 4.75); time since symptoms 8.26 (SD 10.69). FIQ 32.01 (SD 9.58); TAS 55.33 (SD 20.30); HAMD 14.67 (SD 6.52); HAMA 20.63 (SD 7.02).; Five controls reported pain during the interview due to high physical activity in...\n  Medical condition: primary: fibromyalgia; Fibromyalgia\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain multiple linear regression; terms: group; TAS total; group-by-TAS interaction\n  Coordinate space: MNI\n  Reported peaks: 6 (Table table-004)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "42683636-jjBHcsgxFy34",
+     "table_id": "table-3",
+     "table_label": "table-3",
+     "table_caption": "",
+     "name": "A. Brain activation — Group",
+     "description": "Analysis 42683636-jjBHcsgxFy34: A. Brain activation — Group\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table table-3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "42683636-iNGP3FLUVBki",
+     "table_id": "table-3",
+     "table_label": "table-3",
+     "table_caption": "",
+     "name": "B. Task-related functional connectivity — L Amy — Group",
+     "description": "Analysis 42683636-iNGP3FLUVBki: B. Task-related functional connectivity — L Amy — Group\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table table-3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "42683636-32XtaANjk74k",
+     "table_id": "table-3",
+     "table_label": "table-3",
+     "table_caption": "",
+     "name": "B. Task-related functional connectivity — R Amy — TAS",
+     "description": "Analysis 42683636-32XtaANjk74k: B. Task-related functional connectivity — R Amy — TAS\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table table-3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "42683636-GufFDAE88sCj",
+     "table_id": "table-3",
+     "table_label": "table-3",
+     "table_caption": "",
+     "name": "B. Task-related functional connectivity — R Amy — Interaction",
+     "description": "Analysis 42683636-GufFDAE88sCj: B. Task-related functional connectivity — R Amy — Interaction\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table table-3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "42683636-K3CojVSqvnkx",
+     "table_id": "table-3",
+     "table_label": "table-3",
+     "table_caption": "",
+     "name": "B. Task-related functional connectivity — L Alns — Group",
+     "description": "Analysis 42683636-K3CojVSqvnkx: B. Task-related functional connectivity — L Alns — Group\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table table-3)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "42784899",
+   "title": "Emotion regulation in compulsive sexual behavior disorder: Divergence between self-report and neural measures.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/42784899/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/42784899/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "42784899-KmCWpEiPwu3A",
+     "table_id": "t0030",
+     "table_label": "t0030",
+     "table_caption": "",
+     "name": "Regulation > observation",
+     "description": "Analysis 42784899-KmCWpEiPwu3A: Regulation > observation\n  Contrast: Regulation; Regulate emotion > observation; Observe emotion [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; t < 3.21; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Nencki Affective Picture System (NAPS): 16 unpleasant pictures and 8 neutral pictures; instructions: Use the best strategy to regulate, while avoiding closing the eyes or looking away.\n  Participants: n = 73; patients; age mean 38.27; 35.08, sd 12.69; 10.78; 0 female, 73 male; DSM-V proposed, but ultimately rejected, category of hypersexual disorder; Hypersexual Behavior Inventory - 19 (HBI-19); HBI-19: 72.96 (10.6).; HBI-19: 29.58 (9.3).\n  Medical condition: comorbid: substance abuse; anxiety; Anxiety\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effect analysis; General Linear Model (GLM); terms: group; experimental condition; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table t0030)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "42784899-oLrPrH2bJJxC",
+     "table_id": "t0030",
+     "table_label": "t0030",
+     "table_caption": "",
+     "name": "Observation > regulation",
+     "description": "Analysis 42784899-oLrPrH2bJJxC: Observation > regulation\n  Contrast: Observation; Observe emotion > regulation; Regulate emotion [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; t < 3.21; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Nencki Affective Picture System (NAPS): 16 unpleasant pictures and 8 neutral pictures; instructions: Use the best strategy to regulate, while avoiding closing the eyes or looking away.\n  Participants: n = 73; patients; age mean 38.27; 35.08, sd 12.69; 10.78; 0 female, 73 male; DSM-V proposed, but ultimately rejected, category of hypersexual disorder; Hypersexual Behavior Inventory - 19 (HBI-19); HBI-19: 72.96 (10.6).; HBI-19: 29.58 (9.3).\n  Medical condition: comorbid: substance abuse; anxiety; Anxiety\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effect analysis; General Linear Model (GLM); terms: group; experimental condition; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0030)",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "42683636": "5f523fd717ea081c",
+  "42784899": "19fd221ca935c605"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0216.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "42683636": "7b4b033a790b99d4",
+  "42784899": "d76e6dfa520f9245"
+ }
+}

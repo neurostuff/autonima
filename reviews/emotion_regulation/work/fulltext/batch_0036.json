@@ -1,0 +1,155 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0036",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0036.out.jsonl",
+ "items": [
+  {
+   "pmid": "22230946",
+   "title": "Fighting food temptations: the modulating effects of short-term cognitive reappraisal, suppression and up-regulation on mesocorticolimbic activity related to appetitive motivation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/22230946/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/22230946/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "22230946-GknEcqfHgUY9",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Results of whole brain RFX ANOVA, F-test: main effect of cognitive control strategy.",
+     "description": "Analysis 22230946-GknEcqfHgUY9: Results of whole brain RFX ANOVA, F-test: main effect of cognitive control strategy.\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Cluster size threshold estimator plug-in implemented in BrainVoyager; p < 0.01; cluster extent 9; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 14 sweet, palatable, high calorie food pictures; 14 savory, palatable, high calorie food pictures; Eye, stop sign and upward arrow symbols; White fixation cross; 100 mm craving VAS; instructions: Maintain fixation and attention; apply the strategy indicated by the eye, stop sign or upward arrow. Do not look away or close the eyes.\n  Participants: n = 14; healthy participants; age mean 21.1, sd 1.5; 14 female, 0 male; BMI mean 21.5, SD 1.9; Restraint Scale mean 10.7, SD 1.9; Barratt Impulsiveness Scale mean 59.7, SD 4.9; BIS/BAS reward responsiveness subscale mean 16.7, SD 1.5.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: whole-brain, voxel-wise Random Effects (RFX) ANOVA; terms: cognitive control strategy\n  Coordinate space: Talairach\n  Reported peaks: 23 (Table t0005)",
+     "n_points": 23
+    }
+   ]
+  },
+  {
+   "pmid": "22345383",
+   "title": "Serotonin transporter genotype modulates cognitive reappraisal of negative emotions: a functional magnetic resonance imaging study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/22345383/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/22345383/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "22345383-sqYixZ8nApLs",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "L′/L′>S′/S′",
+     "description": "Analysis 22345383-sqYixZ8nApLs: L′/L′>S′/S′\n  Contrast: L′/L′; negative look (healthy participants) > S′/S′; neutral look (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using the cluster threshold estimator plug-in for Brain Voyager QX; p < 0.01; cluster extent 9; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 108 high-arousing, negatively valenced photos from the International Affective Picture Database (IAPS); 36 neutral photos from the International Affective Picture Database (IAPS); instructions: Use cognitive reappraisal to down- or upregulate emotional responses to negative pictures, or passively view negative or neutral pictures without reappraisal...\n  Participants: n = 30; healthy participants; age mean 20.0; 20.9, sd 1.6; 1.5; BDI mean 4.4 (SD 4.1).; BDI mean 3.1 (SD 2.6).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain, voxel-wise random effects (RFX) ANOVA; GLM; terms: Genotype; Condition\n  Coordinate space: Talairach, RAI (x=right, y=anterior, z=inferior)\n  Reported peaks: 6 (Table 1)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "22345383-eamBRZGESnHo",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "S′/S′>L′/L′",
+     "description": "Analysis 22345383-eamBRZGESnHo: S′/S′>L′/L′\n  Contrast: S′/S′; negative look (healthy participants) > L′/L′; neutral look (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using the cluster threshold estimator plug-in for Brain Voyager QX; p < 0.01; cluster extent 9; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 108 high-arousing, negatively valenced photos from the International Affective Picture Database (IAPS); 36 neutral photos from the International Affective Picture Database (IAPS); instructions: Use cognitive reappraisal to down- or upregulate emotional responses to negative pictures, or passively view negative or neutral pictures without reappraisal...\n  Participants: n = 30; healthy participants; age mean 20.0; 20.9, sd 1.6; 1.5; BDI mean 4.4 (SD 4.1).; BDI mean 3.1 (SD 2.6).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain, voxel-wise random effects (RFX) ANOVA; GLM; terms: Genotype; Condition\n  Coordinate space: Talairach, RAI (x=right, y=anterior, z=inferior)\n  Reported peaks: 1 (Table 1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "22345383-CoSTttntQLGU",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "Negative look>neutral look",
+     "description": "Analysis 22345383-CoSTttntQLGU: Negative look>neutral look\n  Contrast: negative look > neutral look [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 6; cluster-level\n  Regions: amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: 108 high-arousing, negatively valenced photos from the International Affective Picture Database (IAPS); 36 neutral photos from the International Affective Picture Database (IAPS); instructions: Use cognitive reappraisal to down- or upregulate emotional responses to negative pictures, or passively view negative or neutral pictures without reappraisal...\n  Participants: n = 30; healthy participants; age mean 20.0; 20.9, sd 1.6; 1.5; BDI mean 4.4 (SD 4.1).; BDI mean 3.1 (SD 2.6).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain, voxel-wise random effects (RFX) ANOVA; GLM; terms: Genotype; Condition\n  Coordinate space: Talairach, RAI (x=right, y=anterior, z=inferior)\n  Reported peaks: 1 (Table 2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "22345383-vEgTTAurFTuA",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "Upregulate>negative look",
+     "description": "Analysis 22345383-vEgTTAurFTuA: Upregulate>negative look\n  Contrast: upregulate > negative look [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster extent 6; cluster-level\n  Regions: amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: 108 high-arousing, negatively valenced photos from the International Affective Picture Database (IAPS); 36 neutral photos from the International Affective Picture Database (IAPS); instructions: Use cognitive reappraisal to down- or upregulate emotional responses to negative pictures, or passively view negative or neutral pictures without reappraisal...\n  Participants: n = 30; healthy participants; age mean 20.0; 20.9, sd 1.6; 1.5; BDI mean 4.4 (SD 4.1).; BDI mean 3.1 (SD 2.6).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain, voxel-wise random effects (RFX) ANOVA; GLM; terms: Genotype; Condition\n  Coordinate space: Talairach, RAI (x=right, y=anterior, z=inferior)\n  Reported peaks: 2 (Table 2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "22345383-2fGkM9tMTKQ5",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "S′/S′>L′/L′",
+     "description": "Analysis 22345383-2fGkM9tMTKQ5: S′/S′>L′/L′\n  Contrast: S′/S′; downregulate (healthy participants) > L′/L′; negative look (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using the cluster threshold estimator plug-in for Brain Voyager QX; p < 0.01; cluster extent 9; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 108 high-arousing, negatively valenced photos from the International Affective Picture Database (IAPS); 36 neutral photos from the International Affective Picture Database (IAPS); instructions: Use cognitive reappraisal to down- or upregulate emotional responses to negative pictures, or passively view negative or neutral pictures without reappraisal...\n  Participants: n = 30; healthy participants; age mean 20.0; 20.9, sd 1.6; 1.5; BDI mean 4.4 (SD 4.1).; BDI mean 3.1 (SD 2.6).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain, voxel-wise random effects (RFX) ANOVA; GLM; terms: Genotype; Condition\n  Coordinate space: Talairach, RAI (x=right, y=anterior, z=inferior)\n  Reported peaks: 2 (Table 3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "22345383-mEZttsYmPpDc",
+     "table_id": "4",
+     "table_label": "4",
+     "table_caption": "",
+     "name": "S′/S′>L′/L′",
+     "description": "Analysis 22345383-mEZttsYmPpDc: S′/S′>L′/L′\n  Contrast: S′/S′; upregulate (healthy participants) > L′/L′; negative look (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using the cluster threshold estimator plug-in for Brain Voyager QX; p < 0.01; cluster extent 9; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 108 high-arousing, negatively valenced photos from the International Affective Picture Database (IAPS); 36 neutral photos from the International Affective Picture Database (IAPS); instructions: Use cognitive reappraisal to down- or upregulate emotional responses to negative pictures, or passively view negative or neutral pictures without reappraisal...\n  Participants: n = 30; healthy participants; age mean 20.0; 20.9, sd 1.6; 1.5; BDI mean 4.4 (SD 4.1).; BDI mean 3.1 (SD 2.6).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain, voxel-wise random effects (RFX) ANOVA; GLM; terms: Genotype; Condition\n  Coordinate space: Talairach, RAI (x=right, y=anterior, z=inferior)\n  Reported peaks: 8 (Table 4)",
+     "n_points": 8
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "22230946": "5f38fb5da49fd792",
+  "22345383": "5b2f6f26457abec4"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0036.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "22230946": "e23324d0c7ebdb9a",
+  "22345383": "02062cba38a85f0c"
+ }
+}

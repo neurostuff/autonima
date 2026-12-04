@@ -1,0 +1,155 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0081",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0081.out.jsonl",
+ "items": [
+  {
+   "pmid": "26430731",
+   "title": "Compromised Prefrontal Cognitive Control Over Emotional Interference in Adolescents with Internet Gaming Disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/26430731/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/26430731/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "26430731-xtsoy6S2tqN3",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Healthy control group > Internet gaming disorder group",
+     "description": "Analysis 26430731-xtsoy6S2tqN3: Healthy control group > Internet gaming disorder group\n  Contrast: Healthy control group; angry face (healthy participants) > Internet gaming disorder group; gray square (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 50; voxel with cluster extent threshold-level\n  Task: Stroop Color-Word Task; design: block; stimuli: Cue XXXX and target words in red, yellow, or blue; Six grayscale emotionally expressive faces selected from a standard set of pictures of facial affect; Gray squares; instructions: Match the cue color to the target word's meaning or font color; press YES for a match and NO for a non-match using the right hand.\n  Participants: n = 36; patients and healthy participants; age mean 13.4; 13.6, sd 1.0; 0.9; 0 female, 36 male; DSM-V; Structured interview; BDI 4.4 (4.6); BAI 5.0 (6.2).; Internet gaming duration: mean 3.6 years, SD 0.9 years. BDI 11.5 (11.5); BAI 8.9 (9.0).\n  Medical condition: Internet gaming disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial model; general linear model; terms: group; condition\n  Coordinate space: MNI\n  Reported peaks: 6 (Table 3)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "26430731-hhy77Yi4QHNu",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Internet gaming disorder group > Healthy control group",
+     "description": "Analysis 26430731-hhy77Yi4QHNu: Internet gaming disorder group > Healthy control group\n  Contrast: Internet gaming disorder group; angry face (patients) > Healthy control group; gray square (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 50; voxel with cluster extent threshold-level\n  Task: Stroop Color-Word Task; design: block; stimuli: Cue XXXX and target words in red, yellow, or blue; Six grayscale emotionally expressive faces selected from a standard set of pictures of facial affect; Gray squares; instructions: Match the cue color to the target word's meaning or font color; press YES for a match and NO for a non-match using the right hand.\n  Participants: n = 36; patients and healthy participants; age mean 13.4; 13.6, sd 1.0; 0.9; 0 female, 36 male; DSM-V; Structured interview; BDI 4.4 (4.6); BAI 5.0 (6.2).; Internet gaming duration: mean 3.6 years, SD 0.9 years. BDI 11.5 (11.5); BAI 8.9 (9.0).\n  Medical condition: Internet gaming disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial model; general linear model; terms: group; condition\n  Coordinate space: MNI\n  Reported peaks: 4 (Table 3)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "26430731-yoB859fw8NqS",
+     "table_id": "4",
+     "table_label": "4",
+     "table_caption": "",
+     "name": "Brain RegionsaExhibiting Negative Functional Connectivity with the Right Insula in Internet Gaming Disorder Group",
+     "description": "Analysis 26430731-yoB859fw8NqS: Brain RegionsaExhibiting Negative Functional Connectivity with the Right Insula in Internet Gaming Disorder Group\n  Contrast: parametric modulation, within-group\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions right fronto-insula seed\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 50; voxel with cluster extent threshold-level\n  Regions: right fronto-insula seed (defined by same study analysis)\n  Task: Stroop Color-Word Task; design: block; stimuli: Cue XXXX and target words in red, yellow, or blue; Six grayscale emotionally expressive faces selected from a standard set of pictures of facial affect; Gray squares; instructions: Match the cue color to the target word's meaning or font color; press YES for a match and NO for a non-match using the right hand.\n  Participants: n = 18; patients; age mean 13.6, sd 0.9; 0 female, 18 male; DSM-V; Structured interview; Internet gaming duration: mean 3.6 years, SD 0.9 years. BDI 11.5 (11.5); BAI 8.9 (9.0).\n  Medical condition: Internet gaming disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: seed-to-voxel functional connectivity maps; terms: right insula seed signal\n  Coordinate space: MNI\n  Reported peaks: 11 (Table 4)",
+     "n_points": 11
+    }
+   ]
+  },
+  {
+   "pmid": "26435254",
+   "title": "Habitual suppression relates to difficulty in regulating emotion with cognitive reappraisal.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/26435254/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/26435254/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "26435254-gMkYCuKiJQdT",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative correlation with suppression scores during cognitive reappraisal (reduce vs. maintain)",
+     "description": "Analysis 26435254-gMkYCuKiJQdT: negative correlation with suppression scores during cognitive reappraisal (reduce vs. maintain)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "26435254-MduX3eKAh9TW",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "conjunction of cognitive reappraisal and negative correlation with suppression scores",
+     "description": "Analysis 26435254-MduX3eKAh9TW: conjunction of cognitive reappraisal and negative correlation with suppression scores\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "26435254-StekrxczZvGp",
+     "table_id": "tbl0005",
+     "table_label": "tbl0005",
+     "table_caption": "",
+     "name": "reduce vs. maintain contrast",
+     "description": "Analysis 26435254-StekrxczZvGp: reduce vs. maintain contrast\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table tbl0005)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "26435254-8bjwEdg2yLXz",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "Suppression scores correlated to brain regions recruited by cognitive reappraisal.",
+     "description": "Analysis 26435254-8bjwEdg2yLXz: Suppression scores correlated to brain regions recruited by cognitive reappraisal.\n  Contrast: reduce > maintain [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; FDR-corrected p < 0.05; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Thirty pictures from the Native Chinese Affective Picture System (CAPS), selected for valence 2–3.5 and arousal 5–7; Ten practice images; Reduce and maintain cues; instructions: Reduce negative affect by reappraising the picture or maintain emotional responses without changing them; rate current negative affect after each picture.\n  Participants: n = 29; healthy participants; age mean 22.62, sd 1.59; 15 female, 14 male; Trait anxiety 45.10 ± 8.90; depression 4.45 ± 2.81; ERQ suppression 3.37 ± 1.00; ERQ reappraisal 4.88 ± 0.84.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects analysis; general linear model; terms: ERQ suppression scores; gender; trait anxiety; depression; reappraisal; condition (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0010)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "26430731": "644fb8723f33e2b9",
+  "26435254": "e1ba10b91b3717a2"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0081.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "26430731": "6e138256bdfd2290",
+  "26435254": "a0f9537d9a655317"
+ }
+}

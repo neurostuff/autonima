@@ -1,0 +1,143 @@
+{
+ "pmid": "25997918",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "25997918-bjFWq2Ei96XL",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "conjunction of negative and neutral Decrease > Look in BD group",
+   "description": "Analysis 25997918-bjFWq2Ei96XL: conjunction of negative and neutral Decrease > Look in BD group\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -50.0,
+      34.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      -52.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.49
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25997918-LmJerKNL9yjF",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "instruction x valence x group interaction",
+   "description": "Analysis 25997918-LmJerKNL9yjF: instruction x valence x group interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -50.0,
+      42.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.32
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25997918-FHkwEcoCxgZT",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Negative Decrease > Negative Look, HC",
+   "description": "Analysis 25997918-FHkwEcoCxgZT: Negative Decrease > Negative Look, HC\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      20.0,
+      -4.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.71
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25997918-BRAiGjFabeVG",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Negative Look > Negative Decrease in HC",
+   "description": "Analysis 25997918-BRAiGjFabeVG: Negative Look > Negative Decrease in HC\n  Contrast: Look; Neutral Look; Negative Look > Decrease; Neutral Decrease; Negative Decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; no cluster extent threshold for the amygdala; p < 0.005; cluster extent 0; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 48 negative and 48 neutral images selected from the International Affective Pictorial System (IAPS); instructions: Look: let emotions flow spontaneously. Decrease: reinterpret the event as having a positive outcome. Rate negative affect after each image.\n  Participants: n = 17; healthy participants; Structured Clinical Interview for Psychiatric Disorders of Axis I and II of the Diagnostic and Statistical Manual of the American Psychiatric Association (SCID-I DSM-IV)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects second-level ANOVA; event-related general linear model; terms: time; instruction; valence; group; experimental category; six realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      20.0,
+      -4.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "d3f8e0eab99267b1",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/25997918.analyses.json",
+  "sha256": "bc8c526bea44ccdb"
+ }
+}

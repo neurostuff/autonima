@@ -1,0 +1,446 @@
+{
+ "pmid": "24468022",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 14,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 14
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "24468022-ZfmVWMhrYGxr",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "main effect of group",
+   "description": "Analysis 24468022-ZfmVWMhrYGxr: main effect of group\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim; p < 0.01; cluster-level\n  Regions: single large ROI mask (defined by atlas)\n  Task: N-Back Task; design: event related; stimuli: Emotionally salient distracting faces: fearful, happy, and neutral\n  Participants: n = 85; patients and healthy participants; age mean 14.34; 13.71, sd 1.87; 2.02; 39 female, 0 male; Baseline PGBI-10M 8.57 (5.39); nearest-to-scan PGBI-10M 3.00 (3.63); scan-day KDRS 3.92 (5.05), KMRS 2.87 (5.29), SCARED 9.84 (10.07).; Baseline PGBI-10M 18.36 (5.41); nearest-to-scan PGBI-10M 10.55 (6.92); scan-day KDRS 4.86 (4.25), KMRS 7.96 (9.65), SCARED 11.48 (10.31).; The prose reports HC mean...\n  Medical condition: Behavioral and emotional dysregulation\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full-factorial 3-groups × 2-cognitive loads × 3-emotional conditions ANOVA; terms: groups; cognitive loads; emotional conditions\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      34.0,
+      26.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 9.57
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24468022-Ty36G8ktfsXx",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "main effect of group on functional connectivity between bilateral amygdala and left VLPFC",
+   "description": "Analysis 24468022-Ty36G8ktfsXx: main effect of group on functional connectivity between bilateral amygdala and left VLPFC\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -34.0,
+      32.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 11.65
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24468022-Fj6sL8A8ZRF4",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "main effect of group on functional connectivity between bilateral amygdala and bilateral dACC",
+   "description": "Analysis 24468022-Fj6sL8A8ZRF4: main effect of group on functional connectivity between bilateral amygdala and bilateral dACC\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -2.0,
+      6.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 9.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      8.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.44
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24468022-YMt6dhrkD6d6",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "main effect of group on neural activity across all emotional distracters",
+   "description": "Analysis 24468022-YMt6dhrkD6d6: main effect of group on neural activity across all emotional distracters\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -28.0,
+      32.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.002
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24468022-69dqX5GHPgYc",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Main effect of Group",
+   "description": "Analysis 24468022-69dqX5GHPgYc: Main effect of Group\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim; p < 0.01; cluster-level\n  Regions: single large ROI mask (defined by atlas)\n  Task: N-Back Task; design: event related; stimuli: Emotionally salient distracting faces: fearful, happy, and neutral\n  Participants: n = 85; patients and healthy participants; age mean 14.34; 13.71, sd 1.87; 2.02; 39 female, 0 male; Baseline PGBI-10M 8.57 (5.39); nearest-to-scan PGBI-10M 3.00 (3.63); scan-day KDRS 3.92 (5.05), KMRS 2.87 (5.29), SCARED 9.84 (10.07).; Baseline PGBI-10M 18.36 (5.41); nearest-to-scan PGBI-10M 10.55 (6.92); scan-day KDRS 4.86 (4.25), KMRS 7.96 (9.65), SCARED 11.48 (10.31).; The prose reports HC mean...\n  Medical condition: Behavioral and emotional dysregulation\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-Group × 3-Conditions ANOVA; mixed model; terms: Group; Conditions; age; sex; IQ; scanning site (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t3)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      36.0,
+      28.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.001
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      30.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.002
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      42.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.003
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24468022-y9nLz4vqTgRp",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "LowD >HighD",
+   "description": "Analysis 24468022-y9nLz4vqTgRp: LowD >HighD\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -30.0,
+      30.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.001
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24468022-fHGEAwgyjjGp",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "LowD>HC",
+   "description": "Analysis 24468022-fHGEAwgyjjGp: LowD>HC\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      36.0,
+      28.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.001
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      42.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.001
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24468022-armjghqQCy72",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Main effect of Group",
+   "description": "Analysis 24468022-armjghqQCy72: Main effect of Group\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -42.0,
+      30.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.001
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24468022-s5eC8npjdvck",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "LowD>HighD",
+   "description": "Analysis 24468022-s5eC8npjdvck: LowD>HighD\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t3)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -42.0,
+      30.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.001
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      6.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.001
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      38.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.001
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24468022-G2HM4VWcpu4g",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Main effect of emotion",
+   "description": "Analysis 24468022-G2HM4VWcpu4g: Main effect of emotion\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions amygdala seed region; target regions bilateral ROI target mask\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim; p < 0.01; cluster-level\n  Regions: bilateral ROI target mask; amygdala seed region (defined by atlas)\n  Task: N-Back Task; design: event related; stimuli: Emotionally salient distracting faces: fearful, happy, and neutral\n  Participants: n = 85; patients and healthy participants; age mean 14.34; 13.71, sd 1.87; 2.02; 39 female, 0 male; Baseline PGBI-10M 8.57 (5.39); nearest-to-scan PGBI-10M 3.00 (3.63); scan-day KDRS 3.92 (5.05), KMRS 2.87 (5.29), SCARED 9.84 (10.07).; Baseline PGBI-10M 18.36 (5.41); nearest-to-scan PGBI-10M 10.55 (6.92); scan-day KDRS 4.86 (4.25), KMRS 7.96 (9.65), SCARED 11.48 (10.31).; The prose reports HC mean...\n  Medical condition: Behavioral and emotional dysregulation\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-Group × 3-PPI full-factorial model; Single subject first level PPI analyses; terms: Group; PPI Conditions; age; sex; IQ; site (+3 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t3)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      40.0,
+      38.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.001
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      36.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.001
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "24468022-svszCeDSAZmo",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Fear>Neutral",
+   "description": "Analysis 24468022-svszCeDSAZmo: Fear>Neutral\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      40.0,
+      38.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.001
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      36.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.001
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "7dce986d18e60853",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/24468022.analyses.json",
+  "sha256": "64d36c3b5a97d503"
+ }
+}

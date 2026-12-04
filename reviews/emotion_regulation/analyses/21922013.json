@@ -1,0 +1,1442 @@
+{
+ "pmid": "21922013",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 11,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 11
+  },
+  {
+   "table_id": "t1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 42,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 42
+  },
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 24,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 24
+  },
+  {
+   "table_id": "t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "21922013-6MNDdVMW3rD3",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "main effect of threat",
+   "description": "Analysis 21922013-6MNDdVMW3rD3: main effect of threat\n  Contrast: T; T/NR; T/R > NT; NT/NR; NT/R [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Gaussian random field theory, FWE small volume correction; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -2.0,
+      10.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.92
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21922013-jrd6Lw7YoQqA",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "main effect of reappraisal",
+   "description": "Analysis 21922013-jrd6Lw7YoQqA: main effect of reappraisal\n  Contrast: R; NT/R; T/R > NR; NT/NR; T/NR [contrast, within-group]\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Gaussian random field theory, FWE small volume correction; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 5",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -46.0,
+      0.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 7.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      28.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      20.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      44.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -44.0,
+      0.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.45
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21922013-ZgV4v536P6N7",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "threat by reappraisal interaction: linearly decreasing responses",
+   "description": "Analysis 21922013-ZgV4v536P6N7: threat by reappraisal interaction: linearly decreasing responses\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      36.0,
+      28.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.97
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21922013-8jJPX9GjrQad",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "inverse threat by reappraisal interaction",
+   "description": "Analysis 21922013-8jJPX9GjrQad: inverse threat by reappraisal interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      6.0,
+      26.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.44
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21922013-VCBBb3gi6Udm",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "decreasing response",
+   "description": "Analysis 21922013-VCBBb3gi6Udm: decreasing response\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -38.0,
+      13.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21922013-A56eKRG3h29J",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "increasing response",
+   "description": "Analysis 21922013-A56eKRG3h29J: increasing response\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      36.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21922013-9ADBrJAZnGws",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "tonic reappraisal main effect",
+   "description": "Analysis 21922013-9ADBrJAZnGws: tonic reappraisal main effect\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -12.0,
+      7.0,
+      17.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21922013-sQFHb2HmuGj8",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "MAIN EFFECT OF THREAT (T-NT): [-1 -1 1 1]",
+   "description": "Analysis 21922013-sQFHb2HmuGj8: MAIN EFFECT OF THREAT (T-NT): [-1 -1 1 1]\n  Contrast: T; T/NR; T/R > NT; NT/NR; NT/R [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 17 (Table t1)",
+   "n_points": 17,
+   "points": [
+    {
+     "xyz": [
+      -24.0,
+      6.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      4.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      26.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -76.0,
+      -34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      -60.0,
+      -38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -76.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      66.0,
+      -44.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      -30.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.4
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      -54.0,
+      -36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      52.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -64.0,
+      -42.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      -54.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      20.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      50.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      2.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      8.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      24.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.19
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21922013-RedEny844ZtG",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "MAIN EFFECT OF REAPPRAISAL (R-NR): [-1 1 -1 1]",
+   "description": "Analysis 21922013-RedEny844ZtG: MAIN EFFECT OF REAPPRAISAL (R-NR): [-1 1 -1 1]\n  Contrast: R; NT/R; T/R > NR; NT/NR; T/NR [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 18 (Table t1)",
+   "n_points": 18,
+   "points": [
+    {
+     "xyz": [
+      -46.0,
+      -4.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 7.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      12.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      24.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      -56.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      -74.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -68.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -62.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      -72.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -62.0,
+      -36.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      2.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      -2.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      -66.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -20.0,
+      -2.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      -34.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -16.0,
+      -26.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      -44.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -40.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      0.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.14
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21922013-uV4wksUCuayW",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "INTERACTION DOWN-REGULATION OF ANXIETY (T-NT)NR-(T-NT)R: [-1 1 1 -1]",
+   "description": "Analysis 21922013-uV4wksUCuayW: INTERACTION DOWN-REGULATION OF ANXIETY (T-NT)NR-(T-NT)R: [-1 1 1 -1]\n  Contrast: T; T/NR; T/R; NR; NT/NR > NT; NT/NR; NT/R; R; T/R [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t1)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      40.0,
+      -62.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -50.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      58.0,
+      -26.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -56.0,
+      -40.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      16.0,
+      -44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      16.0,
+      -38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -70.0,
+      -20.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.25
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21922013-kPmFyc9cdp8e",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "MAIN EFFECT OF THREAT (T-NT): [-1 -1 1 1]",
+   "description": "Analysis 21922013-kPmFyc9cdp8e: MAIN EFFECT OF THREAT (T-NT): [-1 -1 1 1]\n  Contrast: T; T/NR; T/R > NT; NT/NR; NT/R [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t2)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -18.0,
+      14.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -26.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.15
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21922013-ffQJHdyAn2eu",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "MAIN EFFECT OF REAPPRAISAL (R-NR): [-1 1 -1 1]",
+   "description": "Analysis 21922013-ffQJHdyAn2eu: MAIN EFFECT OF REAPPRAISAL (R-NR): [-1 1 -1 1]\n  Contrast: R; NT/R; T/R > NR; NT/NR; T/NR [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 16 (Table t2)",
+   "n_points": 16,
+   "points": [
+    {
+     "xyz": [
+      58.0,
+      -38.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      -46.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      72.0,
+      -16.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      14.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -56.0,
+      -52.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -2.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      50.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      -2.0,
+      -36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      40.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      40.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -64.0,
+      -30.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      18.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.38
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      44.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -70.0,
+      -38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      46.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      22.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.13
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21922013-2xrPwHi5nm27",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "INTERACTION DOWN-REGULATION OF ANXIETY (T-NT)NR-(T-NT)R: [-1 1 1 -1]",
+   "description": "Analysis 21922013-2xrPwHi5nm27: INTERACTION DOWN-REGULATION OF ANXIETY (T-NT)NR-(T-NT)R: [-1 1 1 -1]\n  Contrast: T; T/NR; T/R; NR; NT/NR > NT; NT/NR; NT/R; R; T/R [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t2)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      -38.0,
+      -50.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -56.0,
+      -62.0,
+      -38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.38
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      -92.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      -82.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -78.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      -60.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.17
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21922013-vdWoTwvspTHZ",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "MAIN EFFECT OF THREAT (T-NT): [-1 -1 1 1]",
+   "description": "Analysis 21922013-vdWoTwvspTHZ: MAIN EFFECT OF THREAT (T-NT): [-1 -1 1 1]\n  Contrast: T; T/NR; T/R > NT; NT/NR; NT/R [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t3)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -4.0,
+      -62.0,
+      72.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.08
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      -104.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      26.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.24
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21922013-jPnzbTij2b4A",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "MAIN EFFECT OF REAPPRAISAL (R-NR): [-1 1 -1 1]",
+   "description": "Analysis 21922013-jPnzbTij2b4A: MAIN EFFECT OF REAPPRAISAL (R-NR): [-1 1 -1 1]\n  Contrast: R; NT/R; T/R > NR; NT/NR; T/NR [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Pavlovian Fear Conditioning Task; design: mixed; stimuli: High-pitch and low-pitch double-beeps; Auditory instructions regulieren and belassen; Painful electrical stimulation to the back of the right hand; Visual analog anxiety/tension rating screen; instructions: For reappraisal, imagine a cloud symbolizing the situation and accompanying sensations, feelings and thoughts, and imagine standing on...\n  Participants: n = 21; healthy participants; age mean 28.0, sd 4.0, min 21.0, max 38.0; 0 female, 21 male; Trait anxiety 32.1 ± 4.8, range 25–45, in line with norm population values.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random-effects group analysis using SPM's flexible factorial model; general linear convolution model; terms: Threat; Reappraisal; Receipt of pain; Pain and rating blocks; Onset of pauses\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t3)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -44.0,
+      -2.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      2.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.58
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "bc22c3adcef02767",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/21922013.analyses.json",
+  "sha256": "ca88a966b1ab9f5d"
+ }
+}

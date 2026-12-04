@@ -1,0 +1,173 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0209",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0209.out.jsonl",
+ "items": [
+  {
+   "pmid": "41959401",
+   "title": "Cognitive reappraisal of food and emotion cues involves common and unique neural contributions.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/41959401/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/41959401/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "41959401-jCtgNjV9FtUU",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Regulate > Look",
+     "description": "Analysis 41959401-jCtgNjV9FtUU: Regulate > Look\n  Contrast: regulate > imagine/look; imagine; Look Negative; Look Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim cluster-based simulation; p < 0.001; cluster extent 8; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 appetitive food images from the Open Library of Affective Foods (OLAF), supplemented with high-calorie food images from Ness et al. (2014); all rated ≥6 on a 1–9 craving scale in a previous online pilot.; appetitive food; 60 unique International Affective Picture System (IAPS) images, including 40 negative and highly arousing images from Neta et...\n  Participants: n = 63; age mean 19.13; 47 female, 0 male; Mean BMI 24.13; average BMI within the healthy weight range.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: 2 (task: FR, ER) × 2 (condition: regulate, imagine/look) ANOVA; terms: task; condition\n  Coordinate space: MNI\n  Reported peaks: 20 (Table t1)",
+     "n_points": 20
+    },
+    {
+     "analysis_id": "41959401-VMBRC9Ew47YD",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Look > Regulate",
+     "description": "Analysis 41959401-VMBRC9Ew47YD: Look > Regulate\n  Contrast: Look; imagine; Look Negative; Look Neutral > regulate [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim cluster-based simulation; p < 0.001; cluster extent 8; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 appetitive food images from the Open Library of Affective Foods (OLAF), supplemented with high-calorie food images from Ness et al. (2014); all rated ≥6 on a 1–9 craving scale in a previous online pilot.; appetitive food; 60 unique International Affective Picture System (IAPS) images, including 40 negative and highly arousing images from Neta et...\n  Participants: n = 63; age mean 19.13; 47 female, 0 male; Mean BMI 24.13; average BMI within the healthy weight range.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: 2 (task: FR, ER) × 2 (condition: regulate, imagine/look) ANOVA; terms: task; condition\n  Coordinate space: MNI\n  Reported peaks: 22 (Table t1)",
+     "n_points": 22
+    },
+    {
+     "analysis_id": "41959401-ZgooV4mtCjbT",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Emotion > Food",
+     "description": "Analysis 41959401-ZgooV4mtCjbT: Emotion > Food\n  Contrast: Emotion; Look Negative; Look Neutral; regulate > Food; imagine; regulate; imagine/look; Look Negative; Look Neutral [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim cluster-based simulation; p < 0.001; cluster extent 8; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 appetitive food images from the Open Library of Affective Foods (OLAF), supplemented with high-calorie food images from Ness et al. (2014); all rated ≥6 on a 1–9 craving scale in a previous online pilot.; appetitive food; 60 unique International Affective Picture System (IAPS) images, including 40 negative and highly arousing images from Neta et...\n  Participants: n = 63; age mean 19.13; 47 female, 0 male; Mean BMI 24.13; average BMI within the healthy weight range.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: 2 (task: FR, ER) × 2 (condition: regulate, imagine/look) ANOVA; terms: task; condition\n  Coordinate space: MNI\n  Reported peaks: 12 (Table t2)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "41959401-hAUKdjGinun8",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Food > Emotion",
+     "description": "Analysis 41959401-hAUKdjGinun8: Food > Emotion\n  Contrast: Food; imagine; regulate > Emotion; Look Negative; Look Neutral; regulate; imagine/look; imagine [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim cluster-based simulation; p < 0.001; cluster extent 8; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 appetitive food images from the Open Library of Affective Foods (OLAF), supplemented with high-calorie food images from Ness et al. (2014); all rated ≥6 on a 1–9 craving scale in a previous online pilot.; appetitive food; 60 unique International Affective Picture System (IAPS) images, including 40 negative and highly arousing images from Neta et...\n  Participants: n = 63; age mean 19.13; 47 female, 0 male; Mean BMI 24.13; average BMI within the healthy weight range.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: 2 (task: FR, ER) × 2 (condition: regulate, imagine/look) ANOVA; terms: task; condition\n  Coordinate space: MNI\n  Reported peaks: 20 (Table t2)",
+     "n_points": 20
+    }
+   ]
+  },
+  {
+   "pmid": "42096833",
+   "title": "Both mental imagery and object-based attention regulate differential fear conditioning in the anterior insula.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/42096833/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/42096833/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "42096833-4NUwzTnBSu8R",
+     "table_id": "nsag032-t1",
+     "table_label": "nsag032-t1",
+     "table_caption": "",
+     "name": "Face alone: CS+ > CS−",
+     "description": "Analysis 42096833-4NUwzTnBSu8R: Face alone: CS+ > CS−\n  No features were extracted for this analysis.\n  Reported peaks: 22 (Table nsag032-t1)",
+     "n_points": 22
+    },
+    {
+     "analysis_id": "42096833-ERgWXSDsB37q",
+     "table_id": "nsag032-t2",
+     "table_label": "nsag032-t2",
+     "table_caption": "",
+     "name": "External distraction: attend place CS+ > attend face CS+",
+     "description": "Analysis 42096833-ERgWXSDsB37q: External distraction: attend place CS+ > attend face CS+\n  Contrast: attend place CS+; CS+ Attend Place > attend face CS+; CS+ Attend Face [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FSL cluster thresholding algorithm; z < 3.1; cluster-level\n  Task: Pavlovian Fear Conditioning Task; design: event related; stimuli: Two neutral NimStim face images; House and building place images; Composite face-place images with intact or scrambled place images; Auditory prompts; instructions: Follow auditory prompts to attend to the face or attend/imagine the place image.\n  Participants: n = 24; healthy participants; age min 18.0, max 30.0; 22 female, 6 male; Participants reported no psychological or neurological disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FLAME 1 + 2 mixed effects modeling; Single-subject, first-level modeling; terms: Regulation condition; motion nuisance regressors; shock regressor\n  Coordinate space: MNI\n  Reported peaks: 7 (Table nsag032-t2)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "42096833-DYBvXXYNnErq",
+     "table_id": "nsag032-t2",
+     "table_label": "nsag032-t2",
+     "table_caption": "",
+     "name": "External distraction: attend face CS+ > attend place CS+",
+     "description": "Analysis 42096833-DYBvXXYNnErq: External distraction: attend face CS+ > attend place CS+\n  Contrast: attend face CS+; CS+ Attend Face > attend place CS+; CS+ Attend Place [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FSL cluster thresholding algorithm; z < 3.1; cluster-level\n  Task: Pavlovian Fear Conditioning Task; design: event related; stimuli: Two neutral NimStim face images; House and building place images; Composite face-place images with intact or scrambled place images; Auditory prompts; instructions: Follow auditory prompts to attend to the face or attend/imagine the place image.\n  Participants: n = 24; healthy participants; age min 18.0, max 30.0; 22 female, 6 male; Participants reported no psychological or neurological disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FLAME 1 + 2 mixed effects modeling; Single-subject, first-level modeling; terms: Regulation condition; motion nuisance regressors; shock regressor\n  Coordinate space: MNI\n  Reported peaks: 2 (Table nsag032-t2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "42096833-8mUZF3TvTvp4",
+     "table_id": "nsag032-t2",
+     "table_label": "nsag032-t2",
+     "table_caption": "",
+     "name": "Internal distraction: imagine place CS+ > attend face CS+",
+     "description": "Analysis 42096833-8mUZF3TvTvp4: Internal distraction: imagine place CS+ > attend face CS+\n  Contrast: imagine place CS+; CS+ Imagine Place > attend face CS+; CS+ Attend Face [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FSL cluster thresholding algorithm; z < 3.1; cluster-level\n  Task: Pavlovian Fear Conditioning Task; design: event related; stimuli: Two neutral NimStim face images; House and building place images; Composite face-place images with intact or scrambled place images; Auditory prompts; instructions: Follow auditory prompts to attend to the face or attend/imagine the place image.\n  Participants: n = 24; healthy participants; age min 18.0, max 30.0; 22 female, 6 male; Participants reported no psychological or neurological disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FLAME 1 + 2 mixed effects modeling; Single-subject, first-level modeling; terms: Regulation condition; motion nuisance regressors; shock regressor\n  Coordinate space: MNI\n  Reported peaks: 15 (Table nsag032-t2)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "42096833-RzC65YQbrXKA",
+     "table_id": "nsag032-t2",
+     "table_label": "nsag032-t2",
+     "table_caption": "",
+     "name": "Internal distraction: attend face CS+ > imagine place CS+",
+     "description": "Analysis 42096833-RzC65YQbrXKA: Internal distraction: attend face CS+ > imagine place CS+\n  Contrast: attend face CS+; CS+ Attend Face > imagine place CS+; CS+ Imagine Place [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FSL cluster thresholding algorithm; z < 3.1; cluster-level\n  Task: Pavlovian Fear Conditioning Task; design: event related; stimuli: Two neutral NimStim face images; House and building place images; Composite face-place images with intact or scrambled place images; Auditory prompts; instructions: Follow auditory prompts to attend to the face or attend/imagine the place image.\n  Participants: n = 24; healthy participants; age min 18.0, max 30.0; 22 female, 6 male; Participants reported no psychological or neurological disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FLAME 1 + 2 mixed effects modeling; Single-subject, first-level modeling; terms: Regulation condition; motion nuisance regressors; shock regressor\n  Coordinate space: MNI\n  Reported peaks: 10 (Table nsag032-t2)",
+     "n_points": 10
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "41959401": "6075fbe43474575f",
+  "42096833": "a48979ed2c3c069e"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0209.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "41959401": "55d83095fe253027",
+  "42096833": "099ae28d82b0bcca"
+ }
+}

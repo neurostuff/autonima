@@ -1,0 +1,227 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0089",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0089.out.jsonl",
+ "items": [
+  {
+   "pmid": "27033686",
+   "title": "Mindful attention to breath regulates emotions via increased amygdala-prefrontal cortex connectivity.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/27033686/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/27033686/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "27033686-2UmLLqJys6Ua",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Interaction of regulation and emotion: [ATB - PV] picture - [ATB - PV] no-picture",
+     "description": "Analysis 27033686-2UmLLqJys6Ua: Interaction of regulation and emotion: [ATB - PV] picture - [ATB - PV] no-picture\n  Contrast: ATB; picture > PV; no-picture [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Passive Visual Viewing; design: event related; stimuli: 160 International Affective Picture System pictures with the highest arousal and most negative valence ratings; Blue square and yellow pentagon cues; Fixation cross; 7-point affect scale; instructions: ATB: Please focus your attention on your breath as you have learned during the training. PV: Please watch the pictures without changing anythi...\n  Participants: n = 26; healthy participants; age mean 26.9, sd 4.6; 0 female, 10 male; Normal or corrected-to-normal vision; no history of neurological or psychiatric disorders; no reported psychotropic medication intake.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: flexible factorial model; general linear model; terms: regulation; emotion; breathing frequency; subject; event types; 6 movement regressors\n  Coordinate space: MNI\n  Reported peaks: 9 (Table t0005)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "27033686-9EetVDaFfdDW",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Main effect of regulation: [ATB - PV]",
+     "description": "Analysis 27033686-9EetVDaFfdDW: Main effect of regulation: [ATB - PV]\n  Contrast: ATB > PV [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Passive Visual Viewing; design: event related; stimuli: 160 International Affective Picture System pictures with the highest arousal and most negative valence ratings; Blue square and yellow pentagon cues; Fixation cross; 7-point affect scale; instructions: ATB: Please focus your attention on your breath as you have learned during the training. PV: Please watch the pictures without changing anythi...\n  Participants: n = 26; healthy participants; age mean 26.9, sd 4.6; 0 female, 10 male; Normal or corrected-to-normal vision; no history of neurological or psychiatric disorders; no reported psychotropic medication intake.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: flexible factorial model; general linear model; terms: regulation; emotion; breathing frequency; subject; event types; 6 movement regressors\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t0005)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "27033686-7JYoLucZrxUj",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Interaction of regulation and emotion: [PV - ATB] picture - [PV - ATB] no-picture",
+     "description": "Analysis 27033686-7JYoLucZrxUj: Interaction of regulation and emotion: [PV - ATB] picture - [PV - ATB] no-picture\n  Contrast: PV; picture > ATB; no-picture [interaction, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; p < 0.001; voxel-level\n  Regions: amygdala region-of-interest (defined by same study analysis)\n  Task: Passive Visual Viewing; design: event related; stimuli: 160 International Affective Picture System pictures with the highest arousal and most negative valence ratings; Blue square and yellow pentagon cues; Fixation cross; 7-point affect scale; instructions: ATB: Please focus your attention on your breath as you have learned during the training. PV: Please watch the pictures without changing anythi...\n  Participants: n = 26; healthy participants; age mean 26.9, sd 4.6; 0 female, 10 male; Normal or corrected-to-normal vision; no history of neurological or psychiatric disorders; no reported psychotropic medication intake.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: flexible factorial model; general linear model; terms: regulation; emotion; breathing frequency; subject; event types; 6 movement regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27033686-DcJLGxjPCwcD",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Main effect of regulation: PV - ATB",
+     "description": "Analysis 27033686-DcJLGxjPCwcD: Main effect of regulation: PV - ATB\n  Contrast: PV > ATB [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; p < 0.001; voxel-level\n  Regions: amygdala region-of-interest (defined by same study analysis)\n  Task: Passive Visual Viewing; design: event related; stimuli: 160 International Affective Picture System pictures with the highest arousal and most negative valence ratings; Blue square and yellow pentagon cues; Fixation cross; 7-point affect scale; instructions: ATB: Please focus your attention on your breath as you have learned during the training. PV: Please watch the pictures without changing anythi...\n  Participants: n = 26; healthy participants; age mean 26.9, sd 4.6; 0 female, 10 male; Normal or corrected-to-normal vision; no history of neurological or psychiatric disorders; no reported psychotropic medication intake.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: flexible factorial model; general linear model; terms: regulation; emotion; breathing frequency; subject; event types; 6 movement regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27033686-FpmyhTiKFdM8",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Simple effect of regulation during picture presentation: [PV - ATB] picture",
+     "description": "Analysis 27033686-FpmyhTiKFdM8: Simple effect of regulation during picture presentation: [PV - ATB] picture\n  Contrast: PV > ATB [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; p < 0.001; voxel-level\n  Regions: amygdala region-of-interest (defined by same study analysis)\n  Task: Passive Visual Viewing; design: event related; stimuli: 160 International Affective Picture System pictures with the highest arousal and most negative valence ratings; Blue square and yellow pentagon cues; Fixation cross; 7-point affect scale; instructions: ATB: Please focus your attention on your breath as you have learned during the training. PV: Please watch the pictures without changing anythi...\n  Participants: n = 26; healthy participants; age mean 26.9, sd 4.6; 0 female, 10 male; Normal or corrected-to-normal vision; no history of neurological or psychiatric disorders; no reported psychotropic medication intake.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: flexible factorial model; general linear model; terms: regulation; emotion; breathing frequency; subject; event types; 6 movement regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27033686-JUqF8jkr5tsY",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Simple effect of regulation during picture presentation: [ATB - PV] picture",
+     "description": "Analysis 27033686-JUqF8jkr5tsY: Simple effect of regulation during picture presentation: [ATB - PV] picture\n  Contrast: ATB > PV [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Passive Visual Viewing; design: event related; stimuli: 160 International Affective Picture System pictures with the highest arousal and most negative valence ratings; Blue square and yellow pentagon cues; Fixation cross; 7-point affect scale; instructions: ATB: Please focus your attention on your breath as you have learned during the training. PV: Please watch the pictures without changing anythi...\n  Participants: n = 26; healthy participants; age mean 26.9, sd 4.6; 0 female, 10 male; Normal or corrected-to-normal vision; no history of neurological or psychiatric disorders; no reported psychotropic medication intake.\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: flexible factorial model; general linear model; terms: regulation; emotion; breathing frequency; subject; event types; 6 movement regressors\n  Coordinate space: MNI\n  Reported peaks: 20 (Table t0005)",
+     "n_points": 20
+    },
+    {
+     "analysis_id": "27033686-B8PqSmWmWaBQ",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Emotion-related functional connectivity of right amygdala (PPI): ATB – PV",
+     "description": "Analysis 27033686-B8PqSmWmWaBQ: Emotion-related functional connectivity of right amygdala (PPI): ATB – PV\n  Contrast: ATB; picture > PV; no-picture [interaction, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions amygdala cluster from the main effect contrast PV – ATB\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Regions: amygdala cluster from the main effect contrast PV – ATB (defined by same study analysis)\n  Task: Passive Visual Viewing; design: event related; stimuli: 160 International Affective Picture System pictures with the highest arousal and most negative valence ratings; Blue square and yellow pentagon cues; Fixation cross; 7-point affect scale; instructions: ATB: Please focus your attention on your breath as you have learned during the training. PV: Please watch the pictures without changing anythi...\n  Participants: n = 26; healthy participants; age mean 26.9, sd 4.6; 0 female, 10 male; Normal or corrected-to-normal vision; no history of neurological or psychiatric disorders; no reported psychotropic medication intake.\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: generalized psycho-physiological interaction; terms: regulation; emotion; amygdala activity; breathing frequency\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t0010)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "27033686-EzJEvacmxL9N",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Overlap activation (simple effect of [ATB – PV]picture) and emotion-related functional connectivity of amygdala",
+     "description": "Analysis 27033686-EzJEvacmxL9N: Overlap activation (simple effect of [ATB – PV]picture) and emotion-related functional connectivity of amygdala\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t0010)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "27091455",
+   "title": "Neural correlates of distraction in borderline personality disorder before and after dialectical behavior therapy.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/27091455/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/27091455/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "27091455-bUiGxx4AeRZm",
+     "table_id": "html-table-3",
+     "table_label": "html-table-3",
+     "table_caption": "",
+     "name": "BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] masked by BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] > BPD-C [t 1 (MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)]",
+     "description": "Analysis 27091455-bUiGxx4AeRZm: BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] masked by BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] > BPD-C [t 1 (MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)]\n  Contrast: BPD + DBT; t1; memorize; MEMORIZE-NEGATIVE; MEMORIZE-NEUTRAL; negative (+1 more) (patients) > BPD-C; t2; view; VIEW-NEGATIVE; VIEW-NEUTRAL; neutral (+1 more) (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: Five consonants, e.g. XZKVT; International Affective Picture System; Emotional Picture Set; Probe letters and O response cue; instructions: Look at or memorize five consonants; in MEMORIZE indicate whether the probe letter appeared in the preceding string, and in VIEW press the indicated button as fast as possible.\n  Participants: n = 46; patients; age mean 28.17; 25.73, sd 7.47; 5.9; 46 female, 0 male; DSM-IV; International Personality Disorder Examination (IPDE); Mean number of Axis I comorbidities 1.68 (SD 1.12).; Mean number of Axis I comorbidities 1.93 (SD 0.96).\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: full factorial model; general linear model (GLM) per time point; terms: Group; Time; Task; Valence; experimental condition; probe types (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table html-table-3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "27091455-pqXLsQVgmpqi",
+     "table_id": "html-table-3",
+     "table_label": "html-table-3",
+     "table_caption": "",
+     "name": "BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] masked by BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] > HC [t 1 (MEMORIZE-VIEW) - t 2 (MEMORIZE-VIEW)]",
+     "description": "Analysis 27091455-pqXLsQVgmpqi: BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] masked by BPD + DBT [t 1(MEMORIZE-VIEW) - t 2(MEMORIZE-VIEW)] > HC [t 1 (MEMORIZE-VIEW) - t 2 (MEMORIZE-VIEW)]\n  Contrast: BPD + DBT; t1; memorize; MEMORIZE-NEGATIVE; MEMORIZE-NEUTRAL; negative (+1 more) (patients) > HC; t2; view; VIEW-NEGATIVE; VIEW-NEUTRAL; neutral (+1 more) (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: Five consonants, e.g. XZKVT; International Affective Picture System; Emotional Picture Set; Probe letters and O response cue; instructions: Look at or memorize five consonants; in MEMORIZE indicate whether the probe letter appeared in the preceding string, and in VIEW press the indicated button as fast as possible.\n  Participants: n = 53; patients and healthy participants; age mean 28.17; 27.95, sd 7.47; 8.34; 53 female, 0 male; DSM-IV; International Personality Disorder Examination (IPDE); Structured Clinical Interview for DSM-IV (SCID-I); Mean number of Axis I comorbidities 1.68 (SD 1.12).\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: full factorial model; general linear model (GLM) per time point; terms: Group; Time; Task; Valence; experimental condition; probe types (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table html-table-3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27091455-529nmx5xXCBd",
+     "table_id": "html-table-3",
+     "table_label": "html-table-3",
+     "table_caption": "",
+     "name": "DBT responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)] masked by DBT responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)] > DBT non-responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)]",
+     "description": "Analysis 27091455-529nmx5xXCBd: DBT responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)] masked by DBT responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)] > DBT non-responders [t 2 (MEMORIZE-VIEW) - t 1 (MEMORIZE-VIEW)]\n  Contrast: DBT responders; t2; memorize; MEMORIZE-NEGATIVE; MEMORIZE-NEUTRAL; negative (+1 more) (patients) > DBT non-responders; t1; view; VIEW-NEGATIVE; VIEW-NEUTRAL; neutral (+1 more) (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: Five consonants, e.g. XZKVT; International Affective Picture System; Emotional Picture Set; Probe letters and O response cue; instructions: Look at or memorize five consonants; in MEMORIZE indicate whether the probe letter appeared in the preceding string, and in VIEW press the indicated button as fast as possible.\n  Participants: n = 31; patients; DSM-IV; International Personality Disorder Examination (IPDE); Zanarini Rating Scale for borderline personality disorder (ZAN-BPD); ΔZAN-BPD = -12.00 ± 5.72 SD.; ΔZAN-BPD = -1.13 ± 2.97 SD.\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: Responder analysis; general linear model (GLM) per time point; terms: DBT response group; Time; Task; Valence; experimental condition; probe types (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table html-table-3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "27091455-Qw2UYu4zDH2J",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "correlation with symptom severity (BSL, ZAN-BPD, DERS)",
+     "description": "Analysis 27091455-Qw2UYu4zDH2J: correlation with symptom severity (BSL, ZAN-BPD, DERS)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27091455-cXEUxY4QsfgT",
+     "table_id": "s1-table-007",
+     "table_label": "s1-table-007",
+     "table_caption": "",
+     "name": "VIEW negative > VIEW neutral",
+     "description": "Analysis 27091455-cXEUxY4QsfgT: VIEW negative > VIEW neutral\n  No features were extracted for this analysis.\n  Reported peaks: 14 (Table s1-table-007)",
+     "n_points": 14
+    },
+    {
+     "analysis_id": "27091455-LFc3AoeCNSSa",
+     "table_id": "s1-table-007",
+     "table_label": "s1-table-007",
+     "table_caption": "",
+     "name": "MEMORIZE negative > VIEW negative",
+     "description": "Analysis 27091455-LFc3AoeCNSSa: MEMORIZE negative > VIEW negative\n  No features were extracted for this analysis.\n  Reported peaks: 22 (Table s1-table-007)",
+     "n_points": 22
+    },
+    {
+     "analysis_id": "27091455-hJo63GnRMuNq",
+     "table_id": "s1-table-007",
+     "table_label": "s1-table-007",
+     "table_caption": "",
+     "name": "VIEW negative > MEMORIZE negative",
+     "description": "Analysis 27091455-hJo63GnRMuNq: VIEW negative > MEMORIZE negative\n  No features were extracted for this analysis.\n  Reported peaks: 31 (Table s1-table-007)",
+     "n_points": 31
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "27033686": "473f0bc089cfa48c",
+  "27091455": "0d117e76ba90b9da"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0089.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "27033686": "4b2b15d62f19bf66",
+  "27091455": "08223afb1ceae2b1"
+ }
+}

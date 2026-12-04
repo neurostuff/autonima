@@ -1,0 +1,410 @@
+{
+ "pmid": "34673383",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  },
+  {
+   "table_id": "tbl0003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 9,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 9
+  },
+  {
+   "table_id": "tbl0004",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 11,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 11
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "34673383-VQUZT9HFmzTN",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "BPD > HC during Regulate > Observe",
+   "description": "Analysis 34673383-VQUZT9HFmzTN: BPD > HC during Regulate > Observe\n  Contrast: BPD > HC [interaction, between-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.0005; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 24 International Affective Picture System (IAPS) stimuli: eight neutral pictures, including household objects, and sixteen highly unpleasant arousing pictures, including violent scenes; instructions: Observe, Maintain, or Regulate; rate negative emotion intensity from 1 (neutral) to 5 (extremely negative).\n  Participants: n = 39; patients and healthy participants; age mean 38.0; 35.0, sd 11.0; 10.0; 25 female, 0 male; DSM5; HAM-D 6 ± 6; HAM-A 10 ± 9; ACE 5 ± 4; DERS 97 ± 33. Past MDD 57.90%, dysthymia 15.80%, past panic disorder 31.60%, past generalized anxiety disorder 5.30%, psychotic symptoms 5.30%, past PTSD 10.50%, past addiction 10.50%, OCD 5.30%.; HAM-D 0 ± 1; HAM-A 1 ± 2; ACE 1 ± 2; DERS 58 ± 15.\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; dysthymic disorder; Mood Disorder; panic disorder; Panic Disorder (+5 more); comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANOVA model with interaction; general linear model; terms: group; RMSSD Regulate – RMSSD Observe; RMSSD difference × group; age; experimental conditions; head movements\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -20.0,
+      42.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.87
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34673383-wzUqXfstzGKe",
+   "table_id": "tbl0003",
+   "table_label": "tbl0003",
+   "table_caption": "",
+   "name": "MDD>BPD",
+   "description": "Analysis 34673383-wzUqXfstzGKe: MDD>BPD\n  Contrast: MDD>BPD [interaction, between-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.0005; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 24 International Affective Picture System (IAPS) stimuli: eight neutral pictures, including household objects, and sixteen highly unpleasant arousing pictures, including violent scenes; instructions: Observe, Maintain, or Regulate; rate negative emotion intensity from 1 (neutral) to 5 (extremely negative).\n  Participants: n = 39; patients; age mean 50.0; 38.0, sd 13.0; 11.0; 24 female, 0 male; DSM5; HAM-D 7 ± 7; HAM-A 6 ± 5; ACE 3 ± 2; DERS 90 ± 22. Past MDD 85%, dysthymia 15%, past panic disorder 20%, past generalized anxiety disorder 15%, specific phobia 5%, past PTSD 5%.; HAM-D 6 ± 6; HAM-A 10 ± 9; ACE 5 ± 4; DERS 97 ± 33. Past MDD 57.90%, dysthymia 15.80%, past panic disorder 31.60%, past generalized anxiety di...\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder; primary: dysthymic disorder; Mood Disorder; panic disorder; Panic Disorder; generalized anxiety disorder; specific phobia (+7 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANOVA model with interaction; general linear model; terms: group; ACE-score; ACE-score × group; age; experimental conditions; head movements\n  Coordinate space: MNI\n  Reported peaks: 8 (Table tbl0003)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      6.0,
+      4.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      2.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.4
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -4.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -16.0,
+      22.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      26.0,
+      22.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.08
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -52.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      26.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      -8.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.81
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34673383-UCL5bTHgcq6p",
+   "table_id": "tbl0003",
+   "table_label": "tbl0003",
+   "table_caption": "",
+   "name": "MDD>HC",
+   "description": "Analysis 34673383-UCL5bTHgcq6p: MDD>HC\n  Contrast: MDD>HC [interaction, between-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.0005; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 24 International Affective Picture System (IAPS) stimuli: eight neutral pictures, including household objects, and sixteen highly unpleasant arousing pictures, including violent scenes; instructions: Observe, Maintain, or Regulate; rate negative emotion intensity from 1 (neutral) to 5 (extremely negative).\n  Participants: n = 40; patients and healthy participants; age mean 50.0; 35.0, sd 13.0; 10.0; 29 female, 0 male; DSM5; HAM-D 7 ± 7; HAM-A 6 ± 5; ACE 3 ± 2; DERS 90 ± 22. Past MDD 85%, dysthymia 15%, past panic disorder 20%, past generalized anxiety disorder 15%, specific phobia 5%, past PTSD 5%.; HAM-D 0 ± 1; HAM-A 1 ± 2; ACE 1 ± 2; DERS 58 ± 15.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder; primary: dysthymic disorder; Mood Disorder; panic disorder; Panic Disorder; generalized anxiety disorder; specific phobia (+3 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANOVA model with interaction; general linear model; terms: group; ACE-score; ACE-score × group; age; experimental conditions; head movements\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0003)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      30.0,
+      -4.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.07
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34673383-qN5VPfJ72F5K",
+   "table_id": "tbl0004",
+   "table_label": "tbl0004",
+   "table_caption": "",
+   "name": "Activation of brain areas associated with ACEs exposure during Regulate condition compared to Observe condition in individuals with Major Depressive Disorder.",
+   "description": "Analysis 34673383-qN5VPfJ72F5K: Activation of brain areas associated with ACEs exposure during Regulate condition compared to Observe condition in individuals with Major Depressive Disorder.\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.0005; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 24 International Affective Picture System (IAPS) stimuli: eight neutral pictures, including household objects, and sixteen highly unpleasant arousing pictures, including violent scenes; instructions: Observe, Maintain, or Regulate; rate negative emotion intensity from 1 (neutral) to 5 (extremely negative).\n  Participants: n = 20; patients; age mean 50.0, sd 13.0; 14 female, 0 male; DSM5; HAM-D 7 ± 7; HAM-A 6 ± 5; ACE 3 ± 2; DERS 90 ± 22. Past MDD 85%, dysthymia 15%, past panic disorder 20%, past generalized anxiety disorder 15%, specific phobia 5%, past PTSD 5%.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder; primary: dysthymic disorder; Mood Disorder; panic disorder; Panic Disorder; generalized anxiety disorder; specific phobia (+3 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Individual group interaction with ACE; general linear model; terms: ACE-score; age; experimental conditions; head movements\n  Coordinate space: MNI\n  Reported peaks: 11 (Table tbl0004)",
+   "n_points": 11,
+   "points": [
+    {
+     "xyz": [
+      30.0,
+      -4.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      -6.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -44.0,
+      -18.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      26.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -52.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      -42.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -26.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      14.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      44.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      22.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      48.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.82
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "14a806c9c3a3f5ce",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/34673383.analyses.json",
+  "sha256": "a0dfd55a4c3fd877"
+ }
+}

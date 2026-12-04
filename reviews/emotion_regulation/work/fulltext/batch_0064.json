@@ -1,0 +1,308 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0064",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0064.out.jsonl",
+ "items": [
+  {
+   "pmid": "24782800",
+   "title": "Age-related differences in neural recruitment during the use of cognitive reappraisal and selective attention as emotion regulation strategies.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24782800/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24782800/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24782800-57697JPGwMWD",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Age x Condition interaction (passive viewing vs emotion regulation)",
+     "description": "Analysis 24782800-57697JPGwMWD: Age x Condition interaction (passive viewing vs emotion regulation)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24782800-ynWLASatj8hU",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Age x Condition x Phase interaction",
+     "description": "Analysis 24782800-ynWLASatj8hU: Age x Condition x Phase interaction\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "24782800-zbxs9yg9o3qi",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "A. REGIONS OBSERVED IN THE PASSIVE VIEWING > EMOTION REGULATION CONTRAST (COLLAPSED ACROSS AGE)",
+     "description": "Analysis 24782800-zbxs9yg9o3qi: A. REGIONS OBSERVED IN THE PASSIVE VIEWING > EMOTION REGULATION CONTRAST (COLLAPSED ACROSS AGE)\n  Contrast: passive viewing > selective attention; reappraisal [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 64; healthy participants; age mean 23.79; 68.47, sd 4.33; 8.14, min 18.0; 55.0, max 35.0; 85.0; 36 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Age × Condition ANOVA; general linear model; terms: Age; viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24782800-rmTEUY5H6Fo8",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "B. REGIONS OBSERVED IN THE EMOTION REGULATION > PASSIVE VIEWING CONTRAST (COLLAPSED ACROSS AGE)",
+     "description": "Analysis 24782800-rmTEUY5H6Fo8: B. REGIONS OBSERVED IN THE EMOTION REGULATION > PASSIVE VIEWING CONTRAST (COLLAPSED ACROSS AGE)\n  Contrast: selective attention; reappraisal > passive viewing [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 64; healthy participants; age mean 23.79; 68.47, sd 4.33; 8.14, min 18.0; 55.0, max 35.0; 85.0; 36 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Age × Condition ANOVA; general linear model; terms: Age; viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table t2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24782800-yr4MDaobmhHY",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "C. REGIONS OBSERVED IN THE PASSIVE VIEWING > EMOTION REGULATION CONTRAST FOR OLDER ADULTS",
+     "description": "Analysis 24782800-yr4MDaobmhHY: C. REGIONS OBSERVED IN THE PASSIVE VIEWING > EMOTION REGULATION CONTRAST FOR OLDER ADULTS\n  Contrast: passive viewing > selective attention; reappraisal [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 30; healthy participants; age mean 68.47, sd 8.14, min 55.0, max 85.0; 20 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Older adults' condition contrasts; general linear model; terms: viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24782800-UbsUTbKM9E43",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "D. REGIONS OBSERVED IN THE EMOTION REGULATION > PASSIVE VIEWING CONTRAST FOR OLDER ADULTS",
+     "description": "Analysis 24782800-UbsUTbKM9E43: D. REGIONS OBSERVED IN THE EMOTION REGULATION > PASSIVE VIEWING CONTRAST FOR OLDER ADULTS\n  Contrast: selective attention; reappraisal > passive viewing [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 30; healthy participants; age mean 68.47, sd 8.14, min 55.0, max 85.0; 20 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Older adults' condition contrasts; general linear model; terms: viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24782800-DaUfPjiLc2Af",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "E. REGIONS OBSERVED IN THE PASSIVE VIEWING > EMOTION REGULATION CONTRAST FOR YOUNGER ADULTS",
+     "description": "Analysis 24782800-DaUfPjiLc2Af: E. REGIONS OBSERVED IN THE PASSIVE VIEWING > EMOTION REGULATION CONTRAST FOR YOUNGER ADULTS\n  Contrast: passive viewing > selective attention; reappraisal [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 34; healthy participants; age mean 23.79, sd 4.33, min 18.0, max 35.0; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Younger adults' condition contrasts; general linear model; terms: viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24782800-kg5Q7d66jV9x",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "F. REGIONS OBSERVED IN THE EMOTION REGULATION > PASSIVE VIEWING CONTRAST FOR YOUNGER ADULTS",
+     "description": "Analysis 24782800-kg5Q7d66jV9x: F. REGIONS OBSERVED IN THE EMOTION REGULATION > PASSIVE VIEWING CONTRAST FOR YOUNGER ADULTS\n  Contrast: selective attention; reappraisal > passive viewing [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 34; healthy participants; age mean 23.79, sd 4.33, min 18.0, max 35.0; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Younger adults' condition contrasts; general linear model; terms: viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table t2)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "24782800-t93tGYujj9bK",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "G. REGIONS SHOWING AN AGE × CONDITION INTERACTION (COMBINED EMOTION REGULATION VS. PASSIVE VIEWING)",
+     "description": "Analysis 24782800-t93tGYujj9bK: G. REGIONS SHOWING AN AGE × CONDITION INTERACTION (COMBINED EMOTION REGULATION VS. PASSIVE VIEWING)\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24782800-d7uTd99YEPNp",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "A. REGIONS OBSERVED IN THE REAPPRAISAL > SELECTIVE ATTENTION CONTRAST FOR OLDER ADULTS",
+     "description": "Analysis 24782800-d7uTd99YEPNp: A. REGIONS OBSERVED IN THE REAPPRAISAL > SELECTIVE ATTENTION CONTRAST FOR OLDER ADULTS\n  Contrast: reappraisal > selective attention [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 30; healthy participants; age mean 68.47, sd 8.14, min 55.0, max 85.0; 20 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Older adults' condition contrasts; general linear model; terms: viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table t3)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "24782800-RUtCW6UmPk7x",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "B. REGIONS OBSERVED IN THE SELECTIVE ATTENTION > REAPPRAISAL CONTRAST FOR YOUNGER ADULTS",
+     "description": "Analysis 24782800-RUtCW6UmPk7x: B. REGIONS OBSERVED IN THE SELECTIVE ATTENTION > REAPPRAISAL CONTRAST FOR YOUNGER ADULTS\n  Contrast: selective attention > reappraisal [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 34; healthy participants; age mean 23.79, sd 4.33, min 18.0, max 35.0; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Younger adults' condition contrasts; general linear model; terms: viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table t3)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "24782800-asr9inUepJrB",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "C. REGIONS SHOWING AN AGE × REGULATION CONDITION INTERACTION (REAPPRAISAL VS. SELECTIVE ATTENTION)",
+     "description": "Analysis 24782800-asr9inUepJrB: C. REGIONS SHOWING AN AGE × REGULATION CONDITION INTERACTION (REAPPRAISAL VS. SELECTIVE ATTENTION)\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t3)",
+     "n_points": 3
+    }
+   ]
+  },
+  {
+   "pmid": "24804219",
+   "title": "Dissociable self effects for emotion regulation: a study of Chinese major depressive outpatients.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24804219/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24804219/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24804219-7A8WZsdFb4Fb",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "group × reappraisal interaction",
+     "description": "Analysis 24804219-7A8WZsdFb4Fb: group × reappraisal interaction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Extent threshold incorporated into P value to achieve equivalent correction for multiple comparisons.; p < 0.05; cluster extent 5; voxel with extent threshold-level\n  Regions: left inferior frontal gyrus (IFG); bilateral amygdala (defined by same study analysis; atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures System (IAPS); instructions: Attend without altering emotion, immerse by imagining oneself or a loved one in the scene, or detach by viewing the situation as fake or unreal. Keep eyes open and on the pictures; relax during breaks.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV; structured clinical interview; beck depression inventory; self-rating depression scale; Mild to moderate depression; BDI 26.17 (12.65), SDS 64.08 (12.60), HAMD 25.23 (4.97).; BDI 4.27 (4.23), SDS 36.54 (5.74).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design ANOVA; first level analysis; terms: group; reappraisal; emotion; condition; six head motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "24804219-EynxgTm8YQvZ",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "attend/positive > detach/positive in control group",
+     "description": "Analysis 24804219-EynxgTm8YQvZ: attend/positive > detach/positive in control group\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24804219-bVjszP9yaNNm",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "attend/negative > detach/negative in control group",
+     "description": "Analysis 24804219-bVjszP9yaNNm: attend/negative > detach/negative in control group\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24804219-G5cqwELcNsm5",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "immerse/positive > attend/positive in control group",
+     "description": "Analysis 24804219-G5cqwELcNsm5: immerse/positive > attend/positive in control group\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24804219-iQauovpWiQ52",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "immerse/negative > attend/negative in control group",
+     "description": "Analysis 24804219-iQauovpWiQ52: immerse/negative > attend/negative in control group\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "24804219-BnuT5JYgjyPd",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "patients > controls: detach/positive > attend/positive",
+     "description": "Analysis 24804219-BnuT5JYgjyPd: patients > controls: detach/positive > attend/positive\n  Contrast: patients; detach/positive (patients) > controls; attend/positive (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Extent threshold incorporated into P value to achieve equivalent correction for multiple comparisons.; p < 0.05; cluster extent 5; voxel with extent threshold-level\n  Regions: vmPFC; bilateral dlPFC (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures System (IAPS); instructions: Attend without altering emotion, immerse by imagining oneself or a loved one in the scene, or detach by viewing the situation as fake or unreal. Keep eyes open and on the pictures; relax during breaks.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV; structured clinical interview; beck depression inventory; self-rating depression scale; Mild to moderate depression; BDI 26.17 (12.65), SDS 64.08 (12.60), HAMD 25.23 (4.97).; BDI 4.27 (4.23), SDS 36.54 (5.74).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design ANOVA; first level analysis; terms: group; reappraisal; emotion; condition; six head motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24804219-KqDBApVhguti",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "patients > controls: detach/negative > attend/negative",
+     "description": "Analysis 24804219-KqDBApVhguti: patients > controls: detach/negative > attend/negative\n  Contrast: patients; detach/negative (patients) > controls; attend/negative (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Extent threshold incorporated into P value to achieve equivalent correction for multiple comparisons.; p < 0.05; cluster extent 5; voxel with extent threshold-level\n  Regions: vmPFC; bilateral dlPFC (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures System (IAPS); instructions: Attend without altering emotion, immerse by imagining oneself or a loved one in the scene, or detach by viewing the situation as fake or unreal. Keep eyes open and on the pictures; relax during breaks.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV; structured clinical interview; beck depression inventory; self-rating depression scale; Mild to moderate depression; BDI 26.17 (12.65), SDS 64.08 (12.60), HAMD 25.23 (4.97).; BDI 4.27 (4.23), SDS 36.54 (5.74).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design ANOVA; first level analysis; terms: group; reappraisal; emotion; condition; six head motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 4",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24804219-fcAJ6JPyEAAT",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "patients > controls: immerse/positive > attend/positive",
+     "description": "Analysis 24804219-fcAJ6JPyEAAT: patients > controls: immerse/positive > attend/positive\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24804219-2mqLXrGGQwif",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "controls > patients: immerse/positive > attend/positive",
+     "description": "Analysis 24804219-2mqLXrGGQwif: controls > patients: immerse/positive > attend/positive\n  Contrast: controls; immerse/positive (healthy participants) > patients; attend/positive (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Extent threshold incorporated into P value to achieve equivalent correction for multiple comparisons.; p < 0.05; cluster extent 5; voxel with extent threshold-level\n  Regions: vmPFC; bilateral dlPFC (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures System (IAPS); instructions: Attend without altering emotion, immerse by imagining oneself or a loved one in the scene, or detach by viewing the situation as fake or unreal. Keep eyes open and on the pictures; relax during breaks.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV; structured clinical interview; beck depression inventory; self-rating depression scale; Mild to moderate depression; BDI 26.17 (12.65), SDS 64.08 (12.60), HAMD 25.23 (4.97).; BDI 4.27 (4.23), SDS 36.54 (5.74).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design ANOVA; first level analysis; terms: group; reappraisal; emotion; condition; six head motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24804219-ZDFAxg2jbu8e",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "patients > controls: immerse/negative > attend/negative",
+     "description": "Analysis 24804219-ZDFAxg2jbu8e: patients > controls: immerse/negative > attend/negative\n  Contrast: patients; immerse/negative (patients) > controls; attend/negative (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Extent threshold incorporated into P value to achieve equivalent correction for multiple comparisons.; p < 0.05; cluster extent 5; voxel with extent threshold-level\n  Regions: vmPFC; bilateral dlPFC (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures System (IAPS); instructions: Attend without altering emotion, immerse by imagining oneself or a loved one in the scene, or detach by viewing the situation as fake or unreal. Keep eyes open and on the pictures; relax during breaks.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV; structured clinical interview; beck depression inventory; self-rating depression scale; Mild to moderate depression; BDI 26.17 (12.65), SDS 64.08 (12.60), HAMD 25.23 (4.97).; BDI 4.27 (4.23), SDS 36.54 (5.74).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial design ANOVA; first level analysis; terms: group; reappraisal; emotion; condition; six head motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24804219-JbxSQBVtjGud",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Control > MDD",
+     "description": "Analysis 24804219-JbxSQBVtjGud: Control > MDD\n  Contrast: Control (healthy participants) > MDD (patients) [contrast, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala seed\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Regions: left amygdala seed (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures System (IAPS); instructions: Attend without altering emotion, immerse by imagining oneself or a loved one in the scene, or detach by viewing the situation as fake or unreal. Keep eyes open and on the pictures; relax during breaks.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV; structured clinical interview; beck depression inventory; self-rating depression scale; Mild to moderate depression; BDI 26.17 (12.65), SDS 64.08 (12.60), HAMD 25.23 (4.97).; BDI 4.27 (4.23), SDS 36.54 (5.74).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level group random-effects analysis; two-sample t test; Psychophysiological Interaction Analysis; terms: group; physiological variable; psychological variable (condition parameter); psychophysiological interaction\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table tab2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24804219-L22o6t3gv5by",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Control < MDD",
+     "description": "Analysis 24804219-L22o6t3gv5by: Control < MDD\n  Contrast: MDD (patients) > Control (healthy participants) [contrast, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala seed\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Regions: left amygdala seed (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Pictures System (IAPS); instructions: Attend without altering emotion, immerse by imagining oneself or a loved one in the scene, or detach by viewing the situation as fake or unreal. Keep eyes open and on the pictures; relax during breaks.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV; structured clinical interview; beck depression inventory; self-rating depression scale; Mild to moderate depression; BDI 26.17 (12.65), SDS 64.08 (12.60), HAMD 25.23 (4.97).; BDI 4.27 (4.23), SDS 36.54 (5.74).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level group random-effects analysis; two-sample t test; Psychophysiological Interaction Analysis; terms: group; physiological variable; psychological variable (condition parameter); psychophysiological interaction\n  Coordinate space: Talairach\n  Reported peaks: 7 (Table tab2)",
+     "n_points": 7
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "24782800": "2a86ab9f9b56c035",
+  "24804219": "356c94daabac23df"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0064.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "24782800": "c66fbe0464c5879b",
+  "24804219": "ecdcd2ce31efe2ae"
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0176",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0176.out.jsonl",
+ "items": [
+  {
+   "pmid": "36366744",
+   "title": "Hemodynamic correlates of emotion regulation in frontal lobe epilepsy patients and healthy participants.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/36366744/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/36366744/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "36366744-HSHa5MfHwC43",
+     "table_id": "hbm26133-tbl-0004",
+     "table_label": "hbm26133-tbl-0004",
+     "table_caption": "",
+     "name": "Upregulate > permit — HC > FLE patients",
+     "description": "Analysis 36366744-HSHa5MfHwC43: Upregulate > permit — HC > FLE patients\n  No features were extracted for this analysis.\n  Reported peaks: 16 (Table hbm26133-tbl-0004)",
+     "n_points": 16
+    },
+    {
+     "analysis_id": "36366744-nJf4UG4hCobn",
+     "table_id": "hbm26133-tbl-0004",
+     "table_label": "hbm26133-tbl-0004",
+     "table_caption": "",
+     "name": "Upregulate > permit — FLE patients > HC",
+     "description": "Analysis 36366744-nJf4UG4hCobn: Upregulate > permit — FLE patients > HC\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table hbm26133-tbl-0004)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "36366744-DGvLjyt8pfVj",
+     "table_id": "hbm26133-tbl-0004",
+     "table_label": "hbm26133-tbl-0004",
+     "table_caption": "",
+     "name": "Upregulate > downregulate — HC > FLE patients",
+     "description": "Analysis 36366744-DGvLjyt8pfVj: Upregulate > downregulate — HC > FLE patients\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table hbm26133-tbl-0004)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "36366744-pBoJpxVU2u5Z",
+     "table_id": "hbm26133-tbl-0004",
+     "table_label": "hbm26133-tbl-0004",
+     "table_caption": "",
+     "name": "Downregulate > upregulate — HC > FLE patients",
+     "description": "Analysis 36366744-pBoJpxVU2u5Z: Downregulate > upregulate — HC > FLE patients\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table hbm26133-tbl-0004)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "36366744-AGCi9LcVJg9X",
+     "table_id": "hbm26133-tbl-0005",
+     "table_label": "hbm26133-tbl-0005",
+     "table_caption": "",
+     "name": "Upregulate > permit",
+     "description": "Analysis 36366744-AGCi9LcVJg9X: Upregulate > permit\n  Contrast: upregulate > permit [cross subject regression, between-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.005; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) negative and neutral pictures; instructions: Downregulate using distancing or reinterpretation; upregulate by imagining oneself, a family member or a good friend in the situation or reinterpreting it; permit natural responses. During rest, relax, stop thinking about the picture and let thoughts r...\n  Participants: n = 35; patients and healthy participants; age mean 31.4; 32.5, sd 9.1; 9.7, min 21.0; 18.8, max 52.0; 51.5; 11 female, 24 male; Mean epilepsy onset age 20.1 years (SD 12.5); disease duration 12.4 years (SD 10.4). Focus lateralization: left 11, right 3, bilateral 3, unknown 1. Seven patients had epileptogenic frontal lesions, including focal cortical dysplasias, heterotopias and tumors.\n  Medical condition: primary: frontal lobe epilepsy; Epilepsy\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Whole-brain regression analysis; First-level general linear model; terms: DERS Impulsivity; regulation task; regulation phase\n  Coordinate space: MNI\n  Reported peaks: 21 (Table hbm26133-tbl-0005)",
+     "n_points": 21
+    },
+    {
+     "analysis_id": "36366744-kmA3ak4H5anw",
+     "table_id": "hbm26133-tbl-0005",
+     "table_label": "hbm26133-tbl-0005",
+     "table_caption": "",
+     "name": "ERQ reappraisal-Positive correlations",
+     "description": "Analysis 36366744-kmA3ak4H5anw: ERQ reappraisal-Positive correlations\n  Contrast: upregulate > permit [cross subject regression, between-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.005; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) negative and neutral pictures; instructions: Downregulate using distancing or reinterpretation; upregulate by imagining oneself, a family member or a good friend in the situation or reinterpreting it; permit natural responses. During rest, relax, stop thinking about the picture and let thoughts r...\n  Participants: n = 35; patients and healthy participants; age mean 31.4; 32.5, sd 9.1; 9.7, min 21.0; 18.8, max 52.0; 51.5; 11 female, 24 male; Mean epilepsy onset age 20.1 years (SD 12.5); disease duration 12.4 years (SD 10.4). Focus lateralization: left 11, right 3, bilateral 3, unknown 1. Seven patients had epileptogenic frontal lesions, including focal cortical dysplasias, heterotopias and tumors.\n  Medical condition: primary: frontal lobe epilepsy; Epilepsy\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Whole-brain regression analysis; First-level general linear model; terms: ERQ Reappraisal; regulation task; regulation phase\n  Coordinate space: MNI\n  Reported peaks: 9 (Table hbm26133-tbl-0005)",
+     "n_points": 9
+    }
+   ]
+  },
+  {
+   "pmid": "36473523",
+   "title": "Changes in neural activity during the combining affect labeling and reappraisal.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/36473523/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/36473523/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "36473523-9JxTzxnkX2YG",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "AL_R < R",
+     "description": "Analysis 36473523-9JxTzxnkX2YG: AL_R < R\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "36473523-XPs9tWs2xsiT",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "AL_R < C",
+     "description": "Analysis 36473523-XPs9tWs2xsiT: AL_R < C\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "36473523-NQ65U7wh3DHK",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "AL_R > R",
+     "description": "Analysis 36473523-NQ65U7wh3DHK: AL_R > R\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "36473523-aRoREvcGmovF",
+     "table_id": "tbl0005",
+     "table_label": "tbl0005",
+     "table_caption": "",
+     "name": "AL_R>C",
+     "description": "Analysis 36473523-aRoREvcGmovF: AL_R>C\n  Contrast: AL R > C [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Uncorrected peak voxel p < .001 and cluster-level p < .05; Neurosynth emotion-regulation mask used as an including mask.; uncorrected p < 0.001; peak voxel and cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 60 negative images from The Nencki Affective Picture System (NAPS); 20 neutral images from NAPS; Affective labels: sad, anger, fear, disgust; Four xxx placeholders in R; instructions: Select the closest affective label in AL_R, press any button once in R, and observe passively in C and N. In AL_R and R, reinterpret the image to reduce its emotional...\n  Participants: n = 21; healthy participants; age mean 25.0, min 20.0, max 35.0; 10 female, 11 male; Healthy individuals with no current mental or neurological disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level paired t-test, random-effects analyses; whole-brain voxel-by-voxel multiple linear regression model; terms: condition; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 13 (Table tbl0005)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "36473523-JgRzVZS5sz24",
+     "table_id": "tbl0005",
+     "table_label": "tbl0005",
+     "table_caption": "",
+     "name": "AL_R>R",
+     "description": "Analysis 36473523-JgRzVZS5sz24: AL_R>R\n  Contrast: AL R > R [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Uncorrected peak voxel p < .001 and cluster-level p < .05; Neurosynth emotion-regulation mask used as an including mask.; uncorrected p < 0.001; peak voxel and cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 60 negative images from The Nencki Affective Picture System (NAPS); 20 neutral images from NAPS; Affective labels: sad, anger, fear, disgust; Four xxx placeholders in R; instructions: Select the closest affective label in AL_R, press any button once in R, and observe passively in C and N. In AL_R and R, reinterpret the image to reduce its emotional...\n  Participants: n = 21; healthy participants; age mean 25.0, min 20.0, max 35.0; 10 female, 11 male; Healthy individuals with no current mental or neurological disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level paired t-test, random-effects analyses; whole-brain voxel-by-voxel multiple linear regression model; terms: condition; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl0005)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "36473523-jBMHGjGM3YqA",
+     "table_id": "tbl0005",
+     "table_label": "tbl0005",
+     "table_caption": "",
+     "name": "R>C",
+     "description": "Analysis 36473523-jBMHGjGM3YqA: R>C\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table tbl0005)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "36473523-WNNR94HKFsc3",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "AL_R>C",
+     "description": "Analysis 36473523-WNNR94HKFsc3: AL_R>C\n  Contrast: AL R > C [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Thresholding: FWE; uncorrected p < 0.001; peak and cluster-level\n  Regions: right amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: 60 negative images from The Nencki Affective Picture System (NAPS); 20 neutral images from NAPS; Affective labels: sad, anger, fear, disgust; Four xxx placeholders in R; instructions: Select the closest affective label in AL_R, press any button once in R, and observe passively in C and N. In AL_R and R, reinterpret the image to reduce its emotional...\n  Participants: n = 21; healthy participants; age mean 25.0, min 20.0, max 35.0; 10 female, 11 male; Healthy individuals with no current mental or neurological disorders.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: generalized psycho-physiological interaction (gPPI) analysis; terms: Task condition of interest; right amygdala seed signal\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl0010)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "36473523-8hqQNdWfkDjQ",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "C>AL_R",
+     "description": "Analysis 36473523-8hqQNdWfkDjQ: C>AL_R\n  Contrast: C > AL R [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Thresholding: FWE; uncorrected p < 0.001; peak and cluster-level\n  Regions: right amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: 60 negative images from The Nencki Affective Picture System (NAPS); 20 neutral images from NAPS; Affective labels: sad, anger, fear, disgust; Four xxx placeholders in R; instructions: Select the closest affective label in AL_R, press any button once in R, and observe passively in C and N. In AL_R and R, reinterpret the image to reduce its emotional...\n  Participants: n = 21; healthy participants; age mean 25.0, min 20.0, max 35.0; 10 female, 11 male; Healthy individuals with no current mental or neurological disorders.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: generalized psycho-physiological interaction (gPPI) analysis; terms: Task condition of interest; right amygdala seed signal\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0010)",
+     "n_points": 5
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "36366744": "67b65a4cba00039d",
+  "36473523": "cdee0e8a726140d3"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0176.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "36366744": "356a00b6e1685b70",
+  "36473523": "5191e859060095aa"
+ }
+}

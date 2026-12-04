@@ -1,0 +1,326 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0169",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0169.out.jsonl",
+ "items": [
+  {
+   "pmid": "35351648",
+   "title": "Regulating negative emotions of others reduces own stress: Neurobiological correlates and the role of individual differences in empathy.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/35351648/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/35351648/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "35351648-hzVW99mt5uhC",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative covariation with distress ratings: ER_other > ER_self",
+     "description": "Analysis 35351648-hzVW99mt5uhC: negative covariation with distress ratings: ER_other > ER_self\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "35351648-c3XRvyh4RPiV",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "covariation with SCR level during ER_other > ER_self",
+     "description": "Analysis 35351648-c3XRvyh4RPiV: covariation with SCR level during ER_other > ER_self\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "35351648-HQj5QeaDxJwx",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "PPI with precuneus seed: ER_other > ER_self",
+     "description": "Analysis 35351648-HQj5QeaDxJwx: PPI with precuneus seed: ER_other > ER_self\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "35351648-9CUyMpqfS32k",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "ER_self and ER_other conjunction",
+     "description": "Analysis 35351648-9CUyMpqfS32k: ER_self and ER_other conjunction\n  No features were extracted for this analysis.\n  Reported peaks: 16 (Table s1-table-006)",
+     "n_points": 16
+    },
+    {
+     "analysis_id": "35351648-3z5QxSq2dEud",
+     "table_id": "s1-table-007",
+     "table_label": "s1-table-007",
+     "table_caption": "",
+     "name": "Middle frontal gyrus (SMA)",
+     "description": "Analysis 35351648-3z5QxSq2dEud: Middle frontal gyrus (SMA)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-007)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35351648-TGbgBDdXSAtN",
+     "table_id": "s1-table-007",
+     "table_label": "s1-table-007",
+     "table_caption": "",
+     "name": "Inferior Frontal Gyrus (IFG; DLPFC)",
+     "description": "Analysis 35351648-TGbgBDdXSAtN: Inferior Frontal Gyrus (IFG; DLPFC)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-007)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35351648-nmZ9HVNDHu8d",
+     "table_id": "s1-table-007",
+     "table_label": "s1-table-007",
+     "table_caption": "",
+     "name": "Postcentral Gyrus (I^o somatosensory cortex)",
+     "description": "Analysis 35351648-nmZ9HVNDHu8d: Postcentral Gyrus (I^o somatosensory cortex)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-007)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35351648-pVCEdskMUJDm",
+     "table_id": "s1-table-007",
+     "table_label": "s1-table-007",
+     "table_caption": "",
+     "name": "Supplementary Motor Area (SMA)",
+     "description": "Analysis 35351648-pVCEdskMUJDm: Supplementary Motor Area (SMA)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-007)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35351648-jEYXHGWvns9r",
+     "table_id": "s1-table-007",
+     "table_label": "s1-table-007",
+     "table_caption": "",
+     "name": "Paracingulate Gyrus (DMPFC)",
+     "description": "Analysis 35351648-jEYXHGWvns9r: Paracingulate Gyrus (DMPFC)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-007)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35351648-WJqXndLptWEw",
+     "table_id": "s1-table-007",
+     "table_label": "s1-table-007",
+     "table_caption": "",
+     "name": "Anterior Cingulate Gyrus (aMCC)",
+     "description": "Analysis 35351648-WJqXndLptWEw: Anterior Cingulate Gyrus (aMCC)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-007)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35351648-P3zDZa9GCGb5",
+     "table_id": "s1-table-007",
+     "table_label": "s1-table-007",
+     "table_caption": "",
+     "name": "Superior Temporal Gyrus (STG)",
+     "description": "Analysis 35351648-P3zDZa9GCGb5: Superior Temporal Gyrus (STG)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-007)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "35351648-CdjcQgE5UqqL",
+     "table_id": "s1-table-008",
+     "table_label": "s1-table-008",
+     "table_caption": "",
+     "name": "ER_self > ER_other",
+     "description": "Analysis 35351648-CdjcQgE5UqqL: ER_self > ER_other\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-008)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "35351648-npnRYJ6MwRdw",
+     "table_id": "s1-table-009",
+     "table_label": "s1-table-009",
+     "table_caption": "",
+     "name": "Covariation of ER_self brain activation negatively associated with SCR signal",
+     "description": "Analysis 35351648-npnRYJ6MwRdw: Covariation of ER_self brain activation negatively associated with SCR signal\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-009)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "35351648-uyq84jTy5McQ",
+     "table_id": "s1-table-010",
+     "table_label": "s1-table-010",
+     "table_caption": "",
+     "name": "ER_other > ER_self > Permit_other > Permit_self",
+     "description": "Analysis 35351648-uyq84jTy5McQ: ER_other > ER_self > Permit_other > Permit_self\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-010)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "35351648-Prsd5u32sQqH",
+     "table_id": "tbl0001",
+     "table_label": "tbl0001",
+     "table_caption": "",
+     "name": "ER_other > ER_self brain activation.",
+     "description": "Analysis 35351648-Prsd5u32sQqH: ER_other > ER_self brain activation.\n  No features were extracted for this analysis.\n  Reported peaks: 10 (Table tbl0001)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "35351648-KgwLjidAd5qz",
+     "table_id": "tbl0002",
+     "table_label": "tbl0002",
+     "table_caption": "",
+     "name": "Covariation of ER_other brain activation negatively associated with SCR signal.",
+     "description": "Analysis 35351648-KgwLjidAd5qz: Covariation of ER_other brain activation negatively associated with SCR signal.\n  Contrast: ER other [parametric modulation, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: International Affective Picture System (IAPS) neutral and negatively valenced pictures of high and low arousal; Displayed reappraisal and permitting sentences; Pumping red or red-yellow dots; Fixation cross; Individualized aversive sound; Neutral and negatively valenced pictures of high and low arousal; instructions: Actively apply the displayed rea...\n  Participants: n = 60; healthy participants; age mean 38.5, sd 10.0; 52 female, 0 male; online and in-person screening procedure\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: Complementary first level analyses; terms: ER_other condition; ER_other * SCR; experimental condition\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0002)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "35351648-fWLZbGLHq2gX",
+     "table_id": "tbl0003",
+     "table_label": "tbl0003",
+     "table_caption": "",
+     "name": "PPI, brain areas with decreased functional connectivity with precuneus during ER_other.",
+     "description": "Analysis 35351648-fWLZbGLHq2gX: PPI, brain areas with decreased functional connectivity with precuneus during ER_other.\n  Contrast: interaction, within-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions precuneus\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Regions: precuneus (defined by same study analysis)\n  Task: Emotion Regulation Task; design: mixed; stimuli: International Affective Picture System (IAPS) neutral and negatively valenced pictures of high and low arousal; Displayed reappraisal and permitting sentences; Pumping red or red-yellow dots; Fixation cross; Individualized aversive sound; Neutral and negatively valenced pictures of high and low arousal; instructions: Actively apply the displayed rea...\n  Participants: n = 60; healthy participants; age mean 38.5, sd 10.0; 52 female, 0 male; online and in-person screening procedure\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: higher-level group statistics; psycho-physiological interaction (PPI) functional connectivity analysis; terms: psychological component; physiological component; PPI\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0003)",
+     "n_points": 5
+    }
+   ]
+  },
+  {
+   "pmid": "35378497",
+   "title": "Bifocal emotion regulation through acupoint tapping in fear of flying.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/35378497/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/35378497/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "35378497-JamhSeKzupF7",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Phobia > Neutral",
+     "description": "Analysis 35378497-JamhSeKzupF7: Phobia > Neutral\n  Contrast: Phobia; iP; vP; rP > Neutral; iN; vN [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 slides: 30 fear-inducing pictures, 30 phobia-related pictures, 30 neutral pictures; Phobia-related pictures collected from public resources, including airport scenes, insides of airplanes and views from airplane windows; Generally fear-inducing and neutral pictures from IAPS and NAPS; Eye and hand instruction symbols; Fixation cross; inst...\n  Participants: n = 29; patients; age mean 37.24, sd 11.91, min 19.0, max 59.0; 18 female, 0 male; Fear of Flying Screening Scale (FSB); 26 of 29 participants met criteria for aviophobia on initial FFB scores; mean FFB-pre 2.53, SD 0.61. All scored below the depression cutoff (BDI-II <14).\n  Medical condition: fear of flying\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: full-factorial within-subject GLM; fixed effects models; terms: stimulus type; phase; condition; emotion; rating phases\n  Coordinate space: MNI\n  Reported peaks: 33 (Table t0005)",
+     "n_points": 33
+    },
+    {
+     "analysis_id": "35378497-atKW9bcQsaUe",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Fear > Neutral",
+     "description": "Analysis 35378497-atKW9bcQsaUe: Fear > Neutral\n  Contrast: Fear; iF; vF; rF > Neutral; iN; vN [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 slides: 30 fear-inducing pictures, 30 phobia-related pictures, 30 neutral pictures; Phobia-related pictures collected from public resources, including airport scenes, insides of airplanes and views from airplane windows; Generally fear-inducing and neutral pictures from IAPS and NAPS; Eye and hand instruction symbols; Fixation cross; inst...\n  Participants: n = 29; patients; age mean 37.24, sd 11.91, min 19.0, max 59.0; 18 female, 0 male; Fear of Flying Screening Scale (FSB); 26 of 29 participants met criteria for aviophobia on initial FFB scores; mean FFB-pre 2.53, SD 0.61. All scored below the depression cutoff (BDI-II <14).\n  Medical condition: fear of flying\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: full-factorial within-subject GLM; fixed effects models; terms: stimulus type; phase; condition; emotion; rating phases\n  Coordinate space: MNI\n  Reported peaks: 35 (Table t0005)",
+     "n_points": 35
+    },
+    {
+     "analysis_id": "35378497-u4oj44KNZRtF",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Phobia > Fear",
+     "description": "Analysis 35378497-u4oj44KNZRtF: Phobia > Fear\n  Contrast: Phobia; iP; vP; rP > Fear; iF; vF; rF [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 slides: 30 fear-inducing pictures, 30 phobia-related pictures, 30 neutral pictures; Phobia-related pictures collected from public resources, including airport scenes, insides of airplanes and views from airplane windows; Generally fear-inducing and neutral pictures from IAPS and NAPS; Eye and hand instruction symbols; Fixation cross; inst...\n  Participants: n = 29; patients; age mean 37.24, sd 11.91, min 19.0, max 59.0; 18 female, 0 male; Fear of Flying Screening Scale (FSB); 26 of 29 participants met criteria for aviophobia on initial FFB scores; mean FFB-pre 2.53, SD 0.61. All scored below the depression cutoff (BDI-II <14).\n  Medical condition: fear of flying\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: full-factorial within-subject GLM; fixed effects models; terms: stimulus type; phase; condition; emotion; rating phases\n  Coordinate space: MNI\n  Reported peaks: 36 (Table t0005)",
+     "n_points": 36
+    },
+    {
+     "analysis_id": "35378497-PowZZCJBxCo7",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Fear > Phobia",
+     "description": "Analysis 35378497-PowZZCJBxCo7: Fear > Phobia\n  Contrast: Fear; iF; vF; rF > Phobia; iP; vP; rP [contrast, within-group]\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 slides: 30 fear-inducing pictures, 30 phobia-related pictures, 30 neutral pictures; Phobia-related pictures collected from public resources, including airport scenes, insides of airplanes and views from airplane windows; Generally fear-inducing and neutral pictures from IAPS and NAPS; Eye and hand instruction symbols; Fixation cross; inst...\n  Participants: n = 29; patients; age mean 37.24, sd 11.91, min 19.0, max 59.0; 18 female, 0 male; Fear of Flying Screening Scale (FSB); 26 of 29 participants met criteria for aviophobia on initial FFB scores; mean FFB-pre 2.53, SD 0.61. All scored below the depression cutoff (BDI-II <14).\n  Medical condition: fear of flying\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: full-factorial within-subject GLM; fixed effects models; terms: stimulus type; phase; condition; emotion; rating phases\n  Coordinate space: MNI\n  Reported peaks: 19 (Table t0005)",
+     "n_points": 19
+    },
+    {
+     "analysis_id": "35378497-892tWpAYujGm",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Initial > Viewing",
+     "description": "Analysis 35378497-892tWpAYujGm: Initial > Viewing\n  Contrast: Initial; iF; iP; iN > Viewing; vF; vP; vN [contrast, within-group]\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 slides: 30 fear-inducing pictures, 30 phobia-related pictures, 30 neutral pictures; Phobia-related pictures collected from public resources, including airport scenes, insides of airplanes and views from airplane windows; Generally fear-inducing and neutral pictures from IAPS and NAPS; Eye and hand instruction symbols; Fixation cross; inst...\n  Participants: n = 29; patients; age mean 37.24, sd 11.91, min 19.0, max 59.0; 18 female, 0 male; Fear of Flying Screening Scale (FSB); 26 of 29 participants met criteria for aviophobia on initial FFB scores; mean FFB-pre 2.53, SD 0.61. All scored below the depression cutoff (BDI-II <14).\n  Medical condition: fear of flying\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: full-factorial within-subject GLM; fixed effects models; terms: stimulus type; phase; condition; emotion; rating phases\n  Coordinate space: MNI\n  Reported peaks: 39 (Table t0010)",
+     "n_points": 39
+    },
+    {
+     "analysis_id": "35378497-azMd5S86A638",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Viewing > Initial",
+     "description": "Analysis 35378497-azMd5S86A638: Viewing > Initial\n  Contrast: Viewing; vF; vP; vN > Initial; iF; iP; iN [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 slides: 30 fear-inducing pictures, 30 phobia-related pictures, 30 neutral pictures; Phobia-related pictures collected from public resources, including airport scenes, insides of airplanes and views from airplane windows; Generally fear-inducing and neutral pictures from IAPS and NAPS; Eye and hand instruction symbols; Fixation cross; inst...\n  Participants: n = 29; patients; age mean 37.24, sd 11.91, min 19.0, max 59.0; 18 female, 0 male; Fear of Flying Screening Scale (FSB); 26 of 29 participants met criteria for aviophobia on initial FFB scores; mean FFB-pre 2.53, SD 0.61. All scored below the depression cutoff (BDI-II <14).\n  Medical condition: fear of flying\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: full-factorial within-subject GLM; fixed effects models; terms: stimulus type; phase; condition; emotion; rating phases\n  Coordinate space: MNI\n  Reported peaks: 15 (Table t0010)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "35378497-wZVAzzB5FPYX",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Phobia (inital > viewing) > Fear (initial > viewing)",
+     "description": "Analysis 35378497-wZVAzzB5FPYX: Phobia (inital > viewing) > Fear (initial > viewing)\n  Contrast: inital; iF; iP; iN; Phobia; vP (+1 more) > viewing; vF; vP; vN; Fear; iF (+1 more) [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 slides: 30 fear-inducing pictures, 30 phobia-related pictures, 30 neutral pictures; Phobia-related pictures collected from public resources, including airport scenes, insides of airplanes and views from airplane windows; Generally fear-inducing and neutral pictures from IAPS and NAPS; Eye and hand instruction symbols; Fixation cross; inst...\n  Participants: n = 29; patients; age mean 37.24, sd 11.91, min 19.0, max 59.0; 18 female, 0 male; Fear of Flying Screening Scale (FSB); 26 of 29 participants met criteria for aviophobia on initial FFB scores; mean FFB-pre 2.53, SD 0.61. All scored below the depression cutoff (BDI-II <14).\n  Medical condition: fear of flying\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: full-factorial within-subject GLM; fixed effects models; terms: stimulus type; phase; condition; emotion; rating phases\n  Coordinate space: MNI\n  Reported peaks: 80 (Table t0010)",
+     "n_points": 80
+    },
+    {
+     "analysis_id": "35378497-hpTsKouy2g7q",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "Tapping > Viewing",
+     "description": "Analysis 35378497-hpTsKouy2g7q: Tapping > Viewing\n  Contrast: Tapping; rF; rP > Viewing; vF; vP [contrast, within-group]\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 slides: 30 fear-inducing pictures, 30 phobia-related pictures, 30 neutral pictures; Phobia-related pictures collected from public resources, including airport scenes, insides of airplanes and views from airplane windows; Generally fear-inducing and neutral pictures from IAPS and NAPS; Eye and hand instruction symbols; Fixation cross; inst...\n  Participants: n = 29; patients; age mean 37.24, sd 11.91, min 19.0, max 59.0; 18 female, 0 male; Fear of Flying Screening Scale (FSB); 26 of 29 participants met criteria for aviophobia on initial FFB scores; mean FFB-pre 2.53, SD 0.61. All scored below the depression cutoff (BDI-II <14).\n  Medical condition: fear of flying\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: full-factorial within-subject GLM; fixed effects models; terms: stimulus type; phase; condition; emotion; rating phases\n  Coordinate space: MNI\n  Reported peaks: 39 (Table t0015)",
+     "n_points": 39
+    },
+    {
+     "analysis_id": "35378497-Vof6p4j5pCHs",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "Viewing > Tapping",
+     "description": "Analysis 35378497-Vof6p4j5pCHs: Viewing > Tapping\n  Contrast: Viewing; vF; vP > Tapping; rF; rP [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 90 slides: 30 fear-inducing pictures, 30 phobia-related pictures, 30 neutral pictures; Phobia-related pictures collected from public resources, including airport scenes, insides of airplanes and views from airplane windows; Generally fear-inducing and neutral pictures from IAPS and NAPS; Eye and hand instruction symbols; Fixation cross; inst...\n  Participants: n = 29; patients; age mean 37.24, sd 11.91, min 19.0, max 59.0; 18 female, 0 male; Fear of Flying Screening Scale (FSB); 26 of 29 participants met criteria for aviophobia on initial FFB scores; mean FFB-pre 2.53, SD 0.61. All scored below the depression cutoff (BDI-II <14).\n  Medical condition: fear of flying\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: full-factorial within-subject GLM; fixed effects models; terms: stimulus type; phase; condition; emotion; rating phases\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t0015)",
+     "n_points": 8
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "35351648": "27431ff5c111aedc",
+  "35378497": "1afdcc4e55804551"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0169.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "35351648": "572b5fd5d8388a79",
+  "35378497": "ce192eda6934029f"
+ }
+}

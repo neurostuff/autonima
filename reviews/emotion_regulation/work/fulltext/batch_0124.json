@@ -1,0 +1,236 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0124",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0124.out.jsonl",
+ "items": [
+  {
+   "pmid": "30690940",
+   "title": "Brain Activation Patterns Associated with the Effects of Fearful Distractors during Working Memory Maintenance in Patients with Schizophrenia.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/30690940/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/30690940/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "30690940-2ViM8tskn55D",
+     "table_id": "t3-cpn-17-054",
+     "table_label": "t3-cpn-17-054",
+     "table_caption": "",
+     "name": "Healthy control",
+     "description": "Analysis 30690940-2ViM8tskn55D: Healthy control\n  Contrast: fearful distractors; fearful pictures > neutral distractors; neutral pictures [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.001; voxel-level\n  Task: Old/New Recognition Memory Task; design: event related; stimuli: Human faces from a high school yearbook, converted to black-and-white and cropped to an oval showing eyes, nose, mouth, and eyebrows; 20 neutral and 20 fearful pictures selected by a psychiatrist from the International Affective Picture System and Internet websites; instructions: Encode and maintain a working memory of the presented...\n  Participants: n = 17; healthy participants; age mean 32.8, sd 8.6; 8 female, 9 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: paired t tests; standard general linear model; terms: distractor condition\n  Coordinate space: MNI\n  Reported peaks: 15 (Table t3-cpn-17-054)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "30690940-ZPajbzawDJ3c",
+     "table_id": "t3-cpn-17-054",
+     "table_label": "t3-cpn-17-054",
+     "table_caption": "",
+     "name": "Patient with schizophrenia",
+     "description": "Analysis 30690940-ZPajbzawDJ3c: Patient with schizophrenia\n  Contrast: fearful distractors; fearful pictures > neutral distractors; neutral pictures [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.001; voxel-level\n  Task: Old/New Recognition Memory Task; design: event related; stimuli: Human faces from a high school yearbook, converted to black-and-white and cropped to an oval showing eyes, nose, mouth, and eyebrows; 20 neutral and 20 fearful pictures selected by a psychiatrist from the International Affective Picture System and Internet websites; instructions: Encode and maintain a working memory of the presented...\n  Participants: n = 17; patients; 8 female, 9 male; DSM-IV-TR; Structured Clinical Interview for Axis I DSM-IV Disorders (SCID-I); Duration of illness 8.5±5.9 years; CGI 3.8±1.0; PANSS total 72.7±18.0, positive symptoms 16.5±5.7, negative symptoms 19.5±6.6, general psychopathology 36.7±6.8. Age is reported as 30.9±8.7 years in the text and 31.1±9.0 years in Table 1.\n  Medical condition: primary: schizophrenia; Schizophrenia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: paired t tests; standard general linear model; terms: distractor condition\n  Coordinate space: MNI\n  Reported peaks: 15 (Table t3-cpn-17-054)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "30690940-A5SLfQxvFecb",
+     "table_id": "t4-cpn-17-054",
+     "table_label": "t4-cpn-17-054",
+     "table_caption": "",
+     "name": "Controls>schizophrenia",
+     "description": "Analysis 30690940-A5SLfQxvFecb: Controls>schizophrenia\n  Contrast: Controls; fearful distractor; fearful pictures (healthy participants) > schizophrenia; neutral distractor; neutral pictures (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 11; voxel-level\n  Task: Old/New Recognition Memory Task; design: event related; stimuli: Human faces from a high school yearbook, converted to black-and-white and cropped to an oval showing eyes, nose, mouth, and eyebrows; 20 neutral and 20 fearful pictures selected by a psychiatrist from the International Affective Picture System and Internet websites; instructions: Encode and maintain a working memory of the presented...\n  Participants: n = 34; patients and healthy participants; age mean 32.8, sd 8.6; 16 female, 18 male; DSM-IV-TR; Structured Clinical Interview for Axis I DSM-IV Disorders (SCID-I); Duration of illness 8.5±5.9 years; CGI 3.8±1.0; PANSS total 72.7±18.0, positive symptoms 16.5±5.7, negative symptoms 19.5±6.6, general psychopathology 36.7±6.8. Age is reported as 30.9±8.7 years in the text and 31.1±9.0 years in Table...\n  Medical condition: primary: schizophrenia; Schizophrenia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Two-sample t tests; standard general linear model; terms: group; distractor condition\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t4-cpn-17-054)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "30690940-defLbTgbht6L",
+     "table_id": "t4-cpn-17-054",
+     "table_label": "t4-cpn-17-054",
+     "table_caption": "",
+     "name": "Schizophrenia>controls",
+     "description": "Analysis 30690940-defLbTgbht6L: Schizophrenia>controls\n  Contrast: Schizophrenia; fearful distractor; fearful pictures (patients) > controls; neutral distractor; neutral pictures (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 11; voxel-level\n  Task: Old/New Recognition Memory Task; design: event related; stimuli: Human faces from a high school yearbook, converted to black-and-white and cropped to an oval showing eyes, nose, mouth, and eyebrows; 20 neutral and 20 fearful pictures selected by a psychiatrist from the International Affective Picture System and Internet websites; instructions: Encode and maintain a working memory of the presented...\n  Participants: n = 34; patients and healthy participants; age mean 32.8, sd 8.6; 16 female, 18 male; DSM-IV-TR; Structured Clinical Interview for Axis I DSM-IV Disorders (SCID-I); Duration of illness 8.5±5.9 years; CGI 3.8±1.0; PANSS total 72.7±18.0, positive symptoms 16.5±5.7, negative symptoms 19.5±6.6, general psychopathology 36.7±6.8. Age is reported as 30.9±8.7 years in the text and 31.1±9.0 years in Table...\n  Medical condition: primary: schizophrenia; Schizophrenia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Two-sample t tests; standard general linear model; terms: group; distractor condition\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t4-cpn-17-054)",
+     "n_points": 8
+    }
+   ]
+  },
+  {
+   "pmid": "30711854",
+   "title": "Strategy-dependent modulation of cortical pain circuits for the attenuation of pain.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/30711854/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/30711854/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "30711854-Mwa6mAfRYF7g",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Linear mixed effects map during counting (activated areas).",
+     "description": "Analysis 30711854-Mwa6mAfRYF7g: Linear mixed effects map during counting (activated areas).\n  No features were extracted for this analysis.\n  Reported peaks: 11 (Table tbl2)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "30711854-xLi8mxHKyJdw",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Linear mixed effects map during counting (activated areas). (inverse)",
+     "description": "Analysis 30711854-xLi8mxHKyJdw: Linear mixed effects map during counting (activated areas). (inverse)\n  No features were extracted for this analysis.\n  Reported peaks: 12 (Table tbl2)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "30711854-yEyewt5Zs5in",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Linear mixed effects map during imagining a safe place (activated areas).",
+     "description": "Analysis 30711854-yEyewt5Zs5in: Linear mixed effects map during imagining a safe place (activated areas).\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table tbl3)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "30711854-mAcSHx2Enrn3",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Linear mixed effects map during imagining a safe place (activated areas). (inverse)",
+     "description": "Analysis 30711854-mAcSHx2Enrn3: Linear mixed effects map during imagining a safe place (activated areas). (inverse)\n  No features were extracted for this analysis.\n  Reported peaks: 11 (Table tbl3)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "30711854-RByxdqsWRF2Q",
+     "table_id": "tbl4",
+     "table_label": "tbl4",
+     "table_caption": "",
+     "name": "Linear mixed effects map during reappraisal (activated areas).",
+     "description": "Analysis 30711854-RByxdqsWRF2Q: Linear mixed effects map during reappraisal (activated areas).\n  No features were extracted for this analysis.\n  Reported peaks: 12 (Table tbl4)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "30711854-einhmXSMdMPe",
+     "table_id": "tbl4",
+     "table_label": "tbl4",
+     "table_caption": "",
+     "name": "Linear mixed effects map during reappraisal (activated areas). (inverse)",
+     "description": "Analysis 30711854-einhmXSMdMPe: Linear mixed effects map during reappraisal (activated areas). (inverse)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table tbl4)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30711854-JN2i7hF2GqS8",
+     "table_id": "tbl5",
+     "table_label": "tbl5",
+     "table_caption": "",
+     "name": "Conjunction analysis (p < .001, uncorrected).",
+     "description": "Analysis 30711854-JN2i7hF2GqS8: Conjunction analysis (p < .001, uncorrected).\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table tbl5)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "30711854-kkeLTipeu7Vw",
+     "table_id": "tbl6",
+     "table_label": "tbl6",
+     "table_caption": "",
+     "name": "Specifically activated areas for counting.",
+     "description": "Analysis 30711854-kkeLTipeu7Vw: Specifically activated areas for counting.\n  Contrast: counting [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: PALM randomisation; maximum absolute t across the whole volume; palm_datapval; voxel-level\n  Task: emotion; design: block; stimuli: Cold pain stimuli on the dorsum of the left hand delivered by a Pathway II thermode; Task instructions and visual rating feedback on a screen; instructions: Use the condition-specific strategy while experiencing pain; rate pain intensity and unpleasantness after each trial.\n  Participants: n = 20; healthy participants; age mean 27.0, sd 5.0, min 21.0, max 37.0; 18 female, 4 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: linear mixed effects model (LME); general linear model (GLM); terms: painrating; voxelvalue; condition; voxelvalue*condition\n  Coordinate space: MNI\n  Reported peaks: 8 (Table tbl6)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "30711854-RkYsp37jmmV2",
+     "table_id": "tbl6",
+     "table_label": "tbl6",
+     "table_caption": "",
+     "name": "Specifically activated areas for counting. (inverse)",
+     "description": "Analysis 30711854-RkYsp37jmmV2: Specifically activated areas for counting. (inverse)\n  Contrast: counting [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: PALM randomisation; maximum absolute t across the whole volume; palm_datapval; voxel-level\n  Task: emotion; design: block; stimuli: Cold pain stimuli on the dorsum of the left hand delivered by a Pathway II thermode; Task instructions and visual rating feedback on a screen; instructions: Use the condition-specific strategy while experiencing pain; rate pain intensity and unpleasantness after each trial.\n  Participants: n = 20; healthy participants; age mean 27.0, sd 5.0, min 21.0, max 37.0; 18 female, 4 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: linear mixed effects model (LME); general linear model (GLM); terms: painrating; voxelvalue; condition; voxelvalue*condition\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tbl6)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "30711854-ZqcNpV5E9Fc4",
+     "table_id": "tbl7",
+     "table_label": "tbl7",
+     "table_caption": "",
+     "name": "Specifically activated areas for “safe place“.",
+     "description": "Analysis 30711854-ZqcNpV5E9Fc4: Specifically activated areas for “safe place“.\n  Contrast: safe place [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: PALM randomisation; maximum absolute t across the whole volume; palm_datapval; voxel-level\n  Task: emotion; design: block; stimuli: Cold pain stimuli on the dorsum of the left hand delivered by a Pathway II thermode; Task instructions and visual rating feedback on a screen; instructions: Use the condition-specific strategy while experiencing pain; rate pain intensity and unpleasantness after each trial.\n  Participants: n = 20; healthy participants; age mean 27.0, sd 5.0, min 21.0, max 37.0; 18 female, 4 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: linear mixed effects model (LME); general linear model (GLM); terms: painrating; voxelvalue; condition; voxelvalue*condition\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tbl7)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "30711854-LrMfuVxHokin",
+     "table_id": "tbl8",
+     "table_label": "tbl8",
+     "table_caption": "",
+     "name": "Specifically activated areas for reappraisal.",
+     "description": "Analysis 30711854-LrMfuVxHokin: Specifically activated areas for reappraisal.\n  Contrast: reappraisal [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: PALM randomisation; maximum absolute t across the whole volume; palm_datapval; voxel-level\n  Task: emotion; design: block; stimuli: Cold pain stimuli on the dorsum of the left hand delivered by a Pathway II thermode; Task instructions and visual rating feedback on a screen; instructions: Use the condition-specific strategy while experiencing pain; rate pain intensity and unpleasantness after each trial.\n  Participants: n = 20; healthy participants; age mean 27.0, sd 5.0, min 21.0, max 37.0; 18 female, 4 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: linear mixed effects model (LME); general linear model (GLM); terms: painrating; voxelvalue; condition; voxelvalue*condition\n  Coordinate space: MNI\n  Reported peaks: 7 (Table tbl8)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "30711854-cEVEP6MqUb8n",
+     "table_id": "tbl8",
+     "table_label": "tbl8",
+     "table_caption": "",
+     "name": "Specifically activated areas for reappraisal. (inverse)",
+     "description": "Analysis 30711854-cEVEP6MqUb8n: Specifically activated areas for reappraisal. (inverse)\n  Contrast: reappraisal [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: PALM randomisation; maximum absolute t across the whole volume; palm_datapval; voxel-level\n  Task: emotion; design: block; stimuli: Cold pain stimuli on the dorsum of the left hand delivered by a Pathway II thermode; Task instructions and visual rating feedback on a screen; instructions: Use the condition-specific strategy while experiencing pain; rate pain intensity and unpleasantness after each trial.\n  Participants: n = 20; healthy participants; age mean 27.0, sd 5.0, min 21.0, max 37.0; 18 female, 4 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: linear mixed effects model (LME); general linear model (GLM); terms: painrating; voxelvalue; condition; voxelvalue*condition\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl8)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "30690940": "dbc251b40c46b0f5",
+  "30711854": "8c37667c3313c832"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0124.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "30690940": "e5ddb7e001e214fc",
+  "30711854": "d263f5cd3fd7cef3"
+ }
+}

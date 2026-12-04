@@ -1,0 +1,115 @@
+{
+ "pmid": "30245249",
+ "tables": [
+  {
+   "table_id": "tbl0001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "30245249-RSwzi7mXG4Rg",
+   "table_id": "tbl0001",
+   "table_label": "tbl0001",
+   "table_caption": "",
+   "name": "MDD < CON",
+   "description": "Analysis 30245249-RSwzi7mXG4Rg: MDD < CON\n  Contrast: CON; Positive Increase Instructions; Increase instructions (positive images) (healthy participants) > MDD; Positive View Instructions; View instructions (positive and neutral images) (patients) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left middle frontal gyrus\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using Gaussian random field theory; Z < 2.3; cluster-level\n  Regions: left middle frontal gyrus (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: Positive images from the International Affective Picture System based on normative positive ratings; A normed set of neutral images used in previous MDD imaging studies; instructions: For view, do not regulate emotional responses; for increase, mentally place oneself in the scene or interpret the image to exaggerate positive content.\n  Participants: n = 53; patients and healthy participants; age mean 33.0; 31.0, min 21.0; 20.0, max 45.0; 44.0; 0 female, 17 male; DSM-IV; Structured Clinical Interview for DSM-IV-TR Axis I Disorders; Pretreatment BDI total mean 25.27 (SD 8.52); anhedonia subscale mean 4.91 (SD 2.26).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: FMRIB Local Analysis of Mixed Effects; generalized psychophysiological interaction (gPPI); general linear model; terms: group; left middle frontal gyrus timecourse; left middle frontal gyrus PPI interaction terms; task event; Temporal derivatives; standard motion parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0001)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      64.0,
+      -18.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -32.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      52.0,
+      -22.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      62.0,
+      -18.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      4.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.02
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "2bcf9c4a5e64d5e5",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/30245249.analyses.json",
+  "sha256": "125c8ab08293c75d"
+ }
+}

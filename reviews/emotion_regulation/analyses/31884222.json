@@ -1,0 +1,305 @@
+{
+ "pmid": "31884222",
+ "tables": [
+  {
+   "table_id": "tbl0002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "tbl0003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "tbl0004",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 7,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 7
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "31884222-JY3RvfF88QuN",
+   "table_id": "tbl0002",
+   "table_label": "tbl0002",
+   "table_caption": "",
+   "name": "Control subjects > Takotsubo patients",
+   "description": "Analysis 31884222-JY3RvfF88QuN: Control subjects > Takotsubo patients\n  Contrast: Control subjects; NegExpPic (healthy participants) > Takotsubo patients; PosExpPic (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE-corrected non-parametric permutation tests; p < 0.001; cluster extent 10; cluster-level\n  Regions: visual-emotional mask (defined by prior literature)\n  Task: Affective Picture Viewing Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures containing positive, negative, and neutral emotional content; White cue symbols: ∪, ∩, –, |; White fixation dot; instructions: The meaning of the symbols was explained to the subjects before the fMRI scanning session.\n  Participants: n = 48; patients and healthy participants; age mean 60.0; 55.36, sd 15.54; 15.77; 39 female, 0 male; InterTAK diagnostic criteria; Time between episode and MRI: 822.42 ± 817.63 days. HADS anxiety: 6.32 ± 4.09 (n=25); HADS depression: 3.44 ± 3.69 (n=25). Left ventricular ejection fraction: 45.46 ± 13.91% (n=26).; HADS anxiety: 3.27 ± 3.58 (n=22); HADS depression: 1.82 ± 2.44 (n=22).\n  Medical condition: primary: Tako-tsubo cardiomyopathy; Cardiovascular Disease; comorbid: coronary artery disorder; Coronary Artery Disease\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Between-subject random effects two-sample t-tests; First-level general linear model; terms: group; expectation condition; picture condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0002)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      36.0,
+      -42.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      -46.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31884222-SmYVehrLKjAU",
+   "table_id": "tbl0003",
+   "table_label": "tbl0003",
+   "table_caption": "",
+   "name": "Control subjects > Takotsubo patients",
+   "description": "Analysis 31884222-SmYVehrLKjAU: Control subjects > Takotsubo patients\n  Contrast: Control subjects; NegExp (healthy participants) > Takotsubo patients; PosExp (patients) [interaction, between-group]\n  Result: multivariate\n  Model fit over: searchlight\n  Inference restricted to: region of interest\n  Thresholding: FWE-corrected non-parametric permutation tests; p < 0.001; cluster extent 10; cluster-level\n  Task: Affective Picture Viewing Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures containing positive, negative, and neutral emotional content; White cue symbols: ∪, ∩, –, |; White fixation dot; instructions: The meaning of the symbols was explained to the subjects before the fMRI scanning session.\n  Participants: n = 48; patients and healthy participants; age mean 60.0; 55.36, sd 15.54; 15.77; 39 female, 0 male; InterTAK diagnostic criteria; Time between episode and MRI: 822.42 ± 817.63 days. HADS anxiety: 6.32 ± 4.09 (n=25); HADS depression: 3.44 ± 3.69 (n=25). Left ventricular ejection fraction: 45.46 ± 13.91% (n=26).; HADS anxiety: 3.27 ± 3.58 (n=22); HADS depression: 1.82 ± 2.44 (n=22).\n  Medical condition: primary: Tako-tsubo cardiomyopathy; Cardiovascular Disease; comorbid: coronary artery disorder; Coronary Artery Disease\n  Measure: decoding performance (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Between-subject random effects two-sample t-tests; searchlight analysis; Separate GLM for each contrast of interest; terms: group; decoded condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0003)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      -79.0,
+      5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -76.0,
+      -7.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.81
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31884222-yZY8ofeW4r2X",
+   "table_id": "tbl0003",
+   "table_label": "tbl0003",
+   "table_caption": "",
+   "name": "Control subjects > Takotsubo patients",
+   "description": "Analysis 31884222-yZY8ofeW4r2X: Control subjects > Takotsubo patients\n  Contrast: Control subjects; NegExpPic (healthy participants) > Takotsubo patients; NeutrExpPic (patients) [interaction, between-group]\n  Result: multivariate\n  Model fit over: searchlight\n  Inference restricted to: region of interest\n  Thresholding: FWE-corrected non-parametric permutation tests; p < 0.001; cluster extent 10; cluster-level\n  Task: Affective Picture Viewing Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures containing positive, negative, and neutral emotional content; White cue symbols: ∪, ∩, –, |; White fixation dot; instructions: The meaning of the symbols was explained to the subjects before the fMRI scanning session.\n  Participants: n = 48; patients and healthy participants; age mean 60.0; 55.36, sd 15.54; 15.77; 39 female, 0 male; InterTAK diagnostic criteria; Time between episode and MRI: 822.42 ± 817.63 days. HADS anxiety: 6.32 ± 4.09 (n=25); HADS depression: 3.44 ± 3.69 (n=25). Left ventricular ejection fraction: 45.46 ± 13.91% (n=26).; HADS anxiety: 3.27 ± 3.58 (n=22); HADS depression: 1.82 ± 2.44 (n=22).\n  Medical condition: primary: Tako-tsubo cardiomyopathy; Cardiovascular Disease; comorbid: coronary artery disorder; Coronary Artery Disease\n  Measure: decoding performance (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Between-subject random effects two-sample t-tests; searchlight analysis; Separate GLM for each contrast of interest; terms: group; decoded condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl0003)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -24.0,
+      -76.0,
+      41.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -4.0,
+      59.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      -52.0,
+      5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.94
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31884222-UrfmXuMrUi2s",
+   "table_id": "tbl0004",
+   "table_label": "tbl0004",
+   "table_caption": "",
+   "name": "Control subjects > Takotsubo patients",
+   "description": "Analysis 31884222-UrfmXuMrUi2s: Control subjects > Takotsubo patients\n  Contrast: Control subjects; NegExpPic (healthy participants) > Takotsubo patients; NeutrExpPic (patients) [interaction, between-group]\n  Model fit over: searchlight\n  Inference over: whole brain\n  Thresholding: FWE-corrected non-parametric permutation tests; p < 0.001; cluster extent 10; cluster-level\n  Task: Affective Picture Viewing Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures containing positive, negative, and neutral emotional content; White cue symbols: ∪, ∩, –, |; White fixation dot; instructions: The meaning of the symbols was explained to the subjects before the fMRI scanning session.\n  Participants: n = 48; patients and healthy participants; age mean 60.0; 55.36, sd 15.54; 15.77; 39 female, 0 male; InterTAK diagnostic criteria; Time between episode and MRI: 822.42 ± 817.63 days. HADS anxiety: 6.32 ± 4.09 (n=25); HADS depression: 3.44 ± 3.69 (n=25). Left ventricular ejection fraction: 45.46 ± 13.91% (n=26).; HADS anxiety: 3.27 ± 3.58 (n=22); HADS depression: 1.82 ± 2.44 (n=22).\n  Medical condition: primary: Tako-tsubo cardiomyopathy; Cardiovascular Disease; comorbid: coronary artery disorder; Coronary Artery Disease\n  Measure: decoding performance (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Between-subject random effects two-sample t-tests; searchlight analysis; Separate GLM for each contrast of interest; terms: group; decoded condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 7 (Table tbl0004)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      -60.0,
+      -28.0,
+      29.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -4.0,
+      65.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -78.0,
+      41.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      26.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -40.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      -34.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -70.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.91
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "ee025e06e6aedbf3",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/31884222.analyses.json",
+  "sha256": "c6be49fa6ef8621c"
+ }
+}

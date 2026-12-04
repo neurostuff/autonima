@@ -1,0 +1,254 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0206",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0206.out.jsonl",
+ "items": [
+  {
+   "pmid": "41387341",
+   "title": "Self-Processing Circuits Among Depressed Youth After Amygdala Neurofeedback Cued to the Self-Face.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/41387341/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/41387341/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "41387341-SWFxmaatrXNq",
+     "table_id": "jnr70097-tbl-0002",
+     "table_label": "jnr70097-tbl-0002",
+     "table_caption": "",
+     "name": "Group by time interaction during self‐other face recognition",
+     "description": "Analysis 41387341-SWFxmaatrXNq: Group by time interaction during self‐other face recognition\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala; right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim (v. 18.2.06), using 3dFWHMx smoothness estimates; p < 0.001; cluster extent 162; cluster-level\n  Regions: left amygdala; right amygdala (defined by atlas)\n  Task: Old/New Recognition Memory Task; design: block; stimuli: 168 faces with high or low percentages of self-features across Happy, Neutral, or Sad expressions; instructions: Indicate own or unfamiliar face by button press.\n  Participants: n = 53; patients and healthy participants; age mean 16.08; 16.26, sd 1.27; 1.19; 36 female, 17 male; K-SADS-PL; CDRS 49.85 ± 16.15; no imminent suicide attempts. Table 1 reports 14 MDD, 1 MDD with psychotic features, 4 dysthymia, 1 melancholic depression, and 15 depressive disorder-NOS, totaling 35 despite the stated group N of 34.; CDRS 19.21 ± 3.57; no imminent suicide attempts.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; melancholia; depressive disorder (+5 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: 2nd level general linear model (GLM); psychophysiological interactions (PPI); terms: diagnosis; time; amygdala hemisphere; IQ; medication; ESOM condition (+6 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table jnr70097-tbl-0002)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "41387341-TfXVKks2DrQ5",
+     "table_id": "jnr70097-tbl-0002",
+     "table_label": "jnr70097-tbl-0002",
+     "table_caption": "",
+     "name": "Group by amygdala hemisphere interaction during self‐other face recognition",
+     "description": "Analysis 41387341-TfXVKks2DrQ5: Group by amygdala hemisphere interaction during self‐other face recognition\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala; right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim (v. 18.2.06), using 3dFWHMx smoothness estimates; p < 0.001; cluster extent 162; cluster-level\n  Regions: left amygdala; right amygdala (defined by atlas)\n  Task: Old/New Recognition Memory Task; design: block; stimuli: 168 faces with high or low percentages of self-features across Happy, Neutral, or Sad expressions; instructions: Indicate own or unfamiliar face by button press.\n  Participants: n = 53; patients and healthy participants; age mean 16.08; 16.26, sd 1.27; 1.19; 36 female, 17 male; K-SADS-PL; CDRS 49.85 ± 16.15; no imminent suicide attempts. Table 1 reports 14 MDD, 1 MDD with psychotic features, 4 dysthymia, 1 melancholic depression, and 15 depressive disorder-NOS, totaling 35 despite the stated group N of 34.; CDRS 19.21 ± 3.57; no imminent suicide attempts.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; melancholia; depressive disorder (+5 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: 2nd level general linear model (GLM); psychophysiological interactions (PPI); terms: diagnosis; time; amygdala hemisphere; IQ; medication; ESOM condition (+6 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table jnr70097-tbl-0002)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "41387341-PheWWC8psvdQ",
+     "table_id": "jnr70097-tbl-0002",
+     "table_label": "jnr70097-tbl-0002",
+     "table_caption": "",
+     "name": "Time by amygdala hemisphere Interaction during self‐other face recognition",
+     "description": "Analysis 41387341-PheWWC8psvdQ: Time by amygdala hemisphere Interaction during self‐other face recognition\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala; right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim (v. 18.2.06), using 3dFWHMx smoothness estimates; p < 0.001; cluster extent 162; cluster-level\n  Regions: left amygdala; right amygdala (defined by atlas)\n  Task: Old/New Recognition Memory Task; design: block; stimuli: 168 faces with high or low percentages of self-features across Happy, Neutral, or Sad expressions; instructions: Indicate own or unfamiliar face by button press.\n  Participants: n = 53; patients and healthy participants; age mean 16.08; 16.26, sd 1.27; 1.19; 36 female, 17 male; K-SADS-PL; CDRS 49.85 ± 16.15; no imminent suicide attempts. Table 1 reports 14 MDD, 1 MDD with psychotic features, 4 dysthymia, 1 melancholic depression, and 15 depressive disorder-NOS, totaling 35 despite the stated group N of 34.; CDRS 19.21 ± 3.57; no imminent suicide attempts.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; melancholia; depressive disorder (+5 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: 2nd level general linear model (GLM); psychophysiological interactions (PPI); terms: diagnosis; time; amygdala hemisphere; IQ; medication; ESOM condition (+6 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table jnr70097-tbl-0002)",
+     "n_points": 3
+    }
+   ]
+  },
+  {
+   "pmid": "41407867",
+   "title": "Cue labeling reduces cigarette craving and associated neural activity.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/41407867/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/41407867/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "41407867-rox4nvudyzVy",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "cue labeling < cue matching",
+     "description": "Analysis 41407867-rox4nvudyzVy: cue labeling < cue matching\n  Contrast: cue matching > cue labeling [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Cluster-based correction; p < 0.001; cluster-level\n  Task: emotion; design: block; stimuli: International Affective Picture System (IAPS); International Smoking Image Series (ISIS); Images purchased at istockphoto.com; Cigarette-related words: PUFF, PACK, SMOKE, MOUTH; Non-cigarette words: MAN, WOMAN, BOTH, NEITHER; instructions: Select the corresponding image or word; label features of cigarette cues rather than subjective state. Match or Label instructi...\n  Participants: n = 50; patients; age mean 45.9, sd 10.8, min 20.0, max 65.0; 24 female, 0 male; FTND 5.0 (SD 2.2); cigarettes per day 17.3 (SD 6.1); pack-years 23.1 (SD 13.2); BDI 7.0 (SD 5.4). Mean FTND indicated moderate to high nicotine dependence.\n  Medical condition: primary: nicotine dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FSL mixed-effects analysis (FLAME); fixed-effects linear models; FMRIB Improved Linear Model with local auto-correlation correction; terms: age; sex; FTND score; mean framewise displacement (mFD); condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "41407867-GGyXhjHv8mCQ",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "age x cue labeling interaction: cue labeling > cue matching",
+     "description": "Analysis 41407867-GGyXhjHv8mCQ: age x cue labeling interaction: cue labeling > cue matching\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "41407867-vEDXNWkukdoa",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "sex x cue labeling interaction",
+     "description": "Analysis 41407867-vEDXNWkukdoa: sex x cue labeling interaction\n  No features were extracted for this analysis.\n  Reported peaks: 4",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "41407867-fd8kD7th2wM9",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "cue labeling < cue matching in older participants",
+     "description": "Analysis 41407867-fd8kD7th2wM9: cue labeling < cue matching in older participants\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "41407867-g3vnqc59TC8c",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "cue labeling < cue matching in younger participants",
+     "description": "Analysis 41407867-g3vnqc59TC8c: cue labeling < cue matching in younger participants\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "41407867-boACUxKEJinF",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive association between years of education and cue labeling > cue matching",
+     "description": "Analysis 41407867-boACUxKEJinF: positive association between years of education and cue labeling > cue matching\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "41407867-WQp8iqVmM2n8",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Cue Matching - Cue Labeling",
+     "description": "Analysis 41407867-WQp8iqVmM2n8: Cue Matching - Cue Labeling\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-001)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "41407867-r9oaRSxMbpU8",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Cue Matching - Gender Labeling",
+     "description": "Analysis 41407867-r9oaRSxMbpU8: Cue Matching - Gender Labeling\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-001)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "41407867-uxUJLyYuKKih",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Gender Labeling - Cue Labeling",
+     "description": "Analysis 41407867-uxUJLyYuKKih: Gender Labeling - Cue Labeling\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-002)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "41407867-MB3kVG4krpoh",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Cue Labeling - Gender Labeling",
+     "description": "Analysis 41407867-MB3kVG4krpoh: Cue Labeling - Gender Labeling\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-002)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "41407867-SmRWRrCSy88U",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Positive association",
+     "description": "Analysis 41407867-SmRWRrCSy88U: Positive association\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table s1-table-003)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "41407867-MvGmeFPNjUhN",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Cue Matching–Cue Labeling",
+     "description": "Analysis 41407867-MvGmeFPNjUhN: Cue Matching–Cue Labeling\n  Contrast: cue matching > cue labeling [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Cluster-based correction; p < 0.001; cluster-level\n  Task: emotion; design: block; stimuli: International Affective Picture System (IAPS); International Smoking Image Series (ISIS); Images purchased at istockphoto.com; Cigarette-related words: PUFF, PACK, SMOKE, MOUTH; Non-cigarette words: MAN, WOMAN, BOTH, NEITHER; instructions: Select the corresponding image or word; label features of cigarette cues rather than subjective state. Match or Label instructi...\n  Participants: n = 50; patients; age mean 45.9, sd 10.8, min 20.0, max 65.0; 24 female, 0 male; FTND 5.0 (SD 2.2); cigarettes per day 17.3 (SD 6.1); pack-years 23.1 (SD 13.2); BDI 7.0 (SD 5.4). Mean FTND indicated moderate to high nicotine dependence.\n  Medical condition: primary: nicotine dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FSL mixed-effects analysis (FLAME); fixed-effects linear models; FMRIB Improved Linear Model with local auto-correlation correction; terms: age; sex; FTND score; mean framewise displacement (mFD); condition\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tab2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "41407867-ojaHo44nNQDw",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Cue Matching–Gender Labeling",
+     "description": "Analysis 41407867-ojaHo44nNQDw: Cue Matching–Gender Labeling\n  Contrast: cue matching > gender labeling [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Cluster-based correction; p < 0.001; cluster-level\n  Task: emotion; design: block; stimuli: International Affective Picture System (IAPS); International Smoking Image Series (ISIS); Images purchased at istockphoto.com; Cigarette-related words: PUFF, PACK, SMOKE, MOUTH; Non-cigarette words: MAN, WOMAN, BOTH, NEITHER; instructions: Select the corresponding image or word; label features of cigarette cues rather than subjective state. Match or Label instructi...\n  Participants: n = 50; patients; age mean 45.9, sd 10.8, min 20.0, max 65.0; 24 female, 0 male; FTND 5.0 (SD 2.2); cigarettes per day 17.3 (SD 6.1); pack-years 23.1 (SD 13.2); BDI 7.0 (SD 5.4). Mean FTND indicated moderate to high nicotine dependence.\n  Medical condition: primary: nicotine dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FSL mixed-effects analysis (FLAME); fixed-effects linear models; FMRIB Improved Linear Model with local auto-correlation correction; terms: age; sex; FTND score; mean framewise displacement (mFD); condition\n  Coordinate space: MNI\n  Reported peaks: 8 (Table tab2)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "41407867-BynHC2MtvwKb",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Cue Labeling–Cue Matching",
+     "description": "Analysis 41407867-BynHC2MtvwKb: Cue Labeling–Cue Matching\n  Contrast: cue labeling > cue matching [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Cluster-based correction; p < 0.001; cluster-level\n  Task: emotion; design: block; stimuli: International Affective Picture System (IAPS); International Smoking Image Series (ISIS); Images purchased at istockphoto.com; Cigarette-related words: PUFF, PACK, SMOKE, MOUTH; Non-cigarette words: MAN, WOMAN, BOTH, NEITHER; instructions: Select the corresponding image or word; label features of cigarette cues rather than subjective state. Match or Label instructi...\n  Participants: n = 50; patients; age mean 45.9, sd 10.8, min 20.0, max 65.0; 24 female, 0 male; FTND 5.0 (SD 2.2); cigarettes per day 17.3 (SD 6.1); pack-years 23.1 (SD 13.2); BDI 7.0 (SD 5.4). Mean FTND indicated moderate to high nicotine dependence.\n  Medical condition: primary: nicotine dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FSL mixed-effects analysis (FLAME); fixed-effects linear models; FMRIB Improved Linear Model with local auto-correlation correction; terms: age; sex; FTND score; mean framewise displacement (mFD); condition\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tab2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "41407867-yDY5y9NMJHLs",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Gender Labeling–Cue Matching",
+     "description": "Analysis 41407867-yDY5y9NMJHLs: Gender Labeling–Cue Matching\n  Contrast: gender labeling > cue matching [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Cluster-based correction; p < 0.001; cluster-level\n  Task: emotion; design: block; stimuli: International Affective Picture System (IAPS); International Smoking Image Series (ISIS); Images purchased at istockphoto.com; Cigarette-related words: PUFF, PACK, SMOKE, MOUTH; Non-cigarette words: MAN, WOMAN, BOTH, NEITHER; instructions: Select the corresponding image or word; label features of cigarette cues rather than subjective state. Match or Label instructi...\n  Participants: n = 50; patients; age mean 45.9, sd 10.8, min 20.0, max 65.0; 24 female, 0 male; FTND 5.0 (SD 2.2); cigarettes per day 17.3 (SD 6.1); pack-years 23.1 (SD 13.2); BDI 7.0 (SD 5.4). Mean FTND indicated moderate to high nicotine dependence.\n  Medical condition: primary: nicotine dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: FSL mixed-effects analysis (FLAME); fixed-effects linear models; FMRIB Improved Linear Model with local auto-correlation correction; terms: age; sex; FTND score; mean framewise displacement (mFD); condition\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tab2)",
+     "n_points": 4
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "41387341": "4efad164b3ac0c25",
+  "41407867": "fb452c5e5ed48e35"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0206.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "41387341": "a39fd5a2afb61bbf",
+  "41407867": "f6708dbc815f2482"
+ }
+}

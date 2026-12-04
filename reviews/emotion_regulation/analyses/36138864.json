@@ -1,0 +1,212 @@
+{
+ "pmid": "36138864",
+ "tables": [
+  {
+   "table_id": "brainsci-12-01128-t002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 10,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 10
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "36138864-Z3MEWsz2EGxX",
+   "table_id": "brainsci-12-01128-t002",
+   "table_label": "brainsci-12-01128-t002",
+   "table_caption": "",
+   "name": "Areas linked to depression change during neurofeedback vs. counting-backwards (ESOM-NF).",
+   "description": "Analysis 36138864-Z3MEWsz2EGxX: Areas linked to depression change during neurofeedback vs. counting-backwards (ESOM-NF).\n  Contrast: feedback > counting-backwards [cross subject regression, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.005; cluster extent 97; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: Own happy face; Unfamiliar happy face; Visual thermometer bar displaying AMYHIPP activity; instructions: Recall positive autobiographical memories while viewing one's own happy face and try to increase AMYHIPP activity; count backwards from 100 during the control task.\n  Participants: n = 34; patients; age mean 16.11, sd 1.25; 24 female, 10 male; Kiddie Schedule for Affective Disorders and Schizophrenia Present and Lifetime Version, K-SADS-PL; 15 suicide attempters; 14 MDD, 1 MDD with psychotic features, 4 dysthymia, 1 melancholic depression, 15 depressive disorder-NOS. CDRS mean 49.85 (SD 16.14).\n  Medical condition: primary: depressive disorder; Depressive Disorder; major depressive disorder; dysthymic disorder; Mood Disorder; melancholia (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: multiple regressions; general linear model; terms: depression change; rumination change; severity of depression at intake; IQ; gender; medication load (+6 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table brainsci-12-01128-t002)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -28.0,
+      -80.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      -82.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.06
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36138864-yfwwBFkzh2Vt",
+   "table_id": "brainsci-12-01128-t002",
+   "table_label": "brainsci-12-01128-t002",
+   "table_caption": "",
+   "name": "Areas linked to rumination change during neurofeedback vs. counting backwards (ESOM-NF).",
+   "description": "Analysis 36138864-yfwwBFkzh2Vt: Areas linked to rumination change during neurofeedback vs. counting backwards (ESOM-NF).\n  Contrast: feedback > counting-backwards [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.005; cluster extent 97; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: Own happy face; Unfamiliar happy face; Visual thermometer bar displaying AMYHIPP activity; instructions: Recall positive autobiographical memories while viewing one's own happy face and try to increase AMYHIPP activity; count backwards from 100 during the control task.\n  Participants: n = 34; patients; age mean 16.11, sd 1.25; 24 female, 10 male; Kiddie Schedule for Affective Disorders and Schizophrenia Present and Lifetime Version, K-SADS-PL; 15 suicide attempters; 14 MDD, 1 MDD with psychotic features, 4 dysthymia, 1 melancholic depression, 15 depressive disorder-NOS. CDRS mean 49.85 (SD 16.14).\n  Medical condition: primary: depressive disorder; Depressive Disorder; major depressive disorder; dysthymic disorder; Mood Disorder; melancholia (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: multiple regressions; general linear model; terms: depression change; rumination change; severity of depression at intake; IQ; gender; medication load (+6 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table brainsci-12-01128-t002)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      52.0,
+      -58.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.4
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      -82.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.81
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36138864-EZufsLTP64Du",
+   "table_id": "brainsci-12-01128-t002",
+   "table_label": "brainsci-12-01128-t002",
+   "table_caption": "",
+   "name": "Areas linked to depression change during self-recognition post- vs. pre- neurofeedback (ESOM-Post minus ESOM-Pre).",
+   "description": "Analysis 36138864-EZufsLTP64Du: Areas linked to depression change during self-recognition post- vs. pre- neurofeedback (ESOM-Post minus ESOM-Pre).\n  Contrast: self-face; ESOM-Post > other-face; ESOM-Pre [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.005; cluster extent 93; cluster-level\n  Task: social cognition and games; design: block; stimuli: 112 images of the participant's own face morphed with another person's face, with happy, sad, or neutral expressions; instructions: Indicate whether each face image is a self or other face via a button press.\n  Participants: n = 34; patients; age mean 16.11, sd 1.25; 24 female, 10 male; Kiddie Schedule for Affective Disorders and Schizophrenia Present and Lifetime Version, K-SADS-PL; 15 suicide attempters; 14 MDD, 1 MDD with psychotic features, 4 dysthymia, 1 melancholic depression, 15 depressive disorder-NOS. CDRS mean 49.85 (SD 16.14).\n  Medical condition: primary: depressive disorder; Depressive Disorder; major depressive disorder; dysthymic disorder; Mood Disorder; melancholia (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: multiple regressions; general linear model; terms: scan occasion; depression change; rumination change; severity of depression at intake; IQ; gender (+7 more)\n  Coordinate space: MNI\n  Reported peaks: 6 (Table brainsci-12-01128-t002)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      -80.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -64.0,
+      -26.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.92
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -10.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -78.0,
+      -42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      -54.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      68.0,
+      -40.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.79
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "45223f5cd07a40b8",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/36138864.analyses.json",
+  "sha256": "d13091868fad30f1"
+ }
+}

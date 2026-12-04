@@ -1,0 +1,130 @@
+{
+ "pmid": "24865373",
+ "tables": [
+  {
+   "table_id": "t5",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "24865373-x3PS48Ktyck5",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "Regulation",
+   "description": "Analysis 24865373-x3PS48Ktyck5: Regulation\n  Contrast: DSH; decrease negative; Amygdala-regulation (patients) > Depression Controls; look negative; Amygdala-reactivity (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.005; cluster extent 31; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Standardized negative images from the International Affective Picture System (IAPS); Standardized neutral images; LOOK and CHANGE instructions; Fixation cross; Negative-emotion rating scale and two unrelated questions; RELAX slide; instructions: LOOK: look at, react naturally, and do not reappraise. CHANGE: decrease negative emotions using r...\n  Participants: n = 48; patients and healthy participants; age mean 27.5; 28.3, sd 4.4; 4.1; 48 female, 0 male; Deliberate Self Harm Inventory (DSHI); Mean depression 17.6 (SD 10.0); mean anxiety 16.9 (SD 10.4). Mean DSH duration 4.3 years (SD 5.0); mean hospitalizations for DSH 0.3 (SD 0.5).; Mean depression 14.8 (SD 7.9); mean anxiety 13.5 (SD 7.6).\n  Medical condition: History of deliberate self-harm\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: two-sample t-test; general linear model; terms: group; experimental condition\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table t5)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      3.0,
+      -45.0,
+      30.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      27.0,
+      42.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.403
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -51.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.797
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      -15.0,
+      30.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.536
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      7.0,
+      44.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.896
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      29.0,
+      -65.0,
+      -26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.21
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "ca2f2868df2b22ee",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/24865373.analyses.json",
+  "sha256": "93910a0eef34e8e3"
+ }
+}

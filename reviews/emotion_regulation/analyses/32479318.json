@@ -1,0 +1,55 @@
+{
+ "pmid": "32479318",
+ "tables": [
+  {
+   "table_id": "tbl0002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "32479318-e3zBgWvcXyLP",
+   "table_id": "tbl0002",
+   "table_label": "tbl0002",
+   "table_caption": "",
+   "name": "Significant effect of time on Reappraise-Maintain contrast.",
+   "description": "Analysis 32479318-e3zBgWvcXyLP: Significant effect of time on Reappraise-Maintain contrast.\n  Contrast: pre-treatment; Reappraise > post-treatment; Maintain [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim simulations; p < 0.005; cluster extent 17; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Scrambled images; Negative images from the International Affective Picture System; instructions: Keep Up Emotion in maintain trials; Reduce Emotion in reappraise trials. Rate distress from 1 (not at all negative) to 4 (very negative).\n  Participants: n = 30; patients; age mean 36.6, sd 10.4; 22 female, 0 male; DSM-IV; Comorbidity with other non-exclusionary disorders was permitted. Baseline OASIS mean 8.50 (SD 3.40); baseline QIDS mean 7.63 (SD 4.63).\n  Medical condition: primary: panic disorder; Panic Disorder; generalized anxiety disorder\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: AFNI's R-based 3dLME; 3dDeconvolve; terms: Time; Task condition; Emotion rating periods; Post-rating viewing period; Residual motion; Baseline (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table tbl0002)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      26.0,
+      -52.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.2
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "bc0ceff7d593c757",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/32479318.analyses.json",
+  "sha256": "c032af16c548efa5"
+ }
+}

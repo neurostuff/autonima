@@ -1,0 +1,184 @@
+{
+ "pmid": "37032933",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  },
+  {
+   "table_id": "s1-table-003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  },
+  {
+   "table_id": "s1-table-2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "37032933-PzuG3dHpXyU5",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "social > non-social",
+   "description": "Analysis 37032933-PzuG3dHpXyU5: social > non-social\n  Contrast: social > non-social [contrast, within-group]\n  Result: connectivity\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; p < 0.005; cluster extent 47; cluster-level\n  Regions: aDMN (defined by same study analysis)\n  Task: Rest Task; design: continuous; instructions: Lie still with their eyes closed and not fall asleep.\n  Participants: n = 22; healthy participants; age mean 24.95, sd 2.3; 22 female, 0 male; No reported history of mental or neurological disorders; normal or corrected-to-normal vision.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: two-step principal component analysis followed by group-independent component analysis; terms: social presence condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -3.0,
+      23.0,
+      37.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "37032933-wKcKLPLKZT2T",
+   "table_id": "s1-table-003",
+   "table_label": "s1-table-003",
+   "table_caption": "",
+   "name": "Social > Non-Social",
+   "description": "Analysis 37032933-wKcKLPLKZT2T: Social > Non-Social\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -3.0,
+      23.0,
+      37.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.99
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "37032933-bw6D8CtXaZNM",
+   "table_id": "s1-table-2",
+   "table_label": "s1-table-2",
+   "table_caption": "",
+   "name": "IAPS Picture Presentation: Social Reappraisal > Social No-Reappraisal",
+   "description": "Analysis 37032933-bw6D8CtXaZNM: IAPS Picture Presentation: Social Reappraisal > Social No-Reappraisal\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-2)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      51.0,
+      -58.0,
+      37.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -61.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      29.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      -70.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      -61.0,
+      -41.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.83
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "83f9e63c77b7e4e7",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/37032933.analyses.json",
+  "sha256": "7282c23856da03d2"
+ }
+}

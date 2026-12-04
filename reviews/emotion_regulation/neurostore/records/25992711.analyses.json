@@ -1,0 +1,324 @@
+{
+ "neurostore": {
+  "base_study_id": "8JJZtfFU8SEH",
+  "version_id": "Le9rfKncCZpZ",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:13:13.106761+00:00"
+ },
+ "analyses": [
+  {
+   "key": "RXhaQjFVHnET",
+   "name": "(A) Regional brain activity associated with intended heart rate decrease",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      46.0,
+      42.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.5,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      -56.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.15,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25992711-RXhaQjFVHnET: (A) Regional brain activity associated with intended heart rate decrease\n  Contrast: intended heart rate decrease; true relaxation; none relaxation; false relaxation > intended heart rate increase; true arousal; none arousal; false arousal [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: Mental Arithmetic Task; design: block; stimuli: Visible thermometer with a blue bar reflecting heart rate; Smooth random-walk bar for false feedback; Thermometer outline without a bar for no feedback; Visual cues AROUSAL and RELAXATION; instructions: Make the thermometer bar rise by becoming more physiologically aroused or lower by physiologically relaxing; use feedback when possible, maintain a c...\n  Participants: n = 15; patients; age mean 25.0, sd 10.0; 10 female, 5 male; No participant exceeded the clinical threshold for anxiety.\n  Medical condition: Healthy; screened to exclude neurological and psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding open label\n  Model: second-level (group) random effects analysis; 2-way factorial analysis; Block-design individual design matrix with six condition regressors and six movement regressors; terms: objective; feedback; six movement regressors\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t1)"
+  },
+  {
+   "key": "jg6zeHq2NNmQ",
+   "name": "(B) Regional activity associated with intended heart rate increase",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      -16.0,
+      -28.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.97,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -10.0,
+      -10.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.96,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      46.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.91,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      10.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.42,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25992711-jg6zeHq2NNmQ: (B) Regional activity associated with intended heart rate increase\n  Contrast: intended heart rate increase; true arousal; none arousal; false arousal > intended heart rate decrease; true relaxation; none relaxation; false relaxation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: Mental Arithmetic Task; design: block; stimuli: Visible thermometer with a blue bar reflecting heart rate; Smooth random-walk bar for false feedback; Thermometer outline without a bar for no feedback; Visual cues AROUSAL and RELAXATION; instructions: Make the thermometer bar rise by becoming more physiologically aroused or lower by physiologically relaxing; use feedback when possible, maintain a c...\n  Participants: n = 15; patients; age mean 25.0, sd 10.0; 10 female, 5 male; No participant exceeded the clinical threshold for anxiety.\n  Medical condition: Healthy; screened to exclude neurological and psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding open label\n  Model: second-level (group) random effects analysis; 2-way factorial analysis; Block-design individual design matrix with six condition regressors and six movement regressors; terms: objective; feedback; six movement regressors\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t1)"
+  },
+  {
+   "key": "EyZX4HbxC5mV",
+   "name": "True > None",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      50.0,
+      -66.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.81,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25992711-EyZX4HbxC5mV: True > None\n  Contrast: True; true relaxation; true arousal > None; none relaxation; none arousal [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: Mental Arithmetic Task; design: block; stimuli: Visible thermometer with a blue bar reflecting heart rate; Smooth random-walk bar for false feedback; Thermometer outline without a bar for no feedback; Visual cues AROUSAL and RELAXATION; instructions: Make the thermometer bar rise by becoming more physiologically aroused or lower by physiologically relaxing; use feedback when possible, maintain a c...\n  Participants: n = 15; patients; age mean 25.0, sd 10.0; 10 female, 5 male; No participant exceeded the clinical threshold for anxiety.\n  Medical condition: Healthy; screened to exclude neurological and psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding open label\n  Model: second-level (group) random effects analysis; 2-way factorial analysis; Block-design individual design matrix with six condition regressors and six movement regressors; terms: objective; feedback; six movement regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t2)"
+  },
+  {
+   "key": "pp8f6CkoDFnU",
+   "name": "None > True",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      -18.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.51,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25992711-pp8f6CkoDFnU: None > True\n  Contrast: None; none relaxation; none arousal > True; true relaxation; true arousal [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: SVC, small volume corrected\n  Task: Mental Arithmetic Task; design: block; stimuli: Visible thermometer with a blue bar reflecting heart rate; Smooth random-walk bar for false feedback; Thermometer outline without a bar for no feedback; Visual cues AROUSAL and RELAXATION; instructions: Make the thermometer bar rise by becoming more physiologically aroused or lower by physiologically relaxing; use feedback when possible, maintain a c...\n  Participants: n = 15; patients; age mean 25.0, sd 10.0; 10 female, 5 male; No participant exceeded the clinical threshold for anxiety.\n  Medical condition: Healthy; screened to exclude neurological and psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding open label\n  Model: second-level (group) random effects analysis; 2-way factorial analysis; Block-design individual design matrix with six condition regressors and six movement regressors; terms: objective; feedback; six movement regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t2)"
+  },
+  {
+   "key": "r2n3ZSBT7XS9",
+   "name": "False > None",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      46.0,
+      -66.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.87,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25992711-r2n3ZSBT7XS9: False > None\n  Contrast: False; false relaxation; false arousal > None; none relaxation; none arousal [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: Mental Arithmetic Task; design: block; stimuli: Visible thermometer with a blue bar reflecting heart rate; Smooth random-walk bar for false feedback; Thermometer outline without a bar for no feedback; Visual cues AROUSAL and RELAXATION; instructions: Make the thermometer bar rise by becoming more physiologically aroused or lower by physiologically relaxing; use feedback when possible, maintain a c...\n  Participants: n = 15; patients; age mean 25.0, sd 10.0; 10 female, 5 male; No participant exceeded the clinical threshold for anxiety.\n  Medical condition: Healthy; screened to exclude neurological and psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding open label\n  Model: second-level (group) random effects analysis; 2-way factorial analysis; Block-design individual design matrix with six condition regressors and six movement regressors; terms: objective; feedback; six movement regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t2)"
+  },
+  {
+   "key": "sHK3tr5gHUHo",
+   "name": "(1) True Feedback (A) Heart Rate Increase > Decrease (relaxation > arousal)",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      62.0,
+      -46.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.93,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      -66.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.23,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      42.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.91,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25992711-sHK3tr5gHUHo: (1) True Feedback (A) Heart Rate Increase > Decrease (relaxation > arousal)\n  Contrast: Heart Rate Increase; true arousal; none arousal; false arousal > Decrease; true relaxation; none relaxation; false relaxation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: Mental Arithmetic Task; design: block; stimuli: Visible thermometer with a blue bar reflecting heart rate; Smooth random-walk bar for false feedback; Thermometer outline without a bar for no feedback; Visual cues AROUSAL and RELAXATION; instructions: Make the thermometer bar rise by becoming more physiologically aroused or lower by physiologically relaxing; use feedback when possible, maintain a c...\n  Participants: n = 15; patients; age mean 25.0, sd 10.0; 10 female, 5 male; No participant exceeded the clinical threshold for anxiety.\n  Medical condition: Healthy; screened to exclude neurological and psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding open label\n  Model: second-level (group) random effects analysis; 2-way factorial analysis; Block-design individual design matrix with six condition regressors and six movement regressors; terms: objective; feedback; six movement regressors\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t3)"
+  },
+  {
+   "key": "bdnKXV82DEvt",
+   "name": "(1) True Feedback (B) Increase > Decrease",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      2.0,
+      -16.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.13,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25992711-bdnKXV82DEvt: (1) True Feedback (B) Increase > Decrease\n  Contrast: Increase; true arousal; none arousal; false arousal > Decrease; true relaxation; none relaxation; false relaxation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: Mental Arithmetic Task; design: block; stimuli: Visible thermometer with a blue bar reflecting heart rate; Smooth random-walk bar for false feedback; Thermometer outline without a bar for no feedback; Visual cues AROUSAL and RELAXATION; instructions: Make the thermometer bar rise by becoming more physiologically aroused or lower by physiologically relaxing; use feedback when possible, maintain a c...\n  Participants: n = 15; patients; age mean 25.0, sd 10.0; 10 female, 5 male; No participant exceeded the clinical threshold for anxiety.\n  Medical condition: Healthy; screened to exclude neurological and psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding open label\n  Model: second-level (group) random effects analysis; 2-way factorial analysis; Block-design individual design matrix with six condition regressors and six movement regressors; terms: objective; feedback; six movement regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t3)"
+  },
+  {
+   "key": "rGuALPFNWmoQ",
+   "name": "(2) No Feedback (A) Decrease > Increase",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      22.0,
+      28.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.68,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25992711-rGuALPFNWmoQ: (2) No Feedback (A) Decrease > Increase\n  Contrast: Decrease; true relaxation; none relaxation; false relaxation > Increase; true arousal; none arousal; false arousal [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: Mental Arithmetic Task; design: block; stimuli: Visible thermometer with a blue bar reflecting heart rate; Smooth random-walk bar for false feedback; Thermometer outline without a bar for no feedback; Visual cues AROUSAL and RELAXATION; instructions: Make the thermometer bar rise by becoming more physiologically aroused or lower by physiologically relaxing; use feedback when possible, maintain a c...\n  Participants: n = 15; patients; age mean 25.0, sd 10.0; 10 female, 5 male; No participant exceeded the clinical threshold for anxiety.\n  Medical condition: Healthy; screened to exclude neurological and psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding open label\n  Model: second-level (group) random effects analysis; 2-way factorial analysis; Block-design individual design matrix with six condition regressors and six movement regressors; terms: objective; feedback; six movement regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t3)"
+  },
+  {
+   "key": "rEJqVS9erPMn",
+   "name": "(2) No Feedback (B) Increase > Decrease",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      32.0,
+      10.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.39,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25992711-rEJqVS9erPMn: (2) No Feedback (B) Increase > Decrease\n  Contrast: Increase; true arousal; none arousal; false arousal > Decrease; true relaxation; none relaxation; false relaxation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: Mental Arithmetic Task; design: block; stimuli: Visible thermometer with a blue bar reflecting heart rate; Smooth random-walk bar for false feedback; Thermometer outline without a bar for no feedback; Visual cues AROUSAL and RELAXATION; instructions: Make the thermometer bar rise by becoming more physiologically aroused or lower by physiologically relaxing; use feedback when possible, maintain a c...\n  Participants: n = 15; patients; age mean 25.0, sd 10.0; 10 female, 5 male; No participant exceeded the clinical threshold for anxiety.\n  Medical condition: Healthy; screened to exclude neurological and psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding open label\n  Model: second-level (group) random effects analysis; 2-way factorial analysis; Block-design individual design matrix with six condition regressors and six movement regressors; terms: objective; feedback; six movement regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t3)"
+  },
+  {
+   "key": "DcarW6sCkZQG",
+   "name": "(3) False Feedback (A) Decrease > Increase",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      36.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.71,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25992711-DcarW6sCkZQG: (3) False Feedback (A) Decrease > Increase\n  Contrast: Decrease; true relaxation; none relaxation; false relaxation > Increase; true arousal; none arousal; false arousal [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: Mental Arithmetic Task; design: block; stimuli: Visible thermometer with a blue bar reflecting heart rate; Smooth random-walk bar for false feedback; Thermometer outline without a bar for no feedback; Visual cues AROUSAL and RELAXATION; instructions: Make the thermometer bar rise by becoming more physiologically aroused or lower by physiologically relaxing; use feedback when possible, maintain a c...\n  Participants: n = 15; patients; age mean 25.0, sd 10.0; 10 female, 5 male; No participant exceeded the clinical threshold for anxiety.\n  Medical condition: Healthy; screened to exclude neurological and psychiatric disorders\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding open label\n  Model: second-level (group) random effects analysis; 2-way factorial analysis; Block-design individual design matrix with six condition regressors and six movement regressors; terms: objective; feedback; six movement regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t3)"
+  }
+ ]
+}

@@ -1,0 +1,1391 @@
+{
+ "pmid": "31639270",
+ "tables": [
+  {
+   "table_id": "hbm24836-tbl-0002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 24,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 24
+  },
+  {
+   "table_id": "hbm24836-tbl-0003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 26,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 26
+  },
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  },
+  {
+   "table_id": "s1-table-002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 43,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 43
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "31639270-DBK2WQ3Fk7bY",
+   "table_id": "hbm24836-tbl-0002",
+   "table_label": "hbm24836-tbl-0002",
+   "table_caption": "",
+   "name": "Interaction effect: Face emotion × attention condition",
+   "description": "Analysis 31639270-DBK2WQ3Fk7bY: Interaction effect: Face emotion × attention condition\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; F < 22.4; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: 48 unique actors displaying sad, angry, happy and neutral facial expressions; Fixation crosses; Instruction screens; instructions: Rate “How sad does this face make you feel?” or “How wide is the nose?” from 1 = Not at all to 5 = Very much so.\n  Participants: n = 156; age mean 16.1, sd 0.4; 77 female, 79 male; Community sample with elevated depressive symptoms oversampled; not a clinical sample.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 × 4 repeated-measures analysis of variance with a flexible factorial design; individual subject general linear model; terms: attention condition; facial emotion; motion estimates\n  Coordinate space: MNI\n  Reported peaks: 3 (Table hbm24836-tbl-0002)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      24.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 28.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      26.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 26.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      16.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 25.96
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31639270-NTmp73qNSWYN",
+   "table_id": "hbm24836-tbl-0002",
+   "table_label": "hbm24836-tbl-0002",
+   "table_caption": "",
+   "name": "Main effect: Sadness introspection > nonemotional judgment",
+   "description": "Analysis 31639270-NTmp73qNSWYN: Main effect: Sadness introspection > nonemotional judgment\n  Contrast: Sadness introspection; introspection > nonemotional judgment [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; t < 4.7; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: 48 unique actors displaying sad, angry, happy and neutral facial expressions; Fixation crosses; Instruction screens; instructions: Rate “How sad does this face make you feel?” or “How wide is the nose?” from 1 = Not at all to 5 = Very much so.\n  Participants: n = 156; age mean 16.1, sd 0.4; 77 female, 79 male; Community sample with elevated depressive symptoms oversampled; not a clinical sample.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 × 4 repeated-measures analysis of variance with a flexible factorial design; individual subject general linear model; terms: attention condition; facial emotion; motion estimates\n  Coordinate space: MNI\n  Reported peaks: 11 (Table hbm24836-tbl-0002)",
+   "n_points": 11,
+   "points": [
+    {
+     "xyz": [
+      56.0,
+      24.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 11.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -60.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 10.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -34.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 10.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      24.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 10.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      60.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 9.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      -98.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 9.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -16.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 8.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -98.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 7.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -46.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 6.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      -76.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 5.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      10.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 5.39
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31639270-tvrv4M8p5HTJ",
+   "table_id": "hbm24836-tbl-0002",
+   "table_label": "hbm24836-tbl-0002",
+   "table_caption": "",
+   "name": "Main effect: Nonemotional judgment > sadness introspection",
+   "description": "Analysis 31639270-tvrv4M8p5HTJ: Main effect: Nonemotional judgment > sadness introspection\n  Contrast: nonemotional judgment > sadness introspection; introspection [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; t < 4.7; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: 48 unique actors displaying sad, angry, happy and neutral facial expressions; Fixation crosses; Instruction screens; instructions: Rate “How sad does this face make you feel?” or “How wide is the nose?” from 1 = Not at all to 5 = Very much so.\n  Participants: n = 156; age mean 16.1, sd 0.4; 77 female, 79 male; Community sample with elevated depressive symptoms oversampled; not a clinical sample.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 × 4 repeated-measures analysis of variance with a flexible factorial design; individual subject general linear model; terms: attention condition; facial emotion; motion estimates\n  Coordinate space: MNI\n  Reported peaks: 10 (Table hbm24836-tbl-0002)",
+   "n_points": 10,
+   "points": [
+    {
+     "xyz": [
+      -50.0,
+      -64.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 16.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -56.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 13.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -34.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 12.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      6.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 12.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      38.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 10.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      2.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 10.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      8.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 8.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      38.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 7.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      2.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 6.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      -4.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 6.39
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31639270-sZxvBvqYhFt4",
+   "table_id": "hbm24836-tbl-0003",
+   "table_label": "hbm24836-tbl-0003",
+   "table_caption": "",
+   "name": "Main effect: Sadness introspection > Nonemotional judgment",
+   "description": "Analysis 31639270-sZxvBvqYhFt4: Main effect: Sadness introspection > Nonemotional judgment\n  Contrast: Sadness introspection; introspection > nonemotional judgment [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; t < 4.7; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: 48 unique actors displaying sad, angry, happy and neutral facial expressions; Fixation crosses; Instruction screens; instructions: Rate “How sad does this face make you feel?” or “How wide is the nose?” from 1 = Not at all to 5 = Very much so.\n  Participants: n = 119; age mean 16.9, sd 0.6; 119 female, 0 male; Community sample with elevated depressive symptoms oversampled; not a clinical sample.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 × 4 repeated-measures analysis of variance with a flexible factorial design; individual subject general linear model; terms: attention condition; facial emotion; motion estimates\n  Coordinate space: MNI\n  Reported peaks: 12 (Table hbm24836-tbl-0003)",
+   "n_points": 12,
+   "points": [
+    {
+     "xyz": [
+      -46.0,
+      24.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 9.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      60.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 8.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -42.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 8.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      26.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 7.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      38.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 7.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      -32.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 7.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      -92.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 6.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      18.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 6.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      10.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 6.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      -50.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 5.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      20.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 5.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -14.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 5.01
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31639270-3NsmuDwQf8PR",
+   "table_id": "hbm24836-tbl-0003",
+   "table_label": "hbm24836-tbl-0003",
+   "table_caption": "",
+   "name": "Main effect: Nonemotional judgment > sadness introspection",
+   "description": "Analysis 31639270-3NsmuDwQf8PR: Main effect: Nonemotional judgment > sadness introspection\n  Contrast: nonemotional judgment > sadness introspection; introspection [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; t < 4.7; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: 48 unique actors displaying sad, angry, happy and neutral facial expressions; Fixation crosses; Instruction screens; instructions: Rate “How sad does this face make you feel?” or “How wide is the nose?” from 1 = Not at all to 5 = Very much so.\n  Participants: n = 119; age mean 16.9, sd 0.6; 119 female, 0 male; Community sample with elevated depressive symptoms oversampled; not a clinical sample.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 × 4 repeated-measures analysis of variance with a flexible factorial design; individual subject general linear model; terms: attention condition; facial emotion; motion estimates\n  Coordinate space: MNI\n  Reported peaks: 14 (Table hbm24836-tbl-0003)",
+   "n_points": 14,
+   "points": [
+    {
+     "xyz": [
+      -42.0,
+      -68.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 15.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -68.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 13.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      6.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 12.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      4.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 11.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      -62.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 11.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      26.0,
+      4.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 8.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      2.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 8.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      38.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 7.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      36.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 6.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      -4.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 5.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -50.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 5.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      14.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 5.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      4.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 5.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      14.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "other",
+       "value": 5.2
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31639270-6zPJ5oqXwQBz",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "CFP > PGS-E during emotion introspection",
+   "description": "Analysis 31639270-6zPJ5oqXwQBz: CFP > PGS-E during emotion introspection\n  Contrast: CFP; emotion introspection; introspection > PGS-E; nonemotional judgment [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster extent 11; voxel-level\n  Task: emotion; design: event related; stimuli: 48 unique actors displaying sad, angry, happy and neutral facial expressions; Fixation crosses; Instruction screens; instructions: Rate “How sad does this face make you feel?” or “How wide is the nose?” from 1 = Not at all to 5 = Very much so.\n  Participants: n = 275; age mean 16.1; 16.9, sd 0.4; 0.6; 196 female, 79 male; Community sample with elevated depressive symptoms oversampled; not a clinical sample.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: two-sample t test; individual subject general linear model; terms: sample; attention condition; facial emotion; motion estimates\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      54.0,
+      20.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      54.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31639270-hCYXtX9tFyLq",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "facial emotion × attention condition interaction",
+   "description": "Analysis 31639270-hCYXtX9tFyLq: facial emotion × attention condition interaction\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      24.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 22.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      26.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 22.44
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31639270-LvLgFs2tzLjw",
+   "table_id": "s1-table-002",
+   "table_label": "s1-table-002",
+   "table_caption": "",
+   "name": "Introspection > Non-emotional judgement",
+   "description": "Analysis 31639270-LvLgFs2tzLjw: Introspection > Non-emotional judgement\n  No features were extracted for this analysis.\n  Reported peaks: 22 (Table s1-table-002)",
+   "n_points": 22,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      -16.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -14.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -46.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      -50.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      24.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      24.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -34.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      -32.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      24.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      26.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -60.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -42.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      60.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      20.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      38.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      60.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      -98.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -98.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      -92.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      -76.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      10.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      10.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "31639270-EvN33YWpm4e6",
+   "table_id": "s1-table-002",
+   "table_label": "s1-table-002",
+   "table_caption": "",
+   "name": "Non-emotional judgement > Introspection",
+   "description": "Analysis 31639270-EvN33YWpm4e6: Non-emotional judgement > Introspection\n  No features were extracted for this analysis.\n  Reported peaks: 21 (Table s1-table-002)",
+   "n_points": 21,
+   "points": [
+    {
+     "xyz": [
+      -24.0,
+      2.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      2.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      8.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      26.0,
+      4.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -34.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -68.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      -4.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      -4.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -64.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -68.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      38.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      36.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      38.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      38.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      2.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      4.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      6.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      6.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      14.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      14.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      4.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "11c2212a0c5aae7c",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/31639270.analyses.json",
+  "sha256": "e1c039e2e3b606b0"
+ }
+}

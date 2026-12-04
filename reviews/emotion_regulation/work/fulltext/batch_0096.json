@@ -1,0 +1,353 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0096",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0096.out.jsonl",
+ "items": [
+  {
+   "pmid": "27998996",
+   "title": "Effective amygdala-prefrontal connectivity predicts individual differences in successful emotion regulation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/27998996/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/27998996/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "27998996-EzCyDyTpgDAw",
+     "table_id": "nsw169-t1",
+     "table_label": "nsw169-t1",
+     "table_caption": "",
+     "name": "‘Increase+Decrease>Look Negative’",
+     "description": "Analysis 27998996-EzCyDyTpgDAw: ‘Increase+Decrease>Look Negative’\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table nsw169-t1)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "27998996-gRvahDGPFKEG",
+     "table_id": "nsw169-t1",
+     "table_label": "nsw169-t1",
+     "table_caption": "",
+     "name": "‘Look Negative > Increase + Decrease’",
+     "description": "Analysis 27998996-gRvahDGPFKEG: ‘Look Negative > Increase + Decrease’\n  Contrast: Look-Negative > Increase; Decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 95; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects general linear model; terms: task condition; Instruction; Rating\n  Coordinate space: Talairach\n  Reported peaks: 59 (Table nsw169-t1)",
+     "n_points": 59
+    },
+    {
+     "analysis_id": "27998996-oGKHarx9t5zY",
+     "table_id": "nsw169-t2",
+     "table_label": "nsw169-t2",
+     "table_caption": "",
+     "name": "‘Decrease>Look Negative’",
+     "description": "Analysis 27998996-oGKHarx9t5zY: ‘Decrease>Look Negative’\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table nsw169-t2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "27998996-hRkm6D3s4tEa",
+     "table_id": "nsw169-t2",
+     "table_label": "nsw169-t2",
+     "table_caption": "",
+     "name": "‘Look Negative >Decrease’",
+     "description": "Analysis 27998996-hRkm6D3s4tEa: ‘Look Negative >Decrease’\n  No features were extracted for this analysis.\n  Reported peaks: 75 (Table nsw169-t2)",
+     "n_points": 75
+    },
+    {
+     "analysis_id": "27998996-JbavgJQ5imhM",
+     "table_id": "nsw169-t3",
+     "table_label": "nsw169-t3",
+     "table_caption": "",
+     "name": "‘Increase>Look Negative’",
+     "description": "Analysis 27998996-JbavgJQ5imhM: ‘Increase>Look Negative’\n  Contrast: Increase > Look-Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 95; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects general linear model; terms: task condition; Instruction; Rating\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table nsw169-t3)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "27998996-YvDgSFUfaRDX",
+     "table_id": "nsw169-t3",
+     "table_label": "nsw169-t3",
+     "table_caption": "",
+     "name": "‘Look Negative>Increase’",
+     "description": "Analysis 27998996-YvDgSFUfaRDX: ‘Look Negative>Increase’\n  No features were extracted for this analysis.\n  Reported peaks: 53 (Table nsw169-t3)",
+     "n_points": 53
+    },
+    {
+     "analysis_id": "27998996-MCQmRQxmCrBV",
+     "table_id": "nsw169-t4",
+     "table_label": "nsw169-t4",
+     "table_caption": "",
+     "name": "‘Decrease > Look Negative with Decrease success as covariate’",
+     "description": "Analysis 27998996-MCQmRQxmCrBV: ‘Decrease > Look Negative with Decrease success as covariate’\n  Contrast: Decrease > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left IFG\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left IFG (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Decrease success; psychological context; left IFG raw time-series; left IFG PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 10 (Table nsw169-t4)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "27998996-rqJ3bLRZwRbe",
+     "table_id": "nsw169-t4",
+     "table_label": "nsw169-t4",
+     "table_caption": "",
+     "name": "‘Decrease > Look Negative with Decrease success as covariate’ (inverse)",
+     "description": "Analysis 27998996-rqJ3bLRZwRbe: ‘Decrease > Look Negative with Decrease success as covariate’ (inverse)\n  Contrast: Decrease > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left IFG\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left IFG (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Decrease success; psychological context; left IFG raw time-series; left IFG PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table nsw169-t4)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "27998996-nrWWTKdGdm9Y",
+     "table_id": "nsw169-t4",
+     "table_label": "nsw169-t4",
+     "table_caption": "",
+     "name": "‘Increase>Look Negative with Increase success as covariate’",
+     "description": "Analysis 27998996-nrWWTKdGdm9Y: ‘Increase>Look Negative with Increase success as covariate’\n  Contrast: Increase > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left IFG\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left IFG (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Increase success; psychological context; left IFG raw time-series; left IFG PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table nsw169-t4)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "27998996-hgkj9vKFfHSr",
+     "table_id": "nsw169-t4",
+     "table_label": "nsw169-t4",
+     "table_caption": "",
+     "name": "‘Increase>Look Negative with Increase success as covariate’ (inverse)",
+     "description": "Analysis 27998996-hgkj9vKFfHSr: ‘Increase>Look Negative with Increase success as covariate’ (inverse)\n  Contrast: Increase > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left IFG\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left IFG (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Increase success; psychological context; left IFG raw time-series; left IFG PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 34 (Table nsw169-t4)",
+     "n_points": 34
+    },
+    {
+     "analysis_id": "27998996-7XW9kYM9XcJ8",
+     "table_id": "nsw169-t5",
+     "table_label": "nsw169-t5",
+     "table_caption": "",
+     "name": "‘Decrease>Look Negative with Decrease success as covariate’",
+     "description": "Analysis 27998996-7XW9kYM9XcJ8: ‘Decrease>Look Negative with Decrease success as covariate’\n  Contrast: Decrease > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Decrease success; psychological context; left amygdala raw time-series; left amygdala PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 9 (Table nsw169-t5)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "27998996-avphf64wtL6o",
+     "table_id": "nsw169-t5",
+     "table_label": "nsw169-t5",
+     "table_caption": "",
+     "name": "‘Decrease>Look Negative with Decrease success as covariate’ (inverse)",
+     "description": "Analysis 27998996-avphf64wtL6o: ‘Decrease>Look Negative with Decrease success as covariate’ (inverse)\n  Contrast: Decrease > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Decrease success; psychological context; left amygdala raw time-series; left amygdala PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table nsw169-t5)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "27998996-5wKkFxvK5fK2",
+     "table_id": "nsw169-t5",
+     "table_label": "nsw169-t5",
+     "table_caption": "",
+     "name": "‘Increase>Look Negative with Increase success as covariate’",
+     "description": "Analysis 27998996-5wKkFxvK5fK2: ‘Increase>Look Negative with Increase success as covariate’\n  Contrast: Increase > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Increase success; psychological context; left amygdala raw time-series; left amygdala PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 50 (Table nsw169-t5)",
+     "n_points": 50
+    },
+    {
+     "analysis_id": "27998996-aWQYZEtAVz6J",
+     "table_id": "nsw169-t5",
+     "table_label": "nsw169-t5",
+     "table_caption": "",
+     "name": "‘Increase>Look Negative with Increase success as covariate’ (inverse)",
+     "description": "Analysis 27998996-aWQYZEtAVz6J: ‘Increase>Look Negative with Increase success as covariate’ (inverse)\n  Contrast: Increase > Look-Negative [cross subject regression, within-group]\n  Result: association\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.001; cluster extent 91; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 126 aversive and 42 neutral pictures from the International Affective Picture System (IAPS); Instruction symbols: camera, red upward arrow, green downward arrow; instructions: Increase or decrease emotional responses using cognitive reappraisal, or view pictures attentively without manipulating emotional responses; rate current affect after...\n  Participants: n = 23; healthy participants; age mean 25.7, sd 5.95; 12 female, 11 male; general health questionnaire; Normal or corrected-to-normal vision; no history of neurological or psychiatric disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxelwise regression; terms: Increase success; psychological context; left amygdala raw time-series; left amygdala PPI term; Instruction; Rating (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table nsw169-t5)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "27998996-oXfvcVpAzSEL",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Decrease>Look Negative",
+     "description": "Analysis 27998996-oXfvcVpAzSEL: Decrease>Look Negative\n  No features were extracted for this analysis.\n  Reported peaks: 24 (Table s1-table-001)",
+     "n_points": 24
+    },
+    {
+     "analysis_id": "27998996-xTr89G8RovHr",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Increase>Look Negative",
+     "description": "Analysis 27998996-xTr89G8RovHr: Increase>Look Negative\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-001)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "27998996-8wQPZii25AXe",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Decrease>Look Negative",
+     "description": "Analysis 27998996-8wQPZii25AXe: Decrease>Look Negative\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-002)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "27998996-nXNfnBMw4xYn",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Decrease>Look Negative (inverse)",
+     "description": "Analysis 27998996-nXNfnBMw4xYn: Decrease>Look Negative (inverse)\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-002)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "27998996-Nq5zPFE8jRpT",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Increase>Look Negative",
+     "description": "Analysis 27998996-Nq5zPFE8jRpT: Increase>Look Negative\n  No features were extracted for this analysis.\n  Reported peaks: 30 (Table s1-table-002)",
+     "n_points": 30
+    },
+    {
+     "analysis_id": "27998996-J7whom8oYe3x",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Increase>Look Negative (inverse)",
+     "description": "Analysis 27998996-J7whom8oYe3x: Increase>Look Negative (inverse)\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-002)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "27998996-E7QxqGvvJ5Ud",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "FWE p<0.05, k=91 maximum t-value. *indicates cluster peak. Peaks are identified with Talairach coordinates.",
+     "description": "Analysis 27998996-E7QxqGvvJ5Ud: FWE p<0.05, k=91 maximum t-value. *indicates cluster peak. Peaks are identified with Talairach coordinates.\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table s1-table-003)",
+     "n_points": 9
+    }
+   ]
+  },
+  {
+   "pmid": "28039553",
+   "title": "Deficient amygdala-prefrontal intrinsic connectivity after effortful emotion regulation in borderline personality disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/28039553/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/28039553/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "28039553-ZXbr2kEwARLZ",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "BPD patients < NPC patients at baseline",
+     "description": "Analysis 28039553-ZXbr2kEwARLZ: BPD patients < NPC patients at baseline\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "28039553-udmV4tHfn3H5",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive association between BPDSI and the magnitude of change in the amygdala rsFC",
+     "description": "Analysis 28039553-udmV4tHfn3H5: positive association between BPDSI and the magnitude of change in the amygdala rsFC\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "28039553-owBZKoNottnC",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative association of ITEC with the magnitude of change in the amygdala rsFC",
+     "description": "Analysis 28039553-owBZKoNottnC: negative association of ITEC with the magnitude of change in the amygdala rsFC\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "28039553-nycjvrmtY355",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "time x group interaction",
+     "description": "Analysis 28039553-nycjvrmtY355: time x group interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "28039553-nUd9eS4dkjGr",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "NPC",
+     "description": "Analysis 28039553-nUd9eS4dkjGr: NPC\n  Contrast: after > before [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions bilateral amygdalae\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster-level\n  Regions: bilateral amygdalae (defined by prior literature)\n  Task: Rest Task; design: continuous; instructions: Lie still, relax, and keep their eyes open.\n  Participants: n = 39; patients; age mean 28.67, sd 10.7; 39 female, 0 male; Non-patient comparison cohort; Table 1 nevertheless reports Axis I and Axis II disorders, including 13 major depressive disorder cases and 15 avoidant PD cases.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; generalized anxiety disorder; panic disorder (+11 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: two-tailed paired t test; regression analysis to estimate the effect of site on the amygdala rsFC; amygdala seed-based whole-brain correlation approach; terms: time; site; amygdala seed time course\n  Coordinate space: Talairach\n  Reported peaks: 14 (Table tab2)",
+     "n_points": 14
+    },
+    {
+     "analysis_id": "28039553-NazHKyVqjiFc",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "BPD",
+     "description": "Analysis 28039553-NazHKyVqjiFc: BPD\n  Contrast: after > before [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions bilateral amygdalae\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster-level\n  Regions: bilateral amygdalae (defined by prior literature)\n  Task: Rest Task; design: continuous; instructions: Lie still, relax, and keep their eyes open.\n  Participants: n = 48; patients; age mean 30.79, sd 9.21; 48 female, 0 male; Heterogeneous clinical sample with prominent depression and substance abuse; comorbid Axis I disorders were not excluded.\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder (+15 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: two-tailed paired t test; regression analysis to estimate the effect of site on the amygdala rsFC; amygdala seed-based whole-brain correlation approach; terms: time; site; amygdala seed time course\n  Coordinate space: Talairach\n  Reported peaks: 12 (Table tab2)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "28039553-PtPneuBUvwTK",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Conjunction",
+     "description": "Analysis 28039553-PtPneuBUvwTK: Conjunction\n  Contrast: after > before [contrast, between-group]\n  Result: connectivity\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster-level\n  Task: Rest Task; design: continuous; instructions: Lie still, relax, and keep their eyes open.\n  Participants: n = 87; patients; age mean 30.79; 28.67, sd 9.21; 10.7; 87 female, 0 male; Heterogeneous clinical sample with prominent depression and substance abuse; comorbid Axis I disorders were not excluded.; Non-patient comparison cohort; Table 1 nevertheless reports Axis I and Axis II disorders, including 13 major depressive disorder cases and 15 avoidant PD cases.\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder (+15 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: conjunction analysis of the two t-maps; regression analysis to estimate the effect of site on the amygdala rsFC; amygdala seed-based whole-brain correlation approach; terms: time; site; amygdala seed time course\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table tab2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "28039553-p8TnwSU2BPwA",
+     "table_id": "tab3",
+     "table_label": "tab3",
+     "table_caption": "",
+     "name": "Differential changes in the functional connectivity between BPD and NPC after the emotion regulation task",
+     "description": "Analysis 28039553-p8TnwSU2BPwA: Differential changes in the functional connectivity between BPD and NPC after the emotion regulation task\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions bilateral amygdalae\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation; p < 0.01; cluster-level\n  Regions: bilateral amygdalae (defined by prior literature)\n  Task: Rest Task; design: continuous; instructions: Lie still, relax, and keep their eyes open.\n  Participants: n = 87; patients; age mean 30.79; 28.67, sd 9.21; 10.7; 87 female, 0 male; Heterogeneous clinical sample with prominent depression and substance abuse; comorbid Axis I disorders were not excluded.; Non-patient comparison cohort; Table 1 nevertheless reports Axis I and Axis II disorders, including 13 major depressive disorder cases and 15 avoidant PD cases.\n  Medical condition: primary: borderline personality disorder; Borderline Personality Disorder; major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder (+15 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: two-way mixed ANOVA; regression analysis to estimate the effect of site on the amygdala rsFC; amygdala seed-based whole-brain correlation approach; terms: group; time; site; amygdala seed time course\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table tab3)",
+     "n_points": 8
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "27998996": "6f4cadd81cd0c6b3",
+  "28039553": "08f4c5466c730621"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0096.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "27998996": "d9b04471896f90a1",
+  "28039553": "987bced7a344abfb"
+ }
+}

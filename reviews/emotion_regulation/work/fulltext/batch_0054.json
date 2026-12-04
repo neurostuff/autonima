@@ -1,0 +1,164 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0054",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0054.out.jsonl",
+ "items": [
+  {
+   "pmid": "23935231",
+   "title": "Neural Correlates of Three Neurocognitive Intervention Strategies: A Preliminary Step Towards Personalized Treatment for Psychological Disorders.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/23935231/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/23935231/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "23935231-kdmqg3N6NLYB",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Reappraisal > Fixation",
+     "description": "Analysis 23935231-kdmqg3N6NLYB: Reappraisal > Fixation\n  Contrast: Reappraisal > Fixation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim with smoothing via 3dFWHM; p < 0.005; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Personal negative thoughts; Spoken digits; Tetris geometrically shaped blocks; Fixation cross; Visual reminder phrases; instructions: Maintain negative mood using visual reminder phrases; generate alternative explanations during reappraisal; add serial digits during PASAT; manipulate Tetris blocks; keep eyes on a cross during fixation.\n  Participants: n = 11; healthy participants; age mean 22.2, sd 2.2, min 20.0, max 26.0; 8 female, 0 male; Quick Inventory for Depressive Symptoms Self-Report (QIDS-SR); QIDS-SR: mean 4.4, SD 1.6, range 2–7. Clinical screening was limited to this self-report measure; other psychopathology could not be ruled out.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: paired t-tests; terms: condition\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table t2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "23935231-HJqsaVcveSfN",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Fixation > Reappraisal",
+     "description": "Analysis 23935231-HJqsaVcveSfN: Fixation > Reappraisal\n  Contrast: Fixation > Reappraisal [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: L amygdala (anatomical mask); R amygdala (anatomical mask) (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Personal negative thoughts; Spoken digits; Tetris geometrically shaped blocks; Fixation cross; Visual reminder phrases; instructions: Maintain negative mood using visual reminder phrases; generate alternative explanations during reappraisal; add serial digits during PASAT; manipulate Tetris blocks; keep eyes on a cross during fixation.\n  Participants: n = 11; healthy participants; age mean 22.2, sd 2.2, min 20.0, max 26.0; 8 female, 0 male; Quick Inventory for Depressive Symptoms Self-Report (QIDS-SR); QIDS-SR: mean 4.4, SD 1.6, range 2–7. Clinical screening was limited to this self-report measure; other psychopathology could not be ruled out.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: mixed models GLM; terms: condition; time; hemisphere\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "23935231-MtGpAW9hnXUp",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "PASAT > Fixation",
+     "description": "Analysis 23935231-MtGpAW9hnXUp: PASAT > Fixation\n  Contrast: PASAT > Fixation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim with smoothing via 3dFWHM; p < 0.005; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Personal negative thoughts; Spoken digits; Tetris geometrically shaped blocks; Fixation cross; Visual reminder phrases; instructions: Maintain negative mood using visual reminder phrases; generate alternative explanations during reappraisal; add serial digits during PASAT; manipulate Tetris blocks; keep eyes on a cross during fixation.\n  Participants: n = 11; healthy participants; age mean 22.2, sd 2.2, min 20.0, max 26.0; 8 female, 0 male; Quick Inventory for Depressive Symptoms Self-Report (QIDS-SR); QIDS-SR: mean 4.4, SD 1.6, range 2–7. Clinical screening was limited to this self-report measure; other psychopathology could not be ruled out.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: paired t-tests; terms: condition\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table t2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "23935231-zym22UKU95es",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Fixation > PASAT",
+     "description": "Analysis 23935231-zym22UKU95es: Fixation > PASAT\n  Contrast: Fixation > PASAT [contrast, within-group]\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: L amygdala (anatomical mask); R amygdala (anatomical mask) (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Personal negative thoughts; Spoken digits; Tetris geometrically shaped blocks; Fixation cross; Visual reminder phrases; instructions: Maintain negative mood using visual reminder phrases; generate alternative explanations during reappraisal; add serial digits during PASAT; manipulate Tetris blocks; keep eyes on a cross during fixation.\n  Participants: n = 11; healthy participants; age mean 22.2, sd 2.2, min 20.0, max 26.0; 8 female, 0 male; Quick Inventory for Depressive Symptoms Self-Report (QIDS-SR); QIDS-SR: mean 4.4, SD 1.6, range 2–7. Clinical screening was limited to this self-report measure; other psychopathology could not be ruled out.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: mixed models GLM; terms: condition; time; hemisphere\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table t2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "23935231-DsY6A5RCY8eC",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Tetris > Fixation",
+     "description": "Analysis 23935231-DsY6A5RCY8eC: Tetris > Fixation\n  Contrast: Tetris > Fixation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim with smoothing via 3dFWHM; p < 0.005; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Personal negative thoughts; Spoken digits; Tetris geometrically shaped blocks; Fixation cross; Visual reminder phrases; instructions: Maintain negative mood using visual reminder phrases; generate alternative explanations during reappraisal; add serial digits during PASAT; manipulate Tetris blocks; keep eyes on a cross during fixation.\n  Participants: n = 11; healthy participants; age mean 22.2, sd 2.2, min 20.0, max 26.0; 8 female, 0 male; Quick Inventory for Depressive Symptoms Self-Report (QIDS-SR); QIDS-SR: mean 4.4, SD 1.6, range 2–7. Clinical screening was limited to this self-report measure; other psychopathology could not be ruled out.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: paired t-tests; terms: condition\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table t2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "23935231-74YGZbzJkE2U",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Fixation > Tetris",
+     "description": "Analysis 23935231-74YGZbzJkE2U: Fixation > Tetris\n  Contrast: Fixation > Tetris [contrast, within-group]\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: L amygdala (anatomical mask); R amygdala (anatomical mask) (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Personal negative thoughts; Spoken digits; Tetris geometrically shaped blocks; Fixation cross; Visual reminder phrases; instructions: Maintain negative mood using visual reminder phrases; generate alternative explanations during reappraisal; add serial digits during PASAT; manipulate Tetris blocks; keep eyes on a cross during fixation.\n  Participants: n = 11; healthy participants; age mean 22.2, sd 2.2, min 20.0, max 26.0; 8 female, 0 male; Quick Inventory for Depressive Symptoms Self-Report (QIDS-SR); QIDS-SR: mean 4.4, SD 1.6, range 2–7. Clinical screening was limited to this self-report measure; other psychopathology could not be ruled out.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: mixed models GLM; terms: condition; time; hemisphere\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t2)",
+     "n_points": 4
+    }
+   ]
+  },
+  {
+   "pmid": "23945981",
+   "title": "Impact of cognitive behavioral therapy for social anxiety disorder on the neural dynamics of cognitive reappraisal of negative self-beliefs: randomized clinical trial.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/23945981/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/23945981/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "23945981-Yh4W6AYj8Mg9",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Positive FC",
+     "description": "Analysis 23945981-Yh4W6AYj8Mg9: Positive FC\n  Contrast: CBT; post; reappraise (patients) > WL; baseline; react (patients) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions DMPFC\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: p < 0.005; cluster extent 5; cluster-level\n  Regions: DMPFC (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: Experimenter-composed neutral situation about cleaning a car; Four participant-generated autobiographical social anxiety situations with idiographic negative self-beliefs; instructions: REACT by considering how the NSB reflected something true about themselves, or REFRAME by actively reinterpreting the belief to make it less negative and tox...\n  Participants: n = 60; patients; DSM-IV; Anxiety Disorders Interview Schedule for the DSM-IV-Lifetime (ADIS-IV-L) version 24; 19 of 31 completers demonstrated clinically significant reduction in social anxiety symptoms using the Jacobson and Truax method.\n  Medical condition: Generalized social anxiety disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: between-group t-test to identify the interaction of group by time on PFC-amygdala connectivity; multiple-regression; terms: group; time; condition; mean, linear, and quadratic trends; motion-related variance\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table t1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "23945981-onSWQwbto8Tt",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Inverse FC",
+     "description": "Analysis 23945981-onSWQwbto8Tt: Inverse FC\n  Contrast: WL; post; reappraise (patients) > CBT; baseline; react (patients) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions DMPFC\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: p < 0.005; cluster extent 5; cluster-level\n  Regions: DMPFC (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: Experimenter-composed neutral situation about cleaning a car; Four participant-generated autobiographical social anxiety situations with idiographic negative self-beliefs; instructions: REACT by considering how the NSB reflected something true about themselves, or REFRAME by actively reinterpreting the belief to make it less negative and tox...\n  Participants: n = 60; patients; DSM-IV; Anxiety Disorders Interview Schedule for the DSM-IV-Lifetime (ADIS-IV-L) version 24; 19 of 31 completers demonstrated clinically significant reduction in social anxiety symptoms using the Jacobson and Truax method.\n  Medical condition: Generalized social anxiety disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: between-group t-test to identify the interaction of group by time on PFC-amygdala connectivity; multiple-regression; terms: group; time; condition; mean, linear, and quadratic trends; motion-related variance\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table t1)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "23935231": "0f3c6ef26446806e",
+  "23945981": "7abe51d823d09dcc"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0054.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "23935231": "d93d12aa7b259221",
+  "23945981": "cb3dbe6c9d170540"
+ }
+}

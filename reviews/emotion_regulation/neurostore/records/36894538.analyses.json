@@ -1,0 +1,158 @@
+{
+ "neurostore": {
+  "base_study_id": "uF7jqASvqJnb",
+  "version_id": "WUrE2w4Fb6HD",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:39:11.439425+00:00"
+ },
+ "analyses": [
+  {
+   "key": "DyRvakyUzwyw",
+   "name": "Emotional Faces (Conscious) task",
+   "description": null,
+   "table_id": "tab2",
+   "points": [
+    {
+     "coordinates": [
+      -26.0,
+      26.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.07,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      -36.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.1,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      -26.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.26,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 36894538-DyRvakyUzwyw: Emotional Faces (Conscious) task\n  Contrast: post-treatment; angry; fearful; happy; sad; disgust > pre-treatment [cross subject regression, within-group]\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: Emotional face processing task-specific ROI mask (defined by atlas and prior meta-analyses)\n  Task: Face Processing Task; design: block; stimuli: Faces with angry, fearful, happy, sad, disgust or neutral expressions; instructions: Passive viewing of faces.\n  Participants: n = 27; patients; age mean 40.9, sd 11.8; 13 female, 14 male; DSM-IV; Clinician Administered PTSD Scale (CAPS); Baseline CAPS 73.3 \u00b1 18.1; posttreatment CAPS 26.3 \u00b1 19.4. Nineteen participants (70.4%) reduced symptoms by more than 50%. Time since trauma 18.5 \u00b1 15.0 months.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; social phobia; Social Phobia; panic disorder; Panic Disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: Voxel-wise correlations with CAPS-change scores; First level general linear models; terms: CAPS-change score; Time of scan; emotion\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tab2)"
+  },
+  {
+   "key": "pQh5jidh7kPs",
+   "name": "Cognitive Reappraisal task",
+   "description": null,
+   "table_id": "tab2",
+   "points": [
+    {
+     "coordinates": [
+      -38.0,
+      24.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.51,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 36894538-pQh5jidh7kPs: Cognitive Reappraisal task\n  Contrast: post-treatment; Think > pre-treatment; Watch [cross subject regression, within-group]\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: Cognitive reappraisal task-specific ROI mask (defined by prior literature)\n  Task: Emotion Regulation Task; stimuli: Traumatic and neutral images; instructions: Reappraise or watch stimuli, and rate how negative the image made them feel.\n  Participants: n = 27; patients; age mean 40.9, sd 11.8; 13 female, 14 male; DSM-IV; Clinician Administered PTSD Scale (CAPS); Baseline CAPS 73.3 \u00b1 18.1; posttreatment CAPS 26.3 \u00b1 19.4. Nineteen participants (70.4%) reduced symptoms by more than 50%. Time since trauma 18.5 \u00b1 15.0 months.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; social phobia; Social Phobia; panic disorder; Panic Disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: Voxel-wise correlations with CAPS-change scores; terms: CAPS-change score; Time of scan; task condition\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab2)"
+  },
+  {
+   "key": "HVAA898ta7Ks",
+   "name": "Emotional Faces (Conscious) task \u2014 Left Hippocampus seed",
+   "description": null,
+   "table_id": "tab2",
+   "points": [
+    {
+     "coordinates": [
+      -6.0,
+      20.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.96,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      -4.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.17,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      48.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.79,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 36894538-HVAA898ta7Ks: Emotional Faces (Conscious) task \u2014 Left Hippocampus seed\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table tab2)"
+  },
+  {
+   "key": "KowHfuBA4Aod",
+   "name": "Emotional Faces (Conscious) task \u2014 Right Insula (Anterior) seed",
+   "description": null,
+   "table_id": "tab2",
+   "points": [
+    {
+     "coordinates": [
+      -60.0,
+      14.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.31,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 36894538-KowHfuBA4Aod: Emotional Faces (Conscious) task \u2014 Right Insula (Anterior) seed\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table tab2)"
+  }
+ ]
+}

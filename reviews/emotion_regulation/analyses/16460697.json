@@ -1,0 +1,293 @@
+{
+ "pmid": "16460697",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 7,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 7
+  },
+  {
+   "table_id": "tbl1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "16460697-nQ3rxpyN3Rrk",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "observe condition < crosshair fixation condition in individuals from a risky family background",
+   "description": "Analysis 16460697-nQ3rxpyN3Rrk: observe condition < crosshair fixation condition in individuals from a risky family background\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -20.0,
+      -8.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.91
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16460697-VYi4MTMMWNcH",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "observe only task > crosshair fixation",
+   "description": "Analysis 16460697-VYi4MTMMWNcH: observe only task > crosshair fixation\n  Contrast: observe only > crosshair fixation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 10; voxel with cluster extent threshold-level\n  Task: Visual/Semantic Categorization Task; design: block; stimuli: Target faces displaying negative emotional expressions; Emotion labels: fear, anger; Gender-appropriate names; Instruction cues; Crosshair fixation; instructions: Respond via button box as soon as sure of the correct answer; make no response during observe only.\n  Participants: n = 30; healthy participants; age min 18.0, max 36.0; 18 female, 12 male; No participant with a diagnosed major mental disorder or a PTSD diagnosis was included.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Random effects analyses of the group; Task epochs modeled for each participant; terms: task condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -44.0,
+      -52.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.48
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16460697-RivfBnu7gKwM",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "correlation between RVLPFC and amygdala activity: low risky family variable",
+   "description": "Analysis 16460697-RivfBnu7gKwM: correlation between RVLPFC and amygdala activity: low risky family variable\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      52.0,
+      24.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      0.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.44
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16460697-NRpAWTR5K3G5",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "correlation between RVLPFC and amygdala activity: high risky family variable",
+   "description": "Analysis 16460697-NRpAWTR5K3G5: correlation between RVLPFC and amygdala activity: high risky family variable\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      52.0,
+      24.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      0.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": 0.66
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16460697-ofVbpF7PQYGK",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "amygdala activation: risky family background > controls, emotion-labeling > gender-labeling",
+   "description": "Analysis 16460697-ofVbpF7PQYGK: amygdala activation: risky family background > controls, emotion-labeling > gender-labeling\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -26.0,
+      2.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16460697-qEt99peowytB",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "Observe > Crosshair Fixation",
+   "description": "Analysis 16460697-qEt99peowytB: Observe > Crosshair Fixation\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table tbl1)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -22.0,
+      -8.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      -8.0,
+      -20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.93
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16460697-B8NojAHT4LcD",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "Affect Labeling > Gender Labeling",
+   "description": "Analysis 16460697-B8NojAHT4LcD: Affect Labeling > Gender Labeling\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table tbl1)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      54.0,
+      24.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      46.0,
+      -6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.28
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16460697-3wrpeewNTWxG",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "Gender Labeling > Affect Labeling",
+   "description": "Analysis 16460697-3wrpeewNTWxG: Gender Labeling > Affect Labeling\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table tbl1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -24.0,
+      0.0,
+      -24.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.39
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "36a782dde54fc2a5",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/16460697.analyses.json",
+  "sha256": "7b746bda0bccbae0"
+ }
+}

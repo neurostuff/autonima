@@ -1,0 +1,115 @@
+{
+ "pmid": "32960214",
+ "tables": [
+  {
+   "table_id": "1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "32960214-5x69LZx4n5fq",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "MNI coordinates",
+   "description": "Analysis 32960214-5x69LZx4n5fq: MNI coordinates\n  Contrast: LookNegative > Regulate; Reappraise [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Complex imagery of people from the International Affective Picture System (IAPS), Empathy Picture System database, and online sources; Fixation cross; instructions: Look at neutral or negative images without changing elicited emotions, or use trained reappraisal strategies to decrease responses to negative images; rate distress from 1 (not bad at al...\n  Participants: healthy participants; age mean 19.9, sd 2.77, min 15.0, max 25.0; 57 female, 0 male; SCID nonpatient version\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random-effects GLM using a one-sample t-test design; First-level (single-subject) SPM; terms: task condition\n  Coordinate space: MNI\n  Reported peaks: 5 (Table 1)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -20.0,
+      -6.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      10.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      14.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      16.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      38.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.55
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "51861c10f80753ac",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/32960214.analyses.json",
+  "sha256": "7480a4248f9e2ce5"
+ }
+}

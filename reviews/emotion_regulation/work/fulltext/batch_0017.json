@@ -1,0 +1,209 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0017",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0017.out.jsonl",
+ "items": [
+  {
+   "pmid": "19818382",
+   "title": "Distinct control networks for cognition and emotion in the prefrontal cortex.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/19818382/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/19818382/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "19818382-p4dZbvHnms8f",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "attend to the left ear > attend to the right ear",
+     "description": "Analysis 19818382-p4dZbvHnms8f: attend to the left ear > attend to the right ear\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "19818382-7kC8VLY8w8Vp",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "down-regulate the emotional response",
+     "description": "Analysis 19818382-7kC8VLY8w8Vp: down-regulate the emotional response\n  Contrast: low-control; rate > high-control; reappraise [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 5; voxel-level\n  Task: Dichotic Listening Task; design: block; stimuli: Consonant–vowel syllables; Two lists of 20 nouns each; Colour photographs from the Karolinska Directed Emotional Faces stimuli set; instructions: Detect the target syllable in attention; judge item or source membership in memory; rate facial attractiveness in emotion. Respond yes/no using the right index and middle fingers, respectively. Fixate duri...\n  Participants: n = 18; healthy participants; age mean 22.4; 7 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "19818382-3SbVaojTVMip",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "conjunction of attention and memory domains",
+     "description": "Analysis 19818382-3SbVaojTVMip: conjunction of attention and memory domains\n  Contrast: high-control; forced-left; source memory > low-control; non-forced; item memory [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.01; voxel-level\n  Task: Dichotic Listening Task; design: block; stimuli: Consonant–vowel syllables; Two lists of 20 nouns each; Colour photographs from the Karolinska Directed Emotional Faces stimuli set; instructions: Detect the target syllable in attention; judge item or source membership in memory; rate facial attractiveness in emotion. Respond yes/no using the right index and middle fingers, respectively. Fixate duri...\n  Participants: n = 18; healthy participants; age mean 22.4; 7 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: repeated-measures ANOVA model; general linear model; terms: condition\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "19818382-WWvytG6ipHgm",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Attention",
+     "description": "Analysis 19818382-WWvytG6ipHgm: Attention\n  Contrast: high-control; forced-left > low-control; non-forced [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 5; voxel-level\n  Task: Dichotic Listening Task; design: block; stimuli: Consonant–vowel syllables; Two lists of 20 nouns each; Colour photographs from the Karolinska Directed Emotional Faces stimuli set; instructions: Detect the target syllable in attention; judge item or source membership in memory; rate facial attractiveness in emotion. Respond yes/no using the right index and middle fingers, respectively. Fixate duri...\n  Participants: n = 18; healthy participants; age mean 22.4; 7 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "19818382-XvDrhY65Z5TU",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Memory",
+     "description": "Analysis 19818382-XvDrhY65Z5TU: Memory\n  Contrast: high-control; source memory > low-control; item memory [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 5; voxel-level\n  Task: Dichotic Listening Task; design: block; stimuli: Consonant–vowel syllables; Two lists of 20 nouns each; Colour photographs from the Karolinska Directed Emotional Faces stimuli set; instructions: Detect the target syllable in attention; judge item or source membership in memory; rate facial attractiveness in emotion. Respond yes/no using the right index and middle fingers, respectively. Fixate duri...\n  Participants: n = 18; healthy participants; age mean 22.4; 7 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition\n  Coordinate space: MNI\n  Reported peaks: 13 (Table tbl2)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "19818382-r3fyerFrk8Tw",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Emotion",
+     "description": "Analysis 19818382-r3fyerFrk8Tw: Emotion\n  Contrast: high-control; reappraise > low-control; rate [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 5; voxel-level\n  Task: Dichotic Listening Task; design: block; stimuli: Consonant–vowel syllables; Two lists of 20 nouns each; Colour photographs from the Karolinska Directed Emotional Faces stimuli set; instructions: Detect the target syllable in attention; judge item or source membership in memory; rate facial attractiveness in emotion. Respond yes/no using the right index and middle fingers, respectively. Fixate duri...\n  Participants: n = 18; healthy participants; age mean 22.4; 7 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition\n  Coordinate space: MNI\n  Reported peaks: 12 (Table tbl2)",
+     "n_points": 12
+    }
+   ]
+  },
+  {
+   "pmid": "19945471",
+   "title": "Neural long-term effects of emotion regulation on episodic memory processes.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/19945471/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/19945471/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "19945471-Z48B5bKM2gaa",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with memory performance during presentation of negative pictures formerly regulated",
+     "description": "Analysis 19945471-Z48B5bKM2gaa: positive correlation with memory performance during presentation of negative pictures formerly regulated\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; uncorrected p < 0.001; voxel and cluster-level\n  Task: Old/New Recognition Memory Task; design: event related; stimuli: 60 pictures from the initial study and 30 new, unknown pictures; instructions: Respond remember when convinced the picture was presented during encoding and details and contextual information were retrieved; know when familiar but associated information could not be retrieved; new when convinced the picture had not been shown during...\n  Participants: n = 16; healthy participants; age mean 23.8, sd 2.8; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject; blinding Participants unaware of the subsequent memory test\n  Model: Regression analysis of memory performance and brain activation during presentation of negative pictures formerly regulated; first-level model for the recognition analysis; terms: number of regulated negative items correctly identified as old; mean of brain activation for the negative items that had been regulated during encoding; emotion; regulation mode during encoding; memory; button press (+1 m...\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "19945471-oT8oZFvnSsEW",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with subsequent memory performance for regulated negative items",
+     "description": "Analysis 19945471-oT8oZFvnSsEW: positive correlation with subsequent memory performance for regulated negative items\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "19945471-DtQwDK9QFYLA",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative correlation with subsequent memory performance for regulated negative items",
+     "description": "Analysis 19945471-DtQwDK9QFYLA: negative correlation with subsequent memory performance for regulated negative items\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "19945471-3KJqx6N8P9Qk",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Recognition effects — Main emotion effect",
+     "description": "Analysis 19945471-3KJqx6N8P9Qk: Recognition effects — Main emotion effect\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table tbl2)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "19945471-bg3WGYtRU4as",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Recognition effects — Main memory effect",
+     "description": "Analysis 19945471-bg3WGYtRU4as: Recognition effects — Main memory effect\n  No features were extracted for this analysis.\n  Reported peaks: 10 (Table tbl2)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "19945471-u5eLN3h4Nohc",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Recognition effects — Negative non-regulatedhits>misses>regulatedhits>misses",
+     "description": "Analysis 19945471-u5eLN3h4Nohc: Recognition effects — Negative non-regulatedhits>misses>regulatedhits>misses\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table tbl2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "19945471-jUgwmaa5MVtb",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Subsequent memory effects — Negative non-regulatedSME>regulatedSME",
+     "description": "Analysis 19945471-jUgwmaa5MVtb: Subsequent memory effects — Negative non-regulatedSME>regulatedSME\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table tbl2)",
+     "n_points": 8
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "19818382": "35162610b3bfa38e",
+  "19945471": "9bb8e7dd6fc79ce0"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0017.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "19818382": "1d01106de418fcb9",
+  "19945471": "b77957c45bdf506b"
+ }
+}

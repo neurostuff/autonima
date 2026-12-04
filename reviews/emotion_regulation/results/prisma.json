@@ -14,15 +14,15 @@
  },
  "fulltext_retrieval": {
   "sought": 655,
-  "not_gathered": 641,
-  "unavailable": 7,
-  "available": 7,
+  "available": 440,
+  "unavailable": 215,
   "by_source": {
-   "neurostore": 7
+   "neurostore": 440
   },
   "without_neurostore_record": {
-   "not_looked_up": 641,
-   "no_features": 7
+   "no_features": 204,
+   "features_for_other_version": 8,
+   "no_coordinates_from_configured_sources": 3
   }
  },
  "fulltext_screening": {
@@ -30,7 +30,7 @@
   "include": 3,
   "exclude": 4,
   "text_incomplete": 0,
-  "pending": 0,
+  "pending": 433,
   "decisions_with_ungrounded_evidence": 0,
   "decisions_with_inexact_evidence": 0,
   "excluded_no_eligible_analysis": 1
@@ -84,7 +84,7 @@
     "registered_at": "2026-12-04T19:45:35+00:00",
     "reason": null,
     "sha256": "20184bfc79628827",
-    "judgments": 1998
+    "judgments": 2431
    }
   ],
   "judgments_without_version": 0
@@ -96,5 +96,5 @@
   "git_commit": "36e0a1856bec",
   "python": "/home/user/autonima/reviews/.venv/bin/python"
  },
- "generated_at": "2026-12-04T20:06:21+00:00"
+ "generated_at": "2026-12-04T20:07:54+00:00"
 }

@@ -1,0 +1,218 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0122",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0122.out.jsonl",
+ "items": [
+  {
+   "pmid": "30554861",
+   "title": "Effects of intranasal oxytocin on distraction as emotion regulation strategy in patients with post-traumatic stress disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/30554861/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/30554861/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "30554861-gmTseo45aKne",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "group x sex interaction",
+     "description": "Analysis 30554861-gmTseo45aKne: group x sex interaction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction, with additional Bonferroni correction across seven ROIs; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; stimuli: International Affective Picture System (IAPS) neutral and negative pictures; Six-letter strings; Test letters; instructions: Passively attend during viewing conditions; remember the letter string during distraction and judge whether the test letter was part of it. Press a button after each picture in passive viewing conditions.\n  Participants: n = 71; patients; 36 female, 41 male; DSM-IV; Clinician-Administered PTSD Scale (CAPS); CAPS total scores: males 68.05 (15.62), females 67.56 (11.83). Comorbidity: MDD 4 males and 4 females; dysthymia 2 males and 1 female; panic disorder 1 male; specific phobia 1 male.; CAPS total scores: males 4.7 (4.79), females 4.45 (4.66).\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder; major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder (+4 more)\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: second-level repeated measures ANCOVA; First-level contrast images; terms: group; sex; drug; drug-order; task condition; six realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30554861-P9NiKE6HRbYk",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "male trauma-exposed controls > male PTSD patients during distraction",
+     "description": "Analysis 30554861-P9NiKE6HRbYk: male trauma-exposed controls > male PTSD patients during distraction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30554861-Dv3VahPoVZfC",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "main effect of drug: oxytocin > placebo during distraction > passive viewing of negative pictures",
+     "description": "Analysis 30554861-Dv3VahPoVZfC: main effect of drug: oxytocin > placebo during distraction > passive viewing of negative pictures\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30554861-De9aJ8zjX4r3",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "PPI with left thalamus seed: distraction > passive viewing of negative pictures, under placebo",
+     "description": "Analysis 30554861-De9aJ8zjX4r3: PPI with left thalamus seed: distraction > passive viewing of negative pictures, under placebo\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "30554861-ytXg5AyjsjDa",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "group x sex x drug interaction effect on left thalamus-amygdala functional connectivity during distraction",
+     "description": "Analysis 30554861-ytXg5AyjsjDa: group x sex x drug interaction effect on left thalamus-amygdala functional connectivity during distraction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30554861-iMc5U7aRRZ8F",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "oxytocin > placebo: left thalamus-amygdala functional connectivity during distraction",
+     "description": "Analysis 30554861-iMc5U7aRRZ8F: oxytocin > placebo: left thalamus-amygdala functional connectivity during distraction\n  Contrast: oxytocin; distract-negative > placebo; attend-negative [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left thalamus\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction, with additional Bonferroni correction across seven ROIs; p < 0.001; voxel-level\n  Regions: left thalamus (defined by same study analysis)\n  Task: Emotion Regulation Task; stimuli: International Affective Picture System (IAPS) neutral and negative pictures; Six-letter strings; Test letters; instructions: Passively attend during viewing conditions; remember the letter string during distraction and judge whether the test letter was part of it. Press a button after each picture in passive viewing conditions.\n  Participants: n = 53; patients; 36 female, 41 male; DSM-IV; Clinician-Administered PTSD Scale (CAPS); CAPS total scores: males 68.05 (15.62), females 67.56 (11.83). Comorbidity: MDD 4 males and 4 females; dysthymia 2 males and 1 female; panic disorder 1 male; specific phobia 1 male.; CAPS total scores: males 4.7 (4.79), females 4.45 (4.66).\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder; major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder (+4 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: second-level full-factorial model; psychophysiological interaction (PPI) analysis; terms: group; sex; drug-order; drug; task condition; left thalamus time course\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "30554861-MczTQM98SKdc",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "oxytocin < placebo: left thalamus-amygdala functional connectivity during distraction in female trauma-exposed controls",
+     "description": "Analysis 30554861-MczTQM98SKdc: oxytocin < placebo: left thalamus-amygdala functional connectivity during distraction in female trauma-exposed controls\n  Contrast: placebo; distract-negative > oxytocin; attend-negative [interaction, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left thalamus\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction, with additional Bonferroni correction across seven ROIs; p < 0.001; voxel-level\n  Regions: left thalamus (defined by same study analysis)\n  Task: Emotion Regulation Task; stimuli: International Affective Picture System (IAPS) neutral and negative pictures; Six-letter strings; Test letters; instructions: Passively attend during viewing conditions; remember the letter string during distraction and judge whether the test letter was part of it. Press a button after each picture in passive viewing conditions.\n  Participants: n = 18; patients; 20 female, 20 male; DSM-IV; Clinician-Administered PTSD Scale (CAPS); CAPS total scores: males 4.7 (4.79), females 4.45 (4.66).\n  Medical condition: Trauma-exposed without current PTSD\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure crossover; blinding double blind\n  Model: second-level full-factorial model; psychophysiological interaction (PPI) analysis; terms: group; sex; drug-order; drug; task condition; left thalamus time course\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30554861-YseuqZJoE2Be",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "group x sex x drug interaction",
+     "description": "Analysis 30554861-YseuqZJoE2Be: group x sex x drug interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30554861-V7zSLFgWgp5B",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "sex x drug interaction",
+     "description": "Analysis 30554861-V7zSLFgWgp5B: sex x drug interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30554861-X2KW5XuLjss2",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Attend negative > Attend neutral",
+     "description": "Analysis 30554861-X2KW5XuLjss2: Attend negative > Attend neutral\n  No features were extracted for this analysis.\n  Reported peaks: 18 (Table s1-table-004)",
+     "n_points": 18
+    },
+    {
+     "analysis_id": "30554861-ubKzYT4zDTmR",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Distract > Attend negative",
+     "description": "Analysis 30554861-ubKzYT4zDTmR: Distract > Attend negative\n  No features were extracted for this analysis.\n  Reported peaks: 17 (Table s1-table-004)",
+     "n_points": 17
+    },
+    {
+     "analysis_id": "30554861-i4Z5nQoojuXM",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Attend negative > Distract",
+     "description": "Analysis 30554861-i4Z5nQoojuXM: Attend negative > Distract\n  No features were extracted for this analysis.\n  Reported peaks: 13 (Table s1-table-004)",
+     "n_points": 13
+    }
+   ]
+  },
+  {
+   "pmid": "30564105",
+   "title": "Yoga Practitioners Uniquely Activate the Superior Parietal Lobule and Supramarginal Gyrus During Emotion Regulation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/30564105/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/30564105/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "30564105-kmcK338P8KsN",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "YP minus RA",
+     "description": "Analysis 30564105-kmcK338P8KsN: YP minus RA\n  Contrast: YP; EE > RA; EN [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 20; voxel-level\n  Task: Facial Emotion Recognition Task; design: block; stimuli: I am Sam (2001); The Champ (1979); Schindler’s List (1993); Two clips of people laughing; Six silent nature scenes; instructions: Focus on emotions during the pre-MRI sensitizing period; rate happiness, sadness and anger after each clip, with 0 indicating no emotional response and 8 a very strong emotional response.\n  Participants: n = 31; age mean 35.89; 32.58, sd 11.51; 9.13; 22 female, 9 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group, second-level, t-tests; Subject-wise, first-level general linear model; terms: Group; Condition\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t5)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "30564105-bEpGMdevTc8H",
+     "table_id": "t6",
+     "table_label": "t6",
+     "table_caption": "",
+     "name": "RA minus YP",
+     "description": "Analysis 30564105-bEpGMdevTc8H: RA minus YP\n  Contrast: RA; EE > YP; EN [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 20; voxel-level\n  Task: Facial Emotion Recognition Task; design: block; stimuli: I am Sam (2001); The Champ (1979); Schindler’s List (1993); Two clips of people laughing; Six silent nature scenes; instructions: Focus on emotions during the pre-MRI sensitizing period; rate happiness, sadness and anger after each clip, with 0 indicating no emotional response and 8 a very strong emotional response.\n  Participants: n = 31; age mean 35.89; 32.58, sd 11.51; 9.13; 22 female, 9 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group, second-level, t-tests; Subject-wise, first-level general linear model; terms: Group; Condition\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t6)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "30554861": "9375ebc9d21393e8",
+  "30564105": "b1cea3b785d95ea7"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0122.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "30554861": "8c189a5aa78744da",
+  "30564105": "ee84d0edfad366af"
+ }
+}

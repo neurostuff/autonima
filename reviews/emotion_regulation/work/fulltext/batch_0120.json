@@ -1,0 +1,164 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0120",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0120.out.jsonl",
+ "items": [
+  {
+   "pmid": "30455624",
+   "title": "Resting State Vagally-Mediated Heart Rate Variability Is Associated With Neural Activity During Explicit Emotion Regulation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/30455624/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/30455624/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "30455624-TTuNAPFK6bV4",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "main effect of ER direction",
+     "description": "Analysis 30455624-TTuNAPFK6bV4: main effect of ER direction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 pleasant and 36 unpleasant pictures from the International Affective Picture System (IAPS); 12 neutral reference pictures; Equal sign, arrow up, and arrow down instructions; Self-Assessment Manikin valence and arousal rating scales; Fixation cross; instructions: View all pictures attentively, keep eyes open, and do not move the head away...\n  Participants: n = 24; healthy participants; age mean 24.8; 25.3, sd 1.9; 3.2; 12 female, 12 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial model; general linear model; terms: Strategy; Valence; Direction; condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "30455624-HuvKRNJaSc8z",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Strategy x Direction x vmHRV interaction during regulating emotions evoked by unpleasant pictures",
+     "description": "Analysis 30455624-HuvKRNJaSc8z: Strategy x Direction x vmHRV interaction during regulating emotions evoked by unpleasant pictures\n  Contrast: omnibus, between-group\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: dorsomedial PFC (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 pleasant and 36 unpleasant pictures from the International Affective Picture System (IAPS); 12 neutral reference pictures; Equal sign, arrow up, and arrow down instructions; Self-Assessment Manikin valence and arousal rating scales; Fixation cross; instructions: View all pictures attentively, keep eyes open, and do not move the head away...\n  Participants: n = 24; healthy participants; age mean 24.8; 25.3, sd 1.9; 3.2; 12 female, 12 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: repeated measures analysis of variance; general linear model; terms: Strategy; Direction; vmHRV; condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30455624-jeF8YorSrZJE",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Prefrontal clusters showing more pronounced activity during regulation conditions (increasing and decreasing emotions) compared to maintain conditions.",
+     "description": "Analysis 30455624-jeF8YorSrZJE: Prefrontal clusters showing more pronounced activity during regulation conditions (increasing and decreasing emotions) compared to maintain conditions.\n  Contrast: increase; decrease > maintain [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 pleasant and 36 unpleasant pictures from the International Affective Picture System (IAPS); 12 neutral reference pictures; Equal sign, arrow up, and arrow down instructions; Self-Assessment Manikin valence and arousal rating scales; Fixation cross; instructions: View all pictures attentively, keep eyes open, and do not move the head away...\n  Participants: n = 24; healthy participants; age mean 24.8; 25.3, sd 1.9; 3.2; 12 female, 12 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial model; general linear model; terms: Strategy; Valence; Direction; condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t1)",
+     "n_points": 6
+    }
+   ]
+  },
+  {
+   "pmid": "30459667",
+   "title": "The Effect of Cognitive Reappraisal on Reactive Aggression: An fMRI Study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/30459667/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/30459667/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "30459667-VEGoVqbzWdi8",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Control Group > Reappraisal Group",
+     "description": "Analysis 30459667-VEGoVqbzWdi8: Control Group > Reappraisal Group\n  Contrast: Control Group (healthy participants) > Reappraisal Group (healthy participants) [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 20; voxel with cluster-extent threshold-level\n  Task: reward and value choice; design: event related; stimuli: Fixation cross; Opponent 1 or Opponent 2; White circle; Win/loss feedback; White noise punishment levels 1–8, ranging from 70 to 105 dB in 5-dB increments; instructions: Select a punishment level for the opponent, then press a button as quickly as possible when a white circle appears. Reappraisal participants were additionally instructed to...\n  Participants: healthy participants; age mean 20.0; 20.15, sd 0.75; 0.99; 19 female, 20 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: flexible factorial design; terms: instruction type\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "30459667-g54a2ikC5NnG",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Interaction: provocation × instruction group",
+     "description": "Analysis 30459667-g54a2ikC5NnG: Interaction: provocation × instruction group\n  Contrast: Control Group; provocative condition; Opponent 2 (healthy participants) > Reappraisal Group; non-provocative condition; Opponent 1 (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: non-stationarity (ns); p < 0.001; cluster-level\n  Task: reward and value choice; design: event related; stimuli: Fixation cross; Opponent 1 or Opponent 2; White circle; Win/loss feedback; White noise punishment levels 1–8, ranging from 70 to 105 dB in 5-dB increments; instructions: Select a punishment level for the opponent, then press a button as quickly as possible when a white circle appears. Reappraisal participants were additionally instructed to...\n  Participants: healthy participants; age mean 20.0; 20.15, sd 0.75; 0.99; 19 female, 20 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: flexible factorial design; terms: instruction type\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "30459667-mE8ZZ62fZg7Q",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Win > lose",
+     "description": "Analysis 30459667-mE8ZZ62fZg7Q: Win > lose\n  Contrast: win > lose [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: reward and value choice; design: event related; stimuli: Fixation cross; Opponent 1 or Opponent 2; White circle; Win/loss feedback; White noise punishment levels 1–8, ranging from 70 to 105 dB in 5-dB increments; instructions: Select a punishment level for the opponent, then press a button as quickly as possible when a white circle appears. Reappraisal participants were additionally instructed to...\n  Participants: healthy participants; age mean 20.0; 20.15, sd 0.75; 0.99; 19 female, 20 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: First-level General Linear Model for the outcome phase; terms: opponent; outcome; motion regressors\n  Coordinate space: MNI\n  Reported peaks: 11 (Table t2)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "30459667-cDTLTv8E9z2E",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Lose > win",
+     "description": "Analysis 30459667-cDTLTv8E9z2E: Lose > win\n  Contrast: lose > win [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: reward and value choice; design: event related; stimuli: Fixation cross; Opponent 1 or Opponent 2; White circle; Win/loss feedback; White noise punishment levels 1–8, ranging from 70 to 105 dB in 5-dB increments; instructions: Select a punishment level for the opponent, then press a button as quickly as possible when a white circle appears. Reappraisal participants were additionally instructed to...\n  Participants: healthy participants; age mean 20.0; 20.15, sd 0.75; 0.99; 19 female, 20 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: First-level General Linear Model for the outcome phase; terms: opponent; outcome; motion regressors\n  Coordinate space: MNI\n  Reported peaks: 10 (Table t2)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "30459667-ZmAAAnPDukZH",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Interaction: provocation × group",
+     "description": "Analysis 30459667-ZmAAAnPDukZH: Interaction: provocation × group\n  Contrast: Reappraisal Group; provocative condition; Opponent 2 (healthy participants) > Control Group; non-provocative condition; Opponent 1 (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: non-stationarity (ns); p < 0.001; cluster-level\n  Task: reward and value choice; design: event related; stimuli: Fixation cross; Opponent 1 or Opponent 2; White circle; Win/loss feedback; White noise punishment levels 1–8, ranging from 70 to 105 dB in 5-dB increments; instructions: Select a punishment level for the opponent, then press a button as quickly as possible when a white circle appears. Reappraisal participants were additionally instructed to...\n  Participants: healthy participants; age mean 20.0; 20.15, sd 0.75; 0.99; 19 female, 20 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: flexible factorial design; First-level General Linear Model for the outcome phase; terms: instruction type; provocative condition; opponent; outcome; motion regressors\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t3)",
+     "n_points": 3
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "30455624": "ff95732ccb6a342c",
+  "30459667": "13cbc5189e5b7409"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0120.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "30455624": "6270ac52e4950d81",
+  "30459667": "bf14285254f353a0"
+ }
+}

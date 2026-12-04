@@ -1,0 +1,137 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0153",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0153.out.jsonl",
+ "items": [
+  {
+   "pmid": "33258958",
+   "title": "Neural evidence for cognitive reappraisal as a strategy to alleviate the effects of math anxiety.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/33258958/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/33258958/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "33258958-dtBCYCRhN84j",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Math reappraisal vs math look trials",
+     "description": "Analysis 33258958-dtBCYCRhN84j: Math reappraisal vs math look trials\n  Contrast: math reappraise; analogy reappraise; reappraise negative; reappraise neutral > math look; analogy look; look negative; look neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FSL cluster correction; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Order-of-operations arithmetic equations; Incomplete analogies; Negative and neutral pictures for young adults; LOOK and REAPPRAISE instruction words; instructions: Judge whether the answer is correct or incorrect. In reappraise blocks, reinterpret stimuli to reduce negative emotion using rethinking or reframing. In look blocks, use one's normal str...\n  Participants: n = 74; age mean 17.49, sd 2.56, min 13.0, max 22.0; 45 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: fixed-effects models; mixed-effects models; terms: ER strategy; stimulus type; other responses during the task\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "33258958-3Ln3bMf4jewJ",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Analogy reappraisal vs analogy look trials",
+     "description": "Analysis 33258958-3Ln3bMf4jewJ: Analogy reappraisal vs analogy look trials\n  Contrast: analogy reappraise; math reappraise; reappraise negative; reappraise neutral > analogy look; math look; look negative; look neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FSL cluster correction; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Order-of-operations arithmetic equations; Incomplete analogies; Negative and neutral pictures for young adults; LOOK and REAPPRAISE instruction words; instructions: Judge whether the answer is correct or incorrect. In reappraise blocks, reinterpret stimuli to reduce negative emotion using rethinking or reframing. In look blocks, use one's normal str...\n  Participants: n = 74; age mean 17.49, sd 2.56, min 13.0, max 22.0; 45 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: fixed-effects models; mixed-effects models; terms: ER strategy; stimulus type; other responses during the task\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t1)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "33296052",
+   "title": "A dynamic causal model on self-regulation of aversive emotion.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/33296052/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/33296052/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "33296052-MUh6J6hZ2XaN",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Perception",
+     "description": "Analysis 33296052-MUh6J6hZ2XaN: Perception\n  No features were extracted for this analysis.\n  Reported peaks: 11 (Table tab2)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "33296052-r5juezZPzUJ8",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Inhibition",
+     "description": "Analysis 33296052-r5juezZPzUJ8: Inhibition\n  Contrast: post-test > pre-test [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 30; voxel-level\n  Task: emotion; design: block; stimuli: 15 aversive pictures and 15 neutral pictures from the International Affective Picture System (IAPS); White + sign against a black background during rest; snakes; spiders; attacks; bloody wounds (+2 more); instructions: View all the pictures carefully, without any instruction on taking actions to cope with the evoked emotion.\n  Participants: n = 19; healthy participants; age mean 25.0; 10 female, 0 male; Normal or corrected-to-normal vision; no reported history of neurological or psychiatric diseases.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: paired t-tests; general linear model; terms: session; stage\n  Coordinate space: MNI\n  Reported peaks: 11 (Table tab2)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "33296052-B5phwYBUJsTx",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Modulation",
+     "description": "Analysis 33296052-B5phwYBUJsTx: Modulation\n  Contrast: post-test > pre-test [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 30; voxel-level\n  Task: emotion; design: block; stimuli: 15 aversive pictures and 15 neutral pictures from the International Affective Picture System (IAPS); White + sign against a black background during rest; snakes; spiders; attacks; bloody wounds (+2 more); instructions: View all the pictures carefully, without any instruction on taking actions to cope with the evoked emotion.\n  Participants: n = 19; healthy participants; age mean 25.0; 10 female, 0 male; Normal or corrected-to-normal vision; no reported history of neurological or psychiatric diseases.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: paired t-tests; general linear model; terms: session; stage\n  Coordinate space: MNI\n  Reported peaks: 10 (Table tab2)",
+     "n_points": 10
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "33258958": "34363914b7336c08",
+  "33296052": "2e59193819364c4a"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0153.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "33258958": "77aa1f6e3a7f5569",
+  "33296052": "6d1eb5bffc87a76d"
+ }
+}

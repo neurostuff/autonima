@@ -1,0 +1,171 @@
+{
+ "pmid": "34894621",
+ "tables": [
+  {
+   "table_id": "tbl0001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "34894621-DHA6RGryHnkS",
+   "table_id": "tbl0001",
+   "table_label": "tbl0001",
+   "table_caption": "",
+   "name": "Emotion Regulation Task",
+   "description": "Analysis 34894621-DHA6RGryHnkS: Emotion Regulation Task\n  Contrast: Reappraisal > Look neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Picture System (IAPS) negative and neutral pictures; Look or Reappraise instruction forms; White fixation cross on black background; instructions: Reappraise negative pictures to reduce negative affect, or simply watch negative or neutral pictures; rate current negative feelings on a seven-point scale.\n  Participants: n = 104; patients; age mean 33.31, sd 0.54, min 32.25, max 34.25; 58 female, 0 male; SCID-5-CV German version; At-risk birth cohort; 28 participants had a current mental disorder. One participant reported COVID-19 infection.\n  Medical condition: comorbid: mental disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: random-effects analysis; general linear models; terms: emotion regulation condition; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl0001)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -36.0,
+      26.0,
+      -1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      26.0,
+      -1.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      2.0,
+      53.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      11.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.03
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "34894621-UPzKaFvgPaP3",
+   "table_id": "tbl0001",
+   "table_label": "tbl0001",
+   "table_caption": "",
+   "name": "Stop-Signal Task",
+   "description": "Analysis 34894621-UPzKaFvgPaP3: Stop-Signal Task\n  Contrast: successful inhibition; correct go-trials > unsuccessful inhibition [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Stop-Signal Task; design: event related; stimuli: Fixation cross; Left, right and upward arrows; instructions: React as quickly and accurately as possible to the arrow; inhibit the response when the upward stop-signal appears.\n  Participants: n = 104; patients; age mean 33.31, sd 0.54, min 32.25, max 34.25; 58 female, 0 male; SCID-5-CV German version; At-risk birth cohort; 28 participants had a current mental disorder. One participant reported COVID-19 infection.\n  Medical condition: comorbid: mental disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: Second-level random effects analyses; general linear models; terms: SST event type; six motion estimation parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl0001)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -48.0,
+      41.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      38.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      29.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      20.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.48
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "0b472952bbf2ba47",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/34894621.analyses.json",
+  "sha256": "dbae9ac39a75f9ef"
+ }
+}

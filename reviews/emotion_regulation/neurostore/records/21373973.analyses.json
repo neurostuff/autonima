@@ -1,0 +1,167 @@
+{
+ "neurostore": {
+  "base_study_id": "6A4V4pVkzPng",
+  "version_id": "3kYzJwGR9wUf",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:59:49.758102+00:00"
+ },
+ "analyses": [
+  {
+   "key": "4jU4MawmsmWk",
+   "name": "positive correlation with interindividual brooding scores: happy/no-go > sad/no-go",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      39.0,
+      35.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 21373973-4jU4MawmsmWk: positive correlation with interindividual brooding scores: happy/no-go > sad/no-go\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "EtYWRr76MNyY",
+   "name": "negative correlation with behavioral difference in accuracy in inhibiting-negative-inhibiting-positive information",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      42.0,
+      42.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 21373973-EtYWRr76MNyY: negative correlation with behavioral difference in accuracy in inhibiting-negative-inhibiting-positive information\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "ZP8XGBN2dJG5",
+   "name": "correct no-go > null event",
+   "description": null,
+   "table_id": "table-3",
+   "points": [
+    {
+     "coordinates": [
+      42.0,
+      -60.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.58,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      39.0,
+      18.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.29,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -35.0,
+      14.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.26,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      21.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.2,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -11.0,
+      -18.0,
+      11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.3,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      14.0,
+      11.0,
+      67.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.8,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      60.0,
+      -42.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.48,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -14.0,
+      4.0,
+      7.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.29,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21373973-ZP8XGBN2dJG5: correct no-go > null event\n  Contrast: correct no-go; happy/no-go; sad/no-go > null event; null events [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE\n  Task: Go/No-Go Task; design: event related; stimuli: 45 faces (25 female and 20 male actors) from the Karolinska Directed Emotional Faces data set (KDEF), each shown with happy and sad expressions, matched on arousal; Blank screens; instructions: Look continuously at the center of the screen and press a button with the right thumb as quickly and accurately as possible for the facial expression that appe...\n  Participants: n = 34; healthy participants; age mean 21.56, sd 2.35; 25 female, 9 male; BDI-II mean 5.53, SD 3.95; range 0\u201314.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analysis; general linear model; terms: go blocks; no-go events; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 8 (Table table-3)"
+  }
+ ]
+}

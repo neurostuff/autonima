@@ -1,0 +1,990 @@
+{
+ "pmid": "23144849",
+ "tables": [
+  {
+   "table_id": "pone-0048107-t002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  },
+  {
+   "table_id": "pone-0048107-t003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 10,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 10
+  },
+  {
+   "table_id": "s1-table-001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  },
+  {
+   "table_id": "s2-table-001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "s3-table-001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 14,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 14
+  },
+  {
+   "table_id": "s4-table-001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "23144849-9quRjcuLRcu5",
+   "table_id": "pone-0048107-t002",
+   "table_label": "pone-0048107-t002",
+   "table_caption": "",
+   "name": "Main effect of Instruction:Reappraise (negative + neutral) > Attend (negative + neutral)",
+   "description": "Analysis 23144849-9quRjcuLRcu5: Main effect of Instruction:Reappraise (negative + neutral) > Attend (negative + neutral)\n  Contrast: Reappraise; Reappraise negative; Reappraise neutral > Attend; Attend negative; Attend neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Regions: DLPFC; lateral OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: Forty negative and 40 neutral pictures selected based on normative ratings from the International Affective Picture System (IAPS); instructions: Attend: passively view the picture without trying to manipulate ongoing responses. Reappraise: relate to the picture in non-emotional terms by reinterpreting the content of the picture so that it no...\n  Participants: n = 58; healthy participants; age mean 24.02, sd 2.26; 0 female, 26 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (Instruction) × 2 (Valence) within-subject ANOVA; general linear model; terms: Instruction; Valence; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table pone-0048107-t002)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      39.0,
+      24.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      48.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.5
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23144849-yxZwXVQSuUEW",
+   "table_id": "pone-0048107-t002",
+   "table_label": "pone-0048107-t002",
+   "table_caption": "",
+   "name": "Instruction × Stimulus valence interaction:Reappraise (negative - neutral) > Attend (negative - neutral)",
+   "description": "Analysis 23144849-yxZwXVQSuUEW: Instruction × Stimulus valence interaction:Reappraise (negative - neutral) > Attend (negative - neutral)\n  Contrast: Reappraise; Reappraise negative; Reappraise neutral; negative; Attend negative > Attend; Attend negative; Attend neutral; neutral; Reappraise neutral [interaction, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Regions: DLPFC; lateral OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: Forty negative and 40 neutral pictures selected based on normative ratings from the International Affective Picture System (IAPS); instructions: Attend: passively view the picture without trying to manipulate ongoing responses. Reappraise: relate to the picture in non-emotional terms by reinterpreting the content of the picture so that it no...\n  Participants: n = 58; healthy participants; age mean 24.02, sd 2.26; 0 female, 26 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (Instruction) × 2 (Valence) within-subject ANOVA; general linear model; terms: Instruction; Valence; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table pone-0048107-t002)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      50.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      60.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      21.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      24.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.76
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23144849-2kchdaBpsFS2",
+   "table_id": "pone-0048107-t003",
+   "table_label": "pone-0048107-t003",
+   "table_caption": "",
+   "name": "Reappraise negative > Attend negative",
+   "description": "Analysis 23144849-2kchdaBpsFS2: Reappraise negative > Attend negative\n  Contrast: Reappraise; Reappraise negative; Reappraise neutral > Attend; Attend negative; Attend neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Regions: DLPFC; lateral OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: Forty negative and 40 neutral pictures selected based on normative ratings from the International Affective Picture System (IAPS); instructions: Attend: passively view the picture without trying to manipulate ongoing responses. Reappraise: relate to the picture in non-emotional terms by reinterpreting the content of the picture so that it no...\n  Participants: n = 58; healthy participants; age mean 24.02, sd 2.26; 0 female, 26 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (Instruction) × 2 (Valence) within-subject ANOVA; general linear model; terms: Instruction; Valence; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table pone-0048107-t003)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      24.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      54.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      54.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.72
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23144849-XkpXTfEN7S6k",
+   "table_id": "pone-0048107-t003",
+   "table_label": "pone-0048107-t003",
+   "table_caption": "",
+   "name": "Reappraise neutral > Attend neutral",
+   "description": "Analysis 23144849-XkpXTfEN7S6k: Reappraise neutral > Attend neutral\n  Contrast: Reappraise; Reappraise negative; Reappraise neutral > Attend; Attend negative; Attend neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Regions: DLPFC; lateral OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: Forty negative and 40 neutral pictures selected based on normative ratings from the International Affective Picture System (IAPS); instructions: Attend: passively view the picture without trying to manipulate ongoing responses. Reappraise: relate to the picture in non-emotional terms by reinterpreting the content of the picture so that it no...\n  Participants: n = 58; healthy participants; age mean 24.02, sd 2.26; 0 female, 26 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (Instruction) × 2 (Valence) within-subject ANOVA; general linear model; terms: Instruction; Valence; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table pone-0048107-t003)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      26.0,
+      46.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.68
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23144849-DLGEcWeHppfL",
+   "table_id": "pone-0048107-t003",
+   "table_label": "pone-0048107-t003",
+   "table_caption": "",
+   "name": "Conjunction analysis:Reappraise negative > Attend negative and Reappraise neutral > Attend neutral",
+   "description": "Analysis 23144849-DLGEcWeHppfL: Conjunction analysis:Reappraise negative > Attend negative and Reappraise neutral > Attend neutral\n  Contrast: Reappraise; Reappraise negative; Reappraise neutral > Attend; Attend negative; Attend neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Regions: DLPFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: Forty negative and 40 neutral pictures selected based on normative ratings from the International Affective Picture System (IAPS); instructions: Attend: passively view the picture without trying to manipulate ongoing responses. Reappraise: relate to the picture in non-emotional terms by reinterpreting the content of the picture so that it no...\n  Participants: n = 58; healthy participants; age mean 24.02, sd 2.26; 0 female, 26 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (Instruction) × 2 (Valence) within-subject ANOVA; general linear model; terms: Instruction; Valence; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table pone-0048107-t003)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      27.0,
+      49.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.21
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23144849-WQNbyLRar3uG",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "negative > neutral pictures",
+   "description": "Analysis 23144849-WQNbyLRar3uG: negative > neutral pictures\n  Contrast: negative; Reappraise negative; Attend negative > neutral; Reappraise neutral; Attend neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Regions: right and left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: Forty negative and 40 neutral pictures selected based on normative ratings from the International Affective Picture System (IAPS); instructions: Attend: passively view the picture without trying to manipulate ongoing responses. Reappraise: relate to the picture in non-emotional terms by reinterpreting the content of the picture so that it no...\n  Participants: n = 58; healthy participants; age mean 24.02, sd 2.26; 0 female, 26 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (Instruction) × 2 (Valence) within-subject ANOVA; general linear model; terms: Instruction; Valence; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      20.0,
+      -2.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 12.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      -3.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.1
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23144849-c4TUjB2L6tP4",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Attend negative > Attend neutral",
+   "description": "Analysis 23144849-c4TUjB2L6tP4: Attend negative > Attend neutral\n  Contrast: negative; Reappraise negative; Attend negative > neutral; Reappraise neutral; Attend neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Regions: right and left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: Forty negative and 40 neutral pictures selected based on normative ratings from the International Affective Picture System (IAPS); instructions: Attend: passively view the picture without trying to manipulate ongoing responses. Reappraise: relate to the picture in non-emotional terms by reinterpreting the content of the picture so that it no...\n  Participants: n = 58; healthy participants; age mean 24.02, sd 2.26; 0 female, 26 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (Instruction) × 2 (Valence) within-subject ANOVA; general linear model; terms: Instruction; Valence; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      21.0,
+      0.0,
+      -19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -20.0,
+      1.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.8
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23144849-Yt88YRELNMUW",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Attend negative > Reappraise negative",
+   "description": "Analysis 23144849-Yt88YRELNMUW: Attend negative > Reappraise negative\n  Contrast: Attend; Attend negative; Attend neutral > Reappraise; Reappraise negative; Reappraise neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Regions: right and left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: Forty negative and 40 neutral pictures selected based on normative ratings from the International Affective Picture System (IAPS); instructions: Attend: passively view the picture without trying to manipulate ongoing responses. Reappraise: relate to the picture in non-emotional terms by reinterpreting the content of the picture so that it no...\n  Participants: n = 58; healthy participants; age mean 24.02, sd 2.26; 0 female, 26 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (Instruction) × 2 (Valence) within-subject ANOVA; general linear model; terms: Instruction; Valence; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      20.0,
+      -2.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -2.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.25
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23144849-VjNJmZtQjWxY",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "main effect of instruction across stimulus valence in Reappraise (negative + neutral) > Attend (negative + neutral)",
+   "description": "Analysis 23144849-VjNJmZtQjWxY: main effect of instruction across stimulus valence in Reappraise (negative + neutral) > Attend (negative + neutral)\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      26.0,
+      46.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      46.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23144849-JmFL8HtE592F",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Reappraise neutral > Attend neutral",
+   "description": "Analysis 23144849-JmFL8HtE592F: Reappraise neutral > Attend neutral\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      33.0,
+      43.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      25.0,
+      36.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23144849-VixsuTVcbQJz",
+   "table_id": "s1-table-001",
+   "table_label": "s1-table-001",
+   "table_caption": "",
+   "name": "Activations by Reappraise (negative + neutral) > Attend (negative + neutral)",
+   "description": "Analysis 23144849-VixsuTVcbQJz: Activations by Reappraise (negative + neutral) > Attend (negative + neutral)\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-001)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      57.0,
+      -41.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -47.0,
+      53.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -58.0,
+      -51.0,
+      45.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.08
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -64.0,
+      -51.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      34.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      27.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.92
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      51.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      13.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.24
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23144849-qWPySP4CaFSH",
+   "table_id": "s2-table-001",
+   "table_label": "s2-table-001",
+   "table_caption": "",
+   "name": "Activation by Reappraise (negative -neutral) > Attend (negative-neutral)",
+   "description": "Analysis 23144849-qWPySP4CaFSH: Activation by Reappraise (negative -neutral) > Attend (negative-neutral)\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s2-table-001)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      50.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      60.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      21.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -54.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      -62.0,
+      45.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.11
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23144849-akjsJGfJ3F4R",
+   "table_id": "s3-table-001",
+   "table_label": "s3-table-001",
+   "table_caption": "",
+   "name": "Activations by Reappraise negative > Attend negative",
+   "description": "Analysis 23144849-akjsJGfJ3F4R: Activations by Reappraise negative > Attend negative\n  No features were extracted for this analysis.\n  Reported peaks: 11 (Table s3-table-001)",
+   "n_points": 11,
+   "points": [
+    {
+     "xyz": [
+      56.0,
+      -47.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      -44.0,
+      41.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -50.0,
+      45.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -63.0,
+      41.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -64.0,
+      -53.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      24.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      55.0,
+      23.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      30.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      54.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      21.0,
+      59.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      45.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.32
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23144849-kLgkV9LvhRGH",
+   "table_id": "s3-table-001",
+   "table_label": "s3-table-001",
+   "table_caption": "",
+   "name": "Activations by Reappraise neutral > Attend neutral",
+   "description": "Analysis 23144849-kLgkV9LvhRGH: Activations by Reappraise neutral > Attend neutral\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s3-table-001)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      62.0,
+      -38.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      46.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      16.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.68
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23144849-MeKJBuSxndfU",
+   "table_id": "s4-table-001",
+   "table_label": "s4-table-001",
+   "table_caption": "",
+   "name": "Table S4",
+   "description": "Analysis 23144849-MeKJBuSxndfU: Table S4\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s4-table-001)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      60.0,
+      -39.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      26.0,
+      49.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.33
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "feba2fd0418a4fc0",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/23144849.analyses.json",
+  "sha256": "848a4f36c6bf215d"
+ }
+}

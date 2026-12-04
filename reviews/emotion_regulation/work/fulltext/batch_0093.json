@@ -1,0 +1,227 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0093",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0093.out.jsonl",
+ "items": [
+  {
+   "pmid": "27510495",
+   "title": "Intrinsic functional connectivity underlying successful emotion regulation of angry faces.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/27510495/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/27510495/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "27510495-WgjY7PvbVbQG",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "Observe-angry > Increase + Decrease (yellow - red)",
+     "description": "Analysis 27510495-WgjY7PvbVbQG: Observe-angry > Increase + Decrease (yellow - red)\n  Contrast: Observe-angry > Increase; Decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.01; cluster extent 178; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 140 images from the FACES set: 60 angry male, 60 angry female, 10 neutral male and 10 neutral female facial expressions (Ebner et al., 2010); instructions: Observe without regulating emotions; Increase by imagining the person is angry with you for something you did wrong; Decrease by imagining the person is unknown and had a bad day. Rate feelings a...\n  Participants: n = 60; healthy participants; age mean 30.48, sd 11.1, min 18.0, max 57.0; 30 female, 30 male; German version of the structural clinical interview; All participants reported no history of neurological or psychiatric disorders based on the German version of the structural clinical interview.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level, random effects group analyses; first-level fixed effects model; terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 33 (Table table-1)",
+     "n_points": 33
+    },
+    {
+     "analysis_id": "27510495-ADaWHxac47wz",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "Increase + Decrease > Observe-angry (green - blue)",
+     "description": "Analysis 27510495-ADaWHxac47wz: Increase + Decrease > Observe-angry (green - blue)\n  Contrast: Increase; Decrease > Observe-angry [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE using AlphaSim; p < 0.01; cluster extent 178; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: 140 images from the FACES set: 60 angry male, 60 angry female, 10 neutral male and 10 neutral female facial expressions (Ebner et al., 2010); instructions: Observe without regulating emotions; Increase by imagining the person is angry with you for something you did wrong; Decrease by imagining the person is unknown and had a bad day. Rate feelings a...\n  Participants: n = 60; healthy participants; age mean 30.48, sd 11.1, min 18.0, max 57.0; 30 female, 30 male; German version of the structural clinical interview; All participants reported no history of neurological or psychiatric disorders based on the German version of the structural clinical interview.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level, random effects group analyses; first-level fixed effects model; terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 2 (Table table-1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "27510495-f46iyyWhma3Y",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Right amygdala seed: positive correlation with Decrease success",
+     "description": "Analysis 27510495-f46iyyWhma3Y: Right amygdala seed: positive correlation with Decrease success\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table table-2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "27510495-UJPXdiDSK5YQ",
+     "table_id": "table-3",
+     "table_label": "table-3",
+     "table_caption": "",
+     "name": "Decrease > Observe-angry correlated with Decrease success",
+     "description": "Analysis 27510495-UJPXdiDSK5YQ: Decrease > Observe-angry correlated with Decrease success\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table table-3)",
+     "n_points": 9
+    }
+   ]
+  },
+  {
+   "pmid": "27626229",
+   "title": "Finding Positive Meaning in Negative Experiences Engages Ventral Striatal and Ventromedial Prefrontal Regions Associated with Reward Valuation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/27626229/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/27626229/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "27626229-rkonJsPL84wW",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive reappraisal > natural response",
+     "description": "Analysis 27626229-rkonJsPL84wW: positive reappraisal > natural response\n  Contrast: positive reappraisal > natural response (within the positive reappraisal block); natural response (within positive reappraisal block) [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo simulation; whole-brain FWE correction; p < 0.005; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: 60 images; aversive mean valence 2.49 and arousal 5.71; neutral mean valence 5.41 and arousal 3.54; instructions: Positive reappraisal: focus on potential positive aspects or outcomes; minimizing reappraisal: focus on potential neutral aspects or outcomes; natural response: view and think about images...\n  Participants: n = 20; healthy participants; age mean 24.6, sd 4.5; 12 female, 8 male; CES-D score below 16; no MRI contraindications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Second-level (group) random-effects analyses; First-level (individual) general linear model; terms: experimental condition; positive reappraisal valence regressor; natural response valence regressor within positive reappraisal block; minimizing reappraisal valence regressor; natural response valence regressor within minimizing reappraisal block; motion parameters (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 11",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "27626229-VwPoGZ3EGraW",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "minimizing reappraisal > natural response",
+     "description": "Analysis 27626229-VwPoGZ3EGraW: minimizing reappraisal > natural response\n  Contrast: minimizing reappraisal > natural response (within minimizing reappraisal block) [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo simulation; whole-brain FWE correction; p < 0.005; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System: 60 images; aversive mean valence 2.49 and arousal 5.71; neutral mean valence 5.41 and arousal 3.54; instructions: Positive reappraisal: focus on potential positive aspects or outcomes; minimizing reappraisal: focus on potential neutral aspects or outcomes; natural response: view and think about images...\n  Participants: n = 20; healthy participants; age mean 24.6, sd 4.5; 12 female, 8 male; CES-D score below 16; no MRI contraindications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Second-level (group) random-effects analyses; First-level (individual) general linear model; terms: experimental condition; positive reappraisal valence regressor; natural response valence regressor within positive reappraisal block; minimizing reappraisal valence regressor; natural response valence regressor within minimizing reappraisal block; motion parameters (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 5",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "27626229-5q6e2pg38wXi",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "conjunction of positive reappraisal > natural response and minimizing reappraisal > natural response",
+     "description": "Analysis 27626229-5q6e2pg38wXi: conjunction of positive reappraisal > natural response and minimizing reappraisal > natural response\n  No features were extracted for this analysis.\n  Reported peaks: 7",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "27626229-n9oK5QCWFT7F",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive parametric tracking of affective valence during positive reappraisal",
+     "description": "Analysis 27626229-n9oK5QCWFT7F: positive parametric tracking of affective valence during positive reappraisal\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "27626229-DqejUPWQZGHb",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive reappraisal > minimizing reappraisal and natural response conditions",
+     "description": "Analysis 27626229-DqejUPWQZGHb: positive reappraisal > minimizing reappraisal and natural response conditions\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "27626229-U9ZZ9PvVWD85",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive reappraisal − intermixed natural response > minimizing reappraisal − intermixed natural response",
+     "description": "Analysis 27626229-U9ZZ9PvVWD85: positive reappraisal − intermixed natural response > minimizing reappraisal − intermixed natural response\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "27626229-oZr4mXUzvozY",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "PPI with vmPFC seed: positive reappraisal > minimizing reappraisal and natural response",
+     "description": "Analysis 27626229-oZr4mXUzvozY: PPI with vmPFC seed: positive reappraisal > minimizing reappraisal and natural response\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27626229-BfHVwYNPuA3d",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with positive reappraisal success score: vmPFC connectivity with bilateral amygdala",
+     "description": "Analysis 27626229-BfHVwYNPuA3d: positive correlation with positive reappraisal success score: vmPFC connectivity with bilateral amygdala\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "27626229-7c4FMY9hch9E",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with positive reappraisal success score: vmPFC connectivity with bilateral nucleus accumbens",
+     "description": "Analysis 27626229-7c4FMY9hch9E: positive correlation with positive reappraisal success score: vmPFC connectivity with bilateral nucleus accumbens\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "27626229-TktbDEiwR567",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with positive reappraisal success score: vmPFC connectivity with dmPFC",
+     "description": "Analysis 27626229-TktbDEiwR567: positive correlation with positive reappraisal success score: vmPFC connectivity with dmPFC\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27626229-2He2KptEJPKm",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with positive reappraisal success score: vmPFC connectivity with left dlPFC",
+     "description": "Analysis 27626229-2He2KptEJPKm: positive correlation with positive reappraisal success score: vmPFC connectivity with left dlPFC\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "27510495": "edbf1f2d83a21641",
+  "27626229": "c87c3a0a4cfc36eb"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0093.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "27510495": "f63cb909c9e5bac2",
+  "27626229": "495409c68dba908f"
+ }
+}

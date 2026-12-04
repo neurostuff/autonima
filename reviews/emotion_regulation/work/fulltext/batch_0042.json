@@ -1,0 +1,164 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0042",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0042.out.jsonl",
+ "items": [
+  {
+   "pmid": "22928000",
+   "title": "The role of dorsal anterior cingulate cortex in the regulation of craving by reappraisal in smokers.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/22928000/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/22928000/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "22928000-Kjo69khFtFaJ",
+     "table_id": "pone-0043598-t001",
+     "table_label": "pone-0043598-t001",
+     "table_caption": "",
+     "name": "Regulate CS+ versus Attend CS+ Trials",
+     "description": "Analysis 22928000-Kjo69khFtFaJ: Regulate CS+ versus Attend CS+ Trials\n  Contrast: Regulate CS+ > Attend CS+ [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Appetitive (Reward) Pavlovian Conditioning; design: event related; stimuli: Blue and yellow squares; Single-word Attend and Regulate instructions; Picture of a packet of cigarettes; Fixation point; instructions: Attend: think of feelings and react normally. Regulate: conjure a soothing image from nature prompted by the square's color. CS+ always indicated the possibility of winning a pack of cigar...\n  Participants: n = 16; patients; age mean 41.3, sd 5.2, min 27.0, max 46.0; 0 female, 16 male; DSM-IV; Structure Clinical Interview for the Diagnostic and Statistical Manual Disorders (SCID for DSM-IV); FTND 7.12±1.8 (5 to 10), indicating heavy nicotine dependence; BDI 2.2±1.8 (0 to 8); HAM-A 1.2±1.8 (0 to 4). Breath CO at screening 25.9±4.6 ppm (16 to 38), and 5.6±3.3 ppm (3 to 9) after overnight abstinence.\n  Medical condition: primary: nicotine dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: random effects model; FSL’s Improved Linear Model with local autocorrelation correction; terms: condition; Motion correction parameters\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table pone-0043598-t001)",
+     "n_points": 6
+    }
+   ]
+  },
+  {
+   "pmid": "22956675",
+   "title": "'Put on your poker face': neural systems supporting the anticipation for expressive suppression and cognitive reappraisal.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/22956675/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/22956675/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "22956675-Xct6QCJfnQqH",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "Target Suppression>Target Appraise",
+     "description": "Analysis 22956675-Xct6QCJfnQqH: Target Suppression>Target Appraise\n  Contrast: Target Suppression > Target Appraise [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 63 negative IAPS pictures with mean arousal values >6 and mean valence ratings <4; Cue words: suppress, reappraise, appraisal; Fixation cross; RELAX word; instructions: Suppress outward emotional expression, reinterpret the situation to reduce negative feelings, or simply appraise the picture. Prepare for the instructed strategy during the c...\n  Participants: n = 42; healthy participants; age mean 21.26, sd 2.29, min 18.0, max 31.0; 42 female, 0 male; Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition, Text Revision; Mini-International Neuropsychiatric Interview; Normal or corrected-normal vision; eligible for fMRI research.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analysis; general linear model; terms: condition; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table table-1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "22956675-5zvNdgZNcrMy",
+     "table_id": "table-1",
+     "table_label": "table-1",
+     "table_caption": "",
+     "name": "Target Reappraisal>Target Appraise",
+     "description": "Analysis 22956675-5zvNdgZNcrMy: Target Reappraisal>Target Appraise\n  Contrast: Target Reappraisal > Target Appraise [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 63 negative IAPS pictures with mean arousal values >6 and mean valence ratings <4; Cue words: suppress, reappraise, appraisal; Fixation cross; RELAX word; instructions: Suppress outward emotional expression, reinterpret the situation to reduce negative feelings, or simply appraise the picture. Prepare for the instructed strategy during the c...\n  Participants: n = 42; healthy participants; age mean 21.26, sd 2.29, min 18.0, max 31.0; 42 female, 0 male; Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition, Text Revision; Mini-International Neuropsychiatric Interview; Normal or corrected-normal vision; eligible for fMRI research.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analysis; general linear model; terms: condition; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 7 (Table table-1)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "22956675-U3uxovTTUd8W",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Target Suppression > Target Reappraisal",
+     "description": "Analysis 22956675-U3uxovTTUd8W: Target Suppression > Target Reappraisal\n  Contrast: Target Suppression > Target Reappraisal [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 63 negative IAPS pictures with mean arousal values >6 and mean valence ratings <4; Cue words: suppress, reappraise, appraisal; Fixation cross; RELAX word; instructions: Suppress outward emotional expression, reinterpret the situation to reduce negative feelings, or simply appraise the picture. Prepare for the instructed strategy during the c...\n  Participants: n = 42; healthy participants; age mean 21.26, sd 2.29, min 18.0, max 31.0; 42 female, 0 male; Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition, Text Revision; Mini-International Neuropsychiatric Interview; Normal or corrected-normal vision; eligible for fMRI research.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analysis; general linear model; terms: condition; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table table-2)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "22956675-xHgoQ8Xo2bb2",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Target Reappraisal > Target Suppression",
+     "description": "Analysis 22956675-xHgoQ8Xo2bb2: Target Reappraisal > Target Suppression\n  Contrast: Target Reappraisal > Target Suppression [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 63 negative IAPS pictures with mean arousal values >6 and mean valence ratings <4; Cue words: suppress, reappraise, appraisal; Fixation cross; RELAX word; instructions: Suppress outward emotional expression, reinterpret the situation to reduce negative feelings, or simply appraise the picture. Prepare for the instructed strategy during the c...\n  Participants: n = 42; healthy participants; age mean 21.26, sd 2.29, min 18.0, max 31.0; 42 female, 0 male; Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition, Text Revision; Mini-International Neuropsychiatric Interview; Normal or corrected-normal vision; eligible for fMRI research.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analysis; general linear model; terms: condition; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table table-2)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "22956675-rnZsrbeMaz6r",
+     "table_id": "table-3",
+     "table_label": "table-3",
+     "table_caption": "",
+     "name": "Cue Suppression>Cue Appraisal",
+     "description": "Analysis 22956675-rnZsrbeMaz6r: Cue Suppression>Cue Appraisal\n  Contrast: Cue Suppression > Cue Appraisal; Cue Appraise [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 63 negative IAPS pictures with mean arousal values >6 and mean valence ratings <4; Cue words: suppress, reappraise, appraisal; Fixation cross; RELAX word; instructions: Suppress outward emotional expression, reinterpret the situation to reduce negative feelings, or simply appraise the picture. Prepare for the instructed strategy during the c...\n  Participants: n = 42; healthy participants; age mean 21.26, sd 2.29, min 18.0, max 31.0; 42 female, 0 male; Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition, Text Revision; Mini-International Neuropsychiatric Interview; Normal or corrected-normal vision; eligible for fMRI research.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analysis; general linear model; terms: condition; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table table-3)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "22956675-fYKNZxjZVBF5",
+     "table_id": "table-3",
+     "table_label": "table-3",
+     "table_caption": "",
+     "name": "Cue Reappraisal>Cue Appraisal",
+     "description": "Analysis 22956675-fYKNZxjZVBF5: Cue Reappraisal>Cue Appraisal\n  Contrast: Cue Reappraisal > Cue Appraisal; Cue Appraise [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 63 negative IAPS pictures with mean arousal values >6 and mean valence ratings <4; Cue words: suppress, reappraise, appraisal; Fixation cross; RELAX word; instructions: Suppress outward emotional expression, reinterpret the situation to reduce negative feelings, or simply appraise the picture. Prepare for the instructed strategy during the c...\n  Participants: n = 42; healthy participants; age mean 21.26, sd 2.29, min 18.0, max 31.0; 42 female, 0 male; Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition, Text Revision; Mini-International Neuropsychiatric Interview; Normal or corrected-normal vision; eligible for fMRI research.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analysis; general linear model; terms: condition; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table table-3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "22956675-oWzQRLKbwvZQ",
+     "table_id": "table-4",
+     "table_label": "table-4",
+     "table_caption": "",
+     "name": "Cue Suppression>Cue Reappraisal",
+     "description": "Analysis 22956675-oWzQRLKbwvZQ: Cue Suppression>Cue Reappraisal\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table table-4)",
+     "n_points": 4
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "22928000": "41f5dc761bc998d1",
+  "22956675": "ef93eb18016dc27c"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0042.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "22928000": "92942cdf050169f9",
+  "22956675": "9632a432f0c2998a"
+ }
+}

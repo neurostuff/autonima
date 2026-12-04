@@ -1,0 +1,212 @@
+{
+ "pmid": "32521570",
+ "tables": [
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 7,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 7
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "32521570-HUqXCqUyt4FP",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Decrease-Fear minus Look-Fear",
+   "description": "Analysis 32521570-HUqXCqUyt4FP: Decrease-Fear minus Look-Fear\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; cluster-level\n  Regions: vmPFC/mOFC; vlPFC; dlPFC; dmPFC; dACC (defined by atlas)\n  Task: emotion; design: event related; stimuli: NimStim Series fearful, happy and neutral facial expressions; Look and Decrease prompts; Fixation cross; instructions: Look: experience whatever emotion is felt. Decrease: decrease the emotions felt, without instructions on a specific strategy.\n  Participants: n = 103; patients and healthy participants; age mean 34.7; 29.6; 35.8, sd 13.4; 13.2, min 16.0, max 58.0; 55 female, 0 male; DSM-IV-TR; Structured Clinical Interview for DSM-IV-TR Axis I disorders (SCID-IV); Schedule for Affective Disorders and Schizophrenia for School-Age Children (K-SADS); Family History Screen for Epidemiological Studies; BD I/II: 18/6; rapid cycling: 4; lifetime psychosis: 7....\n  Medical condition: primary: bipolar disorder; Bipolar Disorder; alcohol dependence; Substance Dependence; alcohol abuse; Alcohol Abuse (+19 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Analysis of covariance (ANCOVA); General Linear Model (GLM); terms: group; age; face presentation condition; prompt phase; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t2)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      6.0,
+      35.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      5.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 11.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      47.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 10.8
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32521570-yJnZ4HimL4CD",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Regions of Differences from Whole-Brain Analyses in Participants with Bipolar Disorder Relative to Healthy Volunteers During Regulation of Responses to Fearful Faces",
+   "description": "Analysis 32521570-yJnZ4HimL4CD: Regions of Differences from Whole-Brain Analyses in Participants with Bipolar Disorder Relative to Healthy Volunteers During Regulation of Responses to Fearful Faces\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table t3)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      36.0,
+      -19.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 16.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -28.0,
+      19.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 19.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -67.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 20.4
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -70.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 11.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -82.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 13.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -79.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 13.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -61.0,
+      -29.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 15.8
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "c4cd80cfea82f6af",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/32521570.analyses.json",
+  "sha256": "2889eaaf690c0134"
+ }
+}

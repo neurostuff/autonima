@@ -1,0 +1,418 @@
+{
+ "neurostore": {
+  "base_study_id": "PDdP3Dza48WX",
+  "version_id": "XF9h7HeTCAay",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:33:01.209925+00:00"
+ },
+ "analyses": [
+  {
+   "key": "2npCLZYJr4KX",
+   "name": "Reappraisal > acceptance",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      -4.0,
+      -52.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.35,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37221088-2npCLZYJr4KX: Reappraisal > acceptance\n  Contrast: reappraisal > acceptance [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; general linear model; terms: condition; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t1)"
+  },
+  {
+   "key": "zT3UFVQNThLV",
+   "name": "Reappraisal > control",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -6.0,
+      26.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.13,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      -34.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.71,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      -16.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.44,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      38.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.69,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37221088-zT3UFVQNThLV: Reappraisal > control\n  Contrast: control > reappraisal [contrast, within-group]\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; ROI-to-voxel analyses; terms: condition; realignment and scrubbing parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t2)"
+  },
+  {
+   "key": "ounPCvRkisFS",
+   "name": "Acceptance > control",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -18.0,
+      -16.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.7,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      16.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.33,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37221088-ounPCvRkisFS: Acceptance > control\n  Contrast: acceptance > control [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; ROI-to-voxel analyses; terms: condition; realignment and scrubbing parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t2)"
+  },
+  {
+   "key": "ZxhrRYVSCjUi",
+   "name": "Reappraisal > acceptance",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      26.0,
+      -86.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.3,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      -20.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.46,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      10.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.11,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      46.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.31,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37221088-ZxhrRYVSCjUi: Reappraisal > acceptance\n  Contrast: acceptance > reappraisal [contrast, within-group]\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Regions: left amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; ROI-to-voxel analyses; terms: condition; realignment and scrubbing parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t2)"
+  },
+  {
+   "key": "NqtTZgDzzPQh",
+   "name": "Reappraisal > control",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -46.0,
+      6.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.54,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -66.0,
+      -36.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.12,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      22.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.85,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      60.0,
+      -30.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.76,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37221088-NqtTZgDzzPQh: Reappraisal > control\n  Contrast: control > reappraisal [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Regions: right amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; ROI-to-voxel analyses; terms: condition; realignment and scrubbing parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t3)"
+  },
+  {
+   "key": "5N9nxRJ8Sqmu",
+   "name": "Reappraisal > acceptance",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      12.0,
+      70.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.8,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      34.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.05,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      4.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.28,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      58.0,
+      -30.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.22,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      -64.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.15,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37221088-5N9nxRJ8Sqmu: Reappraisal > acceptance\n  Contrast: acceptance > reappraisal [contrast, within-group]\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Regions: right amygdala (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; ROI-to-voxel analyses; terms: condition; realignment and scrubbing parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t3)"
+  },
+  {
+   "key": "TREv8GrrYrsj",
+   "name": "Reappraisal > acceptance",
+   "description": null,
+   "table_id": "t4",
+   "points": [
+    {
+     "coordinates": [
+      52.0,
+      8.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.34,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      14.0,
+      -46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.77,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37221088-TREv8GrrYrsj: Reappraisal > acceptance\n  Contrast: acceptance > reappraisal [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left ventral anterior insula\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Regions: left ventral anterior insula (defined by prior literature)\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; ROI-to-voxel analyses; terms: condition; realignment and scrubbing parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t4)"
+  },
+  {
+   "key": "n84Mr4AFUQ3S",
+   "name": "Acceptance > control",
+   "description": null,
+   "table_id": "t5",
+   "points": [
+    {
+     "coordinates": [
+      20.0,
+      -40.0,
+      72.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.69,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -26.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.36,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37221088-n84Mr4AFUQ3S: Acceptance > control\n  Contrast: acceptance > control [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions right ventral anterior insula\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p, uncorrected < 0.001; cluster-level\n  Regions: right ventral anterior insula (defined by prior literature)\n  Task: Emotion Regulation Task; design: block; stimuli: Keywords of three unresolved anxiety-inducing situations reported by participants; Fixation cross; Rest message; instructions: Practice the instructed strategy for 30 s while viewing the keyword, then rate current anxiety from 1 (not at all) to 7 (very much) using one of seven response keys, and rest for 12 s.\n  Participants: n = 35; healthy participants; age mean 20.6, sd 1.8, min 18.0, max 25.0; 13 female, 0 male; Healthy college students; history of mental disorders was an exclusion criterion.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: paired t tests; ROI-to-voxel analyses; terms: condition; realignment and scrubbing parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t5)"
+  }
+ ]
+}

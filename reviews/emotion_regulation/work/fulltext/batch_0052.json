@@ -1,0 +1,155 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0052",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0052.out.jsonl",
+ "items": [
+  {
+   "pmid": "23693086",
+   "title": "Prenatal cocaine exposure alters functional activation in the ventral prefrontal cortex and its structural connectivity with the amygdala.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/23693086/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/23693086/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "23693086-RotMwgUDqphA",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive emotion main effect (negative > neutral)",
+     "description": "Analysis 23693086-RotMwgUDqphA: positive emotion main effect (negative > neutral)\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "23693086-ho8WuCE7SXWj",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative emotion main effect (neutral > negative)",
+     "description": "Analysis 23693086-ho8WuCE7SXWj: negative emotion main effect (neutral > negative)\n  Contrast: neutral; Neutral_0-back (Nu0); Neutral_1-back (Nu1) > negative; Negative_0-back (Ng0); Negative_1-back (Ng1) [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.001; cluster-level\n  Task: N-Back Task; design: block; stimuli: Sequentially presented letter pairs; Fixation crosses; Emotionally neutral and negative pictures from the International Affective Picture System; instructions: Only focus on the memory task and ignore all the distracting pictures.\n  Participants: n = 46; age mean 14.64; 14.61, sd 2.0; 2.3; 26 female, 30 male; Prenatal cocaine exposure; maternal substance use was confirmed using medical records, postpartum self-report and EMIT urine screens.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (high and low memory load) × 2 (neutral and negative emotion) repeated measures analysis of variance; multiple regression; terms: memory load; emotion; experimental condition; linear signal drifts; head motion\n  Coordinate space: Talairach\n  Reported peaks: 3",
+     "n_points": 3
+    }
+   ]
+  },
+  {
+   "pmid": "23750133",
+   "title": "Prefrontal inhibition of threat processing reduces working memory interference.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/23750133/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/23750133/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "23750133-DcZHoLtFjavz",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "High Load > Low Load Uncorrected",
+     "description": "Analysis 23750133-DcZHoLtFjavz: High Load > Low Load Uncorrected\n  Contrast: High Load; High Load/Safe; High Load/Threat > Low Load; Low Load/Safe; Low Load/Threat [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; z < 2.3; voxel-level\n  Task: Working Memory Task (unspecified); design: block; stimuli: A box containing one of six letters in one of eight locations, with a random array of letters in the background; Background color indicating Safe or Threat; instructions: Judge whether the box appeared in the same spatial location two or three trials previously and respond with a button press. Safe blocks indicated no possibility of shock;...\n  Participants: n = 18; age mean 25.0, sd 5.0, min 21.0, max 40.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level mixed effect analysis using OLS; fixed effects analysis; First-level GLM; terms: demeaned dichotic listening scores; demeaned belief in receiving a shock; WM Load; Threat; anxiety rating period; six motion parameters\n  Coordinate space: MNI152_T1_2 mm_brain\n  Reported peaks: 7 (Table t1)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "23750133-XK3PGq9HqB7m",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Threat > Safety",
+     "description": "Analysis 23750133-XK3PGq9HqB7m: Threat > Safety\n  Contrast: Threat; Low Load/Threat; High Load/Threat > Safety; Low Load/Safe; High Load/Safe [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random Field Theory cluster thresholding; z < 2.3; cluster-level\n  Task: Working Memory Task (unspecified); design: block; stimuli: A box containing one of six letters in one of eight locations, with a random array of letters in the background; Background color indicating Safe or Threat; instructions: Judge whether the box appeared in the same spatial location two or three trials previously and respond with a button press. Safe blocks indicated no possibility of shock;...\n  Participants: n = 18; age mean 25.0, sd 5.0, min 21.0, max 40.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level mixed effect analysis using OLS; fixed effects analysis; First-level GLM; terms: demeaned dichotic listening scores; demeaned belief in receiving a shock; WM Load; Threat; anxiety rating period; six motion parameters\n  Coordinate space: MNI152_T1_2 mm_brain\n  Reported peaks: 7 (Table t1)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "23750133-shjRX7tXUYnn",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Top-down control contrast: WM Load/Threat > Others",
+     "description": "Analysis 23750133-shjRX7tXUYnn: Top-down control contrast: WM Load/Threat > Others\n  Contrast: High Load; High Load/Safe; High Load/Threat; Threat; Low Load/Threat > Low Load; Low Load/Safe; Low Load/Threat; Safe; High Load/Safe [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random Field Theory cluster thresholding; z < 2.3; cluster-level\n  Task: Working Memory Task (unspecified); design: block; stimuli: A box containing one of six letters in one of eight locations, with a random array of letters in the background; Background color indicating Safe or Threat; instructions: Judge whether the box appeared in the same spatial location two or three trials previously and respond with a button press. Safe blocks indicated no possibility of shock;...\n  Participants: n = 18; age mean 25.0, sd 5.0, min 21.0, max 40.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level mixed effect analysis using OLS; fixed effects analysis; First-level GLM; terms: demeaned dichotic listening scores; demeaned belief in receiving a shock; WM Load; Threat; anxiety rating period; six motion parameters\n  Coordinate space: MNI152_T1_2 mm_brain\n  Reported peaks: 7 (Table t1)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "23750133-o3VrM6f5CUbU",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Emotion modulation: Low Load/Threat > Others (bilateral amygdala mask)",
+     "description": "Analysis 23750133-o3VrM6f5CUbU: Emotion modulation: Low Load/Threat > Others (bilateral amygdala mask)\n  Contrast: Low Load; Low Load/Safe; Low Load/Threat; Threat; High Load/Threat > High Load; High Load/Safe; High Load/Threat; Safe; Low Load/Safe [interaction, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference over: whole brain\n  Thresholding: Random Field Theory cluster thresholding; z < 2.3; cluster-level\n  Regions: bilateral amygdala mask (defined by atlas)\n  Task: Working Memory Task (unspecified); design: block; stimuli: A box containing one of six letters in one of eight locations, with a random array of letters in the background; Background color indicating Safe or Threat; instructions: Judge whether the box appeared in the same spatial location two or three trials previously and respond with a button press. Safe blocks indicated no possibility of shock;...\n  Participants: n = 18; age mean 25.0, sd 5.0, min 21.0, max 40.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level mixed effect analysis using OLS; fixed effects analysis; First-level GLM; terms: demeaned dichotic listening scores; demeaned belief in receiving a shock; WM Load; Threat; anxiety rating period; six motion parameters\n  Coordinate space: MNI152_T1_2 mm_brain\n  Reported peaks: 2 (Table t1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "23750133-n42dCNpqgN74",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Dichotic listening: Top-down control contrast regression analysis",
+     "description": "Analysis 23750133-n42dCNpqgN74: Dichotic listening: Top-down control contrast regression analysis\n  Contrast: High Load; High Load/Safe; High Load/Threat; Threat; Low Load/Threat > Low Load; Low Load/Safe; Low Load/Threat; Safe; High Load/Safe [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random Field Theory cluster thresholding; z < 2.3; cluster-level\n  Task: Working Memory Task (unspecified); design: block; stimuli: A box containing one of six letters in one of eight locations, with a random array of letters in the background; Background color indicating Safe or Threat; instructions: Judge whether the box appeared in the same spatial location two or three trials previously and respond with a button press. Safe blocks indicated no possibility of shock;...\n  Participants: n = 18; age mean 25.0, sd 5.0, min 21.0, max 40.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level mixed effect analysis using OLS; fixed effects analysis; First-level GLM; terms: demeaned dichotic listening scores; demeaned belief in receiving a shock; WM Load; Threat; anxiety rating period; six motion parameters\n  Coordinate space: MNI152_T1_2 mm_brain\n  Reported peaks: 12 (Table t2)",
+     "n_points": 12
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "23693086": "ac09c3d61fe9f981",
+  "23750133": "1a615c96f8d3564d"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0052.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "23693086": "52ee49cb7c4f6805",
+  "23750133": "360bfe9290c3c437"
+ }
+}

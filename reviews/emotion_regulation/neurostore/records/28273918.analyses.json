@@ -1,0 +1,359 @@
+{
+ "neurostore": {
+  "base_study_id": "4ub4vdYz5Vn4",
+  "version_id": "8F2XdRPYdJzF",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:53:32.502261+00:00"
+ },
+ "analyses": [
+  {
+   "key": "MQbPVKdaPZho",
+   "name": "Watch-negative > Watch-Neutral",
+   "description": null,
+   "table_id": "tab1",
+   "points": [
+    {
+     "coordinates": [
+      42.0,
+      -51.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 20.87,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      51.0,
+      -72.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 19.26,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -75.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 17.73,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -78.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 15.4,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -39.0,
+      -51.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 14.86,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      27.0,
+      -48.0,
+      45.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.08,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -57.0,
+      51.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.29,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      -15.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 14.18,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -9.0,
+      0.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 13.99,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -15.0,
+      -12.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 13.27,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -21.0,
+      0.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.98,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      27.0,
+      -3.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.29,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 28273918-MQbPVKdaPZho: Watch-negative > Watch-Neutral\n  Contrast: watch-negative > watch-neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Negative and neutral pictures selected from Chinese Affective Picture System, adapted from IAPS; animals, natural scenes and human activity.; instructions: Watch attentively and experience emotions freely; reappraise pictures as Photoshop productions and focus on technical details; or keep the face still so an observer cannot detect the subjective e...\n  Participants: n = 47; healthy participants; age mean 21.0, sd 1.4; 52 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group level, random-effects analyses; general linear model (GLM); terms: period of interest; six head-motion parameters\n  Coordinate space: MNI\n  Reported peaks: 12 (Table tab1)"
+  },
+  {
+   "key": "sGMC9FfsjRfm",
+   "name": "Watch-Neutral > Watch-negative",
+   "description": null,
+   "table_id": "tab1",
+   "points": [
+    {
+     "coordinates": [
+      39.0,
+      -18.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.11,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -21.0,
+      63.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.01,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -33.0,
+      -42.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.67,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 28273918-sGMC9FfsjRfm: Watch-Neutral > Watch-negative\n  Contrast: watch-neutral > watch-negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Negative and neutral pictures selected from Chinese Affective Picture System, adapted from IAPS; animals, natural scenes and human activity.; instructions: Watch attentively and experience emotions freely; reappraise pictures as Photoshop productions and focus on technical details; or keep the face still so an observer cannot detect the subjective e...\n  Participants: n = 47; healthy participants; age mean 21.0, sd 1.4; 52 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group level, random-effects analyses; general linear model (GLM); terms: period of interest; six head-motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tab1)"
+  },
+  {
+   "key": "ysxqFGfTTeTL",
+   "name": "Supp-neg > Watch-neg",
+   "description": null,
+   "table_id": "tab3",
+   "points": [
+    {
+     "coordinates": [
+      -3.0,
+      6.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.89,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -45.0,
+      -21.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.89,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -33.0,
+      -12.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.56,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      12.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.3,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      27.0,
+      -87.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.15,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      9.0,
+      -63.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.97,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -3.0,
+      3.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.92,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      3.0,
+      21.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.48,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 28273918-ysxqFGfTTeTL: Supp-neg > Watch-neg\n  Contrast: Supp-neg; suppress-negative > Watch-neg; watch-negative [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Thresholding: none; uncorrected p < 0.001; cluster extent 10; voxel-level\n  Regions: right amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: Negative and neutral pictures selected from Chinese Affective Picture System, adapted from IAPS; animals, natural scenes and human activity.; instructions: Watch attentively and experience emotions freely; reappraise pictures as Photoshop productions and focus on technical details; or keep the face still so an observer cannot detect the subjective e...\n  Participants: n = 47; healthy participants; age mean 21.0, sd 1.4; 52 female, 0 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2nd-level random analysis; generalized psychophysiological interaction analysis (gPPI); terms: PPI condition; condition onsets; estimated mean time-series; six movement parameters; session mean\n  Coordinate space: MNI\n  Reported peaks: 8 (Table tab3)"
+  }
+ ]
+}

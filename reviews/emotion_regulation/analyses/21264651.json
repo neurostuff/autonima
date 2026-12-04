@@ -1,0 +1,274 @@
+{
+ "pmid": "21264651",
+ "tables": [
+  {
+   "table_id": "table-003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 12,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 12
+  },
+  {
+   "table_id": "table-1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 7,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 7
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "21264651-8j38KSEcxTbo",
+   "table_id": "table-003",
+   "table_label": "table-003",
+   "table_caption": "",
+   "name": "Last > First",
+   "description": "Analysis 21264651-8j38KSEcxTbo: Last > First\n  Contrast: Last > First [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo simulation implemented in BrainVoyager QX; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: Thermometer feedback display; instructions: Upregulate target-region activity; participants were informed how the target was identified but not prescribed a strategy.\n  Participants: n = 17; healthy participants; age min 21.0, max 54.0; 9 female, 8 male; Normal or corrected-to-normal vision; POMS total mood disturbance scores within one standard deviation of a normative adult sample.\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding open label\n  Model: GLM; terms: Run; regulation state; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 10 (Table table-003)",
+   "n_points": 10,
+   "points": [
+    {
+     "xyz": [
+      -7.0,
+      -34.0,
+      54.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      -23.0,
+      38.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -20.0,
+      40.0,
+      13.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -1.0,
+      27.0,
+      22.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -49.0,
+      -71.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -5.0,
+      -94.0,
+      2.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -15.0,
+      -23.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -34.0,
+      11.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      41.0,
+      6.0,
+      -13.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      5.0,
+      11.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21264651-kfyc9GiWE5Ar",
+   "table_id": "table-003",
+   "table_label": "table-003",
+   "table_caption": "",
+   "name": "First > last",
+   "description": "Analysis 21264651-kfyc9GiWE5Ar: First > last\n  Contrast: First > last [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo simulation implemented in BrainVoyager QX; cluster-level\n  Task: Neurofeedback Training; design: block; stimuli: Thermometer feedback display; instructions: Upregulate target-region activity; participants were informed how the target was identified but not prescribed a strategy.\n  Participants: n = 17; healthy participants; age min 21.0, max 54.0; 9 female, 8 male; Normal or corrected-to-normal vision; POMS total mood disturbance scores within one standard deviation of a normative adult sample.\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding open label\n  Model: GLM; terms: Run; regulation state; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table table-003)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -37.0,
+      16.0,
+      25.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      47.0,
+      -5.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21264651-UDN3rQyBtXcD",
+   "table_id": "table-1",
+   "table_label": "table-1",
+   "table_caption": "",
+   "name": "Activation",
+   "description": "Analysis 21264651-UDN3rQyBtXcD: Activation\n  Contrast: up > rest baseline; rest [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; FDR-corrected p < 0.05; voxel-level\n  Task: Neurofeedback Training; design: block; stimuli: Thermometer feedback display; instructions: Upregulate target-region activity; participants were informed how the target was identified but not prescribed a strategy.\n  Participants: n = 17; healthy participants; age min 21.0, max 54.0; 9 female, 8 male; Normal or corrected-to-normal vision; POMS total mood disturbance scores within one standard deviation of a normative adult sample.\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding open label\n  Model: GLM; terms: regulation state; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table table-1)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      -18.0,
+      -17.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      25.0,
+      -14.0,
+      -12.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      5.0,
+      -84.0,
+      13.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      -46.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      32.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -8.0,
+      28.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21264651-hwMGYgGP2zmd",
+   "table_id": "table-1",
+   "table_label": "table-1",
+   "table_caption": "",
+   "name": "Deactivation",
+   "description": "Analysis 21264651-hwMGYgGP2zmd: Deactivation\n  Contrast: rest baseline; rest > up [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; FDR-corrected p < 0.05; voxel-level\n  Task: Neurofeedback Training; design: block; stimuli: Thermometer feedback display; instructions: Upregulate target-region activity; participants were informed how the target was identified but not prescribed a strategy.\n  Participants: n = 17; healthy participants; age min 21.0, max 54.0; 9 female, 8 male; Normal or corrected-to-normal vision; POMS total mood disturbance scores within one standard deviation of a normative adult sample.\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding open label\n  Model: GLM; terms: regulation state; six motion parameters\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table table-1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      48.0,
+      -47.0,
+      34.0
+     ],
+     "space": "TAL",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "ea53b220b49201b8",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/21264651.analyses.json",
+  "sha256": "61611c00a8bb4592"
+ }
+}

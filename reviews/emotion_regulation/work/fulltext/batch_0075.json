@@ -1,0 +1,245 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0075",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0075.out.jsonl",
+ "items": [
+  {
+   "pmid": "25630572",
+   "title": "Influence of early life stress on intra- and extra-amygdaloid causal connectivity.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/25630572/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/25630572/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "25630572-LoQRkab94V5G",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "ELS — R CeA to",
+     "description": "Analysis 25630572-LoQRkab94V5G: ELS — R CeA to\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table table-2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "25630572-TSm5aSWMLrtn",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "ELS — L SF to",
+     "description": "Analysis 25630572-TSm5aSWMLrtn: ELS — L SF to\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table table-2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "25630572-EYMtPMiNKen6",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "ELS — R SF to",
+     "description": "Analysis 25630572-EYMtPMiNKen6: ELS — R SF to\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table table-2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "25630572-zDEQGxDx7QxQ",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Non-ELS — R BLA to",
+     "description": "Analysis 25630572-zDEQGxDx7QxQ: Non-ELS — R BLA to\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table table-2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "25630572-gpJZiHywT2RN",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Non-ELS — R SF to",
+     "description": "Analysis 25630572-gpJZiHywT2RN: Non-ELS — R SF to\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table table-2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "25630572-hj9dPVD4fyqg",
+     "table_id": "table-3",
+     "table_label": "table-3",
+     "table_caption": "",
+     "name": "ELS",
+     "description": "Analysis 25630572-hj9dPVD4fyqg: ELS\n  No features were extracted for this analysis.\n  Reported peaks: 23 (Table table-3)",
+     "n_points": 23
+    },
+    {
+     "analysis_id": "25630572-hFMRTjU9bu6x",
+     "table_id": "table-3",
+     "table_label": "table-3",
+     "table_caption": "",
+     "name": "Non- ELS",
+     "description": "Analysis 25630572-hFMRTjU9bu6x: Non- ELS\n  Contrast: Non-ELS (healthy participants) [simple effect, within-group]\n  Result: connectivity\n  Connectivity: connectivity method granger; inference target connectivity parameter; seed regions BA 11R; target regions L CeA; R CeA\n  Model fit over: region of interest\n  Thresholding: FDR; connectivity path-level\n  Regions: CeA; implicit regulation of emotion network; BA 11R; L CeA; R CeA (defined by atlas)\n  Task: Pavlovian Fear Conditioning Task; design: event related; stimuli: 700 and 1300 Hz tones, 10 s duration, 20 s ITI; 100 dB white-noise UCS, duration 0.5–6.0 s in 0.5-s increments; instructions: Participants were not asked explicitly to regulate their response to auditory threat but were merely asked to rate each block of stimuli.\n  Participants: n = 14; healthy participants; age mean 31.2, sd 11.9; 10 female, 4 male; Structured Clinical Interview for DSM-IV; CTQ physical abuse 5.9 (SD 0.9), sexual abuse 5.0 (0.0), emotional abuse 6.3 (1.9), emotional neglect 6.6 (1.9), physical neglect 5.3 (0.6); HRSD-17 1.6 (1.3), BDI 0.8 (1.0), BAI 1.1 (2.0).\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Task-specific Granger causality samples for non-ELS; dynamic MVAR model; hemodynamic deconvolution; Trial-type regressors with canonical hemodynamic response function; terms: Non-ELS group; UCS boxcar function; normalized fMRI time series from previously identified activated ROIs; trial type; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table table-3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "25630572-4Nhn2bA2i3fM",
+     "table_id": "table-4",
+     "table_label": "table-4",
+     "table_caption": "",
+     "name": "ELS",
+     "description": "Analysis 25630572-4Nhn2bA2i3fM: ELS\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table table-4)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "25630572-VMZKszZ3LNup",
+     "table_id": "table-4",
+     "table_label": "table-4",
+     "table_caption": "",
+     "name": "Non-ELS",
+     "description": "Analysis 25630572-VMZKszZ3LNup: Non-ELS\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table table-4)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "25630572-Qh32pHQ4BD7k",
+     "table_id": "table-5",
+     "table_label": "table-5",
+     "table_caption": "",
+     "name": "ELS",
+     "description": "Analysis 25630572-Qh32pHQ4BD7k: ELS\n  No features were extracted for this analysis.\n  Reported peaks: 14 (Table table-5)",
+     "n_points": 14
+    },
+    {
+     "analysis_id": "25630572-5VYGmSbDknka",
+     "table_id": "table-5",
+     "table_label": "table-5",
+     "table_caption": "",
+     "name": "Non-ELS",
+     "description": "Analysis 25630572-5VYGmSbDknka: Non-ELS\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table table-5)",
+     "n_points": 3
+    }
+   ]
+  },
+  {
+   "pmid": "25798822",
+   "title": "The neural correlates of emotion regulation by implementation intentions.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/25798822/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/25798822/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "25798822-ESbEohLfuUTZ",
+     "table_id": "pone-0119500-t002",
+     "table_label": "pone-0119500-t002",
+     "table_caption": "",
+     "name": "implementation intention > attend.",
+     "description": "Analysis 25798822-ESbEohLfuUTZ: implementation intention > attend.\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table pone-0119500-t002)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "25798822-bfNmmFDv3LHw",
+     "table_id": "pone-0119500-t003",
+     "table_label": "pone-0119500-t003",
+     "table_caption": "",
+     "name": "goal intention > attend.",
+     "description": "Analysis 25798822-bfNmmFDv3LHw: goal intention > attend.\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table pone-0119500-t003)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "25798822-zdp8T8U67Tha",
+     "table_id": "pone-0119500-t004",
+     "table_label": "pone-0119500-t004",
+     "table_caption": "",
+     "name": "Implementation intention > goal intention",
+     "description": "Analysis 25798822-zdp8T8U67Tha: Implementation intention > goal intention\n  Contrast: implementation intention; regulate (healthy participants) > goal intention; attend (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 20; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS): disgust- and sadness-eliciting images and nine neutral stimuli per run; Onscreen instruction words: attend, reappraise, suppress; Fixation cross; instructions: Attend: view naturally and allow feelings. Reappraise: adopt a detached, unemotional attitude under goal intentions, or tell oneself the...\n  Participants: n = 40; healthy participants; age mean 20.0, sd 1.0\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: second, group-level, flexible factorial design; first-level, fixed effects analyses; terms: instruction type; condition; movement parameters\n  Coordinate space: Talairach\n  Reported peaks: 7 (Table pone-0119500-t004)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "25798822-9YUuxorfoXc7",
+     "table_id": "pone-0119500-t004",
+     "table_label": "pone-0119500-t004",
+     "table_caption": "",
+     "name": "Goal intention > Implementation intention",
+     "description": "Analysis 25798822-9YUuxorfoXc7: Goal intention > Implementation intention\n  Contrast: goal intention; regulate (healthy participants) > implementation intention; attend (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 20; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS): disgust- and sadness-eliciting images and nine neutral stimuli per run; Onscreen instruction words: attend, reappraise, suppress; Fixation cross; instructions: Attend: view naturally and allow feelings. Reappraise: adopt a detached, unemotional attitude under goal intentions, or tell oneself the...\n  Participants: n = 40; healthy participants; age mean 20.0, sd 1.0\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: second, group-level, flexible factorial design; first-level, fixed effects analyses; terms: instruction type; condition; movement parameters\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table pone-0119500-t004)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "25798822-faJRyjLTf3Ff",
+     "table_id": "pone-0119500-t005",
+     "table_label": "pone-0119500-t005",
+     "table_caption": "",
+     "name": "Areas demonstrating enhanced connectivity with the left amygdala under the condition of emotion regulation by implementation intention than under attend.",
+     "description": "Analysis 25798822-faJRyjLTf3Ff: Areas demonstrating enhanced connectivity with the left amygdala under the condition of emotion regulation by implementation intention than under attend.\n  Contrast: emotion regulation by implementation intention; regulate > attend [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Regions: left amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS): disgust- and sadness-eliciting images and nine neutral stimuli per run; Onscreen instruction words: attend, reappraise, suppress; Fixation cross; instructions: Attend: view naturally and allow feelings. Reappraise: adopt a detached, unemotional attitude under goal intentions, or tell oneself the...\n  Participants: n = 20; healthy participants; age mean 20.0, sd 1.0\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: second-level, flexible factorial model; psychophysiological interaction (PPI); terms: instruction type; condition; amygdala time course; PPI term\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table pone-0119500-t005)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "25798822-zF3XWAMGkEHy",
+     "table_id": "pone-0119500-t006",
+     "table_label": "pone-0119500-t006",
+     "table_caption": "",
+     "name": "Areas demonstrating enhanced connectivity with the left amygdala under the condition of emotion regulation by goal intention than under attend.",
+     "description": "Analysis 25798822-zF3XWAMGkEHy: Areas demonstrating enhanced connectivity with the left amygdala under the condition of emotion regulation by goal intention than under attend.\n  Contrast: emotion regulation by goal intention; regulate > attend [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Regions: left amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS): disgust- and sadness-eliciting images and nine neutral stimuli per run; Onscreen instruction words: attend, reappraise, suppress; Fixation cross; instructions: Attend: view naturally and allow feelings. Reappraise: adopt a detached, unemotional attitude under goal intentions, or tell oneself the...\n  Participants: n = 20; healthy participants; age mean 20.0, sd 1.0\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: second-level, flexible factorial model; psychophysiological interaction (PPI); terms: instruction type; condition; amygdala time course; PPI term\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table pone-0119500-t006)",
+     "n_points": 8
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "25630572": "25e560ceffc4a3d3",
+  "25798822": "ab541cd6ab8cd6bd"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0075.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "25630572": "89cdc26685d0ca64",
+  "25798822": "269e19e1d4e38374"
+ }
+}

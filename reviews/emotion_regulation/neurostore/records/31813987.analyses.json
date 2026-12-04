@@ -1,0 +1,676 @@
+{
+ "neurostore": {
+  "base_study_id": "hX6uBG55ZKkm",
+  "version_id": "Faq92cxwNWsH",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:37:42.835360+00:00"
+ },
+ "analyses": [
+  {
+   "key": "GwXpmTz9PNMj",
+   "name": "DISTANCING>negative-VIEW",
+   "description": null,
+   "table_id": "2",
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      -20.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -20.0,
+      -20.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -28.0,
+      -36.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31813987-GwXpmTz9PNMj: DISTANCING>negative-VIEW\n  Contrast: negative-FAR; negative-TIME; negative-OBJECTIVE > negative-VIEW [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Voxelwise FDR and clusterwise Monte Carlo simulations using AFNI 3dClustSim; q, FDR < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher level analyses; general linear model; terms: regulation period by trial type; cue; rating period; intertrial interval; failed-implementation regulation period; temporal derivatives (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 2)"
+  },
+  {
+   "key": "S9KbyYJmT7PU",
+   "name": "OBJECTIVE>negative-VIEW",
+   "description": null,
+   "table_id": "2",
+   "points": [
+    {
+     "coordinates": [
+      -24.0,
+      0.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -20.0,
+      -36.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -24.0,
+      -36.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31813987-S9KbyYJmT7PU: OBJECTIVE>negative-VIEW\n  Contrast: negative-OBJECTIVE > negative-VIEW [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: Voxelwise FDR and clusterwise Monte Carlo simulations using AFNI 3dClustSim; q, FDR < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher level analyses; general linear model; terms: regulation period by trial type; cue; rating period; intertrial interval; failed-implementation regulation period; temporal derivatives (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 2)"
+  },
+  {
+   "key": "gD7MnGnfaX3s",
+   "name": "Regression of distancing deactivation on distancing performance",
+   "description": null,
+   "table_id": "2",
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      -8.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31813987-gD7MnGnfaX3s: Regression of distancing deactivation on distancing performance\n  Contrast: negative-VIEW > negative-FAR; negative-TIME; negative-OBJECTIVE [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FDR; q, FDR < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: regression analysis; general linear model; terms: distancing performance; regulation period by trial type; cue; rating period; intertrial interval; failed-implementation regulation period (+2 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 2)"
+  },
+  {
+   "key": "aPxKcA3QDdBu",
+   "name": "SPATIAL",
+   "description": null,
+   "table_id": "3",
+   "points": [
+    {
+     "coordinates": [
+      -40.0,
+      -80.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31813987-aPxKcA3QDdBu: SPATIAL\n  Contrast: SPATIAL; negative-FAR [simple effect, within-group]\n  Result: multivariate\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: component loading (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: PLS discriminant analysis; general linear model; terms: distancing technique; individual distancing trial regulation periods; other modeled periods; single-volume confound regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 3)"
+  },
+  {
+   "key": "hUDxzes2Wuq4",
+   "name": "OBJECTIVE",
+   "description": null,
+   "table_id": "3",
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      -64.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -4.0,
+      -100.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31813987-hUDxzes2Wuq4: OBJECTIVE\n  Contrast: OBJECTIVE; negative-OBJECTIVE [simple effect, within-group]\n  Result: multivariate\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: component loading (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: PLS discriminant analysis; general linear model; terms: distancing technique; individual distancing trial regulation periods; other modeled periods; single-volume confound regressors\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 3)"
+  },
+  {
+   "key": "xvx5dLKXQhaK",
+   "name": "TEMPORAL",
+   "description": null,
+   "table_id": "3",
+   "points": [
+    {
+     "coordinates": [
+      12.0,
+      -60.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31813987-xvx5dLKXQhaK: TEMPORAL\n  Contrast: TEMPORAL; negative-TIME [simple effect, within-group]\n  Result: multivariate\n  Model fit over: whole brain\n  Thresholding: Monte Carlo simulations; p < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: component loading (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: PLS discriminant analysis; general linear model; terms: distancing technique; individual distancing trial regulation periods; other modeled periods; single-volume confound regressors\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 3)"
+  },
+  {
+   "key": "VYxkkEme3Yon",
+   "name": "SPATIAL > negative-VIEW",
+   "description": null,
+   "table_id": "html-table-1",
+   "points": [
+    {
+     "coordinates": [
+      -56.0,
+      -64.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -40.0,
+      -76.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -64.0,
+      -48.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -56.0,
+      -8.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -48.0,
+      20.0,
+      -29.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -44.0,
+      8.0,
+      47.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -56.0,
+      24.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -8.0,
+      16.0,
+      59.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -52.0,
+      28.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -28.0,
+      64.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -60.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -16.0,
+      -44.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -8.0,
+      -72.0,
+      51.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      12.0,
+      -40.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      12.0,
+      -60.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      48.0,
+      -68.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31813987-VYxkkEme3Yon: SPATIAL > negative-VIEW\n  Contrast: SPATIAL; negative-FAR > negative-VIEW [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Voxelwise FDR and clusterwise Monte Carlo simulations using AFNI 3dClustSim; q, FDR < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher level analyses; general linear model; terms: regulation period by trial type; cue; rating period; intertrial interval; failed-implementation regulation period; temporal derivatives (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 16 (Table html-table-1)"
+  },
+  {
+   "key": "2KsECmFZejSN",
+   "name": "OBJECTIVE > negative-VIEW",
+   "description": null,
+   "table_id": "html-table-1",
+   "points": [
+    {
+     "coordinates": [
+      -44.0,
+      -4.0,
+      -40.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -56.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -64.0,
+      -44.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -40.0,
+      -76.0,
+      47.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -52.0,
+      28.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      56.0,
+      -64.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      44.0,
+      8.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      64.0,
+      -8.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      48.0,
+      32.0,
+      -13.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      60.0,
+      -44.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -4.0,
+      -40.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -4.0,
+      -64.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      8.0,
+      32.0,
+      59.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      20.0,
+      56.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      44.0,
+      -68.0,
+      -36.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      20.0,
+      -72.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      44.0,
+      -76.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -24.0,
+      63.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31813987-2KsECmFZejSN: OBJECTIVE > negative-VIEW\n  Contrast: negative-OBJECTIVE > negative-VIEW [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Voxelwise FDR and clusterwise Monte Carlo simulations using AFNI 3dClustSim; q, FDR < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher level analyses; general linear model; terms: regulation period by trial type; cue; rating period; intertrial interval; failed-implementation regulation period; temporal derivatives (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 18 (Table html-table-1)"
+  },
+  {
+   "key": "YMbE7zr9iTsd",
+   "name": "TEMPORAL > negative-VIEW",
+   "description": null,
+   "table_id": "html-table-1",
+   "points": [
+    {
+     "coordinates": [
+      -60.0,
+      -12.0,
+      -17.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -40.0,
+      8.0,
+      55.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -68.0,
+      -36.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -52.0,
+      -56.0,
+      25.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -72.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -8.0,
+      -44.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -60.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      8.0,
+      -56.0,
+      17.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      12.0,
+      -40.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      64.0,
+      -44.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      64.0,
+      -8.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      48.0,
+      -64.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      16.0,
+      -76.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -24.0,
+      59.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31813987-YMbE7zr9iTsd: TEMPORAL > negative-VIEW\n  Contrast: TEMPORAL; negative-TIME > negative-VIEW [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Voxelwise FDR and clusterwise Monte Carlo simulations using AFNI 3dClustSim; q, FDR < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher level analyses; general linear model; terms: regulation period by trial type; cue; rating period; intertrial interval; failed-implementation regulation period; temporal derivatives (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 14 (Table html-table-1)"
+  },
+  {
+   "key": "M9vqChh5snC7",
+   "name": "3-way conjunction",
+   "description": null,
+   "table_id": "html-table-1",
+   "points": [
+    {
+     "coordinates": [
+      -53.0,
+      -47.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -41.0,
+      21.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -7.0,
+      -55.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      48.0,
+      -67.0,
+      35.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      12.0,
+      -44.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 31813987-M9vqChh5snC7: 3-way conjunction\n  Contrast: negative-FAR; negative-TIME; negative-OBJECTIVE > negative-VIEW [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Voxelwise FDR and clusterwise Monte Carlo simulations using AFNI 3dClustSim; q, FDR < 0.01; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 84 negative, 28 neutral, and 28 positive pictures from the International Affective Picture System (IAPS); Cue words VIEW, FAR, TIME, and OBJECTIVE; RELAX screen between trials; instructions: Apply the cued technique for the full duration of stimulus presentation. For distancing techniques, the goal was to decrease emotional responses. Rate e...\n  Participants: n = 34; healthy participants; age mean 24.4, sd 3.6; 16 female, 18 male; No participants met BDI or TAS-20 exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher level analyses; general linear model; terms: regulation period by trial type; cue; rating period; intertrial interval; failed-implementation regulation period; temporal derivatives (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 5 (Table html-table-1)"
+  }
+ ]
+}

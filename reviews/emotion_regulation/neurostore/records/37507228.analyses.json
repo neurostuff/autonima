@@ -1,0 +1,1300 @@
+{
+ "neurostore": {
+  "base_study_id": "y3SWkCZsjXwx",
+  "version_id": "sCBmaFJ57eop",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:58:45.571669+00:00"
+ },
+ "analyses": [
+  {
+   "key": "ySvjXAPJxEX8",
+   "name": "Clusters showing significant TMS group \u00d7 regulation type interactions",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      18.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.97,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      40.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.11,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      0.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.85,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      26.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.8,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37507228-ySvjXAPJxEX8: Clusters showing significant TMS group \u00d7 regulation type interactions\n  Contrast: active; reappraisal (healthy participants) > sham; no-reappraisal (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FDR within each ROI, followed by Bonferroni correction across four ROIs; p < 0.012; voxel-level\n  Regions: right VLPFC; bilateral VMPFC; bilateral amygdala; bilateral insula (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 social exclusion pictures from the Social Inclusion and Exclusion in Asian Young Adults image database; instructions: No-reappraisal: think about how the highlighted person would feel. Reappraisal: explain the negative situation in a less negative way, for example imagining that the group is discussing something uninteresting to the highl...\n  Participants: n = 117; healthy participants; age mean 20.54; 20.21; 60 female, 57 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: full-factorial analysis; first-level GLM; terms: TMS group; age; gender; regulation type; six realignment motion parameters; outlier scans\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t2)"
+  },
+  {
+   "key": "swkRGA85pHYL",
+   "name": "Contrast: reappraisal > no-reappraisal",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      18.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.18,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      40.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.01,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37507228-swkRGA85pHYL: Contrast: reappraisal > no-reappraisal\n  Contrast: reappraisal > no-reappraisal [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FDR within each ROI, followed by Bonferroni correction across four ROIs; p < 0.012; voxel-level\n  Regions: right VLPFC; bilateral VMPFC; bilateral amygdala; bilateral insula (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 social exclusion pictures from the Social Inclusion and Exclusion in Asian Young Adults image database; instructions: No-reappraisal: think about how the highlighted person would feel. Reappraisal: explain the negative situation in a less negative way, for example imagining that the group is discussing something uninteresting to the highl...\n  Participants: n = 117; healthy participants; age mean 20.54; 20.21; 60 female, 57 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: full-factorial analysis; first-level GLM; terms: TMS group; age; gender; regulation type; six realignment motion parameters; outlier scans\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t3)"
+  },
+  {
+   "key": "GyBDUE3psWcE",
+   "name": "Contrast: no-reappraisal > reappraisal",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      30.0,
+      0.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.85,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      -2.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.85,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      24.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.71,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      26.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.31,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37507228-GyBDUE3psWcE: Contrast: no-reappraisal > reappraisal\n  Contrast: no-reappraisal > reappraisal [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FDR within each ROI, followed by Bonferroni correction across four ROIs; p < 0.012; voxel-level\n  Regions: right VLPFC; bilateral VMPFC; bilateral amygdala; bilateral insula (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 social exclusion pictures from the Social Inclusion and Exclusion in Asian Young Adults image database; instructions: No-reappraisal: think about how the highlighted person would feel. Reappraisal: explain the negative situation in a less negative way, for example imagining that the group is discussing something uninteresting to the highl...\n  Participants: n = 117; healthy participants; age mean 20.54; 20.21; 60 female, 57 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: full-factorial analysis; first-level GLM; terms: TMS group; age; gender; regulation type; six realignment motion parameters; outlier scans\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t3)"
+  },
+  {
+   "key": "mLL2dK4eZu6b",
+   "name": "Contrast: reappraisal > no-reappraisal",
+   "description": null,
+   "table_id": "t4",
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      -80.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.74,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      -10.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.03,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      -22.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.62,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -68.0,
+      -40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.98,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -46.0,
+      -56.0,
+      -42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.3,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -62.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.07,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -44.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.7,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      58.0,
+      -38.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.17,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      60.0,
+      -32.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.12,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      -54.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.28,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      -42.0,
+      74.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.28,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      64.0,
+      -2.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.89,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      60.0,
+      -22.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.56,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      66.0,
+      -18.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.44,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      -30.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.85,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      -22.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.68,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      -24.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.08,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      14.0,
+      -62.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.84,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      -42.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.5,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -42.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.03,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      56.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.42,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      52.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.22,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      24.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.39,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -66.0,
+      -30.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.35,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -62.0,
+      -42.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.96,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      36.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.21,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      30.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.78,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      18.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.17,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      24.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.21,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      -52.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.01,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      56.0,
+      -42.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      26.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      50.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -14.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.94,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      16.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.93,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      40.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.86,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37507228-mLL2dK4eZu6b: Contrast: reappraisal > no-reappraisal\n  Contrast: reappraisal > no-reappraisal [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 social exclusion pictures from the Social Inclusion and Exclusion in Asian Young Adults image database; instructions: No-reappraisal: think about how the highlighted person would feel. Reappraisal: explain the negative situation in a less negative way, for example imagining that the group is discussing something uninteresting to the highl...\n  Participants: n = 117; healthy participants; age mean 20.54; 20.21; 60 female, 57 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: full-factorial analysis; first-level GLM; terms: TMS group; age; gender; regulation type; six realignment motion parameters; outlier scans\n  Coordinate space: MNI\n  Reported peaks: 36 (Table t4)"
+  },
+  {
+   "key": "nxCpmhb7uYyb",
+   "name": "Contrast: no-reappraisal > reappraisal",
+   "description": null,
+   "table_id": "t4",
+   "points": [
+    {
+     "coordinates": [
+      -24.0,
+      -76.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -58.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -74.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      -72.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -70.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -86.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.69,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      2.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.0,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      -16.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.41,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -18.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.37,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      0.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.99,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      -6.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.67,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -56.0,
+      -34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.3,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      -58.0,
+      -38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.13,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -36.0,
+      8.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.09,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -4.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.46,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      2.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.24,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -4.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.09,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      4.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.93,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      4.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.08,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      6.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.71,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -56.0,
+      8.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.13,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      22.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.87,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -36.0,
+      16.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.59,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -46.0,
+      -24.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.88,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      -34.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.78,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -20.0,
+      -66.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.72,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      -48.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.41,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      -64.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.71,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      28.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.62,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      6.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.43,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      8.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.09,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      22.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.35,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      16.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.24,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      44.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.19,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      -20.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.0,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37507228-nxCpmhb7uYyb: Contrast: no-reappraisal > reappraisal\n  Contrast: no-reappraisal > reappraisal [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 social exclusion pictures from the Social Inclusion and Exclusion in Asian Young Adults image database; instructions: No-reappraisal: think about how the highlighted person would feel. Reappraisal: explain the negative situation in a less negative way, for example imagining that the group is discussing something uninteresting to the highl...\n  Participants: n = 117; healthy participants; age mean 20.54; 20.21; 60 female, 57 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: full-factorial analysis; first-level GLM; terms: TMS group; age; gender; regulation type; six realignment motion parameters; outlier scans\n  Coordinate space: MNI\n  Reported peaks: 35 (Table t4)"
+  },
+  {
+   "key": "nC8fyAusdtLK",
+   "name": "Main effect of TMS active TMS > sham TMS",
+   "description": null,
+   "table_id": "t4",
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      30.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.22,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      46.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.88,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      -18.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.79,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      -2.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.71,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      -6.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 37507228-nC8fyAusdtLK: Main effect of TMS active TMS > sham TMS\n  Contrast: active (healthy participants) > sham (healthy participants) [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 social exclusion pictures from the Social Inclusion and Exclusion in Asian Young Adults image database; instructions: No-reappraisal: think about how the highlighted person would feel. Reappraisal: explain the negative situation in a less negative way, for example imagining that the group is discussing something uninteresting to the highl...\n  Participants: n = 117; healthy participants; age mean 20.54; 20.21; 60 female, 57 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: full-factorial analysis; first-level GLM; terms: TMS group; age; gender; regulation type; six realignment motion parameters; outlier scans\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t4)"
+  },
+  {
+   "key": "NE9XaaERJxyc",
+   "name": "Interaction effect TMS group \u00d7 regulation type",
+   "description": null,
+   "table_id": "t4",
+   "points": [
+    {
+     "coordinates": [
+      38.0,
+      18.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.51,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      26.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.44,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37507228-NE9XaaERJxyc: Interaction effect TMS group \u00d7 regulation type\n  Contrast: active; reappraisal (healthy participants) > sham; no-reappraisal (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 social exclusion pictures from the Social Inclusion and Exclusion in Asian Young Adults image database; instructions: No-reappraisal: think about how the highlighted person would feel. Reappraisal: explain the negative situation in a less negative way, for example imagining that the group is discussing something uninteresting to the highl...\n  Participants: n = 117; healthy participants; age mean 20.54; 20.21; 60 female, 57 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: full-factorial analysis; first-level GLM; terms: TMS group; age; gender; regulation type; six realignment motion parameters; outlier scans\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t4)"
+  }
+ ]
+}

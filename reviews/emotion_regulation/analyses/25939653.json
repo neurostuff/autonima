@@ -1,0 +1,608 @@
+{
+ "pmid": "25939653",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  },
+  {
+   "table_id": "table-1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 31,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 31
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "25939653-8DNaw9tN6jKT",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "negative correlation with income to need at age 9 after stress induction",
+   "description": "Analysis 25939653-8DNaw9tN6jKT: negative correlation with income to need at age 9 after stress induction\n  Contrast: cross subject regression, between-group\n  Result: association\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; cluster-level\n  Task: emotion; design: event related; stimuli: 40 gray-scaled compound pictures depicting fearful or neutral faces superimposed on indoor or outdoor scenes; 10 gray-scaled non-compound pictures of neutral faces; 10 gray-scaled non-compound pictures of indoor or outdoor scenes; instructions: Press a button to identify face gender, indicate liking or disliking the face, identify indoor versus outdoor back...\n  Participants: n = 49; healthy participants; age mean 24.3; 23.1, sd 1.2; 22 female, 27 male; Healthy, without psychiatric conditions.\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure crossover\n  Model: Regression analysis; general linear model; terms: income to need at age 9; stress condition; task condition; face type; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -34.0,
+      -4.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.55
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25939653-BGxbpcbCgYSy",
+   "table_id": "table-1",
+   "table_label": "table-1",
+   "table_caption": "",
+   "name": "Emotional processing-male/female-face only contrast",
+   "description": "Analysis 25939653-BGxbpcbCgYSy: Emotional processing-male/female-face only contrast\n  Contrast: Male/Female > Faces Only [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: emotion; design: event related; stimuli: 40 gray-scaled compound pictures depicting fearful or neutral faces superimposed on indoor or outdoor scenes; 10 gray-scaled non-compound pictures of neutral faces; 10 gray-scaled non-compound pictures of indoor or outdoor scenes; instructions: Press a button to identify face gender, indicate liking or disliking the face, identify indoor versus outdoor back...\n  Participants: n = 49; healthy participants; age mean 24.3; 23.1, sd 1.2; 22 female, 27 male; Healthy, without psychiatric conditions.\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure crossover\n  Model: one sample t-tests; general linear model; terms: task condition; face type; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table table-1)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      -4.0,
+      16.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 8.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      26.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 8.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      24.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 8.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      -61.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 8.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      31.0,
+      -68.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 8.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      -16.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 8.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -88.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 8.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      52.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      10.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.61
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25939653-XGECaAXgi3qR",
+   "table_id": "table-1",
+   "table_label": "table-1",
+   "table_caption": "",
+   "name": "Fear-neutral",
+   "description": "Analysis 25939653-XGECaAXgi3qR: Fear-neutral\n  Contrast: Fearful > Neutral [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; cluster-level\n  Task: emotion; design: event related; stimuli: 40 gray-scaled compound pictures depicting fearful or neutral faces superimposed on indoor or outdoor scenes; 10 gray-scaled non-compound pictures of neutral faces; 10 gray-scaled non-compound pictures of indoor or outdoor scenes; instructions: Press a button to identify face gender, indicate liking or disliking the face, identify indoor versus outdoor back...\n  Participants: n = 49; healthy participants; age mean 24.3; 23.1, sd 1.2; 22 female, 27 male; Healthy, without psychiatric conditions.\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure crossover\n  Model: one sample t-tests; general linear model; terms: task condition; face type; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table table-1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -18.0,
+      0.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.99
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25939653-YXxXqEWH8CAv",
+   "table_id": "table-1",
+   "table_label": "table-1",
+   "table_caption": "",
+   "name": "Modulation by attention: indoor/outdoor-male/female contrast",
+   "description": "Analysis 25939653-YXxXqEWH8CAv: Modulation by attention: indoor/outdoor-male/female contrast\n  Contrast: Indoor/Outdoor > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: emotion; design: event related; stimuli: 40 gray-scaled compound pictures depicting fearful or neutral faces superimposed on indoor or outdoor scenes; 10 gray-scaled non-compound pictures of neutral faces; 10 gray-scaled non-compound pictures of indoor or outdoor scenes; instructions: Press a button to identify face gender, indicate liking or disliking the face, identify indoor versus outdoor back...\n  Participants: n = 49; healthy participants; age mean 24.3; 23.1, sd 1.2; 22 female, 27 male; Healthy, without psychiatric conditions.\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure crossover\n  Model: one sample t-tests; general linear model; terms: task condition; face type; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table table-1)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      -28.0,
+      -40.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 8.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      -38.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 8.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      -86.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 8.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      -78.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 8.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -54.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 7.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -26.0,
+      14.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      -36.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -56.0,
+      -56.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -48.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.05
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25939653-8dBdQqjzVWQh",
+   "table_id": "table-1",
+   "table_label": "table-1",
+   "table_caption": "",
+   "name": "Modulation by appraisal: like/dislike-male/female contrast",
+   "description": "Analysis 25939653-8dBdQqjzVWQh: Modulation by appraisal: like/dislike-male/female contrast\n  Contrast: Like/Dislike > Male/Female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: emotion; design: event related; stimuli: 40 gray-scaled compound pictures depicting fearful or neutral faces superimposed on indoor or outdoor scenes; 10 gray-scaled non-compound pictures of neutral faces; 10 gray-scaled non-compound pictures of indoor or outdoor scenes; instructions: Press a button to identify face gender, indicate liking or disliking the face, identify indoor versus outdoor back...\n  Participants: n = 49; healthy participants; age mean 24.3; 23.1, sd 1.2; 22 female, 27 male; Healthy, without psychiatric conditions.\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure crossover\n  Model: one sample t-tests; general linear model; terms: task condition; face type; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table table-1)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      -50.0,
+      28.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 7.38
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      34.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -44.0,
+      -58.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -38.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      30.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      18.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      -42.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      -38.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      58.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.3
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25939653-c6evXQtQYTxW",
+   "table_id": "table-1",
+   "table_label": "table-1",
+   "table_caption": "",
+   "name": "Effects of childhood poverty (group comparison & regression income-to-need age 9) — During cognitive appraisal",
+   "description": "Analysis 25939653-c6evXQtQYTxW: Effects of childhood poverty (group comparison & regression income-to-need age 9) — During cognitive appraisal\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table table-1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -56.0,
+      12.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.24
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25939653-y9F47RPtQtug",
+   "table_id": "table-1",
+   "table_label": "table-1",
+   "table_caption": "",
+   "name": "Effects of childhood poverty (group comparison & regression income-to-need age 9) — During appraisal",
+   "description": "Analysis 25939653-y9F47RPtQtug: Effects of childhood poverty (group comparison & regression income-to-need age 9) — During appraisal\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table table-1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -24.0,
+      -32.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.86
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25939653-7J2koEroDFkV",
+   "table_id": "table-1",
+   "table_label": "table-1",
+   "table_caption": "",
+   "name": "Effects of childhood poverty (group comparison & regression income-to-need age 9) — During emotion processing",
+   "description": "Analysis 25939653-7J2koEroDFkV: Effects of childhood poverty (group comparison & regression income-to-need age 9) — During emotion processing\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table table-1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -36.0,
+      -4.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.55
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "30a05124aa94456c",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/25939653.analyses.json",
+  "sha256": "e5503dbc4aa8d12e"
+ }
+}

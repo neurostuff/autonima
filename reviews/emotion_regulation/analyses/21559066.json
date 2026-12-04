@@ -1,0 +1,653 @@
+{
+ "pmid": "21559066",
+ "tables": [
+  {
+   "table_id": "t1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 12,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 12
+  },
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 9,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 9
+  },
+  {
+   "table_id": "t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 11,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 11
+  },
+  {
+   "table_id": "t4",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "21559066-nDqaW9WYAXnv",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "[MEDITATORS UNFAIR > CONTROLS UNFAIR]",
+   "description": "Analysis 21559066-nDqaW9WYAXnv: [MEDITATORS UNFAIR > CONTROLS UNFAIR]\n  Contrast: Meditators (healthy participants) > Controls (healthy participants) [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; cluster extent 11; voxel-level\n  Task: Ultimatum Game Task; design: event related; stimuli: Bar graphs showing splits of $20; Accept and Reject choices; instructions: Accept or reject each offer using a button box, pressing with the hand corresponding to the preferred choice. Human offers were described as real offers from a different person each round, with proposers paid according to the participant's decision.\n  Participants: n = 66; healthy participants; age mean 40.4; 36.8, sd 10.4; 10.1; 31 female, 35 male; Normal or corrected-to-normal vision; no current use of psychoactive medications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANOVA model using the beta estimates of the regressors of interest; general linear model; terms: group; offer type; six estimated motion parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t1)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      44.0,
+      -4.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -44.0,
+      -4.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -28.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -44.0,
+      -24.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -64.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      -69.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.52
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21559066-hoBshnsNURRF",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "[CONTROLS UNFAIR > MEDITATORS UNFAIR]",
+   "description": "Analysis 21559066-hoBshnsNURRF: [CONTROLS UNFAIR > MEDITATORS UNFAIR]\n  Contrast: Controls (healthy participants) > Meditators (healthy participants) [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; cluster extent 11; voxel-level\n  Task: Ultimatum Game Task; design: event related; stimuli: Bar graphs showing splits of $20; Accept and Reject choices; instructions: Accept or reject each offer using a button box, pressing with the hand corresponding to the preferred choice. Human offers were described as real offers from a different person each round, with proposers paid according to the participant's decision.\n  Participants: n = 66; healthy participants; age mean 40.4; 36.8, sd 10.4; 10.1; 31 female, 35 male; Normal or corrected-to-normal vision; no current use of psychoactive medications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANOVA model using the beta estimates of the regressors of interest; general linear model; terms: group; offer type; six estimated motion parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t1)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      -96.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      -92.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -16.0,
+      -64.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      -76.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.38
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      -52.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      4.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.11
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21559066-prc2Eb38xUZx",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Within group main effects of unfairness for human conditions [meditators unfair > meditators fair].",
+   "description": "Analysis 21559066-prc2Eb38xUZx: Within group main effects of unfairness for human conditions [meditators unfair > meditators fair].\n  Contrast: unfair > fair [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; cluster extent 11; voxel-level\n  Task: Ultimatum Game Task; design: event related; stimuli: Bar graphs showing splits of $20; Accept and Reject choices; instructions: Accept or reject each offer using a button box, pressing with the hand corresponding to the preferred choice. Human offers were described as real offers from a different person each round, with proposers paid according to the participant's decision.\n  Participants: n = 26; healthy participants; age mean 40.4, sd 10.4; 10 female, 16 male; Normal or corrected-to-normal vision; no current use of psychoactive medications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANOVA model using the beta estimates of the regressors of interest; general linear model; terms: group; offer type; six estimated motion parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table t2)",
+   "n_points": 9,
+   "points": [
+    {
+     "xyz": [
+      -4.0,
+      44.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      4.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      -24.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      -24.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -44.0,
+      68.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      -20.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      -16.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      -12.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      -52.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.82
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21559066-7jjN4RHzJQdd",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Within group main effects of unfairness for human conditions [controls unfair > controls fair].",
+   "description": "Analysis 21559066-7jjN4RHzJQdd: Within group main effects of unfairness for human conditions [controls unfair > controls fair].\n  Contrast: unfair > fair [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; cluster extent 11; voxel-level\n  Task: Ultimatum Game Task; design: event related; stimuli: Bar graphs showing splits of $20; Accept and Reject choices; instructions: Accept or reject each offer using a button box, pressing with the hand corresponding to the preferred choice. Human offers were described as real offers from a different person each round, with proposers paid according to the participant's decision.\n  Participants: n = 40; healthy participants; age mean 36.8, sd 10.1; 21 female, 19 male; Normal or corrected-to-normal vision; no current use of psychoactive medications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANOVA model using the beta estimates of the regressors of interest; general linear model; terms: group; offer type; six estimated motion parameters\n  Coordinate space: MNI\n  Reported peaks: 11 (Table t3)",
+   "n_points": 11,
+   "points": [
+    {
+     "xyz": [
+      32.0,
+      20.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -44.0,
+      24.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      60.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      60.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      28.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.4
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      36.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      32.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -28.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      -40.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -52.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -76.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.52
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21559066-eosdKGD5qUrP",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "[MEDITATORS UNFAIR > MEDITATORS FAIR] > [CONTROLS UNFAIR > CONTROLS FAIR]",
+   "description": "Analysis 21559066-eosdKGD5qUrP: [MEDITATORS UNFAIR > MEDITATORS FAIR] > [CONTROLS UNFAIR > CONTROLS FAIR]\n  Contrast: Meditators; unfair (healthy participants) > Controls; fair (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel-level\n  Task: Ultimatum Game Task; design: event related; stimuli: Bar graphs showing splits of $20; Accept and Reject choices; instructions: Accept or reject each offer using a button box, pressing with the hand corresponding to the preferred choice. Human offers were described as real offers from a different person each round, with proposers paid according to the participant's decision.\n  Participants: n = 66; healthy participants; age mean 40.4; 36.8, sd 10.4; 10.1; 31 female, 35 male; Normal or corrected-to-normal vision; no current use of psychoactive medications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANOVA model using the beta estimates of the regressors of interest; general linear model; terms: group; offer type; six estimated motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t4)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      48.0,
+      -28.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -44.0,
+      72.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.79
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21559066-43kcfCsxVpdT",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "[CONTROLS UNFAIR > CONTROLS FAIR] > [MEDITATORS UNFAIR > MEDITATORS FAIR]",
+   "description": "Analysis 21559066-43kcfCsxVpdT: [CONTROLS UNFAIR > CONTROLS FAIR] > [MEDITATORS UNFAIR > MEDITATORS FAIR]\n  Contrast: Controls; unfair (healthy participants) > Meditators; fair (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel-level\n  Task: Ultimatum Game Task; design: event related; stimuli: Bar graphs showing splits of $20; Accept and Reject choices; instructions: Accept or reject each offer using a button box, pressing with the hand corresponding to the preferred choice. Human offers were described as real offers from a different person each round, with proposers paid according to the participant's decision.\n  Participants: n = 66; healthy participants; age mean 40.4; 36.8, sd 10.4; 10.1; 31 female, 35 male; Normal or corrected-to-normal vision; no current use of psychoactive medications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANOVA model using the beta estimates of the regressors of interest; general linear model; terms: group; offer type; six estimated motion parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t4)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      48.0,
+      -56.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.06
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "853395f4a4a07516",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/21559066.analyses.json",
+  "sha256": "fef4bbb64f5f8393"
+ }
+}

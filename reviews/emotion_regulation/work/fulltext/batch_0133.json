@@ -1,0 +1,281 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0133",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0133.out.jsonl",
+ "items": [
+  {
+   "pmid": "31764655",
+   "title": "Frustration and Emotional Regulation in Nonsyndromic Craniosynostosis: A Functional Magnetic Resonance Imaging Study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/31764655/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/31764655/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "31764655-UWq3HDvT99VT",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Metopic win",
+     "description": "Analysis 31764655-UWq3HDvT99VT: Metopic win\n  Contrast: controls; win > metopic; nonconditions and resting state (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.05; cluster extent 675; voxel with cluster extent threshold-level\n  Task: Go/No-Go Task; design: mixed; stimuli: Common objects, including balls, hats, and chairs, in green or red frames; Accumulated points and failure feedback; common objects (balls, hats, chairs); instructions: View a steady stream of common objects; press a button for objects in a green frame and inhibit response for objects in a red frame.\n  Participants: n = 12; patients; age mean 11.48; 11.79, sd 2.4; 2.1; 4 female, 8 male; Moderate frontal stenosis; endocranial bifrontal angle 124–148 degrees, mean 135.76 ± 8.2 degrees. Mean age at surgery 182 ± 83.2 days.\n  Medical condition: primary: isolated trigonocephaly\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t tests between test subjects and controls; Within-group whole-brain t tests; terms: group; condition\n  Coordinate space: Montreal Neurological Institute stereotaxic space\n  Reported peaks: 4 (Table 3)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "31764655-svqxfGmDAc3F",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Metopic lose",
+     "description": "Analysis 31764655-svqxfGmDAc3F: Metopic lose\n  Contrast: Metopic; lose (patients) > Control; nonconditions and resting state [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.05; cluster extent 675; voxel with cluster extent threshold-level\n  Task: Go/No-Go Task; design: mixed; stimuli: Common objects, including balls, hats, and chairs, in green or red frames; Accumulated points and failure feedback; common objects (balls, hats, chairs); instructions: View a steady stream of common objects; press a button for objects in a green frame and inhibit response for objects in a red frame.\n  Participants: n = 12; patients; age mean 11.48; 11.79, sd 2.4; 2.1; 4 female, 8 male; Moderate frontal stenosis; endocranial bifrontal angle 124–148 degrees, mean 135.76 ± 8.2 degrees. Mean age at surgery 182 ± 83.2 days.\n  Medical condition: primary: isolated trigonocephaly\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t tests between test subjects and controls; Within-group whole-brain t tests; terms: group; condition\n  Coordinate space: Montreal Neurological Institute stereotaxic space\n  Reported peaks: 1 (Table 3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31764655-L7EDhZB5oNeS",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Metopic lose (inverse)",
+     "description": "Analysis 31764655-L7EDhZB5oNeS: Metopic lose (inverse)\n  Contrast: Control; lose > Metopic; nonconditions and resting state (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.05; cluster extent 675; voxel with cluster extent threshold-level\n  Task: Go/No-Go Task; design: mixed; stimuli: Common objects, including balls, hats, and chairs, in green or red frames; Accumulated points and failure feedback; common objects (balls, hats, chairs); instructions: View a steady stream of common objects; press a button for objects in a green frame and inhibit response for objects in a red frame.\n  Participants: n = 12; patients; age mean 11.48; 11.79, sd 2.4; 2.1; 4 female, 8 male; Moderate frontal stenosis; endocranial bifrontal angle 124–148 degrees, mean 135.76 ± 8.2 degrees. Mean age at surgery 182 ± 83.2 days.\n  Medical condition: primary: isolated trigonocephaly\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t tests between test subjects and controls; Within-group whole-brain t tests; terms: group; condition\n  Coordinate space: Montreal Neurological Institute stereotaxic space\n  Reported peaks: 3 (Table 3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "31764655-ktVfubiriRz4",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Metopic recovery",
+     "description": "Analysis 31764655-ktVfubiriRz4: Metopic recovery\n  Contrast: Metopic; recovery (patients) > Control; nonconditions and resting state [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.05; cluster extent 675; voxel with cluster extent threshold-level\n  Task: Go/No-Go Task; design: mixed; stimuli: Common objects, including balls, hats, and chairs, in green or red frames; Accumulated points and failure feedback; common objects (balls, hats, chairs); instructions: View a steady stream of common objects; press a button for objects in a green frame and inhibit response for objects in a red frame.\n  Participants: n = 12; patients; age mean 11.48; 11.79, sd 2.4; 2.1; 4 female, 8 male; Moderate frontal stenosis; endocranial bifrontal angle 124–148 degrees, mean 135.76 ± 8.2 degrees. Mean age at surgery 182 ± 83.2 days.\n  Medical condition: primary: isolated trigonocephaly\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t tests between test subjects and controls; Within-group whole-brain t tests; terms: group; condition\n  Coordinate space: Montreal Neurological Institute stereotaxic space\n  Reported peaks: 1 (Table 3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31764655-EbuhbMRpoTfi",
+     "table_id": "3",
+     "table_label": "3",
+     "table_caption": "",
+     "name": "Metopic recovery (inverse)",
+     "description": "Analysis 31764655-EbuhbMRpoTfi: Metopic recovery (inverse)\n  Contrast: Control; recovery > Metopic; nonconditions and resting state (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.05; cluster extent 675; voxel with cluster extent threshold-level\n  Task: Go/No-Go Task; design: mixed; stimuli: Common objects, including balls, hats, and chairs, in green or red frames; Accumulated points and failure feedback; common objects (balls, hats, chairs); instructions: View a steady stream of common objects; press a button for objects in a green frame and inhibit response for objects in a red frame.\n  Participants: n = 12; patients; age mean 11.48; 11.79, sd 2.4; 2.1; 4 female, 8 male; Moderate frontal stenosis; endocranial bifrontal angle 124–148 degrees, mean 135.76 ± 8.2 degrees. Mean age at surgery 182 ± 83.2 days.\n  Medical condition: primary: isolated trigonocephaly\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t tests between test subjects and controls; Within-group whole-brain t tests; terms: group; condition\n  Coordinate space: Montreal Neurological Institute stereotaxic space\n  Reported peaks: 1 (Table 3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31764655-WfsNk9jHko2G",
+     "table_id": "4",
+     "table_label": "4",
+     "table_caption": "",
+     "name": "Unilateral coronal win",
+     "description": "Analysis 31764655-WfsNk9jHko2G: Unilateral coronal win\n  Contrast: ULC; win (patients) > Control; nonconditions and resting state [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.05; cluster extent 675; voxel with cluster extent threshold-level\n  Task: Go/No-Go Task; design: mixed; stimuli: Common objects, including balls, hats, and chairs, in green or red frames; Accumulated points and failure feedback; common objects (balls, hats, chairs); instructions: View a steady stream of common objects; press a button for objects in a green frame and inhibit response for objects in a red frame.\n  Participants: n = 14; patients; age mean 12.2; 12.59, sd 2.2; 2.5; 6 female, 8 male; Mean age at surgery 209 ± 49.9 days.\n  Medical condition: Isolated nonsyndromic unilateral coronal craniosynostosis\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t tests between test subjects and controls; Within-group whole-brain t tests; terms: group; condition\n  Coordinate space: Montreal Neurological Institute stereotaxic space\n  Reported peaks: 5 (Table 4)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "31764655-io3TvVxV24gs",
+     "table_id": "4",
+     "table_label": "4",
+     "table_caption": "",
+     "name": "Unilateral coronal win (inverse)",
+     "description": "Analysis 31764655-io3TvVxV24gs: Unilateral coronal win (inverse)\n  Contrast: Control; nonconditions and resting state > ULC; win (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.05; cluster extent 675; voxel with cluster extent threshold-level\n  Task: Go/No-Go Task; design: mixed; stimuli: Common objects, including balls, hats, and chairs, in green or red frames; Accumulated points and failure feedback; common objects (balls, hats, chairs); instructions: View a steady stream of common objects; press a button for objects in a green frame and inhibit response for objects in a red frame.\n  Participants: n = 14; patients; age mean 12.2; 12.59, sd 2.2; 2.5; 6 female, 8 male; Mean age at surgery 209 ± 49.9 days.\n  Medical condition: Isolated nonsyndromic unilateral coronal craniosynostosis\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t tests between test subjects and controls; Within-group whole-brain t tests; terms: group; condition\n  Coordinate space: Montreal Neurological Institute stereotaxic space\n  Reported peaks: 1 (Table 4)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31764655-4qWP3iLZSuCx",
+     "table_id": "4",
+     "table_label": "4",
+     "table_caption": "",
+     "name": "Unilateral coronal lose",
+     "description": "Analysis 31764655-4qWP3iLZSuCx: Unilateral coronal lose\n  Contrast: ULC; lose (patients) > Control; nonconditions and resting state [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.05; cluster extent 675; voxel with cluster extent threshold-level\n  Task: Go/No-Go Task; design: mixed; stimuli: Common objects, including balls, hats, and chairs, in green or red frames; Accumulated points and failure feedback; common objects (balls, hats, chairs); instructions: View a steady stream of common objects; press a button for objects in a green frame and inhibit response for objects in a red frame.\n  Participants: n = 14; patients; age mean 12.2; 12.59, sd 2.2; 2.5; 6 female, 8 male; Mean age at surgery 209 ± 49.9 days.\n  Medical condition: Isolated nonsyndromic unilateral coronal craniosynostosis\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t tests between test subjects and controls; Within-group whole-brain t tests; terms: group; condition\n  Coordinate space: Montreal Neurological Institute stereotaxic space\n  Reported peaks: 1 (Table 4)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31764655-srxve8w88hHk",
+     "table_id": "4",
+     "table_label": "4",
+     "table_caption": "",
+     "name": "Unilateral coronal lose (inverse)",
+     "description": "Analysis 31764655-srxve8w88hHk: Unilateral coronal lose (inverse)\n  Contrast: Control; lose > ULC; nonconditions and resting state (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.05; cluster extent 675; voxel with cluster extent threshold-level\n  Task: Go/No-Go Task; design: mixed; stimuli: Common objects, including balls, hats, and chairs, in green or red frames; Accumulated points and failure feedback; common objects (balls, hats, chairs); instructions: View a steady stream of common objects; press a button for objects in a green frame and inhibit response for objects in a red frame.\n  Participants: n = 14; patients; age mean 12.2; 12.59, sd 2.2; 2.5; 6 female, 8 male; Mean age at surgery 209 ± 49.9 days.\n  Medical condition: Isolated nonsyndromic unilateral coronal craniosynostosis\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t tests between test subjects and controls; Within-group whole-brain t tests; terms: group; condition\n  Coordinate space: Montreal Neurological Institute stereotaxic space\n  Reported peaks: 10 (Table 4)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "31764655-m55iPbeEEpJE",
+     "table_id": "4",
+     "table_label": "4",
+     "table_caption": "",
+     "name": "Unilateral coronal recovery",
+     "description": "Analysis 31764655-m55iPbeEEpJE: Unilateral coronal recovery\n  Contrast: ULC; recovery (patients) > Control; nonconditions and resting state [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: p < 0.05; cluster extent 675; voxel with cluster extent threshold-level\n  Task: Go/No-Go Task; design: mixed; stimuli: Common objects, including balls, hats, and chairs, in green or red frames; Accumulated points and failure feedback; common objects (balls, hats, chairs); instructions: View a steady stream of common objects; press a button for objects in a green frame and inhibit response for objects in a red frame.\n  Participants: n = 14; patients; age mean 12.2; 12.59, sd 2.2; 2.5; 6 female, 8 male; Mean age at surgery 209 ± 49.9 days.\n  Medical condition: Isolated nonsyndromic unilateral coronal craniosynostosis\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: t tests between test subjects and controls; Within-group whole-brain t tests; terms: group; condition\n  Coordinate space: Montreal Neurological Institute stereotaxic space\n  Reported peaks: 9 (Table 4)",
+     "n_points": 9
+    }
+   ]
+  },
+  {
+   "pmid": "31801684",
+   "title": "Clarifying the neural substrates of threat and safety reversal learning in humans.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/31801684/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/31801684/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "31801684-XBtSrBADFVpS",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Significant activation in conjunction analysis (new CS+ > former CS-",
+     "description": "Analysis 31801684-XBtSrBADFVpS: Significant activation in conjunction analysis (new CS+ > former CS-\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-001)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31801684-t2oxuoZUJZ3W",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Significant activation associated with differential threat",
+     "description": "Analysis 31801684-t2oxuoZUJZ3W: Significant activation associated with differential threat\n  No features were extracted for this analysis.\n  Reported peaks: 13 (Table s1-table-002)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "31801684-hVodqjdpUsSY",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Significant activation associated with differential safety",
+     "description": "Analysis 31801684-hVodqjdpUsSY: Significant activation associated with differential safety\n  No features were extracted for this analysis.\n  Reported peaks: 12 (Table s1-table-003)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "31801684-ngmVZx2CneuN",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Simple threat updating (new CS+",
+     "description": "Analysis 31801684-ngmVZx2CneuN: Simple threat updating (new CS+\n  No features were extracted for this analysis.\n  Reported peaks: 26 (Table s1-table-004)",
+     "n_points": 26
+    },
+    {
+     "analysis_id": "31801684-p6HcAfeXZK43",
+     "table_id": "s1-table-005",
+     "table_label": "s1-table-005",
+     "table_caption": "",
+     "name": "Simple safety updating (new CS+",
+     "description": "Analysis 31801684-p6HcAfeXZK43: Simple safety updating (new CS+\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-005)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "31801684-w7otdiDTiwL9",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Negative correlation between threat reversal (new CS+",
+     "description": "Analysis 31801684-w7otdiDTiwL9: Negative correlation between threat reversal (new CS+\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-006)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "31801684-3uKT7KD9APcv",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "Activation:",
+     "description": "Analysis 31801684-3uKT7KD9APcv: Activation:\n  Contrast: new CS+ > CS- [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; FDR-corrected P < 0.05; cluster extent 10; voxel-level\n  Task: Virtual Morris Water Maze Task; design: event related; stimuli: Blue and yellow spheres; Aversive auditory white-noise burst; White visual fixation cross; instructions: Understand the relationship between the spheres and the noise stimulus; rate each sphere's unpleasantness/pleasantness and anxious arousal after each phase.\n  Participants: n = 94; healthy participants; age mean 21.31, sd 2.28; 63 female, 0 male; SCID-5 non-patient interview; STAI-T mean 32.49 ± 8.47, range 20–57.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 x 2 factorial model; first-level SPM general linear model; terms: phase; CS event-type\n  Coordinate space: MNI\n  Reported peaks: 9 (Table tbl1)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "31801684-6HBBD4RsuVeV",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "Deactivation:",
+     "description": "Analysis 31801684-6HBBD4RsuVeV: Deactivation:\n  Contrast: CS- > new CS+ [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; FDR-corrected P < 0.05; cluster extent 10; voxel-level\n  Task: Virtual Morris Water Maze Task; design: event related; stimuli: Blue and yellow spheres; Aversive auditory white-noise burst; White visual fixation cross; instructions: Understand the relationship between the spheres and the noise stimulus; rate each sphere's unpleasantness/pleasantness and anxious arousal after each phase.\n  Participants: n = 94; healthy participants; age mean 21.31, sd 2.28; 63 female, 0 male; SCID-5 non-patient interview; STAI-T mean 32.49 ± 8.47, range 20–57.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 x 2 factorial model; first-level SPM general linear model; terms: phase; CS event-type\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tbl1)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "31801684-mYVRdWQ6SQvy",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Activation:",
+     "description": "Analysis 31801684-mYVRdWQ6SQvy: Activation:\n  Contrast: new CS- > CS+ [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; FDR-corrected P < 0.05; cluster extent 10; voxel-level\n  Task: Virtual Morris Water Maze Task; design: event related; stimuli: Blue and yellow spheres; Aversive auditory white-noise burst; White visual fixation cross; instructions: Understand the relationship between the spheres and the noise stimulus; rate each sphere's unpleasantness/pleasantness and anxious arousal after each phase.\n  Participants: n = 94; healthy participants; age mean 21.31, sd 2.28; 63 female, 0 male; SCID-5 non-patient interview; STAI-T mean 32.49 ± 8.47, range 20–57.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 x 2 factorial model; first-level SPM general linear model; terms: phase; CS event-type\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "31801684-7bFKMwksajJg",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Deactivation:",
+     "description": "Analysis 31801684-7bFKMwksajJg: Deactivation:\n  Contrast: CS+ > new CS- [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; FDR-corrected P < 0.05; cluster extent 10; voxel-level\n  Task: Virtual Morris Water Maze Task; design: event related; stimuli: Blue and yellow spheres; Aversive auditory white-noise burst; White visual fixation cross; instructions: Understand the relationship between the spheres and the noise stimulus; rate each sphere's unpleasantness/pleasantness and anxious arousal after each phase.\n  Participants: n = 94; healthy participants; age mean 21.31, sd 2.28; 63 female, 0 male; SCID-5 non-patient interview; STAI-T mean 32.49 ± 8.47, range 20–57.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 x 2 factorial model; first-level SPM general linear model; terms: phase; CS event-type\n  Coordinate space: MNI\n  Reported peaks: 7 (Table tbl2)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "31801684-6CTLFBEe8L27",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Significant positive correlation between threat reversal (new CS ​+ vs. CS- contrast) and differential threat reversal learning score for arousal.",
+     "description": "Analysis 31801684-6CTLFBEe8L27: Significant positive correlation between threat reversal (new CS ​+ vs. CS- contrast) and differential threat reversal learning score for arousal.\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table tbl3)",
+     "n_points": 7
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "31764655": "90e70a7188400efb",
+  "31801684": "4f5518ee05d65ee9"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0133.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "31764655": "82e73cc46d41bddc",
+  "31801684": "11f44b7ce3c8c9cd"
+ }
+}

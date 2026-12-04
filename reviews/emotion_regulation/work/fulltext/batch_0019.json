@@ -1,0 +1,155 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0019",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0019.out.jsonl",
+ "items": [
+  {
+   "pmid": "20045475",
+   "title": "Self-related awareness and emotion regulation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/20045475/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/20045475/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "20045475-Z2j57gZBJxG6",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "a. ‘feel > think’",
+     "description": "Analysis 20045475-Z2j57gZBJxG6: a. ‘feel > think’\n  Contrast: feel > think [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Bonferroni; p < 0.001; cluster extent 10; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: block; stimuli: Cue symbols: think ▲, feel ▼, neutral ■; Distracting neutral pictures (Lang, 1995); instructions: For ‘think’: think about yourself, reflect who you are, about your goals, etc. For ‘feel’: feel yourself, be aware about your current emotions and bodily feelings. For ‘neutral’: do nothing specific, just await the neutral picture.\n  Participants: n = 27; healthy participants; age min 23.0, max 41.0; 17 female, 0 male; ICD-10; semi-structured interview based on ICD-10; Healthy subjects screened to exclude prior or current neurological or psychiatric illness.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second level group analyses; fixed effects analyses; terms: subject predictors; condition\n  Coordinate space: Talairach\n  Reported peaks: 9 (Table tbl1)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "20045475-kAJiYA2EkDrD",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "b. ‘think > feel’",
+     "description": "Analysis 20045475-kAJiYA2EkDrD: b. ‘think > feel’\n  Contrast: think > feel [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Bonferroni; p < 0.001; cluster extent 10; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: block; stimuli: Cue symbols: think ▲, feel ▼, neutral ■; Distracting neutral pictures (Lang, 1995); instructions: For ‘think’: think about yourself, reflect who you are, about your goals, etc. For ‘feel’: feel yourself, be aware about your current emotions and bodily feelings. For ‘neutral’: do nothing specific, just await the neutral picture.\n  Participants: n = 27; healthy participants; age min 23.0, max 41.0; 17 female, 0 male; ICD-10; semi-structured interview based on ICD-10; Healthy subjects screened to exclude prior or current neurological or psychiatric illness.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second level group analyses; fixed effects analyses; terms: subject predictors; condition\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table tbl1)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "20045475-ewoyUnaAt3mC",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "b. feel’ > ‘think",
+     "description": "Analysis 20045475-ewoyUnaAt3mC: b. feel’ > ‘think\n  Contrast: feel > think [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Bonferroni; p < 0.001; cluster extent 10; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: block; stimuli: Cue symbols: think ▲, feel ▼, neutral ■; Distracting neutral pictures (Lang, 1995); instructions: For ‘think’: think about yourself, reflect who you are, about your goals, etc. For ‘feel’: feel yourself, be aware about your current emotions and bodily feelings. For ‘neutral’: do nothing specific, just await the neutral picture.\n  Participants: n = 27; healthy participants; age min 23.0, max 41.0; 17 female, 0 male; ICD-10; semi-structured interview based on ICD-10; Healthy subjects screened to exclude prior or current neurological or psychiatric illness.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second level group analyses; fixed effects analyses; terms: subject predictors; condition\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table tbl1)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "20045475-cJekDihh6t6K",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Conjunction feel > neutral and think > neutral",
+     "description": "Analysis 20045475-cJekDihh6t6K: Conjunction feel > neutral and think > neutral\n  Contrast: feel; think > neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Bonferroni; p < 0.001; cluster extent 10; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: block; stimuli: Cue symbols: think ▲, feel ▼, neutral ■; Distracting neutral pictures (Lang, 1995); instructions: For ‘think’: think about yourself, reflect who you are, about your goals, etc. For ‘feel’: feel yourself, be aware about your current emotions and bodily feelings. For ‘neutral’: do nothing specific, just await the neutral picture.\n  Participants: n = 27; healthy participants; age min 23.0, max 41.0; 17 female, 0 male; ICD-10; semi-structured interview based on ICD-10; Healthy subjects screened to exclude prior or current neurological or psychiatric illness.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second level group analyses; fixed effects analyses; terms: subject predictors; condition\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table tbl2)",
+     "n_points": 2
+    }
+   ]
+  },
+  {
+   "pmid": "20141305",
+   "title": "Effects of mindfulness-based stress reduction (MBSR) on emotion regulation in social anxiety disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/20141305/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/20141305/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "20141305-yLxtScpEuFz5",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "React > Asterisk",
+     "description": "Analysis 20141305-yLxtScpEuFz5: React > Asterisk\n  Contrast: React; react negative self-beliefs > Asterisk; asterisk counting [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation bootstrapping; p < 0.005; cluster extent 4; cluster-level\n  Task: social cognition and games; design: block; stimuli: 18 experimenter-selected social anxiety-related negative self-beliefs, including “I am ashamed of my shyness” and “People always judge me”; Asterisks, range 1–5; Cues: “Shift attention to the breath” and “Count backward from 168”; instructions: Read the negative self-belief repeatedly; when cued, shift attention to breath sensations or subtract b...\n  Participants: n = 16; patients; age mean 35.2, sd 11.9; 9 female, 7 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV (ADIS-IV); Past comorbid conditions included obsessive–compulsive disorder, dysthymia, and major depressive disorder; current conditions included generalized anxiety disorder, specific phobia, and panic disorder without agoraphobia.\n  Medical condition: comorbid: obsessive-compulsive disorder; Obsessive-Compulsive Disorder; dysthymic disorder; Mood Disorder; major depressive disorder; Depressive Disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: one-sample t test; single multiple regression model; terms: condition; mean drift; linear drift; quadratic drift; six motion correction parameters\n  Coordinate space: Talairach\n  Reported peaks: 25 (Table t2)",
+     "n_points": 25
+    },
+    {
+     "analysis_id": "20141305-BLqrRFHjLvCU",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Asterisk > React",
+     "description": "Analysis 20141305-BLqrRFHjLvCU: Asterisk > React\n  Contrast: Asterisk; asterisk counting > React; react negative self-beliefs [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation bootstrapping; p < 0.005; cluster extent 4; cluster-level\n  Task: social cognition and games; design: block; stimuli: 18 experimenter-selected social anxiety-related negative self-beliefs, including “I am ashamed of my shyness” and “People always judge me”; Asterisks, range 1–5; Cues: “Shift attention to the breath” and “Count backward from 168”; instructions: Read the negative self-belief repeatedly; when cued, shift attention to breath sensations or subtract b...\n  Participants: n = 16; patients; age mean 35.2, sd 11.9; 9 female, 7 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV (ADIS-IV); Past comorbid conditions included obsessive–compulsive disorder, dysthymia, and major depressive disorder; current conditions included generalized anxiety disorder, specific phobia, and panic disorder without agoraphobia.\n  Medical condition: comorbid: obsessive-compulsive disorder; Obsessive-Compulsive Disorder; dysthymic disorder; Mood Disorder; major depressive disorder; Depressive Disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: one-sample t test; single multiple regression model; terms: condition; mean drift; linear drift; quadratic drift; six motion correction parameters\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table t2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "20141305-eoY5CaAahgvY",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Breath > React",
+     "description": "Analysis 20141305-eoY5CaAahgvY: Breath > React\n  Contrast: Post-MBSR; Breath; breath-focused attention > Baseline; React; react negative self-beliefs [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation bootstrapping; p < 0.005; cluster extent 4; cluster-level\n  Task: social cognition and games; design: block; stimuli: 18 experimenter-selected social anxiety-related negative self-beliefs, including “I am ashamed of my shyness” and “People always judge me”; Asterisks, range 1–5; Cues: “Shift attention to the breath” and “Count backward from 168”; instructions: Read the negative self-belief repeatedly; when cued, shift attention to breath sensations or subtract b...\n  Participants: n = 14; patients; age mean 35.2, sd 11.9; 9 female, 7 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV (ADIS-IV); Past comorbid conditions included obsessive–compulsive disorder, dysthymia, and major depressive disorder; current conditions included generalized anxiety disorder, specific phobia, and panic disorder without agoraphobia.\n  Medical condition: comorbid: obsessive-compulsive disorder; Obsessive-Compulsive Disorder; dysthymic disorder; Mood Disorder; major depressive disorder; Depressive Disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: Second-level t tests according to a random-effects model; single multiple regression model; terms: assessment occasion; condition; mean drift; linear drift; quadratic drift; six motion correction parameters\n  Coordinate space: Talairach\n  Reported peaks: 11 (Table t3)",
+     "n_points": 11
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "20045475": "d5d039582d87aee8",
+  "20141305": "79a846038557ef21"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0019.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "20045475": "45377d7de87960a3",
+  "20141305": "c54904c4726e1b08"
+ }
+}

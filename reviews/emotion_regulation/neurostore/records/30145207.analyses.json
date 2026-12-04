@@ -1,0 +1,379 @@
+{
+ "neurostore": {
+  "base_study_id": "3V3T5CF8dyBw",
+  "version_id": "oz6QTY4X79QW",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:33:57.631761+00:00"
+ },
+ "analyses": [
+  {
+   "key": "RkrVi5dMuf4j",
+   "name": "Peak-voxel activity",
+   "description": null,
+   "table_id": "s1-table-001",
+   "points": [
+    {
+     "coordinates": [
+      -39.0,
+      23.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.07,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      23.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.02,
+       "kind": "p-value"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30145207-RkrVi5dMuf4j: Peak-voxel activity\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-001)"
+  },
+  {
+   "key": "aAYBmfAYhYgk",
+   "name": "Peak-voxel activity",
+   "description": null,
+   "table_id": "s1-table-002",
+   "points": [
+    {
+     "coordinates": [
+      -30.0,
+      29.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.015,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      2.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.01,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      8.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 30145207-aAYBmfAYhYgk: Peak-voxel activity\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-002)"
+  },
+  {
+   "key": "uuYYPhdPtKbK",
+   "name": "positive > pos+neg",
+   "description": null,
+   "table_id": "s1-table-003",
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      3.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.01,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      39.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.01,
+       "kind": "p-value"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30145207-uuYYPhdPtKbK: positive > pos+neg\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-003)"
+  },
+  {
+   "key": "zkin6b24MZsD",
+   "name": "negative > pos+neg",
+   "description": null,
+   "table_id": "s1-table-003",
+   "points": [
+    {
+     "coordinates": [
+      42.0,
+      21.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.081,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      21.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.05,
+       "kind": "p-value"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30145207-zkin6b24MZsD: negative > pos+neg\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-003)"
+  },
+  {
+   "key": "tPMAaUe8xoBF",
+   "name": "anticipating \u2018high aversive sound\u202f>\u202fcontrol\u2019",
+   "description": null,
+   "table_id": "tbl1a",
+   "points": [
+    {
+     "coordinates": [
+      -36.0,
+      23.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.05,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      39.0,
+      23.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.03,
+       "kind": "p-value"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30145207-tPMAaUe8xoBF: anticipating \u2018high aversive sound\u202f>\u202fcontrol\u2019\n  Contrast: high aversive sound > control [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; FWE-corrected p < 0.05; cluster extent 0; peak voxel-level\n  Regions: bilateral insula; bilateral amygdala; bilateral ventral striatum; bilateral posterior cingulate cortex (PCC); vmPFC (defined by atlas; prior literature)\n  Task: emotion; design: event related; stimuli: Five diverse aversive environmental sounds, including baby crying, scratching nails on blackboard, and scratching knife on plates; Five classical musical pieces; Neutral sinus tone; instructions: Rate anticipated fear, distress, pleasure, relief, pleasantness/unpleasantness, uncertainty, and arousal after the outcome on a seven-point Likert scale.\n  Participants: n = 16; healthy participants; age mean 26.1, sd 2.36, min 23.0, max 31.0; 8 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel\n  Model: ROI-based and whole-brain one-sample t-tests; general linear model; terms: anticipation condition; outcome regressors; six motion regressors; inter-trial intervals and ratings\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl1a)"
+  },
+  {
+   "key": "hL48NoCGrJWP",
+   "name": "anticipating \u2018high aversive sound/monetary gain\u202f>\u202fcontrol\u2019",
+   "description": null,
+   "table_id": "tbl1b",
+   "points": [
+    {
+     "coordinates": [
+      -30.0,
+      29.0,
+      1.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      33.0,
+      29.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      -12.0,
+      2.0,
+      -5.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.01,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      9.0,
+      5.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 30145207-hL48NoCGrJWP: anticipating \u2018high aversive sound/monetary gain\u202f>\u202fcontrol\u2019\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table tbl1b)"
+  },
+  {
+   "key": "keN58KpWwizF",
+   "name": "positive > negative",
+   "description": null,
+   "table_id": "tbl2",
+   "points": [
+    {
+     "coordinates": [
+      -6.0,
+      9.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.02,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      6.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.03,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      42.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": []
+    },
+    {
+     "coordinates": [
+      9.0,
+      -54.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.01,
+       "kind": "p-value"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30145207-keN58KpWwizF: positive > negative\n  Contrast: anticipate positive > anticipate negative [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; FWE-corrected p < 0.05; cluster extent 0; peak voxel-level\n  Regions: bilateral insula; bilateral amygdala; bilateral ventral striatum; bilateral posterior cingulate cortex (PCC); vmPFC (defined by atlas; prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: Abstract visual instruction cues; Six different aversive sounds; Monetary rewards from 1 cent to 2.5 euro; instructions: Apply the instructed voluntary emotion regulation strategy: focus on the negative sound, only the positive money, or both aspects.\n  Participants: n = 28; healthy participants; age mean 28.0, sd 3.91, min 23.0, max 34.0; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel\n  Model: ROI-based and whole-brain one-sample t-tests; general linear model; terms: anticipation condition; outcome regressors; six motion regressors; rating and inter-trial intervals\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl2)"
+  },
+  {
+   "key": "tvo36gJrBeyL",
+   "name": "negative > positive",
+   "description": null,
+   "table_id": "tbl2",
+   "points": [
+    {
+     "coordinates": [
+      -33.0,
+      12.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.01,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -45.0,
+      -9.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.02,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      39.0,
+      21.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.02,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -7.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.04,
+       "kind": "p-value"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30145207-tvo36gJrBeyL: negative > positive\n  Contrast: anticipate negative > anticipate positive [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; FWE-corrected p < 0.05; cluster extent 0; peak voxel-level\n  Regions: bilateral insula; bilateral amygdala; bilateral ventral striatum; bilateral posterior cingulate cortex (PCC); vmPFC (defined by atlas; prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: Abstract visual instruction cues; Six different aversive sounds; Monetary rewards from 1 cent to 2.5 euro; instructions: Apply the instructed voluntary emotion regulation strategy: focus on the negative sound, only the positive money, or both aspects.\n  Participants: n = 28; healthy participants; age mean 28.0, sd 3.91, min 23.0, max 34.0; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel\n  Model: ROI-based and whole-brain one-sample t-tests; general linear model; terms: anticipation condition; outcome regressors; six motion regressors; rating and inter-trial intervals\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl2)"
+  }
+ ]
+}

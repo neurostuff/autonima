@@ -1,0 +1,320 @@
+{
+ "pmid": "32739707",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 7,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 7
+  },
+  {
+   "table_id": "tbl0003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "32739707-KDkTuDA3Y5tu",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "WatchNeg > WatchNeu, correlated with AQ score",
+   "description": "Analysis 32739707-KDkTuDA3Y5tu: WatchNeg > WatchNeu, correlated with AQ score\n  No features were extracted for this analysis.\n  Reported peaks: 4",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      48.0,
+      -18.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -12.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      57.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      48.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.79
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32739707-4QyNQQtizEHM",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "gPPI with right MTG seed: AQ (total) score, controlling for age and sex",
+   "description": "Analysis 32739707-4QyNQQtizEHM: gPPI with right MTG seed: AQ (total) score, controlling for age and sex\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -30.0,
+      -18.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      -36.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.63
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32739707-4oQLYRxmKqBQ",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "multiple linear regression analysis",
+   "description": "Analysis 32739707-4oQLYRxmKqBQ: multiple linear regression analysis\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      48.0,
+      -18.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.12
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32739707-bKm7sQQmt688",
+   "table_id": "tbl0003",
+   "table_label": "tbl0003",
+   "table_caption": "",
+   "name": "Positive",
+   "description": "Analysis 32739707-bKm7sQQmt688: Positive\n  Contrast: WatchNeg > WatchNeu [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) database; Neutral inanimate pictures, including a bowl and an umbrella; Negative pictures, including a bloody person in a car accident and a rotten corpse; Fixation cross with a + symbol; instructions: Watch neutral or negative pictures passively, or down-regulate emotions during a negative pictu...\n  Participants: n = 106; healthy participants; age sd 1.26, min 18.0, max 25.0; 80 female, 26 male; DMS-IV; Structured Clinical Interview for the DMS-IV; self-report checklist; AQ total mean 19.76, SD 5.24, range 9–31.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0003)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      45.0,
+      -51.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 19.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -69.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 19.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -88.5,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 19.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      45.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -30.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.43
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "32739707-AUKgvdqphKvz",
+   "table_id": "tbl0003",
+   "table_label": "tbl0003",
+   "table_caption": "",
+   "name": "Negative",
+   "description": "Analysis 32739707-AUKgvdqphKvz: Negative\n  Contrast: WatchNeu > WatchNeg [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) database; Neutral inanimate pictures, including a bowl and an umbrella; Negative pictures, including a bloody person in a car accident and a rotten corpse; Fixation cross with a + symbol; instructions: Watch neutral or negative pictures passively, or down-regulate emotions during a negative pictu...\n  Participants: n = 106; healthy participants; age sd 1.26, min 18.0, max 25.0; 80 female, 26 male; DMS-IV; Structured Clinical Interview for the DMS-IV; self-report checklist; AQ total mean 19.76, SD 5.24, range 9–31.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl0003)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      39.0,
+      -21.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -14.98
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -21.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -13.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -81.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -7.52
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "eb74ef9dcb9b6801",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/32739707.analyses.json",
+  "sha256": "a813f110a8824fb7"
+ }
+}

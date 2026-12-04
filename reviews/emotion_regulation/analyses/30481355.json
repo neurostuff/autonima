@@ -1,0 +1,171 @@
+{
+ "pmid": "30481355",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "30481355-nDwZQ5R2isWx",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "positive correlation with incentive magnitude",
+   "description": "Analysis 30481355-nDwZQ5R2isWx: positive correlation with incentive magnitude\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Simple Motor Execution Task; design: event related; stimuli: Monetary incentives: $0, $25, $50, $75, $100; Gain and Loss block cues; Virtual spring-mass system with white finger cursor, yellow mass cursor, target square, and green/red success/failure feedback; instructions: Imagine the financial and emotional consequences of success or failure, interpreting the incentive as a potential gain in bas...\n  Participants: n = 36; age mean 27.0, min 18.0, max 49.0; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: voxel-wise analysis of the BOLD signal across the whole brain; terms: incentive magnitude at incentive presentation; incentive magnitude at motor task performance\n  Coordinate space: MNI\n  Reported peaks: 6",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      -16.0,
+      8.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      4.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      -16.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 11.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      22.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      16.0,
+      -28.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      26.0,
+      -58.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.38
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30481355-eYG29HGx6sjr",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "effects of incentive magnitude during motor task performance",
+   "description": "Analysis 30481355-eYG29HGx6sjr: effects of incentive magnitude during motor task performance\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Simple Motor Execution Task; design: event related; stimuli: Monetary incentives: $0, $25, $50, $75, $100; Gain and Loss block cues; Virtual spring-mass system with white finger cursor, yellow mass cursor, target square, and green/red success/failure feedback; instructions: Imagine the financial and emotional consequences of success or failure, interpreting the incentive as a potential gain in bas...\n  Participants: n = 36; age mean 27.0, min 18.0, max 49.0; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: voxel-wise analysis of the BOLD signal across the whole brain; terms: incentive magnitude at incentive presentation; incentive magnitude at motor task performance\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -34.0,
+      -60.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      -28.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.04
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "33540a95cee31b6c",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/30481355.analyses.json",
+  "sha256": "49c9a8be023c0b75"
+ }
+}

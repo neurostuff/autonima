@@ -1,0 +1,249 @@
+{
+ "pmid": "35927934",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  },
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  },
+  {
+   "table_id": "t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "35927934-Zfr7n6t8broE",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "BREATH vs. LOOK, older children < younger children",
+   "description": "Analysis 35927934-Zfr7n6t8broE: BREATH vs. LOOK, older children < younger children\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -22.0,
+      -68.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.58
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "35927934-CVoAXLPoH58E",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "LOOK>BREATH",
+   "description": "Analysis 35927934-CVoAXLPoH58E: LOOK>BREATH\n  Contrast: DISTRACT > BREATH [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 6; voxel with cluster-extent threshold-level\n  Task: Emotion Regulation Task; design: block; stimuli: Ten validated 30-second video clip vignettes depicting realistic, salient stressors, including a child receiving an injection; Text and visual instruction cues; Adapted FACES visual analog distress scale; instructions: Pay attention to the movie as if it were real, pretend to be the child in the movie, and react as if in that situation. Follow the B...\n  Participants: n = 12; patients; age mean 10.33, sd 3.26, min 5.0, max 17.0; 5 female, 0 male; Five active cancer patients; age at diagnosis 5.48 (SD 4.49), range 1–17 years; treatment duration 3.06 (SD 0.73), range 2–4 years. Treatments included chemotherapy (11), surgery (3), radiation (1), blood transfusion (1), and bone marrow transplant (1). Time since last treatment for survivors: 3.4 (SD 1.8), range 1–5 y...\n  Medical condition: primary: acute lymphoblastic leukemia; acute promyelocytic leukemia; Cancer; neuroblastoma; Wilms tumor; juvenile myelomonocytic leukemia\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: Group-level random effects analysis using one-sample t-tests; terms: instruction\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t2)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      -80.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -66.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      -64.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      -68.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      -56.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -58.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      8.0,
+      -70.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      -66.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "35927934-3ZycdqqWNYqc",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "BREATH<ACCEPT",
+   "description": "Analysis 35927934-3ZycdqqWNYqc: BREATH<ACCEPT\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      46.0,
+      -66.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -50.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.52
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "12f0e6df6a81a848",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/35927934.analyses.json",
+  "sha256": "26cc8209f50c6237"
+ }
+}

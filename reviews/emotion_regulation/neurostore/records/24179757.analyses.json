@@ -1,0 +1,191 @@
+{
+ "neurostore": {
+  "base_study_id": "6CzNDLu3qyyn",
+  "version_id": "4qqxgJsVxVkn",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:47:44.047113+00:00"
+ },
+ "analyses": [
+  {
+   "key": "BRaSTqquxh6T",
+   "name": "Attention \u00d7 emotion \u00d7 group (\u00d7 time)",
+   "description": null,
+   "table_id": "t0005",
+   "points": [
+    {
+     "coordinates": [
+      -37.0,
+      -20.0,
+      12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 2.22,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 24179757-BRaSTqquxh6T: Attention \u00d7 emotion \u00d7 group (\u00d7 time)\n  Contrast: PTSD; attend; attend-fearful-faces; attend-neutral-faces; fearful; ignore-fearful-faces (patients) > Cont; ignore; ignore-fearful-faces; ignore-neutral-faces; neutral; attend-neutral-faces (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim; cluster-level\n  Regions: left and right insula (defined by anatomical a priori)\n  Task: Conflict/Interference (unspecified); design: event related; stimuli: Pairs of houses; Pairs of neutral or fearful faces; Central fixation cross; instructions: Fixate on the cross and attend to the horizontal or vertical axis for a given block; judge whether the two items on the target axis are the same or different. Emphasize speed and do not worry about mistakes.\n  Participants: n = 53; patients and healthy participants; age mean 31.5; 30.6, sd 9.2; 7.6; 53 female, 0 male; DSM-IV-TR; Clinician-Administered PTSD Scale (CAPS); Mean CAPS score 66.18 (SD 13.78).\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: repeated measure ANOVA model; General Linear Model (GLM); terms: group; attention; emotion\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table t0005)"
+  },
+  {
+   "key": "znLVAhMQGu6h",
+   "name": "Main effect of group (PTSD versus controls)",
+   "description": null,
+   "table_id": "t0005",
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      -10.0,
+      -19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.6,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      -12.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 2.29,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 24179757-znLVAhMQGu6h: Main effect of group (PTSD versus controls)\n  Contrast: PTSD (patients) > Cont (healthy participants) [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim; cluster-level\n  Regions: left and right amygdala; left and right insula (defined by anatomical a priori)\n  Task: Conflict/Interference (unspecified); design: event related; stimuli: Pairs of houses; Pairs of neutral or fearful faces; Central fixation cross; instructions: Fixate on the cross and attend to the horizontal or vertical axis for a given block; judge whether the two items on the target axis are the same or different. Emphasize speed and do not worry about mistakes.\n  Participants: n = 53; patients and healthy participants; age mean 31.5; 30.6, sd 9.2; 7.6; 53 female, 0 male; DSM-IV-TR; Clinician-Administered PTSD Scale (CAPS); Mean CAPS score 66.18 (SD 13.78).\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: repeated measure ANOVA model; General Linear Model (GLM); terms: group; attention; emotion\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table t0005)"
+  },
+  {
+   "key": "WfpKbmypdCDM",
+   "name": "Main effect of group (PTSD versus controls)",
+   "description": null,
+   "table_id": "t0005",
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      33.0,
+      9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.07,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -1.0,
+      47.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.67,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      43.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.6,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -11.0,
+      45.0,
+      2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.39,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      1.0,
+      59.0,
+      -4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.23,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      53.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.66,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      17.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.12,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      23.0,
+      45.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.78,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 24179757-WfpKbmypdCDM: Main effect of group (PTSD versus controls)\n  Contrast: PTSD (patients) > Cont (healthy participants) [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: AlphaSim; cluster-level\n  Regions: all-ROIs mask (defined by anatomical a priori)\n  Task: Conflict/Interference (unspecified); design: event related; stimuli: Pairs of houses; Pairs of neutral or fearful faces; Central fixation cross; instructions: Fixate on the cross and attend to the horizontal or vertical axis for a given block; judge whether the two items on the target axis are the same or different. Emphasize speed and do not worry about mistakes.\n  Participants: n = 53; patients and healthy participants; age mean 31.5; 30.6, sd 9.2; 7.6; 53 female, 0 male; DSM-IV-TR; Clinician-Administered PTSD Scale (CAPS); Mean CAPS score 66.18 (SD 13.78).\n  Medical condition: primary: post-traumatic stress disorder; Post-Traumatic Stress Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: repeated measure ANOVA model; General Linear Model (GLM); terms: group; attention; emotion\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table t0005)"
+  }
+ ]
+}

@@ -1,0 +1,634 @@
+{
+ "pmid": "33227135",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "t1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 19,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 19
+  },
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  },
+  {
+   "table_id": "t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "33227135-DKZ6X5L6VhnY",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "previous reinterpretation > previous look aversive during re-exposure",
+   "description": "Analysis 33227135-DKZ6X5L6VhnY: previous reinterpretation > previous look aversive during re-exposure\n  Contrast: previous reinterpretation > previous look aversive [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; uncorrected p < 0.001; voxel-level\n  Regions: bilateral amygdala; vmPFC (defined by atlas; prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 16 pictures from day 1: 12 aversive and 4 neutral; 4 new aversive pictures; 4 new neutral pictures; instructions: Attentively look at the pictures without any specific regulation task.\n  Participants: n = 85; healthy participants; age mean 23.15, sd 2.65, min 18.0, max 31.0; 94 female, 0 male; DSM-5; Diagnostic Interview for mental disorders (DIPS) for DSM-5; Clinician-Administered PTSD Scale; Screened for mental disorders and traumatic experiences; participants with any mental disorder or specified traumatic experiences were excluded.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: day 2 condition; rating period day 2; day 2 movement parameters; day 2 high-displacement volumes\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -32.0,
+      0.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      38.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.08
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33227135-dQPikC7gYRyF",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "negative feelings for distancing minus look aversive predicting negative feelings for previous distancing minus previous look aversive",
+   "description": "Analysis 33227135-dQPikC7gYRyF: negative feelings for distancing minus look aversive predicting negative feelings for previous distancing minus previous look aversive\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -2.0,
+      38.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.63
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33227135-moEFxCWJ2iWv",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Reinterpretation minus look aversive",
+   "description": "Analysis 33227135-moEFxCWJ2iWv: Reinterpretation minus look aversive\n  Contrast: reinterpretation > look aversive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Aversive pictures: homeless person, domestic violence, ill person in hospital, accident scene; Neutral pictures: everyday scenes; Selected from the International Affective Picture System or the Internet; instructions: Watch all stimuli attentively, avoid focusing on single details, and perform the instructed regulation strategy during pictur...\n  Participants: n = 85; healthy participants; age mean 23.15, sd 2.65, min 18.0, max 31.0; 94 female, 0 male; DSM-5; Diagnostic Interview for mental disorders (DIPS) for DSM-5; Clinician-Administered PTSD Scale; Screened for mental disorders and traumatic experiences; participants with any mental disorder or specified traumatic experiences were excluded.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: day 1 condition; instruction period; rating period day 1; day 1 movement parameters; day 1 high-displacement volumes\n  Coordinate space: MNI\n  Reported peaks: 14 (Table t1)",
+   "n_points": 14,
+   "points": [
+    {
+     "xyz": [
+      -48.0,
+      -40.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      36.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -58.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      12.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      12.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      38.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.4
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -82.0,
+      -40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      8.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      22.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      4.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      -4.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      24.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      -54.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      22.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.73
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33227135-CLjd5UUyfhqv",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Look aversive minus reinterpretation",
+   "description": "Analysis 33227135-CLjd5UUyfhqv: Look aversive minus reinterpretation\n  Contrast: look aversive > reinterpretation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Aversive pictures: homeless person, domestic violence, ill person in hospital, accident scene; Neutral pictures: everyday scenes; Selected from the International Affective Picture System or the Internet; instructions: Watch all stimuli attentively, avoid focusing on single details, and perform the instructed regulation strategy during pictur...\n  Participants: n = 85; healthy participants; age mean 23.15, sd 2.65, min 18.0, max 31.0; 94 female, 0 male; DSM-5; Diagnostic Interview for mental disorders (DIPS) for DSM-5; Clinician-Administered PTSD Scale; Screened for mental disorders and traumatic experiences; participants with any mental disorder or specified traumatic experiences were excluded.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: day 1 condition; instruction period; rating period day 1; day 1 movement parameters; day 1 high-displacement volumes\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t1)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      14.0,
+      -78.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -38.0,
+      -2.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.82
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      2.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      36.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      34.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.32
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33227135-NSCfWBbgaJ7D",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Distancing minus look aversive",
+   "description": "Analysis 33227135-NSCfWBbgaJ7D: Distancing minus look aversive\n  Contrast: distancing > look aversive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Aversive pictures: homeless person, domestic violence, ill person in hospital, accident scene; Neutral pictures: everyday scenes; Selected from the International Affective Picture System or the Internet; instructions: Watch all stimuli attentively, avoid focusing on single details, and perform the instructed regulation strategy during pictur...\n  Participants: n = 85; healthy participants; age mean 23.15, sd 2.65, min 18.0, max 31.0; 94 female, 0 male; DSM-5; Diagnostic Interview for mental disorders (DIPS) for DSM-5; Clinician-Administered PTSD Scale; Screened for mental disorders and traumatic experiences; participants with any mental disorder or specified traumatic experiences were excluded.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: day 1 condition; instruction period; rating period day 1; day 1 movement parameters; day 1 high-displacement volumes\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t2)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -52.0,
+      -38.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      30.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.57
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33227135-tn5WpBXh8pEx",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Look aversive minus distancing",
+   "description": "Analysis 33227135-tn5WpBXh8pEx: Look aversive minus distancing\n  Contrast: look aversive > distancing [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Aversive pictures: homeless person, domestic violence, ill person in hospital, accident scene; Neutral pictures: everyday scenes; Selected from the International Affective Picture System or the Internet; instructions: Watch all stimuli attentively, avoid focusing on single details, and perform the instructed regulation strategy during pictur...\n  Participants: n = 85; healthy participants; age mean 23.15, sd 2.65, min 18.0, max 31.0; 94 female, 0 male; DSM-5; Diagnostic Interview for mental disorders (DIPS) for DSM-5; Clinician-Administered PTSD Scale; Screened for mental disorders and traumatic experiences; participants with any mental disorder or specified traumatic experiences were excluded.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: day 1 condition; instruction period; rating period day 1; day 1 movement parameters; day 1 high-displacement volumes\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t2)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      -84.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -20.0,
+      -4.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -4.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      34.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.61
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33227135-XtrmH4KPt4pb",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "Reinterpretation minus distancing",
+   "description": "Analysis 33227135-XtrmH4KPt4pb: Reinterpretation minus distancing\n  Contrast: reinterpretation > distancing [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Aversive pictures: homeless person, domestic violence, ill person in hospital, accident scene; Neutral pictures: everyday scenes; Selected from the International Affective Picture System or the Internet; instructions: Watch all stimuli attentively, avoid focusing on single details, and perform the instructed regulation strategy during pictur...\n  Participants: n = 85; healthy participants; age mean 23.15, sd 2.65, min 18.0, max 31.0; 94 female, 0 male; DSM-5; Diagnostic Interview for mental disorders (DIPS) for DSM-5; Clinician-Administered PTSD Scale; Screened for mental disorders and traumatic experiences; participants with any mental disorder or specified traumatic experiences were excluded.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: day 1 condition; instruction period; rating period day 1; day 1 movement parameters; day 1 high-displacement volumes\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t3)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      56.0,
+      2.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.92
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      20.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      22.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      16.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -4.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.44
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "ec4cbdfc815f9c85",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/33227135.analyses.json",
+  "sha256": "b3f100083c9ab9fc"
+ }
+}

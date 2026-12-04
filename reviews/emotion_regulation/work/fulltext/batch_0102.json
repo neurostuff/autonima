@@ -1,0 +1,173 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0102",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0102.out.jsonl",
+ "items": [
+  {
+   "pmid": "28372994",
+   "title": "Neural activation during cognitive reappraisal in girls at high risk for depression.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/28372994/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/28372994/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "28372994-thcgBkFnmfyN",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "View Neg>View Neutral",
+     "description": "Analysis 28372994-thcgBkFnmfyN: View Neg>View Neutral\n  Contrast: View Neg; View Negative > View Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 48 neutral and 48 negative International Affective Picture System (IAPS) images, balanced for valence and arousal; Written task instructions and emotion-rating words; instructions: View and understand the picture; attend without changing affect, or reinterpret negative images to reduce negative response; press the button for the word matchin...\n  Participants: n = 16; healthy participants; age mean 21.94, sd 2.32; 16 female, 0 male; DSM-IV; Structured clinical interviews for DSM-IV (SCID)-I; HDRS 2.86 (2.06); STAI-S 39.21 (8.76); STAI-T 44.20 (10.02); DERS-TOTAL 83.70 (28.05).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Within-group fMRI contrasts; general linear model; terms: Age; task condition; six parameters of the participant's head movement\n  Coordinate space: MNI\n  Reported peaks: 12 (Table t0010)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "28372994-HPQCq4pQo83E",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Reappraise Neg>Attend Negative",
+     "description": "Analysis 28372994-HPQCq4pQo83E: Reappraise Neg>Attend Negative\n  Contrast: Reappraise Neg; Reappraise Negative > Attend Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 48 neutral and 48 negative International Affective Picture System (IAPS) images, balanced for valence and arousal; Written task instructions and emotion-rating words; instructions: View and understand the picture; attend without changing affect, or reinterpret negative images to reduce negative response; press the button for the word matchin...\n  Participants: n = 16; healthy participants; age mean 21.94, sd 2.32; 16 female, 0 male; DSM-IV; Structured clinical interviews for DSM-IV (SCID)-I; HDRS 2.86 (2.06); STAI-S 39.21 (8.76); STAI-T 44.20 (10.02); DERS-TOTAL 83.70 (28.05).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Within-group fMRI contrasts; general linear model; terms: Age; task condition; six parameters of the participant's head movement\n  Coordinate space: MNI\n  Reported peaks: 12 (Table t0010)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "28372994-THttENjqHU4Y",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "View Neg>View Neutral",
+     "description": "Analysis 28372994-THttENjqHU4Y: View Neg>View Neutral\n  Contrast: View Neg; View Negative > View Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 48 neutral and 48 negative International Affective Picture System (IAPS) images, balanced for valence and arousal; Written task instructions and emotion-rating words; instructions: View and understand the picture; attend without changing affect, or reinterpret negative images to reduce negative response; press the button for the word matchin...\n  Participants: n = 15; healthy participants; age mean 22.53, sd 1.8; 15 female, 0 male; DSM-IV; Structured clinical interviews for DSM-IV (SCID)-I; HDRS 1.53 (2.35); STAI-S 30.53 (9.28); STAI-T 37.00 (9.41); DERS-TOTAL 68.80 (16.37).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Within-group fMRI contrasts; general linear model; terms: Age; task condition; six parameters of the participant's head movement\n  Coordinate space: MNI\n  Reported peaks: 11 (Table t0015)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "28372994-QJeSXYvDjPSC",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "Reappraise Neg>Attend Negative",
+     "description": "Analysis 28372994-QJeSXYvDjPSC: Reappraise Neg>Attend Negative\n  Contrast: Reappraise Neg; Reappraise Negative > Attend Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 48 neutral and 48 negative International Affective Picture System (IAPS) images, balanced for valence and arousal; Written task instructions and emotion-rating words; instructions: View and understand the picture; attend without changing affect, or reinterpret negative images to reduce negative response; press the button for the word matchin...\n  Participants: n = 15; healthy participants; age mean 22.53, sd 1.8; 15 female, 0 male; DSM-IV; Structured clinical interviews for DSM-IV (SCID)-I; HDRS 1.53 (2.35); STAI-S 30.53 (9.28); STAI-T 37.00 (9.41); DERS-TOTAL 68.80 (16.37).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Within-group fMRI contrasts; general linear model; terms: Age; task condition; six parameters of the participant's head movement\n  Coordinate space: MNI\n  Reported peaks: 10 (Table t0015)",
+     "n_points": 10
+    }
+   ]
+  },
+  {
+   "pmid": "28373890",
+   "title": "Restructuring Reward Mechanisms in Nicotine Addiction: A Pilot fMRI Study of Mindfulness-Oriented Recovery Enhancement for Cigarette Smokers.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/28373890/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/28373890/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "28373890-aqyfuqWxsaPV",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "group (MORE, control) x time (Pre, Post) interaction on positive ER-BOLD response",
+     "description": "Analysis 28373890-aqyfuqWxsaPV: group (MORE, control) x time (Pre, Post) interaction on positive ER-BOLD response\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "28373890-JoQZ2vbqHNzs",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "group (MORE, control) × time (Pre, Post) interaction on drug CR-BOLD response",
+     "description": "Analysis 28373890-JoQZ2vbqHNzs: group (MORE, control) × time (Pre, Post) interaction on drug CR-BOLD response\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "28373890-9Kg8YVCEnsJy",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Group (MORE, control) × time (Pre, Post) interaction in resting-state functional connectivity",
+     "description": "Analysis 28373890-9Kg8YVCEnsJy: Group (MORE, control) × time (Pre, Post) interaction in resting-state functional connectivity\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "28373890-a8M9SYDvhsje",
+     "table_id": "tab2a",
+     "table_label": "tab2a",
+     "table_caption": "",
+     "name": "Group × time interaction in positive ER-BOLD response",
+     "description": "Analysis 28373890-a8M9SYDvhsje: Group × time interaction in positive ER-BOLD response\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table tab2a)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "28373890-eDpaQgEeSfsC",
+     "table_id": "tab2b",
+     "table_label": "tab2b",
+     "table_caption": "",
+     "name": "Group × time interaction in CR-BOLD response",
+     "description": "Analysis 28373890-eDpaQgEeSfsC: Group × time interaction in CR-BOLD response\n  Contrast: control; Time 2 (patients) > MORE; Time 1 (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Monte Carlo simulations (3dClustSim); p < 0.05; cluster extent 417; cluster-level\n  Regions: dual-systems (DS) mask (defined by anatomical a priori)\n  Task: Cue Reactivity Task; design: block; stimuli: Control images, e.g., pencil; Smoking-related images, e.g., cigarette\n  Participants: n = 13; patients; age mean 49.6; 48.3, sd 11.3; 14.2; 4 female, 0 male; FTND 7.1 (2.1); years smoking 26.9 (11.4); average daily cigarettes 23.3 (10.9); screening CO 28.3 (10.8) ppm; CESD 17.3 (12.3).; FTND 6.2 (0.8); years smoking 23.0 (11.3); average daily cigarettes 21.2 (11.7); screening CO 27.0 (15.6) ppm; CESD 21.7 (14.1).\n  Medical condition: primary: nicotine dependence; Substance Dependence\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: 2 (group) × 2 (time) repeated-measures ANOVA; General Linear Model; terms: group; time; CR block type; CR motion covariates\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tab2b)",
+     "n_points": 3
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "28372994": "9a57e935b5f285e7",
+  "28373890": "5bd3c4deab63ab5b"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0102.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "28372994": "eab2eb69b38ad3f6",
+  "28373890": "a5e4bdeb4fb61368"
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "pmid": "26111649",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "26111649-UsQKPUBdwWtJ",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Post (R>M) > Pre (R>M) in the PTSD group",
+   "description": "Analysis 26111649-UsQKPUBdwWtJ: Post (R>M) > Pre (R>M) in the PTSD group\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -44.0,
+      18.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      14.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26111649-5EZX3o5fMX3b",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "negative correlation between Pre-Post symptom change and pre-treatment R>M activity",
+   "description": "Analysis 26111649-5EZX3o5fMX3b: negative correlation between Pre-Post symptom change and pre-treatment R>M activity\n  Contrast: R; Reappraise > M; Maintain [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE correction using AFNI 3dClustSim simulation; p < 0.005; cluster extent 125; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 64 unpleasant and 32 neutral International Affective Picture System images; White fixation cross on a black background; Look, Maintain, and Reappraise instruction words; instructions: Look at neutral pictures; experience unpleasant pictures naturally in Maintain; use cognitive reappraisal to reduce negative affect in Reappraise.\n  Participants: n = 17; patients; age mean 29.53, sd 6.16; 0 female, 17 male; DSM-IV; Structured Clinical Interview for Diagnostic and Statistical Manual of Mental Disorders, DSM-IV (SCID-NP); Pre-treatment CAPS mean 67.94, SD 11.64; post-treatment CAPS mean 26.59, SD 16.33. Twelve of 17 showed at least 50% CAPS reduction.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder; alcohol abuse; Alcohol Abuse\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel; blinding open label\n  Model: regression controlling for baseline symptomatology; general linear model; terms: Pre>PostCAPS score change; PreCAPS; condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      46.0,
+      44.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.96
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26111649-oVd7iLXS6hHB",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Post-treatment > Pre-treatment during Reappraise > Maintain in the PTSD group",
+   "description": "Analysis 26111649-oVd7iLXS6hHB: Post-treatment > Pre-treatment during Reappraise > Maintain in the PTSD group\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -44.0,
+      18.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26111649-tCp4EHYs3ZMV",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "negative correlation between Pre-treatment Reappraise > Maintain activation and Pre-treatment > Post-treatment CAPS scores, controlling for baseline symptom severity (Pre-treatment CAPS scores) in the PTSD group",
+   "description": "Analysis 26111649-tCp4EHYs3ZMV: negative correlation between Pre-treatment Reappraise > Maintain activation and Pre-treatment > Post-treatment CAPS scores, controlling for baseline symptom severity (Pre-treatment CAPS scores) in the PTSD group\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      46.0,
+      44.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "5b38dbec5f36a938",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/26111649.analyses.json",
+  "sha256": "b3e2882a86f1d2c0"
+ }
+}

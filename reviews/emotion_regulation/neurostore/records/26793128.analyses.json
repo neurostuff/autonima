@@ -1,0 +1,117 @@
+{
+ "neurostore": {
+  "base_study_id": "cowmMdjGN9Kf",
+  "version_id": "4S5EbwZWVUpr",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:33:25.837055+00:00"
+ },
+ "analyses": [
+  {
+   "key": "pmwk7aCDk42g",
+   "name": "CET > TAU",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -50.0,
+      24.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.61,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      22.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.56,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      52.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.73,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      24.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.13,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      52.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.67,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      40.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.49,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      6.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.55,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 26793128-pmwk7aCDk42g: CET > TAU\n  Contrast: CET; happy face; fearful face (patients) > TAU; neutral face; no face (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Monte Carlo cluster-extent correction using 3dClustSim; Methods names 3dClustSim, whereas Table 2 names AlphaSim using 3dClustSim.; uncorrected p < 0.001; cluster extent 34; cluster-level\n  Regions: frontolimbic and striatal areas (defined by atlas)\n  Task: N-Back Task; design: block; stimuli: Letter stimuli; Grayscale NimStim faces normalized for size and luminance and balanced by gender; instructions: Respond to the working-memory letter stimuli and inhibit responses to emotional distracters; instructions indicate the 0-back or 2-back condition.\n  Participants: n = 14; patients; age mean 41.2; 32.5, sd 13.65; 11.45; 0 female, 8 male; DSM-IV; Structured Clinical Interview for the DSM-IV; Addiction Severity Index; Illness duration 15.50 (SD 10.52) years; BPRS total 40.90 (SD 7.77). Nine had a substance abuse or dependence diagnosis; five alcohol dependence, two alcohol abuse, and five cannabis dependence. Two participants met the ASI eligibility criterion...\n  Medical condition: primary: schizophrenia; Schizophrenia; schizoaffective disorder; Psychotic Disorder; alcohol dependence; Substance Dependence (+3 more)\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: two (CET vs. TAU) \u00d7 three (happy face vs. no face, fearful face vs. no face, and neutral face vs. no face) general linear model; first-level general linear models; terms: treatment group; age; race; task condition; signal and motion outliers\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t2)"
+  }
+ ]
+}

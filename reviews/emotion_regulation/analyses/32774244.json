@@ -1,0 +1,85 @@
+{
+ "pmid": "32774244",
+ "tables": [
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "32774244-5NzbjdjnFTU2",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Areas differentially connected with the left or right amygdala in depressed and healthy adolescents.",
+   "description": "Analysis 32774244-5NzbjdjnFTU2: Areas differentially connected with the left or right amygdala in depressed and healthy adolescents.\n  Contrast: omnibus, between-group\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala; right amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; p < 0.001; cluster extent 122; cluster-level\n  Regions: left amygdala; right amygdala (defined by same study analysis)\n  Task: Neurofeedback Training; design: block; stimuli: Participants' happy self-face photographs; Unfamiliar teen happy face; Colored bar displaying bilateral amygdala and hippocampus activity; instructions: Recall happy memories discussed before scanning and feel what you felt then; count backward from 100 during the control condition.\n  Participants: n = 53; patients and healthy participants; age mean 16.35; 16.11, sd 1.23; 1.25; 36 female, 17 male; K-SADS-PL; Depression before neurofeedback: 3.76 ± 3.95; after neurofeedback: 2.26 ± 2.47. Rumination before neurofeedback: 29.31 ± 6.97; after neurofeedback: 27.89 ± 7.26. CDRS: 19.21 ± 3.57.; 14 MDD, 1 MDD with psychotic features, 4 dysthymia, 1 melancholic depression, 15 depressive disorder-NOS....\n  Medical condition: primary: major depressive disorder; Depressive Disorder; dysthymic disorder; Mood Disorder; melancholia; depressive disorder (+5 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation single arm; assignment structure single group\n  Model: 2nd level general linear models; 1st level PPI; terms: group; hemisphere; IQ; task condition; left amygdala signal time course; right amygdala signal time course (+4 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t2)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      8.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 21.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      46.0,
+      36.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 17.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      44.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 17.49
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "04da9ab8007d73c9",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/32774244.analyses.json",
+  "sha256": "5924443defc0e0df"
+ }
+}

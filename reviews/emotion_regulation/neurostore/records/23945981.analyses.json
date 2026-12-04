@@ -1,0 +1,98 @@
+{
+ "neurostore": {
+  "base_study_id": "myhy8yAbQrAV",
+  "version_id": "R9RKVFdUMZYz",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:51:05.044565+00:00"
+ },
+ "analyses": [
+  {
+   "key": "Yh4W6AYj8Mg9",
+   "name": "Positive FC",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      25.0,
+      53.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.74,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      45.0,
+      29.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.71,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      41.0,
+      56.0,
+      15.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.79,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23945981-Yh4W6AYj8Mg9: Positive FC\n  Contrast: CBT; post; reappraise (patients) > WL; baseline; react (patients) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions DMPFC\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: p < 0.005; cluster extent 5; cluster-level\n  Regions: DMPFC (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: Experimenter-composed neutral situation about cleaning a car; Four participant-generated autobiographical social anxiety situations with idiographic negative self-beliefs; instructions: REACT by considering how the NSB reflected something true about themselves, or REFRAME by actively reinterpreting the belief to make it less negative and tox...\n  Participants: n = 60; patients; DSM-IV; Anxiety Disorders Interview Schedule for the DSM-IV-Lifetime (ADIS-IV-L) version 24; 19 of 31 completers demonstrated clinically significant reduction in social anxiety symptoms using the Jacobson and Truax method.\n  Medical condition: Generalized social anxiety disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: between-group t-test to identify the interaction of group by time on PFC-amygdala connectivity; multiple-regression; terms: group; time; condition; mean, linear, and quadratic trends; motion-related variance\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table t1)"
+  },
+  {
+   "key": "onSWQwbto8Tt",
+   "name": "Inverse FC",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      21.0,
+      -44.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.5,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -20.0,
+      -9.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 2.95,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23945981-onSWQwbto8Tt: Inverse FC\n  Contrast: WL; post; reappraise (patients) > CBT; baseline; react (patients) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions DMPFC\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: p < 0.005; cluster extent 5; cluster-level\n  Regions: DMPFC (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: Experimenter-composed neutral situation about cleaning a car; Four participant-generated autobiographical social anxiety situations with idiographic negative self-beliefs; instructions: REACT by considering how the NSB reflected something true about themselves, or REFRAME by actively reinterpreting the belief to make it less negative and tox...\n  Participants: n = 60; patients; DSM-IV; Anxiety Disorders Interview Schedule for the DSM-IV-Lifetime (ADIS-IV-L) version 24; 19 of 31 completers demonstrated clinically significant reduction in social anxiety symptoms using the Jacobson and Truax method.\n  Medical condition: Generalized social anxiety disorder\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: between-group t-test to identify the interaction of group by time on PFC-amygdala connectivity; multiple-regression; terms: group; time; condition; mean, linear, and quadratic trends; motion-related variance\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table t1)"
+  }
+ ]
+}

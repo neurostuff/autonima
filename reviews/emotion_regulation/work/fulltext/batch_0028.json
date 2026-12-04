@@ -1,0 +1,182 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0028",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0028.out.jsonl",
+ "items": [
+  {
+   "pmid": "21394853",
+   "title": "Altered cerebral blood flow patterns associated with pathologic worry in the elderly.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/21394853/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/21394853/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "21394853-bVVcx2PMzi4t",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "GAD subjects > non-anxious elderly subjects: worry induction > resting state",
+     "description": "Analysis 21394853-bVVcx2PMzi4t: GAD subjects > non-anxious elderly subjects: worry induction > resting state\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21394853-FEJpMpbemniv",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "GAD subjects > non-anxious elderly: worry suppression > resting state",
+     "description": "Analysis 21394853-FEJpMpbemniv: GAD subjects > non-anxious elderly: worry suppression > resting state\n  Contrast: GAD subjects; worry suppression (patients) > non-anxious elderly; resting state (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.05; voxel-level\n  Task: emotion; design: block; stimuli: Five individualized worry statements; Five instructions to suppress worry and recall a personalized pleasant memory; instructions: Rest with eyes closed; worry as hard as possible about the stated theme; stop worrying and think about a personalized pleasant memory during suppression.\n  Participants: n = 17; patients; age mean 63.3; 76.3, sd 3.9; 4.0; 11 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID); No current Major Depressive Disorder at scanning. Social phobia 3/7, specific phobia 2/7, OCD 1/7. HARS 18.7 (SD 2.8), PSWQ 57.2 (SD 11.5), GADSS 9.5 (SD 1.6).; HARS 3.2 (SD 1.3), PSWQ 33 (SD 8.2), GADSS 2.3 (SD 1.1).\n  Medical condition: primary: generalized anxiety disorder; social phobia; Social Phobia; specific phobia; Phobia; obsessive-compulsive disorder (+1 more)\n  Measure: cerebral blood flow (perfusion)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: two-sample two-tailed t-test; first-level analysis; terms: group; condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21394853-5LbUbNcXPPw8",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "non-anxious elderly > GAD subjects: worry suppression > resting state",
+     "description": "Analysis 21394853-5LbUbNcXPPw8: non-anxious elderly > GAD subjects: worry suppression > resting state\n  Contrast: non-anxious elderly; worry suppression (patients) > GAD subjects; resting state (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.05; voxel-level\n  Task: emotion; design: block; stimuli: Five individualized worry statements; Five instructions to suppress worry and recall a personalized pleasant memory; instructions: Rest with eyes closed; worry as hard as possible about the stated theme; stop worrying and think about a personalized pleasant memory during suppression.\n  Participants: n = 17; patients; age mean 63.3; 76.3, sd 3.9; 4.0; 11 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV (SCID); No current Major Depressive Disorder at scanning. Social phobia 3/7, specific phobia 2/7, OCD 1/7. HARS 18.7 (SD 2.8), PSWQ 57.2 (SD 11.5), GADSS 9.5 (SD 1.6).; HARS 3.2 (SD 1.3), PSWQ 33 (SD 8.2), GADSS 2.3 (SD 1.1).\n  Medical condition: primary: generalized anxiety disorder; social phobia; Social Phobia; specific phobia; Phobia; obsessive-compulsive disorder (+1 more)\n  Measure: cerebral blood flow (perfusion)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: two-sample two-tailed t-test; first-level analysis; terms: group; condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21394853-XoxxdykwgUhs",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "WI-RS GAD",
+     "description": "Analysis 21394853-XoxxdykwgUhs: WI-RS GAD\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "21394853-gAmZbH8A5VzM",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "WI-RS Non GAD",
+     "description": "Analysis 21394853-gAmZbH8A5VzM: WI-RS Non GAD\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "21394853-WqwQw3PuSca5",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "WS-RS GAD",
+     "description": "Analysis 21394853-WqwQw3PuSca5: WS-RS GAD\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "21394853-wiyqCuPthsFW",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "WS-RS nonGAD",
+     "description": "Analysis 21394853-wiyqCuPthsFW: WS-RS nonGAD\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t2)",
+     "n_points": 3
+    }
+   ]
+  },
+  {
+   "pmid": "21432689",
+   "title": "Incidental regulation of attraction: the neural basis of the derogation of attractive alternatives in romantic relationships.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/21432689/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/21432689/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "21432689-X74NsQRQ4nym",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with relationship investment scores",
+     "description": "Analysis 21432689-X74NsQRQ4nym: positive correlation with relationship investment scores\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "21432689-H4L8xG55XbBK",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Brain regions showing increased activity while rating attractive compared to unattractive alternatives under no time pressure",
+     "description": "Analysis 21432689-H4L8xG55XbBK: Brain regions showing increased activity while rating attractive compared to unattractive alternatives under no time pressure\n  Contrast: attractive > unattractive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Task: emotion; design: event related; stimuli: 80 colour photographs of the opposite sex: 40 attractive and 40 unattractive, selected from a pilot study; Instruction screens; Fixation cross; Green square changing to red after 0.5 seconds under time pressure; instructions: Indicate, by pressing the yes or no button, whether you would consider the pictured person to be a hypothetical potential partner.\n  Participants: n = 14; age mean 27.2, sd 5.55, min 21.0, max 41.0; 9 female, 5 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: random effects analyses at the group level; 5-second event-related design; terms: response type; Time Pressure; Attractiveness\n  Coordinate space: MNI\n  Reported peaks: 25 (Table t1)",
+     "n_points": 25
+    },
+    {
+     "analysis_id": "21432689-kfUW5tsm4cgy",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Brain regions showing increased activity while rejecting compared to accepting attractive alternatives in no time pressure compared to time pressure conditions",
+     "description": "Analysis 21432689-kfUW5tsm4cgy: Brain regions showing increased activity while rejecting compared to accepting attractive alternatives in no time pressure compared to time pressure conditions\n  Contrast: reject; no time pressure > accept; time pressure [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Task: emotion; design: event related; stimuli: 80 colour photographs of the opposite sex: 40 attractive and 40 unattractive, selected from a pilot study; Instruction screens; Fixation cross; Green square changing to red after 0.5 seconds under time pressure; instructions: Indicate, by pressing the yes or no button, whether you would consider the pictured person to be a hypothetical potential partner.\n  Participants: n = 14; age mean 27.2, sd 5.55, min 21.0, max 41.0; 9 female, 5 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding not applicable\n  Model: random effects analyses at the group level; 5-second event-related design; terms: response type; Time Pressure; Attractiveness\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t2)",
+     "n_points": 4
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "21394853": "ebbd72016316f653",
+  "21432689": "87767b275e2c4d09"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0028.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "21394853": "91b40014eb370edb",
+  "21432689": "8d0e702c6331cfbb"
+ }
+}

@@ -1,0 +1,768 @@
+{
+ "neurostore": {
+  "base_study_id": "7ZGByoUC3DHu",
+  "version_id": "iPPMzKjoXapm",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:34:32.162518+00:00"
+ },
+ "analyses": [
+  {
+   "key": "rsuGEdcJavu6",
+   "name": "distraction < look negative",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      2.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.62,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      0.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.24,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 19400679-rsuGEdcJavu6: distraction < look negative\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "YiVQxUXzNSFT",
+   "name": "1a: Regions in which activity decreased during both Reappraisal and Distraction; Look Negative > Reappraise masked with Look Negative > Distract.",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      42.0,
+      0.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.1,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      2.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.83,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      2.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.96,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      0.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.29,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      58.0,
+      -24.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.44,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -12.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.58,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 19400679-YiVQxUXzNSFT: 1a: Regions in which activity decreased during both Reappraisal and Distraction; Look Negative > Reappraise masked with Look Negative > Distract.\n  Contrast: look negative > reappraise negative; distract negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Fisher method for combining probabilities; Fisher combined probability < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures; In-house pictures rated for comparable valence and arousal; Negative and neutral pictures; Six-letter strings; Fixation cross; instructions: ATTEND: pay attention and respond naturally. DECREASE: reinterpret the situation to feel less negative. Six-letter string: keep all six letters in...\n  Participants: n = 18; healthy participants; age mean 24.4, sd 3.5; 18 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; GLM; terms: condition\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t1)"
+  },
+  {
+   "key": "rrZzxoLvaus2",
+   "name": "1b: Regions in which activity increased during both Reappraisal and Distraction; Reappraise > Look Negative, masked with Distract > Look Negative.",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      -6.0,
+      10.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.84,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -36.0,
+      62.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.06,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      22.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.51,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      20.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.36,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      64.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.9,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      30.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.59,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -60.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.99,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      10.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.51,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 19400679-rrZzxoLvaus2: 1b: Regions in which activity increased during both Reappraisal and Distraction; Reappraise > Look Negative, masked with Distract > Look Negative.\n  Contrast: reappraise negative; distract negative > look negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Fisher method for combining probabilities; Fisher combined probability < 0.001; cluster extent 5; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures; In-house pictures rated for comparable valence and arousal; Negative and neutral pictures; Six-letter strings; Fixation cross; instructions: ATTEND: pay attention and respond naturally. DECREASE: reinterpret the situation to feel less negative. Six-letter string: keep all six letters in...\n  Participants: n = 18; healthy participants; age mean 24.4, sd 3.5; 18 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; GLM; terms: condition\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t1)"
+  },
+  {
+   "key": "MUGmV5Q2nEJh",
+   "name": "2a: Regions in which activity was greater for Reappraisal than Distraction; Reappraise Negative > Distract Negative (masked with Reappraise Negative> Look Negative)",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -40.0,
+      14.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.91,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      4.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.87,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      50.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.65,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      -6.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.04,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -8.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.13,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      -44.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.9,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      -12.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.16,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -56.0,
+      -74.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.94,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      18.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.83,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      58.0,
+      -72.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.76,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -60.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.75,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 19400679-MUGmV5Q2nEJh: 2a: Regions in which activity was greater for Reappraisal than Distraction; Reappraise Negative > Distract Negative (masked with Reappraise Negative> Look Negative)\n  Contrast: reappraise negative > distract negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo simulation; p < 0.001; cluster extent 42; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures; In-house pictures rated for comparable valence and arousal; Negative and neutral pictures; Six-letter strings; Fixation cross; instructions: ATTEND: pay attention and respond naturally. DECREASE: reinterpret the situation to feel less negative. Six-letter string: keep all six letters in...\n  Participants: n = 18; healthy participants; age mean 24.4, sd 3.5; 18 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; GLM; terms: condition\n  Coordinate space: MNI\n  Reported peaks: 11 (Table t2)"
+  },
+  {
+   "key": "S9hjv2bKcq8a",
+   "name": "2b: Regions in which activity was greater for Distraction than Reappraisal; Distract Negative > Reappraise Negative (masked with Distract Negative> Look Negative)",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -56.0,
+      -4.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.76,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      42.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.9,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      -66.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.61,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 19400679-S9hjv2bKcq8a: 2b: Regions in which activity was greater for Distraction than Reappraisal; Distract Negative > Reappraise Negative (masked with Distract Negative> Look Negative)\n  Contrast: distract negative > reappraise negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo simulation; p < 0.001; cluster extent 42; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures; In-house pictures rated for comparable valence and arousal; Negative and neutral pictures; Six-letter strings; Fixation cross; instructions: ATTEND: pay attention and respond naturally. DECREASE: reinterpret the situation to feel less negative. Six-letter string: keep all six letters in...\n  Participants: n = 18; healthy participants; age mean 24.4, sd 3.5; 18 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; GLM; terms: condition\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t2)"
+  },
+  {
+   "key": "YJJcGctf2F55",
+   "name": "Reappraise > Look",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -45.0,
+      29.0,
+      -11.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.74,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -17.0,
+      19.0,
+      67.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.68,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -27.0,
+      57.0,
+      29.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.75,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -57.0,
+      25.0,
+      -9.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.65,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -37.0,
+      21.0,
+      47.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.72,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      59.0,
+      3.0,
+      49.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.61,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      55.0,
+      27.0,
+      29.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.65,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      3.0,
+      33.0,
+      45.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.59,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      33.0,
+      61.0,
+      9.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.68,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      45.0,
+      51.0,
+      -13.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.77,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -31.0,
+      -71.0,
+      51.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.63,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      35.0,
+      -95.0,
+      19.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.64,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -61.0,
+      -55.0,
+      19.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.6,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      21.0,
+      17.0,
+      3.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.64,
+       "kind": "correlation"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 19400679-YJJcGctf2F55: Reappraise > Look\n  Contrast: reappraise negative > look negative [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo simulation; p < 0.001; cluster extent 42; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) pictures; In-house pictures rated for comparable valence and arousal; Negative and neutral pictures; Six-letter strings; Fixation cross; instructions: ATTEND: pay attention and respond naturally. DECREASE: reinterpret the situation to feel less negative. Six-letter string: keep all six letters in...\n  Participants: n = 18; healthy participants; age mean 24.4, sd 3.5; 18 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain robust regression; GLM; terms: decreases in negative affect during reappraisal; condition\n  Coordinate space: MNI\n  Reported peaks: 14 (Table t3)"
+  },
+  {
+   "key": "F48QsdpAfEh5",
+   "name": "Distract > Look",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -7.0,
+      -1.0,
+      71.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.33,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -27.0,
+      -63.0,
+      37.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.05,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      31.0,
+      -71.0,
+      49.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.25,
+       "kind": "correlation"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -21.0,
+      -75.0,
+      7.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.39,
+       "kind": "correlation"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 19400679-F48QsdpAfEh5: Distract > Look\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t3)"
+  },
+  {
+   "key": "waTHDSdaexjH",
+   "name": "Look > Distract",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -21.0,
+      11.0,
+      15.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "value": 0.22,
+       "kind": "correlation"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 19400679-waTHDSdaexjH: Look > Distract\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t3)"
+  }
+ ]
+}

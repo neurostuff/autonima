@@ -1,0 +1,682 @@
+{
+ "neurostore": {
+  "base_study_id": "cmWtiJ7A5B52",
+  "version_id": "ve7xYfYzEDe2",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:05:44.616560+00:00"
+ },
+ "analyses": [
+  {
+   "key": "fshTwAQEtYHV",
+   "name": "main effect of valence",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      3.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.0,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      0.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.6,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31680164-fshTwAQEtYHV: main effect of valence\n  Contrast: Pos; PosUp; PosWatch > Neu; NeuUp; NeuWatch [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: bilateral ventral striatum (VS) (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition; valence; instruction; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "nSM59VrZBa2d",
+   "name": "main effect of instruction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -15.0,
+      0.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.44,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      15.0,
+      3.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.47,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -9.0,
+      18.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.13,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31680164-nSM59VrZBa2d: main effect of instruction\n  Contrast: Up; PosUp; NeuUp > Watch; PosWatch; NeuWatch [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: bilateral ventral striatum (VS) (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition; valence; instruction; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3"
+  },
+  {
+   "key": "CG2DMxV4V6kb",
+   "name": "PosUp > PosWatch",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -15.0,
+      0.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.42,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      15.0,
+      0.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.54,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31680164-CG2DMxV4V6kb: PosUp > PosWatch\n  Contrast: PosUp > PosWatch [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: bilateral ventral striatum (VS) (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition; valence; instruction; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "WfxEDU5vstWC",
+   "name": "NeuUp > NeuWatch",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -18.0,
+      3.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.86,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      15.0,
+      6.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.92,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31680164-WfxEDU5vstWC: NeuUp > NeuWatch\n  Contrast: NeuUp > NeuWatch [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: bilateral ventral striatum (VS) (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition; valence; instruction; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "vZmaBqEwjx3v",
+   "name": "parametric increase in AffVal fMRI during PosUp condition",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      6.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.39,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31680164-vZmaBqEwjx3v: parametric increase in AffVal fMRI during PosUp condition\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "KYqH2SNwQxKL",
+   "name": "valence x instruction interaction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      6.0,
+      48.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 19.5,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31680164-KYqH2SNwQxKL: valence x instruction interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "ZJsJ5FMSE4SD",
+   "name": "positive association of changes in AffValfMRI during PosUp",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      6.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.39,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31680164-ZJsJ5FMSE4SD: positive association of changes in AffValfMRI during PosUp\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "AyeUAufhVsb7",
+   "name": "Positive > Neutral",
+   "description": null,
+   "table_id": "s2-table-001",
+   "points": [
+    {
+     "coordinates": [
+      66.0,
+      -39.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.7,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -60.0,
+      -36.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.23,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -60.0,
+      -60.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.94,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      -84.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.73,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -15.0,
+      60.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.89,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      21.0,
+      -42.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.61,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      6.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.55,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      51.0,
+      6.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.34,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -24.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.18,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31680164-AyeUAufhVsb7: Positive > Neutral\n  Contrast: Pos; PosUp; PosWatch > Neu; NeuUp; NeuWatch [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition; valence; instruction; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table s2-table-001)"
+  },
+  {
+   "key": "oHes6CfWSvcg",
+   "name": "Up-regulate > Watch",
+   "description": null,
+   "table_id": "s2-table-001",
+   "points": [
+    {
+     "coordinates": [
+      -9.0,
+      15.0,
+      69.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.54,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      51.0,
+      0.0,
+      51.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.69,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -72.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.4,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31680164-oHes6CfWSvcg: Up-regulate > Watch\n  Contrast: Up; PosUp; NeuUp > Watch; PosWatch; NeuWatch [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects analysis; general linear model; terms: condition; valence; instruction; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table s2-table-001)"
+  },
+  {
+   "key": "uq4RPaKCU2NG",
+   "name": "Increased activation",
+   "description": null,
+   "table_id": "s2-table-002",
+   "points": [
+    {
+     "coordinates": [
+      18.0,
+      33.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.77,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      3.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.49,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -27.0,
+      -36.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.4,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -39.0,
+      -60.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.45,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31680164-uq4RPaKCU2NG: Increased activation\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; parametric analysis; terms: condition; trial-by-trial changes in AffVal; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table s2-table-002)"
+  },
+  {
+   "key": "iv3MMwSSv6fV",
+   "name": "Decreased activation",
+   "description": null,
+   "table_id": "s2-table-002",
+   "points": [
+    {
+     "coordinates": [
+      45.0,
+      18.0,
+      45.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.44,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -39.0,
+      18.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.91,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      -57.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.57,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31680164-iv3MMwSSv6fV: Decreased activation\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p, uncorrected < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 40 positive and 40 neutral images from the Emotional Picture Set (EmoPicS); Enhance and Watch instruction cue words; instructions: Deliberately intensify the emotions you are experiencing (Enhance), or experience the emotions naturally as they come and go (Watch).\n  Participants: n = 63; healthy participants; age mean 22.0, sd 1.6, min 18.0, max 25.0; 30 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; parametric analysis; terms: condition; trial-by-trial changes in AffVal; image, affect ratings, instruction, fixation cross and break; six motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table s2-table-002)"
+  },
+  {
+   "key": "7Xn88HpTfxYe",
+   "name": "Interaction: Hypoactivation",
+   "description": null,
+   "table_id": "s2-table-006",
+   "points": [
+    {
+     "coordinates": [
+      6.0,
+      48.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.92,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31680164-7Xn88HpTfxYe: Interaction: Hypoactivation\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-006)"
+  },
+  {
+   "key": "Cs9HfgvbiqKL",
+   "name": "Neutral > Positive",
+   "description": null,
+   "table_id": "s2-table-006",
+   "points": [
+    {
+     "coordinates": [
+      -27.0,
+      -54.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 18.67,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      24.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.13,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      27.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.02,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      18.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.39,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      15.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.25,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31680164-Cs9HfgvbiqKL: Neutral > Positive\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s2-table-006)"
+  },
+  {
+   "key": "GwBLibwnYJjj",
+   "name": "Watch > Up-regulate",
+   "description": null,
+   "table_id": "s2-table-006",
+   "points": [
+    {
+     "coordinates": [
+      45.0,
+      -51.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.8,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      27.0,
+      15.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.52,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 31680164-GwBLibwnYJjj: Watch > Up-regulate\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s2-table-006)"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "pmid": "29462404",
+ "tables": [
+  {
+   "table_id": "nsy012-t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "nsy012-t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "nsy012-t5",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "29462404-4dZmYLWudvpG",
+   "table_id": "nsy012-t2",
+   "table_label": "nsy012-t2",
+   "table_caption": "",
+   "name": "Activation ≥ baseline",
+   "description": "Analysis 29462404-4dZmYLWudvpG: Activation ≥ baseline\n  Contrast: stressor; recovery > baseline [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE across each voxel's time series; 2D k-mean spatial–temporal clustering with P < 0.05 FWE over time; retain clusters with at least one FDR q < 0.05 peak.; cluster extent 10; voxel and time point, with spatial–temporal clustering-level\n  Regions: emotion mask (defined by prior literature)\n  Task: Social Evaluative Feedback Task; design: continuous; stimuli: Two equally difficult lists of 15 five-letter anagrams, each containing five easy, five difficult and five unsolvable anagrams; Artificially inflated performance statistics; Silent Waves video showing ocean waves; Silent Sticks video showing brightly colored moving sticks; instructions: Relax with eyes open during baseline; solve anagra...\n  Participants: n = 43; age mean 28.19, sd 11.843, min 18.0, max 57.0; 23 female, 20 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: change-point analysis; terms: period\n  Coordinate space: MNI\n  Reported peaks: 5 (Table nsy012-t2)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -52.0,
+      -56.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -12.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -44.0,
+      4.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      -60.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      12.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29462404-u6f28JgLb3Rw",
+   "table_id": "nsy012-t3",
+   "table_label": "nsy012-t3",
+   "table_caption": "",
+   "name": "High PEs during recovery ≥ low PEs during recovery",
+   "description": "Analysis 29462404-u6f28JgLb3Rw: High PEs during recovery ≥ low PEs during recovery\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table nsy012-t3)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -4.0,
+      36.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -16.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      -56.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29462404-55gDkKm23hjZ",
+   "table_id": "nsy012-t5",
+   "table_label": "nsy012-t5",
+   "table_caption": "",
+   "name": "Low positive emotional stress reactivity ≥ high positive emotional stress reactivity",
+   "description": "Analysis 29462404-55gDkKm23hjZ: Low positive emotional stress reactivity ≥ high positive emotional stress reactivity\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table nsy012-t5)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -44.0,
+      4.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29462404-zgaW9SDcAjce",
+   "table_id": "nsy012-t5",
+   "table_label": "nsy012-t5",
+   "table_caption": "",
+   "name": "High negative emotional stress reactivity ≥ low negative emotional stress reactivity",
+   "description": "Analysis 29462404-zgaW9SDcAjce: High negative emotional stress reactivity ≥ low negative emotional stress reactivity\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table nsy012-t5)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -48.0,
+      24.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29462404-cxtfSFKPoJzD",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "positive emotions during recovery > stressor",
+   "description": "Analysis 29462404-cxtfSFKPoJzD: positive emotions during recovery > stressor\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -4.0,
+      44.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "e6728ac6d87be811",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/29462404.analyses.json",
+  "sha256": "049d795cd934b363"
+ }
+}

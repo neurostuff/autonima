@@ -1,0 +1,200 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0062",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0062.out.jsonl",
+ "items": [
+  {
+   "pmid": "24646887",
+   "title": "Neural activation associated with the cognitive emotion regulation of sadness in healthy children.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24646887/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24646887/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24646887-LsebUBhxBm6u",
+     "table_id": "tbl0005",
+     "table_label": "tbl0005",
+     "table_caption": "",
+     "name": "Main effect of condition (view sad vs. view neutral)",
+     "description": "Analysis 24646887-LsebUBhxBm6u: Main effect of condition (view sad vs. view neutral)\n  Contrast: Neutral; view neutral > sad; view sad [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; Z < 3.0; cluster extent 13; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Series; In-house images appropriate for children, including photos of other children crying; 20 neutral and 40 sad pictures; valence scores less than 4 and arousal scores greater than 4; instructions: Decrease negative emotions in response to sad images using positive cognitive reappraisal; VIEW indicates non-...\n  Participants: n = 19; healthy participants; age mean 10.05, sd 1.17, min 8.0, max 12.0; 8 female, 11 male\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: 2 (view sad vs. view neutral) × 4 (frames 5–8) repeated measures ANOVA; general linear model (GLM); terms: condition; timepoint; task condition\n  Coordinate space: OTHER\n  Reported peaks: 2 (Table tbl0005)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "24646887-6xaLckVY3iLy",
+     "table_id": "tbl0005",
+     "table_label": "tbl0005",
+     "table_caption": "",
+     "name": "Condition (view sad vs. view neutral) × timepoint interaction",
+     "description": "Analysis 24646887-6xaLckVY3iLy: Condition (view sad vs. view neutral) × timepoint interaction\n  Contrast: Sad; view sad; 8 > neutral; view neutral; 5 [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; Z < 3.0; cluster extent 13; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Series; In-house images appropriate for children, including photos of other children crying; 20 neutral and 40 sad pictures; valence scores less than 4 and arousal scores greater than 4; instructions: Decrease negative emotions in response to sad images using positive cognitive reappraisal; VIEW indicates non-...\n  Participants: n = 19; healthy participants; age mean 10.05, sd 1.17, min 8.0, max 12.0; 8 female, 11 male\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: 2 (view sad vs. view neutral) × 4 (frames 5–8) repeated measures ANOVA; general linear model (GLM); terms: condition; timepoint; task condition\n  Coordinate space: OTHER\n  Reported peaks: 1 (Table tbl0005)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24646887-kicX8QPidtgc",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "Main effect of condition (reappraise vs. view sad)",
+     "description": "Analysis 24646887-kicX8QPidtgc: Main effect of condition (reappraise vs. view sad)\n  Contrast: Reappraise sad > view sad [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; Z < 3.0; cluster extent 13; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Series; In-house images appropriate for children, including photos of other children crying; 20 neutral and 40 sad pictures; valence scores less than 4 and arousal scores greater than 4; instructions: Decrease negative emotions in response to sad images using positive cognitive reappraisal; VIEW indicates non-...\n  Participants: n = 19; healthy participants; age mean 10.05, sd 1.17, min 8.0, max 12.0; 8 female, 11 male\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: repeated measures ANOVA; general linear model (GLM); terms: condition; timepoint; task condition\n  Coordinate space: OTHER\n  Reported peaks: 5 (Table tbl0010)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "24646887-9L5nLV3Pokgx",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "Condition (reappraise vs. view sad) × timepoint (frames 5–8) interaction effects",
+     "description": "Analysis 24646887-9L5nLV3Pokgx: Condition (reappraise vs. view sad) × timepoint (frames 5–8) interaction effects\n  Contrast: Reappraise sad; 8 > view sad; 5 [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; Z < 3.0; cluster extent 13; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Series; In-house images appropriate for children, including photos of other children crying; 20 neutral and 40 sad pictures; valence scores less than 4 and arousal scores greater than 4; instructions: Decrease negative emotions in response to sad images using positive cognitive reappraisal; VIEW indicates non-...\n  Participants: n = 19; healthy participants; age mean 10.05, sd 1.17, min 8.0, max 12.0; 8 female, 11 male\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: repeated measures ANOVA; general linear model (GLM); terms: condition; timepoint; task condition\n  Coordinate space: OTHER\n  Reported peaks: 10 (Table tbl0010)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "24646887-MqT8D5XPYPx4",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "Main effect of condition (reappraise vs. view sad)",
+     "description": "Analysis 24646887-MqT8D5XPYPx4: Main effect of condition (reappraise vs. view sad)\n  Contrast: View sad > reappraise sad [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: six amygdala subdivision ROIs (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Series; In-house images appropriate for children, including photos of other children crying; 20 neutral and 40 sad pictures; valence scores less than 4 and arousal scores greater than 4; instructions: Decrease negative emotions in response to sad images using positive cognitive reappraisal; VIEW indicates non-...\n  Participants: n = 19; healthy participants; age mean 10.05, sd 1.17, min 8.0, max 12.0; 8 female, 11 male\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: repeated measures ANOVA; general linear model (GLM); terms: condition; timepoint; task condition\n  Coordinate space: OTHER\n  Reported peaks: 1 (Table tbl0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24646887-eRxGjJvt6aJP",
+     "table_id": "tbl0015",
+     "table_label": "tbl0015",
+     "table_caption": "",
+     "name": "Results using regions from Diekhof meta-analysis of cognitive emotion regulation in adults.",
+     "description": "Analysis 24646887-eRxGjJvt6aJP: Results using regions from Diekhof meta-analysis of cognitive emotion regulation in adults.\n  Contrast: reappraise sad > view sad [contrast, within-group]\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: 23 Diekhof ROIs (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Series; In-house images appropriate for children, including photos of other children crying; 20 neutral and 40 sad pictures; valence scores less than 4 and arousal scores greater than 4; instructions: Decrease negative emotions in response to sad images using positive cognitive reappraisal; VIEW indicates non-...\n  Participants: n = 19; healthy participants; age mean 10.05, sd 1.17, min 8.0, max 12.0; 8 female, 11 male\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: analyses using the average across voxels within each of the Diekhof ROIs; general linear model (GLM); terms: condition; task condition\n  Coordinate space: OTHER\n  Reported peaks: 23 (Table tbl0015)",
+     "n_points": 23
+    }
+   ]
+  },
+  {
+   "pmid": "24677490",
+   "title": "Focal and aberrant prefrontal engagement during emotion regulation in veterans with posttraumatic stress disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24677490/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24677490/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24677490-zzMkSMDM4suB",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "gPPI with dlPFC seed: Reappraise > Maintain in CEC group",
+     "description": "Analysis 24677490-zzMkSMDM4suB: gPPI with dlPFC seed: Reappraise > Maintain in CEC group\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24677490-ZPrEi68j3jWr",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "CEC",
+     "description": "Analysis 24677490-ZPrEi68j3jWr: CEC\n  Contrast: Reappraise > Maintain [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo simulations (AFNI 3dClustSim); p < 0.001; cluster extent 134; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 64 unpleasant and 32 neutral images from the International Affective Picture System (IAPS); White fixation cross on a black background; Look, Maintain, or Reappraise instruction text; instructions: Look at neutral images; passively experience unpleasant images; or reappraise unpleasant images by conceptualizing the scenario less negatively or object...\n  Participants: n = 21; healthy participants; age mean 34.81, sd 9.54; 0 female, 21 male; DSM-IV; Structured Clinical Interview for DSM-IV; CAPS mean 4.95, SD 5.52; PCL-M mean 25.76, SD 10.91.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects statistical model; general linear model; terms: condition; six movement parameters; preceding instruction screen; following affect rating period\n  Coordinate space: MNI\n  Reported peaks: 16 (Table t4)",
+     "n_points": 16
+    },
+    {
+     "analysis_id": "24677490-2D6reD2TwWr5",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "PTSD",
+     "description": "Analysis 24677490-2D6reD2TwWr5: PTSD\n  Contrast: Reappraise > Maintain [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo simulations (AFNI 3dClustSim); p < 0.001; cluster extent 134; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 64 unpleasant and 32 neutral images from the International Affective Picture System (IAPS); White fixation cross on a black background; Look, Maintain, or Reappraise instruction text; instructions: Look at neutral images; passively experience unpleasant images; or reappraise unpleasant images by conceptualizing the scenario less negatively or object...\n  Participants: n = 21; patients; age mean 30.24, sd 7.29; 0 female, 21 male; DSM-IV; Structured Clinical Interview for DSM-IV; CAPS mean 66.62, SD 13.06; PCL-M mean 53.57, SD 8.31. Seven participants had a history of psychotropic medication usage.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder; alcohol abuse; Alcohol Abuse\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects statistical model; general linear model; terms: condition; six movement parameters; preceding instruction screen; following affect rating period\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t4)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "24677490-b6BsngwdvecP",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "CEC > PTSD",
+     "description": "Analysis 24677490-b6BsngwdvecP: CEC > PTSD\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t4)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24677490-rdNaVfHT7XbV",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "CEC",
+     "description": "Analysis 24677490-rdNaVfHT7XbV: CEC\n  Contrast: Maintain > Look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo simulations (AFNI 3dClustSim); p < 0.001; cluster extent 134; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 64 unpleasant and 32 neutral images from the International Affective Picture System (IAPS); White fixation cross on a black background; Look, Maintain, or Reappraise instruction text; instructions: Look at neutral images; passively experience unpleasant images; or reappraise unpleasant images by conceptualizing the scenario less negatively or object...\n  Participants: n = 21; healthy participants; age mean 34.81, sd 9.54; 0 female, 21 male; DSM-IV; Structured Clinical Interview for DSM-IV; CAPS mean 4.95, SD 5.52; PCL-M mean 25.76, SD 10.91.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects statistical model; general linear model; terms: condition; six movement parameters; preceding instruction screen; following affect rating period\n  Coordinate space: MNI\n  Reported peaks: 22 (Table t5)",
+     "n_points": 22
+    },
+    {
+     "analysis_id": "24677490-atz2gmC94yGt",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "PTSD",
+     "description": "Analysis 24677490-atz2gmC94yGt: PTSD\n  Contrast: Maintain > Look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo simulations (AFNI 3dClustSim); p < 0.001; cluster extent 134; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 64 unpleasant and 32 neutral images from the International Affective Picture System (IAPS); White fixation cross on a black background; Look, Maintain, or Reappraise instruction text; instructions: Look at neutral images; passively experience unpleasant images; or reappraise unpleasant images by conceptualizing the scenario less negatively or object...\n  Participants: n = 21; patients; age mean 30.24, sd 7.29; 0 female, 21 male; DSM-IV; Structured Clinical Interview for DSM-IV; CAPS mean 66.62, SD 13.06; PCL-M mean 53.57, SD 8.31. Seven participants had a history of psychotropic medication usage.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder; alcohol abuse; Alcohol Abuse\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects statistical model; general linear model; terms: condition; six movement parameters; preceding instruction screen; following affect rating period\n  Coordinate space: MNI\n  Reported peaks: 17 (Table t5)",
+     "n_points": 17
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "24646887": "d5c2e0e960fd5c33",
+  "24677490": "71bb91802a2831d4"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0062.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "24646887": "a9c7036cd213e48d",
+  "24677490": "b9a34ab5410885e6"
+ }
+}

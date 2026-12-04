@@ -1,0 +1,236 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0007",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0007.out.jsonl",
+ "items": [
+  {
+   "pmid": "17010993",
+   "title": "Anticipation of aversive stimuli activates extended amygdala in unipolar depression.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/17010993/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/17010993/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "17010993-UiEtPrx9oZmC",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "exp.neg. > exp.neut.",
+     "description": "Analysis 17010993-UiEtPrx9oZmC: exp.neg. > exp.neut.\n  Contrast: exp.neg.; negative expectation > exp.neut.; neutral expectation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Extent threshold correction; small volume corrections for amygdala/SLEA; p < 0.001; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: 45 pictures from the international affective picture system (IAPS); Smiling, non-smiling and neutral smiley symbols; instructions: Expect a positive, negative or neutral picture corresponding to the cue and attentively perceive the following picture and its emotional content.\n  Participants: n = 12; healthy participants; age mean 40.7, min 23.0, max 54.0; 12 female, 0 male; Average to low levels of anxiety.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; general linear model; terms: condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "17010993-TuZigtFR68Pi",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "exp.neg. > pres.neg.",
+     "description": "Analysis 17010993-TuZigtFR68Pi: exp.neg. > pres.neg.\n  Contrast: exp.neg.; negative expectation > pres.neg.; negative presentation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Extent threshold correction; small volume corrections for amygdala/SLEA; p < 0.001; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: 45 pictures from the international affective picture system (IAPS); Smiling, non-smiling and neutral smiley symbols; instructions: Expect a positive, negative or neutral picture corresponding to the cue and attentively perceive the following picture and its emotional content.\n  Participants: n = 12; healthy participants; age mean 40.7, min 23.0, max 54.0; 12 female, 0 male; Average to low levels of anxiety.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; general linear model; terms: condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "17010993-Bq99FCQkZKoT",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "exp.neg. > exp.neut. in patients",
+     "description": "Analysis 17010993-Bq99FCQkZKoT: exp.neg. > exp.neut. in patients\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "17010993-9FafbDWEbtsf",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Expectation negative vs. neutral stimuli",
+     "description": "Analysis 17010993-9FafbDWEbtsf: Expectation negative vs. neutral stimuli\n  Contrast: Depressed patients; Expectation negative; negative expectation (patients) > Healthy subjects; neutral stimuli; neutral expectation (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Extent threshold correction; small volume corrections for amygdala/SLEA; p < 0.001; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: 45 pictures from the international affective picture system (IAPS); Smiling, non-smiling and neutral smiley symbols; instructions: Expect a positive, negative or neutral picture corresponding to the cue and attentively perceive the following picture and its emotional content.\n  Participants: n = 24; patients and healthy participants; age mean 41.2; 40.7, min 23.0, max 51.0; 54.0; 25 female, 0 male; ICD-10: F32.1, F32.2, F33.1 or F33.2; Psychiatric interview; Sub- or postacute depression 2–6 weeks after admission, except one subject at 12 weeks. One patient excluded after a first hypomanic episode. Three patients had HAMD scores below 13 but still manifest symptoms on MADRS and BDI; on...\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects model; two-sample t-tests; general linear model; terms: group; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "17010993-7xhd7Vni36pj",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Expectation negative vs. positive stimuli",
+     "description": "Analysis 17010993-7xhd7Vni36pj: Expectation negative vs. positive stimuli\n  Contrast: Depressed patients; Expectation negative; negative expectation (patients) > Healthy subjects; positive stimuli; positive expectation (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Extent threshold correction; small volume corrections for amygdala/SLEA; p < 0.001; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: 45 pictures from the international affective picture system (IAPS); Smiling, non-smiling and neutral smiley symbols; instructions: Expect a positive, negative or neutral picture corresponding to the cue and attentively perceive the following picture and its emotional content.\n  Participants: n = 24; patients and healthy participants; age mean 41.2; 40.7, min 23.0, max 51.0; 54.0; 25 female, 0 male; ICD-10: F32.1, F32.2, F33.1 or F33.2; Psychiatric interview; Sub- or postacute depression 2–6 weeks after admission, except one subject at 12 weeks. One patient excluded after a first hypomanic episode. Three patients had HAMD scores below 13 but still manifest symptoms on MADRS and BDI; on...\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects model; two-sample t-tests; general linear model; terms: group; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "17010993-gdwxZh62FZjb",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Presentation negative vs. neutral stimuli",
+     "description": "Analysis 17010993-gdwxZh62FZjb: Presentation negative vs. neutral stimuli\n  Contrast: Depressed patients; Presentation negative; negative presentation (patients) > Healthy subjects; neutral stimuli; neutral presentation (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Extent threshold correction; small volume corrections for amygdala/SLEA; p < 0.001; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: 45 pictures from the international affective picture system (IAPS); Smiling, non-smiling and neutral smiley symbols; instructions: Expect a positive, negative or neutral picture corresponding to the cue and attentively perceive the following picture and its emotional content.\n  Participants: n = 24; patients and healthy participants; age mean 41.2; 40.7, min 23.0, max 51.0; 54.0; 25 female, 0 male; ICD-10: F32.1, F32.2, F33.1 or F33.2; Psychiatric interview; Sub- or postacute depression 2–6 weeks after admission, except one subject at 12 weeks. One patient excluded after a first hypomanic episode. Three patients had HAMD scores below 13 but still manifest symptoms on MADRS and BDI; on...\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects model; two-sample t-tests; general linear model; terms: group; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "17010993-j3KMnrMqWPnj",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Presentation positive vs. neutral stimuli",
+     "description": "Analysis 17010993-j3KMnrMqWPnj: Presentation positive vs. neutral stimuli\n  Contrast: Depressed patients; Presentation positive; positive presentation (patients) > Healthy subjects; neutral stimuli; neutral presentation (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Extent threshold correction; small volume corrections for amygdala/SLEA; p < 0.001; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: 45 pictures from the international affective picture system (IAPS); Smiling, non-smiling and neutral smiley symbols; instructions: Expect a positive, negative or neutral picture corresponding to the cue and attentively perceive the following picture and its emotional content.\n  Participants: n = 24; patients and healthy participants; age mean 41.2; 40.7, min 23.0, max 51.0; 54.0; 25 female, 0 male; ICD-10: F32.1, F32.2, F33.1 or F33.2; Psychiatric interview; Sub- or postacute depression 2–6 weeks after admission, except one subject at 12 weeks. One patient excluded after a first hypomanic episode. Three patients had HAMD scores below 13 but still manifest symptoms on MADRS and BDI; on...\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects model; two-sample t-tests; general linear model; terms: group; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "17010993-TH96PDTvhgZX",
+     "table_id": "tbl4",
+     "table_label": "tbl4",
+     "table_caption": "",
+     "name": "HAMD: positive correlation",
+     "description": "Analysis 17010993-TH96PDTvhgZX: HAMD: positive correlation\n  Contrast: Expectation of Negative Stimuli; negative expectation [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Extent threshold correction; small volume corrections for amygdala/SLEA; p < 0.001; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: 45 pictures from the international affective picture system (IAPS); Smiling, non-smiling and neutral smiley symbols; instructions: Expect a positive, negative or neutral picture corresponding to the cue and attentively perceive the following picture and its emotional content.\n  Participants: n = 12; patients; age mean 41.2, min 23.0, max 51.0; 13 female, 0 male; ICD-10: F32.1, F32.2, F33.1 or F33.2; Psychiatric interview; Sub- or postacute depression 2–6 weeks after admission, except one subject at 12 weeks. One patient excluded after a first hypomanic episode. Three patients had HAMD scores below 13 but still manifest symptoms on MADRS and BDI; one was recovering after two weeks of s...\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Regression analyses at the second level; general linear model; terms: HAMD; mean of brain activation; condition; Realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl4)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "17010993-xf4aG3HGEYZE",
+     "table_id": "tbl4",
+     "table_label": "tbl4",
+     "table_caption": "",
+     "name": "ERQ/reappraisal: negative correlation",
+     "description": "Analysis 17010993-xf4aG3HGEYZE: ERQ/reappraisal: negative correlation\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table tbl4)",
+     "n_points": 2
+    }
+   ]
+  },
+  {
+   "pmid": "17079679",
+   "title": "Anterolateral prefrontal cortex mediates the analgesic effect of expected and perceived control over pain.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/17079679/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/17079679/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "17079679-DJ8vKe6hqAEm",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with general control belief in self-controlled > externally controlled pain",
+     "description": "Analysis 17079679-DJ8vKe6hqAEm: positive correlation with general control belief in self-controlled > externally controlled pain\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "17079679-y8z2Zn999Lis",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "externally > self-controlled pain",
+     "description": "Analysis 17079679-y8z2Zn999Lis: externally > self-controlled pain\n  Contrast: externally controlled; other-controlled; computer-controlled > self-controlled [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: social cognition and games; design: event related; stimuli: Noxious electrical stimulation to the back of the left hand; Words self, other, or computer; White fixation cross; Numerical pain rating scale; instructions: Fixate a white cross during stimulation. Press the button to stop self-controlled stimulation or immediately after externally controlled stimulation stops. Rate average pain intensit...\n  Participants: n = 12; healthy participants; age mean 24.0, sd 3.08, min 20.0, max 29.0; 12 female, 0 male; Free from medication and neurological and psychiatric history.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: One-sample t tests within a random effects model; First-level pain and control-condition contrasts; terms: pain stimulation; control condition\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "17079679-mVjbVBkhdBcp",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Brain responses to self-controlled and externally controlled pain (main effect of pain; p<0.001 uncorrected)",
+     "description": "Analysis 17079679-mVjbVBkhdBcp: Brain responses to self-controlled and externally controlled pain (main effect of pain; p<0.001 uncorrected)\n  Contrast: pain; self-controlled; other-controlled; computer-controlled > baseline [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: social cognition and games; design: event related; stimuli: Noxious electrical stimulation to the back of the left hand; Words self, other, or computer; White fixation cross; Numerical pain rating scale; instructions: Fixate a white cross during stimulation. Press the button to stop self-controlled stimulation or immediately after externally controlled stimulation stops. Rate average pain intensit...\n  Participants: n = 12; healthy participants; age mean 24.0, sd 3.08, min 20.0, max 29.0; 12 female, 0 male; Free from medication and neurological and psychiatric history.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: One-sample t tests within a random effects model; First-level pain and control-condition contrasts; terms: pain stimulation; control condition\n  Coordinate space: MNI\n  Reported peaks: 25 (Table t1)",
+     "n_points": 25
+    },
+    {
+     "analysis_id": "17079679-gAearXVfUfGk",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Brain responses to externally controlled compared with self-controlled pain (p<0.001 uncorrected)",
+     "description": "Analysis 17079679-gAearXVfUfGk: Brain responses to externally controlled compared with self-controlled pain (p<0.001 uncorrected)\n  Contrast: externally controlled; other-controlled; computer-controlled > self-controlled [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: social cognition and games; design: event related; stimuli: Noxious electrical stimulation to the back of the left hand; Words self, other, or computer; White fixation cross; Numerical pain rating scale; instructions: Fixate a white cross during stimulation. Press the button to stop self-controlled stimulation or immediately after externally controlled stimulation stops. Rate average pain intensit...\n  Participants: n = 12; healthy participants; age mean 24.0, sd 3.08, min 20.0, max 29.0; 12 female, 0 male; Free from medication and neurological and psychiatric history.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: One-sample t tests within a random effects model; First-level pain and control-condition contrasts; terms: pain stimulation; control condition\n  Coordinate space: MNI\n  Reported peaks: 10 (Table t2)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "17079679-NkhuVxv2osVP",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Brain responses to self-controlled compared with externally controlled pain (p<0.001 uncorrected)",
+     "description": "Analysis 17079679-NkhuVxv2osVP: Brain responses to self-controlled compared with externally controlled pain (p<0.001 uncorrected)\n  Contrast: self-controlled > externally controlled; other-controlled; computer-controlled [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: social cognition and games; design: event related; stimuli: Noxious electrical stimulation to the back of the left hand; Words self, other, or computer; White fixation cross; Numerical pain rating scale; instructions: Fixate a white cross during stimulation. Press the button to stop self-controlled stimulation or immediately after externally controlled stimulation stops. Rate average pain intensit...\n  Participants: n = 12; healthy participants; age mean 24.0, sd 3.08, min 20.0, max 29.0; 12 female, 0 male; Free from medication and neurological and psychiatric history.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: One-sample t tests within a random effects model; First-level pain and control-condition contrasts; terms: pain stimulation; control condition\n  Coordinate space: MNI\n  Reported peaks: 22 (Table t3)",
+     "n_points": 22
+    },
+    {
+     "analysis_id": "17079679-DfBHGS3EYyKG",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "Brain areas showing a significant negative correlation with trial-by-trial ratings of subjective pain intensity (p<0.001 uncorrected)",
+     "description": "Analysis 17079679-DfBHGS3EYyKG: Brain areas showing a significant negative correlation with trial-by-trial ratings of subjective pain intensity (p<0.001 uncorrected)\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: social cognition and games; design: event related; stimuli: Noxious electrical stimulation to the back of the left hand; Words self, other, or computer; White fixation cross; Numerical pain rating scale; instructions: Fixate a white cross during stimulation. Press the button to stop self-controlled stimulation or immediately after externally controlled stimulation stops. Rate average pain intensit...\n  Participants: n = 12; healthy participants; age mean 24.0, sd 3.08, min 20.0, max 29.0; 12 female, 0 male; Free from medication and neurological and psychiatric history.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: One-sample t tests within a random effects model; Separate model with trial-by-trial pain ratings as a parametric modulator; terms: trial-by-trial pain intensity ratings\n  Coordinate space: MNI\n  Reported peaks: 22 (Table t4)",
+     "n_points": 22
+    },
+    {
+     "analysis_id": "17079679-Xx42JSFT5uhZ",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "Brain areas showing a correlation between the general belief in self-control and the differential effect (self > external) during painful stimulation",
+     "description": "Analysis 17079679-Xx42JSFT5uhZ: Brain areas showing a correlation between the general belief in self-control and the differential effect (self > external) during painful stimulation\n  No features were extracted for this analysis.\n  Reported peaks: 11 (Table t5)",
+     "n_points": 11
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "17010993": "046abd013521813c",
+  "17079679": "1c04d9415c45387d"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0007.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "17010993": "756cdd6aff09ac4d",
+  "17079679": "48aad12d1512ffe2"
+ }
+}

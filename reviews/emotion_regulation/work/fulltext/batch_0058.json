@@ -1,0 +1,191 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0058",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0058.out.jsonl",
+ "items": [
+  {
+   "pmid": "24278126",
+   "title": "Soothing the threatened brain: leveraging contact comfort with emotionally focused therapy.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24278126/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24278126/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24278126-oybyQTF6C2w6",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Frontal and Anterior Cingulate Regions",
+     "description": "Analysis 24278126-oybyQTF6C2w6: Frontal and Anterior Cingulate Regions\n  Contrast: alone; post-therapy > partner; pre-therapy [interaction, within-group]\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: Dorsolateral PFC; Dorsal Ant. Cingulate; Inf. Frontal Cortex; Frontal Opperculum; Putamen; Posterior cingulate (+1 more) (defined by prior literature)\n  Task: Empathy for Pain Task; design: event related; stimuli: Red X on a black background; Blue O against a black background; Fixation cross; Small circle indicating trial end; Black screen during rest; Electric shocks; instructions: Focus attention on a fixation cross during anticipation; rest until the next trial. Rate pleasantness and arousal at the end of each block.\n  Participants: n = 23; patients; age mean 44.5, min 44.0, max 45.0; 35 female, 35 male; Dyadic Adjustment Scale DAS; Mean relationship length 17 years; mean DAS 81.2 (SD 14.0) before EFT and 96.0 (SD 17.2) after EFT.\n  Medical condition: Moderate relationship distress\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group; blinding open label\n  Model: mixed effects models; terms: handholding condition; EFT; marital quality (DAS, pre and post)\n  Coordinate space: MNI\n  Reported peaks: 16 (Table s1-table-001)",
+     "n_points": 16
+    },
+    {
+     "analysis_id": "24278126-MaXnszbqhgAJ",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Insular and Subcortical Regions",
+     "description": "Analysis 24278126-MaXnszbqhgAJ: Insular and Subcortical Regions\n  Contrast: alone; post-therapy > partner; pre-therapy [interaction, within-group]\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: Dorsolateral PFC; Dorsal Ant. Cingulate; Inf. Frontal Cortex; Frontal Opperculum; Putamen; Posterior cingulate (+1 more) (defined by prior literature)\n  Task: Empathy for Pain Task; design: event related; stimuli: Red X on a black background; Blue O against a black background; Fixation cross; Small circle indicating trial end; Black screen during rest; Electric shocks; instructions: Focus attention on a fixation cross during anticipation; rest until the next trial. Rate pleasantness and arousal at the end of each block.\n  Participants: n = 23; patients; age mean 44.5, min 44.0, max 45.0; 35 female, 35 male; Dyadic Adjustment Scale DAS; Mean relationship length 17 years; mean DAS 81.2 (SD 14.0) before EFT and 96.0 (SD 17.2) after EFT.\n  Medical condition: Moderate relationship distress\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group; blinding open label\n  Model: mixed effects models; terms: handholding condition; EFT; marital quality (DAS, pre and post)\n  Coordinate space: MNI\n  Reported peaks: 15 (Table s1-table-001)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "24278126-ftj7RfWRRmmy",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Temporoparietal and Posterior Cingulate Regions",
+     "description": "Analysis 24278126-ftj7RfWRRmmy: Temporoparietal and Posterior Cingulate Regions\n  Contrast: alone; post-therapy > partner; pre-therapy [interaction, within-group]\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: Dorsal Ant. Cingulate; Orbital Frontal Cortex; Inf. Frontal Cortex; Planum Polare; Posterior cingulate (defined by prior literature)\n  Task: Empathy for Pain Task; design: event related; stimuli: Red X on a black background; Blue O against a black background; Fixation cross; Small circle indicating trial end; Black screen during rest; Electric shocks; instructions: Focus attention on a fixation cross during anticipation; rest until the next trial. Rate pleasantness and arousal at the end of each block.\n  Participants: n = 23; patients; age mean 44.5, min 44.0, max 45.0; 35 female, 35 male; Dyadic Adjustment Scale DAS; Mean relationship length 17 years; mean DAS 81.2 (SD 14.0) before EFT and 96.0 (SD 17.2) after EFT.\n  Medical condition: Moderate relationship distress\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure single group; blinding open label\n  Model: mixed effects models; terms: handholding condition; EFT; marital quality (DAS, pre and post)\n  Coordinate space: MNI\n  Reported peaks: 7 (Table s1-table-001)",
+     "n_points": 7
+    }
+   ]
+  },
+  {
+   "pmid": "24392892",
+   "title": "Neural systems underlying the reappraisal of personally craved foods.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24392892/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24392892/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24392892-3W6TKzgDKk6V",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative correlation with BMI: RC > LC",
+     "description": "Analysis 24392892-3W6TKzgDKk6V: negative correlation with BMI: RC > LC\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "24392892-6Whk5D5y87oJ",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Regulate (Craved + Not Craved) > Look (Craved + Not Craved)",
+     "description": "Analysis 24392892-6Whk5D5y87oJ: Regulate (Craved + Not Craved) > Look (Craved + Not Craved)\n  Contrast: RC; Regulate Craved; RNC; Regulate Not Craved > LC; Look Craved; LNC; Look Not Craved [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim Monte Carlo simulations; p < 0.001; cluster extent 25; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures of low-energy density foods: carrots, cauliflower, celery, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 40 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; ins...\n  Participants: n = 50; patients; age mean 21.77, sd 2.36; 0 female, 17 male; BMI mean 21.71, SD 2.8, range 17.48–31.63.\n  Medical condition: Healthy-weight individuals\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analyses; fixed effects analysis; terms: condition; instruction periods; rating periods\n  Coordinate space: MNI\n  Reported peaks: 12 (Table t1)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "24392892-GZCogqY26tAm",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Look (Craved + Not Craved) > Regulate (Craved + Not Craved)",
+     "description": "Analysis 24392892-GZCogqY26tAm: Look (Craved + Not Craved) > Regulate (Craved + Not Craved)\n  Contrast: LC; Look Craved; LNC; Look Not Craved > RC; Regulate Craved; RNC; Regulate Not Craved [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim Monte Carlo simulations; p < 0.001; cluster extent 25; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures of low-energy density foods: carrots, cauliflower, celery, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 40 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; ins...\n  Participants: n = 50; patients; age mean 21.77, sd 2.36; 0 female, 17 male; BMI mean 21.71, SD 2.8, range 17.48–31.63.\n  Medical condition: Healthy-weight individuals\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analyses; fixed effects analysis; terms: condition; instruction periods; rating periods\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24392892-73bBMWBSH7wB",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Stimulus × Instruction",
+     "description": "Analysis 24392892-73bBMWBSH7wB: Stimulus × Instruction\n  Contrast: RC; Regulate Craved; LNC; Look Not Craved > LC; Look Craved; RNC; Regulate Not Craved [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim Monte Carlo simulations; p < 0.001; cluster extent 25; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures of low-energy density foods: carrots, cauliflower, celery, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 40 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; ins...\n  Participants: n = 50; patients; age mean 21.77, sd 2.36; 0 female, 17 male; BMI mean 21.71, SD 2.8, range 17.48–31.63.\n  Medical condition: Healthy-weight individuals\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analyses; fixed effects analysis; terms: condition; instruction periods; rating periods\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t2)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "24392892-kbT2wB5scpYK",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Regulate Craved > Look Craved",
+     "description": "Analysis 24392892-kbT2wB5scpYK: Regulate Craved > Look Craved\n  Contrast: RC; Regulate Craved > LC; Look Craved [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim Monte Carlo simulations; p < 0.001; cluster extent 25; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures of low-energy density foods: carrots, cauliflower, celery, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 40 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; ins...\n  Participants: n = 50; patients; age mean 21.77, sd 2.36; 0 female, 17 male; BMI mean 21.71, SD 2.8, range 17.48–31.63.\n  Medical condition: Healthy-weight individuals\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analyses; fixed effects analysis; terms: condition; instruction periods; rating periods\n  Coordinate space: MNI\n  Reported peaks: 15 (Table t2)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "24392892-t6cvJJ4yiXKa",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Regulate Craved > Regulate Not Craved",
+     "description": "Analysis 24392892-t6cvJJ4yiXKa: Regulate Craved > Regulate Not Craved\n  Contrast: RC; Regulate Craved > RNC; Regulate Not Craved [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim Monte Carlo simulations; p < 0.001; cluster extent 25; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures of low-energy density foods: carrots, cauliflower, celery, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 40 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; ins...\n  Participants: n = 50; patients; age mean 21.77, sd 2.36; 0 female, 17 male; BMI mean 21.71, SD 2.8, range 17.48–31.63.\n  Medical condition: Healthy-weight individuals\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analyses; fixed effects analysis; terms: condition; instruction periods; rating periods\n  Coordinate space: MNI\n  Reported peaks: 11 (Table t2)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "24392892-HENW5qWvmaMe",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Look Craved > Look Neutral",
+     "description": "Analysis 24392892-HENW5qWvmaMe: Look Craved > Look Neutral\n  Contrast: LC; Look Craved > LN; Look Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim Monte Carlo simulations; p < 0.001; cluster extent 25; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures of low-energy density foods: carrots, cauliflower, celery, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 40 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; ins...\n  Participants: n = 50; patients; age mean 21.77, sd 2.36; 0 female, 17 male; BMI mean 21.71, SD 2.8, range 17.48–31.63.\n  Medical condition: Healthy-weight individuals\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analyses; fixed effects analysis; terms: condition; instruction periods; rating periods\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t3)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24392892-CfaW99cVgDna",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Look Craved > Look Not Craved",
+     "description": "Analysis 24392892-CfaW99cVgDna: Look Craved > Look Not Craved\n  Contrast: LC; Look Craved > LNC; Look Not Craved [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction using AFNI AlphaSim Monte Carlo simulations; p < 0.001; cluster extent 25; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 pictures of low-energy density foods: carrots, cauliflower, celery, corn, cucumber, beans, broccoli, Brussels sprouts, eggplant, lettuce, squash, tomatoes; 40 pictures in each of seven energy-dense food categories: chocolate, cookies, donuts, fries, ice cream, pasta, pizza; participants saw only their most and least craved categories; ins...\n  Participants: n = 50; patients; age mean 21.77, sd 2.36; 0 female, 17 male; BMI mean 21.71, SD 2.8, range 17.48–31.63.\n  Medical condition: Healthy-weight individuals\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects analyses; fixed effects analysis; terms: condition; instruction periods; rating periods\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t3)",
+     "n_points": 5
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "24278126": "36f34f831d345cd1",
+  "24392892": "488f00a095efcd92"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0058.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "24278126": "5d5f614bdc3d7c73",
+  "24392892": "813f6a085ce50e1a"
+ }
+}

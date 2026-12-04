@@ -1,0 +1,191 @@
+{
+ "neurostore": {
+  "base_study_id": "EaHD8m6y5Nbs",
+  "version_id": "hGvoZkMhYJfe",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:29:59.509650+00:00"
+ },
+ "analyses": [
+  {
+   "key": "Zfr7n6t8broE",
+   "name": "BREATH vs. LOOK, older children < younger children",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -22.0,
+      -68.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -0.58,
+       "kind": "correlation"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35927934-Zfr7n6t8broE: BREATH vs. LOOK, older children < younger children\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "CVoAXLPoH58E",
+   "name": "LOOK>BREATH",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      -80.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.64,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      -66.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.59,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      -64.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.45,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      -68.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.44,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      -56.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.58,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      -58.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.81,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      -70.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.64,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      -66.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.37,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35927934-CVoAXLPoH58E: LOOK>BREATH\n  Contrast: DISTRACT > BREATH [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 6; voxel with cluster-extent threshold-level\n  Task: Emotion Regulation Task; design: block; stimuli: Ten validated 30-second video clip vignettes depicting realistic, salient stressors, including a child receiving an injection; Text and visual instruction cues; Adapted FACES visual analog distress scale; instructions: Pay attention to the movie as if it were real, pretend to be the child in the movie, and react as if in that situation. Follow the B...\n  Participants: n = 12; patients; age mean 10.33, sd 3.26, min 5.0, max 17.0; 5 female, 0 male; Five active cancer patients; age at diagnosis 5.48 (SD 4.49), range 1\u201317 years; treatment duration 3.06 (SD 0.73), range 2\u20134 years. Treatments included chemotherapy (11), surgery (3), radiation (1), blood transfusion (1), and bone marrow transplant (1). Time since last treatment for survivors: 3.4 (SD 1.8), range 1\u20135 y...\n  Medical condition: primary: acute lymphoblastic leukemia; acute promyelocytic leukemia; Cancer; neuroblastoma; Wilms tumor; juvenile myelomonocytic leukemia\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: Group-level random effects analysis using one-sample t-tests; terms: instruction\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t2)"
+  },
+  {
+   "key": "3ZycdqqWNYqc",
+   "name": "BREATH<ACCEPT",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      46.0,
+      -66.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.32,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      -50.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.52,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 35927934-3ZycdqqWNYqc: BREATH<ACCEPT\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)"
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0177",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0177.out.jsonl",
+ "items": [
+  {
+   "pmid": "36570705",
+   "title": "Effects of nonsocial and circumscribed interest images on neural mechanisms of emotion regulation in autistic adults.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/36570705/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/36570705/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "36570705-BBoK7bTGAXs3",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "autistic group < neurotypical group: Enhance Positive > Pre-regulation",
+     "description": "Analysis 36570705-BBoK7bTGAXs3: autistic group < neurotypical group: Enhance Positive > Pre-regulation\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "36570705-DqwYfmC6GXmW",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "autistic group > neurotypical group: Enhance Negative > Pre-regulation",
+     "description": "Analysis 36570705-DqwYfmC6GXmW: autistic group > neurotypical group: Enhance Negative > Pre-regulation\n  Contrast: Autistic; Enhance Negative (patients) > Neurotypical; Pre-Regulation (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory (RFT); z < 2.6; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 10 nonsocial object stimuli per participant, randomized from 40 nonsocial object images; 10 personalized CI pictures per autistic participant, shared with the matched neurotypical participant; Audio Think Positive, Think Negative, and Look instructions; Fixation and orienting tone; instructions: Reinterpret the image to change emotional reac...\n  Participants: n = 31; patients; age mean 26.14; 25.82, sd 8.13; 7.0, min 18.25; 19.08, max 43.92; 42.92; 4 female, 27 male; DSM-5; Autism Diagnostic Observation Schedule - Generic (ADOS-G); ADOS-G total score 15.4 (SD 6.94), range 8–37; ADOS-G Stereotyped Behaviors and Restricted Interests score 2.00 (SD 1.69), range 0–5.\n  Medical condition: primary: autism spectrum disorder; Autism Spectrum Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FMRIB's linear analysis of mixed effects (FLAME1 + 2), followed by two-sample t-tests; fixed-effects model; First-level task model; terms: Group; task condition; stimulus type\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "36570705-eV8EWLo9JLdL",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "autistic group < neurotypical group: positive regulation of nonsocial object images",
+     "description": "Analysis 36570705-eV8EWLo9JLdL: autistic group < neurotypical group: positive regulation of nonsocial object images\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "36570705-MBNag6uKQYkr",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "autistic group < neurotypical group: negative regulation of nonsocial object images",
+     "description": "Analysis 36570705-MBNag6uKQYkr: autistic group < neurotypical group: negative regulation of nonsocial object images\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "36570705-yu59Ud9rwRVx",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "autistic > neurotypical, pre-regulation of CI images",
+     "description": "Analysis 36570705-yu59Ud9rwRVx: autistic > neurotypical, pre-regulation of CI images\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "36570705-W3AJgwrU3ABT",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "autistic < neurotypical, positive regulation of CI images",
+     "description": "Analysis 36570705-W3AJgwrU3ABT: autistic < neurotypical, positive regulation of CI images\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "36570705-Q6vvZA3YNS5w",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative regulation of CI images: autistic group > neurotypical group",
+     "description": "Analysis 36570705-Q6vvZA3YNS5w: negative regulation of CI images: autistic group > neurotypical group\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "36570705-6XP9bJMezwvK",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "autistic group < neurotypical group: regulation > pre-regulation of CI images",
+     "description": "Analysis 36570705-6XP9bJMezwvK: autistic group < neurotypical group: regulation > pre-regulation of CI images\n  Contrast: Neurotypical; Both Regulation (patients) > Autistic; Pre-Regulation (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory (RFT); z < 2.6; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 10 nonsocial object stimuli per participant, randomized from 40 nonsocial object images; 10 personalized CI pictures per autistic participant, shared with the matched neurotypical participant; Audio Think Positive, Think Negative, and Look instructions; Fixation and orienting tone; instructions: Reinterpret the image to change emotional reac...\n  Participants: n = 31; patients; age mean 26.14; 25.82, sd 8.13; 7.0, min 18.25; 19.08, max 43.92; 42.92; 4 female, 27 male; DSM-5; Autism Diagnostic Observation Schedule - Generic (ADOS-G); ADOS-G total score 15.4 (SD 6.94), range 8–37; ADOS-G Stereotyped Behaviors and Restricted Interests score 2.00 (SD 1.69), range 0–5.\n  Medical condition: primary: autism spectrum disorder; Autism Spectrum Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FMRIB's linear analysis of mixed effects (FLAME1 + 2), followed by two-sample t-tests; fixed-effects model; First-level task model; terms: Group; task condition; stimulus type\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "36570705-fWXjS7tTd7wN",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "autistic group < neurotypical group: positive regulation > pre-regulation of CI images",
+     "description": "Analysis 36570705-fWXjS7tTd7wN: autistic group < neurotypical group: positive regulation > pre-regulation of CI images\n  Contrast: Neurotypical; Enhance Positive (patients) > Autistic; Pre-Regulation (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory (RFT); z < 2.6; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 10 nonsocial object stimuli per participant, randomized from 40 nonsocial object images; 10 personalized CI pictures per autistic participant, shared with the matched neurotypical participant; Audio Think Positive, Think Negative, and Look instructions; Fixation and orienting tone; instructions: Reinterpret the image to change emotional reac...\n  Participants: n = 31; patients; age mean 26.14; 25.82, sd 8.13; 7.0, min 18.25; 19.08, max 43.92; 42.92; 4 female, 27 male; DSM-5; Autism Diagnostic Observation Schedule - Generic (ADOS-G); ADOS-G total score 15.4 (SD 6.94), range 8–37; ADOS-G Stereotyped Behaviors and Restricted Interests score 2.00 (SD 1.69), range 0–5.\n  Medical condition: primary: autism spectrum disorder; Autism Spectrum Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FMRIB's linear analysis of mixed effects (FLAME1 + 2), followed by two-sample t-tests; fixed-effects model; First-level task model; terms: Group; task condition; stimulus type\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "36570705-tTC2KjUZxdEZ",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "autistic group < neurotypical group: negative regulation > pre-regulation of CI images",
+     "description": "Analysis 36570705-tTC2KjUZxdEZ: autistic group < neurotypical group: negative regulation > pre-regulation of CI images\n  Contrast: Neurotypical; Enhance Negative (patients) > Autistic; Pre-Regulation (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory (RFT); z < 2.6; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 10 nonsocial object stimuli per participant, randomized from 40 nonsocial object images; 10 personalized CI pictures per autistic participant, shared with the matched neurotypical participant; Audio Think Positive, Think Negative, and Look instructions; Fixation and orienting tone; instructions: Reinterpret the image to change emotional reac...\n  Participants: n = 31; patients; age mean 26.14; 25.82, sd 8.13; 7.0, min 18.25; 19.08, max 43.92; 42.92; 4 female, 27 male; DSM-5; Autism Diagnostic Observation Schedule - Generic (ADOS-G); ADOS-G total score 15.4 (SD 6.94), range 8–37; ADOS-G Stereotyped Behaviors and Restricted Interests score 2.00 (SD 1.69), range 0–5.\n  Medical condition: primary: autism spectrum disorder; Autism Spectrum Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FMRIB's linear analysis of mixed effects (FLAME1 + 2), followed by two-sample t-tests; fixed-effects model; First-level task model; terms: Group; task condition; stimulus type\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "36570705-V6sMpcW4kZFr",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "autistic > neurotypical during pre-regulation of CI images > pre-regulation of nonsocial object images",
+     "description": "Analysis 36570705-V6sMpcW4kZFr: autistic > neurotypical during pre-regulation of CI images > pre-regulation of nonsocial object images\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "36570705-8wspvxfEivmE",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "neurotypical > autistic during regulating CI images > regulating nonsocial object images",
+     "description": "Analysis 36570705-8wspvxfEivmE: neurotypical > autistic during regulating CI images > regulating nonsocial object images\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "36570705-TEJbNVnhiRg6",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "autistic > neurotypical: PCC connectivity during regulation (enhance positive and enhance negative) > pre-regulation of CI images",
+     "description": "Analysis 36570705-TEJbNVnhiRg6: autistic > neurotypical: PCC connectivity during regulation (enhance positive and enhance negative) > pre-regulation of CI images\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    }
+   ]
+  },
+  {
+   "pmid": "36610254",
+   "title": "Emotion regulation in young adults with family history of harmful alcohol use: A fMRI study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/36610254/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/36610254/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "36610254-Tc9HMFYu5ugR",
+     "table_id": "s1-table-3",
+     "table_label": "s1-table-3",
+     "table_caption": "",
+     "name": "Primary Analyses: Significant Effect of Cue During Whole-Brain Analysis k ≥ 54 ( p ≤ .001 )",
+     "description": "Analysis 36610254-Tc9HMFYu5ugR: Primary Analyses: Significant Effect of Cue During Whole-Brain Analysis k ≥ 54 ( p ≤ .001 )\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "36610254-7JYgKcM2hmzi",
+     "table_id": "s1-table-4",
+     "table_label": "s1-table-4",
+     "table_caption": "",
+     "name": "Supplemental Table 4. Sensitivity Analyses: Significant Effect of the Interaction of Family History Density and Cue During Whole-Brain Analysis at k ≥ 54 ( p ≤ .001 )",
+     "description": "Analysis 36610254-7JYgKcM2hmzi: Supplemental Table 4. Sensitivity Analyses: Significant Effect of the Interaction of Family History Density and Cue During Whole-Brain Analysis at k ≥ 54 ( p ≤ .001 )\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-4)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "36610254-JYmRTzytRSMf",
+     "table_id": "s1-table-5",
+     "table_label": "s1-table-5",
+     "table_caption": "",
+     "name": "Significant Effect of the Interaction of Sex and Cue During Cognitive Reappraisal (decrease-negative vs. look-negative)",
+     "description": "Analysis 36610254-JYmRTzytRSMf: Significant Effect of the Interaction of Sex and Cue During Cognitive Reappraisal (decrease-negative vs. look-negative)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-5)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "36610254-AcrjTfVW7P3Q",
+     "table_id": "s1-table-5",
+     "table_label": "s1-table-5",
+     "table_caption": "",
+     "name": "Significant Effect of Sex During Emotional Reactivity (look-negative vs. look-neutral)",
+     "description": "Analysis 36610254-AcrjTfVW7P3Q: Significant Effect of Sex During Emotional Reactivity (look-negative vs. look-neutral)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-5)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "36610254-Kheos4XcC7fW",
+     "table_id": "s1-table-5",
+     "table_label": "s1-table-5",
+     "table_caption": "",
+     "name": "Significant Effect of the Interaction of Family History Group, Cue, and Sex During Whole-Brain Analysis at k ≥ 54 (p ≤ .001)",
+     "description": "Analysis 36610254-Kheos4XcC7fW: Significant Effect of the Interaction of Family History Group, Cue, and Sex During Whole-Brain Analysis at k ≥ 54 (p ≤ .001)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-5)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "36610254-yJzy8TFAkUbU",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Significant Effect of the Interaction of Family History Group and Cue During Whole-Brain Analysis at k ≥ 54 (p ≤ .001)",
+     "description": "Analysis 36610254-yJzy8TFAkUbU: Significant Effect of the Interaction of Family History Group and Cue During Whole-Brain Analysis at k ≥ 54 (p ≤ .001)\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation using AFNI 3dClustSim; p < 0.001; cluster extent 54; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Picture System neutral and negative images; look and decrease image sets matched on normative valence and arousal; instructions: Look: keep eyes on the image without trying to change emotions. Decrease: use cognitive reappraisal to decrease negative feelings by finding a less negative interpretation.\n  Participants: n = 75; patients; age mean 21.02; 20.96, sd 1.33; 1.37; 42 female, 33 male; DSM-5; Structured Clinical Interview for DSM-5 Disorders Research Version; No current harmful patterns of substance use; AUDIT mean 4.55 (SD 2.59).; No current harmful patterns of substance use; AUDIT mean 4.61 (SD 2.28).\n  Medical condition: comorbid: mood disorder; Mood Disorder; anxiety disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: linear mixed effects model; 7-second block model; terms: family history group; cue; motion of translation and rotation\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t3)",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "36570705": "897dbd0db59e3c4e",
+  "36610254": "ee5e5e78c760901b"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0177.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "36570705": "848c937bc6ec438e",
+  "36610254": "745c255d9f61fff8"
+ }
+}

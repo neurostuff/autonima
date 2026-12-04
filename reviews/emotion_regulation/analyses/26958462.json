@@ -1,0 +1,529 @@
+{
+ "pmid": "26958462",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  },
+  {
+   "table_id": "t0010",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 23,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 23
+  },
+  {
+   "table_id": "t0015",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "26958462-b68dhqJLkWGr",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "negative PPI interaction with upper alpha EEG power over the left prefrontal cortex during the rtfMRI-nf task",
+   "description": "Analysis 26958462-b68dhqJLkWGr: negative PPI interaction with upper alpha EEG power over the left prefrontal cortex during the rtfMRI-nf task\n  Contrast: Happy − Count; Happy Memories [interaction, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE, Monte Carlo simulations using AFNI AlphaSim; uncorrected p < 0.01; cluster extent 75; cluster-level\n  Task: rtfMRI-nf training; design: block; stimuli: Variable-height red rtfMRI-nf bar and fixed-height blue target bar; Happy autobiographical memories; instructions: Evoking and contemplating happy autobiographical memories while attempting to simultaneously raise the level of the red rtfMRI-nf bar toward the fixed level of the blue target bar; mentally count back from 300 during Count conditions; relax...\n  Participants: n = 13; patients; age mean 41.0, sd 9.0; 9 female, 0 male; DSM-IV-TR; Current major depressive episode; unmedicated.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure parallel; blinding participant blind\n  Model: Group t-tests with respect to zero level; post hoc PPI analysis; terms: EEG-power-based PPI interaction; EEG-power-based PPI correlation; Happy Memories block-stimulus regressor; Count block-stimulus regressor; fMRI motion parameters; bilateral ventricle CSF time course (+4 more)\n  Coordinate space: Talairach\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -13.0,
+      29.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26958462-h2kmkjJRNFc6",
+   "table_id": "t0010",
+   "table_label": "t0010",
+   "table_caption": "",
+   "name": "Group statistical data for the psychophysiological interaction (PPI) effect for frontal EEG asymmetry",
+   "description": "Analysis 26958462-h2kmkjJRNFc6: Group statistical data for the psychophysiological interaction (PPI) effect for frontal EEG asymmetry\n  No features were extracted for this analysis.\n  Reported peaks: 23 (Table t0010)",
+   "n_points": 23,
+   "points": [
+    {
+     "xyz": [
+      -33.0,
+      23.0,
+      -6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -13.0,
+      61.0,
+      20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.64
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      45.0,
+      20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -19.0,
+      25.0,
+      46.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      31.0,
+      13.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      9.0,
+      -16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      23.0,
+      29.0,
+      38.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -53.0,
+      -63.0,
+      22.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -57.0,
+      -3.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      41.0,
+      3.0,
+      -24.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      1.0,
+      -6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      47.0,
+      -63.0,
+      20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      7.0,
+      -41.0,
+      2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      43.0,
+      0.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -17.0,
+      -3.0,
+      -16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      31.0,
+      -11.0,
+      -16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -27.0,
+      -12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      19.0,
+      -1.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.47
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      1.0,
+      -69.0,
+      28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -7.0,
+      -79.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      5.0,
+      -21.0,
+      6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -35.0,
+      -21.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.58
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -41.0,
+      -17.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.36
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "26958462-yepQLjPzNfed",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "Group statistical data for the psychophysiological interaction (PPI) effect for left frontal upper alpha EEG power",
+   "description": "Analysis 26958462-yepQLjPzNfed: Group statistical data for the psychophysiological interaction (PPI) effect for left frontal upper alpha EEG power\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table t0015)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      -11.0,
+      29.0,
+      40.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -7.08
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      37.0,
+      2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -6.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      -3.0,
+      -4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -17.0,
+      -7.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -3.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      -1.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.59
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "29eab3dd61a32e6a",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/26958462.analyses.json",
+  "sha256": "cbb409917ceef7c1"
+ }
+}

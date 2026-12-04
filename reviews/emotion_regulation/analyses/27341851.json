@@ -1,0 +1,778 @@
+{
+ "pmid": "27341851",
+ "tables": [
+  {
+   "table_id": "1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 7,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 7
+  },
+  {
+   "table_id": "2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  },
+  {
+   "table_id": "3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "4",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 10,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 10
+  },
+  {
+   "table_id": "5",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "27341851-zZQY4f7BtmAY",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "Neutral > Negative",
+   "description": "Analysis 27341851-zZQY4f7BtmAY: Neutral > Negative\n  Contrast: Neutral; Reactivity/Neutral; Reappraisal/Neutral; Look/Neutral > Negative; Reactivity/Negative; Reappraisal/Negative; Look/Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: NeuroElf AlphaSim joint voxel and extent threshold; p < 0.005; cluster extent 78; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-way ANOVA; robust first-level GLM; terms: mean-centered age; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      51.0,
+      -66.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 407.28
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27341851-zWk56xT5jvR5",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "Negative > Neutral",
+   "description": "Analysis 27341851-zWk56xT5jvR5: Negative > Neutral\n  Contrast: Negative; Reactivity/Negative; Reappraisal/Negative; Look/Negative > Neutral; Reactivity/Neutral; Reappraisal/Neutral; Look/Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: NeuroElf AlphaSim joint voxel and extent threshold; p < 0.005; cluster extent 78; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-way ANOVA; robust first-level GLM; terms: mean-centered age; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 1)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      54.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 119.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      -54.0,
+      -33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 37.34
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27341851-BDtWeESpa6E4",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "Neutral > Negative",
+   "description": "Analysis 27341851-BDtWeESpa6E4: Neutral > Negative\n  Contrast: Neutral; Reactivity/Neutral; Reappraisal/Neutral; Look/Neutral > Negative; Reactivity/Negative; Reappraisal/Negative; Look/Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: NeuroElf AlphaSim joint voxel and extent threshold; p < 0.005; cluster extent 78; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-way ANOVA; robust first-level GLM; terms: mean-centered age; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table 1)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -21.0,
+      30.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 53.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      42.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 79.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      42.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 42.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -69.0,
+      45.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 82.45
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27341851-q8gEgbYLMc3z",
+   "table_id": "2",
+   "table_label": "2",
+   "table_caption": "",
+   "name": "More activation during regulation",
+   "description": "Analysis 27341851-q8gEgbYLMc3z: More activation during regulation\n  Contrast: regulation; Reappraisal/Negative; Reappraisal/Neutral > Reactivity; Reactivity/Negative; Reactivity/Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: NeuroElf AlphaSim joint voxel and extent threshold; p < 0.005; cluster extent 78; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-way ANOVA; robust first-level GLM; terms: mean-centered age; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table 2)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      33.0,
+      21.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 19.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -3.0,
+      -36.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 27.38
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      -60.0,
+      51.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 36.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -54.0,
+      45.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 33.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -63.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 24.99
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27341851-do8ek7JcC9VW",
+   "table_id": "2",
+   "table_label": "2",
+   "table_caption": "",
+   "name": "Less activation during regulation",
+   "description": "Analysis 27341851-do8ek7JcC9VW: Less activation during regulation\n  Contrast: Reactivity; Reactivity/Negative; Reactivity/Neutral > regulation; Reappraisal/Negative; Reappraisal/Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: NeuroElf AlphaSim joint voxel and extent threshold; p < 0.005; cluster extent 78; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-way ANOVA; robust first-level GLM; terms: mean-centered age; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 2)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      39.0,
+      -60.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 20.8
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -72.0,
+      21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 16.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -87.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 43.34
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27341851-TMJFDbqTcLyr",
+   "table_id": "3",
+   "table_label": "3",
+   "table_caption": "",
+   "name": "Age predicts less recruitment during reappraisal of negative emotion",
+   "description": "Analysis 27341851-TMJFDbqTcLyr: Age predicts less recruitment during reappraisal of negative emotion\n  Contrast: Reappraisal; Reappraisal/Negative; Reappraisal/Neutral; Negative; Reactivity/Negative; Look/Negative > Reactivity; Reactivity/Negative; Reactivity/Neutral; Neutral; Reappraisal/Neutral; Look/Neutral [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: NeuroElf AlphaSim joint voxel and extent threshold; p < 0.005; cluster extent 78; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 3-way ANOVA; robust first-level GLM; terms: mean-centered age; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 3)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -15.0,
+      -6.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 9.62
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      0.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 13.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      -36.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 20.67
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27341851-3o5ZtqGRMvw3",
+   "table_id": "4",
+   "table_label": "4",
+   "table_caption": "",
+   "name": "Reappraisal/Negative > Reactivity/Negative",
+   "description": "Analysis 27341851-3o5ZtqGRMvw3: Reappraisal/Negative > Reactivity/Negative\n  No features were extracted for this analysis.\n  Reported peaks: 10 (Table 4)",
+   "n_points": 10,
+   "points": [
+    {
+     "xyz": [
+      -42.0,
+      39.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      42.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      42.0,
+      -27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -69.0,
+      -33.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -51.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -99.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      -93.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -39.0,
+      -45.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      -21.0,
+      -36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -42.0,
+      -33.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.41
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27341851-oPAWKRTxxEbC",
+   "table_id": "5",
+   "table_label": "5",
+   "table_caption": "",
+   "name": "Amygdala connectivity correlates negatively with age",
+   "description": "Analysis 27341851-oPAWKRTxxEbC: Amygdala connectivity correlates negatively with age\n  Contrast: Reappraisal/Negative > Reactivity/Negative [cross subject regression, within-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions left amygdala\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: combined height and extent threshold; p < 0.001; cluster extent 8; cluster-level\n  Regions: left amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: PPI analysis; terms: PPI condition; left amygdala seed signal; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters; age\n  Coordinate space: MNI\n  Reported peaks: 3 (Table 5)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      9.0,
+      54.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.38
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      12.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      12.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.35
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27341851-QjyrDoFV4npN",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "age x strategy x stimulus valence interaction",
+   "description": "Analysis 27341851-QjyrDoFV4npN: age x strategy x stimulus valence interaction\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: left amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: follow-up correlational analyses; robust first-level GLM; terms: age; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -15.0,
+      -6.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.34
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27341851-ZXP9jbN9qMBh",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Reappraisal/Negative > Reactivity/Negative, effect of age on connectivity",
+   "description": "Analysis 27341851-ZXP9jbN9qMBh: Reappraisal/Negative > Reactivity/Negative, effect of age on connectivity\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -15.0,
+      -6.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27341851-4A3JvcqHXZV3",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "PPI with vmPFC seed: Reappraisal/Negative > Reactivity/Negative, effect of age",
+   "description": "Analysis 27341851-4A3JvcqHXZV3: PPI with vmPFC seed: Reappraisal/Negative > Reactivity/Negative, effect of age\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -15.0,
+      -6.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27341851-HbeJY5k4HoRT",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "effect of age on amygdala connectivity during reappraisal of negative stimuli (Reappraisal/Negative > Reactivity/Negative)",
+   "description": "Analysis 27341851-HbeJY5k4HoRT: effect of age on amygdala connectivity during reappraisal of negative stimuli (Reappraisal/Negative > Reactivity/Negative)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -15.0,
+      -6.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27341851-sgLoegAkevGB",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "positive correlation with reappraisal success",
+   "description": "Analysis 27341851-sgLoegAkevGB: positive correlation with reappraisal success\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: whole brain\n  Thresholding: family wise error correction\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System images; Previously used adolescent pictures; Freely available online pictures; instructions: Close: be psychologically close to the emotional scenes; Far: distance oneself to reduce negative affect; Look: respond naturally without specific direction.\n  Participants: n = 112; healthy participants; age mean 15.73, sd 4.36, min 6.0, max 23.0; 65 female, 0 male; Normal intelligence (WASI mean 114.35, SD 15.42); parents reported lower-than-average problem behaviors on the Child Behavioral Checklist (mean t-score 41.67, SD 9.13).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain correlational analysis; robust first-level GLM; terms: reappraisal success; strategy; stimulus valence; global signal in gray matter, white matter, and the ventricles; 6 standard motion parameters; high-pass filters\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      33.0,
+      -42.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": 0.39
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "27341851-G2dhMbQREaYU",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "positive correlation with reappraisal success, controlling for age",
+   "description": "Analysis 27341851-G2dhMbQREaYU: positive correlation with reappraisal success, controlling for age\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      36.0,
+      -51.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": 0.38
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "3a0657ee133c8692",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/27341851.analyses.json",
+  "sha256": "3935bef386fc5989"
+ }
+}

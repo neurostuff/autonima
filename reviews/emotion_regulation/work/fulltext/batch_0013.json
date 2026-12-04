@@ -1,0 +1,245 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0013",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0013.out.jsonl",
+ "items": [
+  {
+   "pmid": "19058792",
+   "title": "Coping with emotions past: the neural bases of regulating affect associated with negative autobiographical memories.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/19058792/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/19058792/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "19058792-YSm5wFh4Yqay",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Accept > Analyze",
+     "description": "Analysis 19058792-YSm5wFh4Yqay: Accept > Analyze\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "19058792-C7TLGb6uHvox",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Feel > Analyze",
+     "description": "Analysis 19058792-C7TLGb6uHvox: Feel > Analyze\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-002)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "19058792-vQeCg6QHeU3s",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Analyze > Accept",
+     "description": "Analysis 19058792-vQeCg6QHeU3s: Analyze > Accept\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-002)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "19058792-5cEfhWp3oH8t",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Recall > Accept Strategy",
+     "description": "Analysis 19058792-5cEfhWp3oH8t: Recall > Accept Strategy\n  No features were extracted for this analysis.\n  Reported peaks: 42 (Table s1-table-004)",
+     "n_points": 42
+    },
+    {
+     "analysis_id": "19058792-jXsHVukgk9h9",
+     "table_id": "s1-table-005",
+     "table_label": "s1-table-005",
+     "table_caption": "",
+     "name": "Recall > Analyze",
+     "description": "Analysis 19058792-jXsHVukgk9h9: Recall > Analyze\n  No features were extracted for this analysis.\n  Reported peaks: 17 (Table s1-table-005)",
+     "n_points": 17
+    },
+    {
+     "analysis_id": "19058792-DUrCbFaAcE5X",
+     "table_id": "s1-table-1",
+     "table_label": "s1-table-1",
+     "table_caption": "",
+     "name": "Feel > Accept",
+     "description": "Analysis 19058792-DUrCbFaAcE5X: Feel > Accept\n  No features were extracted for this analysis.\n  Reported peaks: 38 (Table s1-table-1)",
+     "n_points": 38
+    },
+    {
+     "analysis_id": "19058792-drEdAUebG4Fa",
+     "table_id": "s1-table-2",
+     "table_label": "s1-table-2",
+     "table_caption": "",
+     "name": "Recall > Feel Strategy",
+     "description": "Analysis 19058792-drEdAUebG4Fa: Recall > Feel Strategy\n  No features were extracted for this analysis.\n  Reported peaks: 36 (Table s1-table-2)",
+     "n_points": 36
+    },
+    {
+     "analysis_id": "19058792-wdNmSQVaRQ4Q",
+     "table_id": "tbl1",
+     "table_label": "tbl1",
+     "table_caption": "",
+     "name": "Conjunction Analysis Identifying Regions Commonly Active in the Feel, Analyze, and Accept Strategy Conditions Relative to an Active Baseline Task",
+     "description": "Analysis 19058792-wdNmSQVaRQ4Q: Conjunction Analysis Identifying Regions Commonly Active in the Feel, Analyze, and Accept Strategy Conditions Relative to an Active Baseline Task\n  Contrast: feel; analyze; accept [simple effect, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation in Analysis of Functional Neuroimages; familywise error correction; p, uncorrected < 0.005; cluster extent 12; cluster-level\n  Task: Autobiographical Memory Task; design: block; stimuli: Cue phrases for nine highly arousing negative autobiographical experiences; Strategy cue words; Left- and right-pointing arrows; instructions: Recall the cued memory, implement the indicated strategy, rate arousal and negativity, and indicate arrow direction.\n  Participants: n = 16; age mean 20.83, sd 3.27; 15 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: conjunction analysis; general linear model (GLM); terms: strategy; recall epoch\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table tbl1)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "19058792-5xdi6b8xYmfX",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Within-Subjects ANOVA Examining the Effect of Strategy (Feel vs. Accept vs. Analyze)",
+     "description": "Analysis 19058792-5xdi6b8xYmfX: Within-Subjects ANOVA Examining the Effect of Strategy (Feel vs. Accept vs. Analyze)\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table tbl2)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "19058792-v3sJ7ZkamH8B",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Feel > Accept",
+     "description": "Analysis 19058792-v3sJ7ZkamH8B: Feel > Accept\n  Contrast: feel > accept [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation in Analysis of Functional Neuroimages; familywise error correction; p, uncorrected < 0.005; cluster extent 12; cluster-level\n  Task: Autobiographical Memory Task; design: block; stimuli: Cue phrases for nine highly arousing negative autobiographical experiences; Strategy cue words; Left- and right-pointing arrows; instructions: Recall the cued memory, implement the indicated strategy, rate arousal and negativity, and indicate arrow direction.\n  Participants: n = 16; age mean 20.83, sd 3.27; 15 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: simple regression; general linear model (GLM); terms: feel - accept affect difference score; strategy; recall epoch\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table tbl3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "19058792-L7G4QFoEdXsp",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Analyze > Accept",
+     "description": "Analysis 19058792-L7G4QFoEdXsp: Analyze > Accept\n  Contrast: analyze > accept [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation in Analysis of Functional Neuroimages; familywise error correction; p, uncorrected < 0.005; cluster extent 12; cluster-level\n  Task: Autobiographical Memory Task; design: block; stimuli: Cue phrases for nine highly arousing negative autobiographical experiences; Strategy cue words; Left- and right-pointing arrows; instructions: Recall the cued memory, implement the indicated strategy, rate arousal and negativity, and indicate arrow direction.\n  Participants: n = 16; age mean 20.83, sd 3.27; 15 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: simple regression; general linear model (GLM); terms: analyze - accept affect difference score; strategy; recall epoch\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table tbl3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "19058792-c6xKHgsMEchx",
+     "table_id": "tbl4",
+     "table_label": "tbl4",
+     "table_caption": "",
+     "name": "Accept > Feel",
+     "description": "Analysis 19058792-c6xKHgsMEchx: Accept > Feel\n  Contrast: accept > feel [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulation in Analysis of Functional Neuroimages; familywise error correction; p, uncorrected < 0.005; cluster extent 12; cluster-level\n  Task: Autobiographical Memory Task; design: block; stimuli: Cue phrases for nine highly arousing negative autobiographical experiences; Strategy cue words; Left- and right-pointing arrows; instructions: Recall the cued memory, implement the indicated strategy, rate arousal and negativity, and indicate arrow direction.\n  Participants: n = 16; age mean 20.83, sd 3.27; 15 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: simple regression; general linear model (GLM); terms: accept - feel affect difference score; strategy; recall epoch\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table tbl4)",
+     "n_points": 3
+    }
+   ]
+  },
+  {
+   "pmid": "19188539",
+   "title": "Neural bases of social anxiety disorder: emotional reactivity and cognitive regulation during social and physical threat.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/19188539/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/19188539/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "19188539-XGbXdog8yLKA",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "SAD > HC",
+     "description": "Analysis 19188539-XGbXdog8yLKA: SAD > HC\n  Contrast: SAD; Look Harsh Face (patients) > HC; Look Neutral Scene (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 4; cluster-level\n  Task: Emotional Face Matching Task; design: event related; stimuli: Color photographs of 25 male and 25 female actors displaying combined anger and contempt against a black background; Color photographs of a person being violently attacked by one or more aggressors; Non-arousing, non-social color photographs of mundane scenes such as pavement, garage door, and wood siding; instructions: Just look withou...\n  Participants: n = 32; patients and healthy participants; age mean 31.6; 32.1, sd 9.7; 9.3; 18 female, 0 male; DSM-IV; Anxiety Disorder Inventory Schedule–IV (ADIS-IV); LSAS-SR 67.6 ± 21.1; BFNE 44.1 ± 9.4; BDI-II 11.9 ± 11.3; STAI-S 38.7 ± 11.3; PANAS-Neg 19.8 ± 9.6.; LSAS-SR 29.3 ± 20.9; BFNE 32.8 ± 5.2; BDI-II 3.4 ± 2.6; STAI-S 30.0 ± 8.4; PANAS-Neg 13.7 ± 4.2.\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects model; between-group t-test; multiple-regression model; terms: Group; condition; mean; linear trend; quadratic trend; motion-related variance\n  Coordinate space: Talairach & Tournoux Deamon Atlas\n  Reported peaks: 11 (Table t2)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "19188539-9bCfEPQYPoxu",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "HC > SAD",
+     "description": "Analysis 19188539-9bCfEPQYPoxu: HC > SAD\n  Contrast: HC; Look Harsh Face (healthy participants) > SAD; Look Neutral Scene (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 4; cluster-level\n  Task: Emotional Face Matching Task; design: event related; stimuli: Color photographs of 25 male and 25 female actors displaying combined anger and contempt against a black background; Color photographs of a person being violently attacked by one or more aggressors; Non-arousing, non-social color photographs of mundane scenes such as pavement, garage door, and wood siding; instructions: Just look withou...\n  Participants: n = 32; patients and healthy participants; age mean 31.6; 32.1, sd 9.7; 9.3; 18 female, 0 male; DSM-IV; Anxiety Disorder Inventory Schedule–IV (ADIS-IV); LSAS-SR 67.6 ± 21.1; BFNE 44.1 ± 9.4; BDI-II 11.9 ± 11.3; STAI-S 38.7 ± 11.3; PANAS-Neg 19.8 ± 9.6.; LSAS-SR 29.3 ± 20.9; BFNE 32.8 ± 5.2; BDI-II 3.4 ± 2.6; STAI-S 30.0 ± 8.4; PANAS-Neg 13.7 ± 4.2.\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects model; between-group t-test; multiple-regression model; terms: Group; condition; mean; linear trend; quadratic trend; motion-related variance\n  Coordinate space: Talairach & Tournoux Deamon Atlas\n  Reported peaks: 3 (Table t2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "19188539-nGA98cMvoxzb",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "HC > SAD",
+     "description": "Analysis 19188539-nGA98cMvoxzb: HC > SAD\n  No features were extracted for this analysis.\n  Reported peaks: 20 (Table t3)",
+     "n_points": 20
+    },
+    {
+     "analysis_id": "19188539-6Cdmjaxc2P42",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "SAD > HC",
+     "description": "Analysis 19188539-6Cdmjaxc2P42: SAD > HC\n  Contrast: SAD; Regulate Violent Scene (patients) > HC; Look Violent Scene (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 4; cluster-level\n  Task: Emotional Face Matching Task; design: event related; stimuli: Color photographs of 25 male and 25 female actors displaying combined anger and contempt against a black background; Color photographs of a person being violently attacked by one or more aggressors; Non-arousing, non-social color photographs of mundane scenes such as pavement, garage door, and wood siding; instructions: Just look withou...\n  Participants: n = 32; patients and healthy participants; age mean 31.6; 32.1, sd 9.7; 9.3; 18 female, 0 male; DSM-IV; Anxiety Disorder Inventory Schedule–IV (ADIS-IV); LSAS-SR 67.6 ± 21.1; BFNE 44.1 ± 9.4; BDI-II 11.9 ± 11.3; STAI-S 38.7 ± 11.3; PANAS-Neg 19.8 ± 9.6.; LSAS-SR 29.3 ± 20.9; BFNE 32.8 ± 5.2; BDI-II 3.4 ± 2.6; STAI-S 30.0 ± 8.4; PANAS-Neg 13.7 ± 4.2.\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects model; between-group t-test; multiple-regression model; terms: Group; condition; mean; linear trend; quadratic trend; motion-related variance\n  Coordinate space: Talairach & Tournoux Deamon Atlas\n  Reported peaks: 3 (Table t4)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "19188539-bm4VXazmwsww",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "HC > SAD",
+     "description": "Analysis 19188539-bm4VXazmwsww: HC > SAD\n  Contrast: HC; Regulate Violent Scene (healthy participants) > SAD; Look Violent Scene (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 4; cluster-level\n  Task: Emotional Face Matching Task; design: event related; stimuli: Color photographs of 25 male and 25 female actors displaying combined anger and contempt against a black background; Color photographs of a person being violently attacked by one or more aggressors; Non-arousing, non-social color photographs of mundane scenes such as pavement, garage door, and wood siding; instructions: Just look withou...\n  Participants: n = 32; patients and healthy participants; age mean 31.6; 32.1, sd 9.7; 9.3; 18 female, 0 male; DSM-IV; Anxiety Disorder Inventory Schedule–IV (ADIS-IV); LSAS-SR 67.6 ± 21.1; BFNE 44.1 ± 9.4; BDI-II 11.9 ± 11.3; STAI-S 38.7 ± 11.3; PANAS-Neg 19.8 ± 9.6.; LSAS-SR 29.3 ± 20.9; BFNE 32.8 ± 5.2; BDI-II 3.4 ± 2.6; STAI-S 30.0 ± 8.4; PANAS-Neg 13.7 ± 4.2.\n  Medical condition: primary: social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects model; between-group t-test; multiple-regression model; terms: Group; condition; mean; linear trend; quadratic trend; motion-related variance\n  Coordinate space: Talairach & Tournoux Deamon Atlas\n  Reported peaks: 3 (Table t4)",
+     "n_points": 3
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "19058792": "82d515a208f650a2",
+  "19188539": "990b5433dcb31e72"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0013.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "19058792": "a93ecdb8e0ba7346",
+  "19188539": "9b8a90627161abaa"
+ }
+}

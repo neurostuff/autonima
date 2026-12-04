@@ -1,0 +1,55 @@
+{
+ "pmid": "33222012",
+ "tables": [
+  {
+   "table_id": "tab2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "33222012-X43RzkHWYcQS",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "Conjunction PUD and CG",
+   "description": "Analysis 33222012-X43RzkHWYcQS: Conjunction PUD and CG\n  Contrast: reappraisal generation [simple effect, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 21; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 anger-eliciting vignettes; Matching photographs; White question mark changing to green; instructions: Empathize with anger-eliciting situations, imagine them happening to oneself, generate reappraisals to downregulate anger, and articulate the best reappraisal when the question mark turns green.\n  Participants: n = 34; patients and healthy participants; age mean 28.11; 24.5, sd 4.78; 3.76; 0 female, 34 male; ICD-10 (F19.2); Inpatient treatment duration: mean 24 weeks, SD 17.15. Six in maintenance therapy and 12 drug-free.\n  Medical condition: Poly-drug use disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts; blinding assessor blind\n  Model: conjunction analysis; random effects one-sample t-test; First level linear t-contrasts; terms: RGT condition; Six motion parameters; white matter signal; CSF signal; global signal\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      9.0,
+      63.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.92
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "21d5e39d26bcd359",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/33222012.analyses.json",
+  "sha256": "655ab65747a2ca5a"
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0212",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0212.out.jsonl",
+ "items": [
+  {
+   "pmid": "42380559",
+   "title": "Altered task-induced deactivation in individuals with nonsuicidal self-injury during an emotional working memory task.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/42380559/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/42380559/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "42380559-C9dfP9NNNQCA",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "main effect of group",
+     "description": "Analysis 42380559-C9dfP9NNNQCA: main effect of group\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; cluster-level\n  Task: N-Back Task; design: block; stimuli: Eight Korean consonants; Neutral and negative (sad, angry) faces from the Chae Lee Korean Facial Expressions of Emotions dataset; 10 male and 10 female faces; instructions: Concentrate on consonant targets, ignore emotional images, and respond promptly.\n  Participants: n = 60; patients and healthy participants; age mean 21.97; 22.46, sd 2.75; 2.29; 48 female, 12 male; DSM-5; Inventory of Statements About Self-injury (ISAS); SCID-5, Clinician Version (SCID-5-CV); SCID-5, Personality Disorders (SCID-5-PD); ERS 34.8 ± 14.4; DERS 98.8 ± 19.6.; ERS 15.1 ± 12.8; DERS 66.8 ± 14.3.\n  Medical condition: History of nonsuicidal self-injury\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level general linear model with a full-factorial design; general linear model; terms: group; six rigid body realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "42385998",
+   "title": "The role of inferior frontal gyrus in emotion regulation: Evidence from fMRI and tDCS investigation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/42385998/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/42385998/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "42385998-2T5dPCrHJevM",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Brain activations related to reappraisal strategy.",
+     "description": "Analysis 42385998-2T5dPCrHJevM: Brain activations related to reappraisal strategy.\n  Contrast: reappraisal > view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Whole-brain FWE correction using 3dClustSim autocorrelation function and Monte Carlo simulation; uncorrected p < 0.001; cluster extent 69; cluster-level\n  Task: Emotion Regulation Task; design: mixed; stimuli: Pictures depicting negative scenarios; instructions: Naturally view pictures or change their emotional meaning by imagining a positive, hopeful outcome to down-regulate emotional feelings.\n  Participants: n = 32; healthy participants; age mean 19.63, sd 1.34; 16 female, 16 male\n  Measure: bold response (functional bold)\n  Design: allocation counterbalanced; assignment structure crossover; blinding participant blind\n  Model: paired-samples t-test; general linear model (GLM); terms: trait cognitive reappraisal scores; task condition; rating periods; six spatial movement regressors\n  Coordinate space: MNI\n  Reported peaks: 10 (Table t0010)",
+     "n_points": 10
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "42380559": "787e33753c8048fc",
+  "42385998": "a18bbf16dcb931f5"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0212.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "42380559": "bd8c68744e19efa6",
+  "42385998": "7bebdcfab778ac63"
+ }
+}

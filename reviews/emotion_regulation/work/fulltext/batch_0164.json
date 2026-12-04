@@ -1,0 +1,335 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0164",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0164.out.jsonl",
+ "items": [
+  {
+   "pmid": "34746952",
+   "title": "Brain activation during cognitive reappraisal depending on regulation goals and stimulus valence.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/34746952/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/34746952/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "34746952-6omkXDZfKJgU",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "‘Reappraise’ > ‘Look’",
+     "description": "Analysis 34746952-6omkXDZfKJgU: ‘Reappraise’ > ‘Look’\n  Contrast: decrease negative; decrease positive; increase negative; increase positive > look negative; look positive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 positive, 48 negative and 16 neutral pictures from the Nencki Affective Picture System (NAPS); Downward arrow, upward arrow and dash symbols indicating regulation goals; Thermometer for affect ratings; Fixation cross; instructions: Use the most suitable, familiar and effective strategy: reinterpret, rationalize or self-distance to decrease emotio...\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Conjunction analysis across all conditions; general linear model (GLM); terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t2)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "34746952-AiMVWFMJst8i",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "‘Look’ > ‘Reappraise’",
+     "description": "Analysis 34746952-AiMVWFMJst8i: ‘Look’ > ‘Reappraise’\n  Contrast: look negative; look positive > decrease negative; decrease positive; increase negative; increase positive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 positive, 48 negative and 16 neutral pictures from the Nencki Affective Picture System (NAPS); Downward arrow, upward arrow and dash symbols indicating regulation goals; Thermometer for affect ratings; Fixation cross; instructions: Use the most suitable, familiar and effective strategy: reinterpret, rationalize or self-distance to decrease emotio...\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Conjunction analysis across all conditions; general linear model (GLM); terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 15 (Table t2)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "34746952-TuDTt4nvvbeC",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "‘Decrease’ > ‘Look’",
+     "description": "Analysis 34746952-TuDTt4nvvbeC: ‘Decrease’ > ‘Look’\n  Contrast: decrease negative; decrease positive > look negative; look positive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 positive, 48 negative and 16 neutral pictures from the Nencki Affective Picture System (NAPS); Downward arrow, upward arrow and dash symbols indicating regulation goals; Thermometer for affect ratings; Fixation cross; instructions: Use the most suitable, familiar and effective strategy: reinterpret, rationalize or self-distance to decrease emotio...\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM1; general linear model (GLM); terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 7 (Table t3)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "34746952-wnjrZaXxhoHG",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "‘Look’ > ‘Decrease’",
+     "description": "Analysis 34746952-wnjrZaXxhoHG: ‘Look’ > ‘Decrease’\n  Contrast: look negative; look positive > decrease negative; decrease positive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 positive, 48 negative and 16 neutral pictures from the Nencki Affective Picture System (NAPS); Downward arrow, upward arrow and dash symbols indicating regulation goals; Thermometer for affect ratings; Fixation cross; instructions: Use the most suitable, familiar and effective strategy: reinterpret, rationalize or self-distance to decrease emotio...\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM1; general linear model (GLM); terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 15 (Table t3)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "34746952-uEvmPfRc3Ga5",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "‘Increase’ > ‘Look’",
+     "description": "Analysis 34746952-uEvmPfRc3Ga5: ‘Increase’ > ‘Look’\n  Contrast: increase negative; increase positive > look negative; look positive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 positive, 48 negative and 16 neutral pictures from the Nencki Affective Picture System (NAPS); Downward arrow, upward arrow and dash symbols indicating regulation goals; Thermometer for affect ratings; Fixation cross; instructions: Use the most suitable, familiar and effective strategy: reinterpret, rationalize or self-distance to decrease emotio...\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM2; general linear model (GLM); terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 11 (Table t4)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "34746952-eZ9pd2KnE4tv",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "‘Look’ > ‘Increase’",
+     "description": "Analysis 34746952-eZ9pd2KnE4tv: ‘Look’ > ‘Increase’\n  Contrast: look negative; look positive > increase negative; increase positive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 positive, 48 negative and 16 neutral pictures from the Nencki Affective Picture System (NAPS); Downward arrow, upward arrow and dash symbols indicating regulation goals; Thermometer for affect ratings; Fixation cross; instructions: Use the most suitable, familiar and effective strategy: reinterpret, rationalize or self-distance to decrease emotio...\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM2; general linear model (GLM); terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 9 (Table t4)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "34746952-t3yx3sV5hs4s",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "‘Reappraise negative’ > ‘Look’",
+     "description": "Analysis 34746952-t3yx3sV5hs4s: ‘Reappraise negative’ > ‘Look’\n  Contrast: decrease negative; increase negative > look negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 positive, 48 negative and 16 neutral pictures from the Nencki Affective Picture System (NAPS); Downward arrow, upward arrow and dash symbols indicating regulation goals; Thermometer for affect ratings; Fixation cross; instructions: Use the most suitable, familiar and effective strategy: reinterpret, rationalize or self-distance to decrease emotio...\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM3; general linear model (GLM); terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t5)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "34746952-ner4D7PTZnQZ",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "‘Look’ > ‘Reappraise negative’",
+     "description": "Analysis 34746952-ner4D7PTZnQZ: ‘Look’ > ‘Reappraise negative’\n  Contrast: look negative > decrease negative; increase negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 positive, 48 negative and 16 neutral pictures from the Nencki Affective Picture System (NAPS); Downward arrow, upward arrow and dash symbols indicating regulation goals; Thermometer for affect ratings; Fixation cross; instructions: Use the most suitable, familiar and effective strategy: reinterpret, rationalize or self-distance to decrease emotio...\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM3; general linear model (GLM); terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 12 (Table t5)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "34746952-R3ku9kzBp2fm",
+     "table_id": "t6",
+     "table_label": "t6",
+     "table_caption": "",
+     "name": "‘Reappraise positive’ > ‘Look’",
+     "description": "Analysis 34746952-R3ku9kzBp2fm: ‘Reappraise positive’ > ‘Look’\n  Contrast: decrease positive; increase positive > look positive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 positive, 48 negative and 16 neutral pictures from the Nencki Affective Picture System (NAPS); Downward arrow, upward arrow and dash symbols indicating regulation goals; Thermometer for affect ratings; Fixation cross; instructions: Use the most suitable, familiar and effective strategy: reinterpret, rationalize or self-distance to decrease emotio...\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM4; general linear model (GLM); terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 13 (Table t6)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "34746952-eFsLxa6ow8fn",
+     "table_id": "t6",
+     "table_label": "t6",
+     "table_caption": "",
+     "name": "‘Look’ > ‘Reappraise positive’",
+     "description": "Analysis 34746952-eFsLxa6ow8fn: ‘Look’ > ‘Reappraise positive’\n  Contrast: look positive > decrease positive; increase positive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 positive, 48 negative and 16 neutral pictures from the Nencki Affective Picture System (NAPS); Downward arrow, upward arrow and dash symbols indicating regulation goals; Thermometer for affect ratings; Fixation cross; instructions: Use the most suitable, familiar and effective strategy: reinterpret, rationalize or self-distance to decrease emotio...\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM4; general linear model (GLM); terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t6)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "34746952-Vq22mZqkABp7",
+     "table_id": "t7",
+     "table_label": "t7",
+     "table_caption": "",
+     "name": "‘Decrease’ > ‘Increase’",
+     "description": "Analysis 34746952-Vq22mZqkABp7: ‘Decrease’ > ‘Increase’\n  Contrast: decrease negative; decrease positive > increase negative; increase positive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 positive, 48 negative and 16 neutral pictures from the Nencki Affective Picture System (NAPS); Downward arrow, upward arrow and dash symbols indicating regulation goals; Thermometer for affect ratings; Fixation cross; instructions: Use the most suitable, familiar and effective strategy: reinterpret, rationalize or self-distance to decrease emotio...\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM5; general linear model (GLM); terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t7)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34746952-9cNSQgTYRVDX",
+     "table_id": "t7",
+     "table_label": "t7",
+     "table_caption": "",
+     "name": "‘Increase’ > ‘Decrease’",
+     "description": "Analysis 34746952-9cNSQgTYRVDX: ‘Increase’ > ‘Decrease’\n  Contrast: increase negative; increase positive > decrease negative; decrease positive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 positive, 48 negative and 16 neutral pictures from the Nencki Affective Picture System (NAPS); Downward arrow, upward arrow and dash symbols indicating regulation goals; Thermometer for affect ratings; Fixation cross; instructions: Use the most suitable, familiar and effective strategy: reinterpret, rationalize or self-distance to decrease emotio...\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM5; general linear model (GLM); terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t7)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "34746952-RQcTWNfWgWT6",
+     "table_id": "t8",
+     "table_label": "t8",
+     "table_caption": "",
+     "name": "‘Negative’ > ‘Positive’",
+     "description": "Analysis 34746952-RQcTWNfWgWT6: ‘Negative’ > ‘Positive’\n  Contrast: decrease negative; increase negative > decrease positive; increase positive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 positive, 48 negative and 16 neutral pictures from the Nencki Affective Picture System (NAPS); Downward arrow, upward arrow and dash symbols indicating regulation goals; Thermometer for affect ratings; Fixation cross; instructions: Use the most suitable, familiar and effective strategy: reinterpret, rationalize or self-distance to decrease emotio...\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM6; general linear model (GLM); terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t8)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "34746952-ThQ3QrVVGxxg",
+     "table_id": "t8",
+     "table_label": "t8",
+     "table_caption": "",
+     "name": "‘Positive’ > ‘Negative’",
+     "description": "Analysis 34746952-ThQ3QrVVGxxg: ‘Positive’ > ‘Negative’\n  Contrast: decrease positive; increase positive > decrease negative; increase negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 48 positive, 48 negative and 16 neutral pictures from the Nencki Affective Picture System (NAPS); Downward arrow, upward arrow and dash symbols indicating regulation goals; Thermometer for affect ratings; Fixation cross; instructions: Use the most suitable, familiar and effective strategy: reinterpret, rationalize or self-distance to decrease emotio...\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: GLM6; general linear model (GLM); terms: task condition; head motion\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t8)",
+     "n_points": 3
+    }
+   ]
+  },
+  {
+   "pmid": "34775569",
+   "title": "It is Not (Always) the Mismatch That Beats You-On the Relationship Between Interaction of Early and Recent Life Stress and Emotion Regulation, an fMRI Study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/34775569/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/34775569/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "34775569-2LhUm8X4c2XD",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Activation",
+     "description": "Analysis 34775569-2LhUm8X4c2XD: Activation\n  No features were extracted for this analysis.\n  Reported peaks: 13 (Table s1-table-002)",
+     "n_points": 13
+    },
+    {
+     "analysis_id": "34775569-UaMCZhhbJYbM",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Deactivation",
+     "description": "Analysis 34775569-UaMCZhhbJYbM: Deactivation\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-002)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "34775569-Tm7Wg87DD7yb",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Early life stress x valence",
+     "description": "Analysis 34775569-Tm7Wg87DD7yb: Early life stress x valence\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-004)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "34775569-XStsTcgxuBHZ",
+     "table_id": "s1-table-005",
+     "table_label": "s1-table-005",
+     "table_caption": "",
+     "name": "Interaction between cumulative stress and stimuli valence",
+     "description": "Analysis 34775569-XStsTcgxuBHZ: Interaction between cumulative stress and stimuli valence\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-005)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "34775569-23vbgzTWHFJ5",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Positive correlation with early life stress",
+     "description": "Analysis 34775569-23vbgzTWHFJ5: Positive correlation with early life stress\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-006)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "34775569-ybUpj5TKWhET",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Early stress >Recent stress",
+     "description": "Analysis 34775569-ybUpj5TKWhET: Early stress >Recent stress\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-006)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "34775569-ndNZ2YeK5UaW",
+     "table_id": "tab1",
+     "table_label": "tab1",
+     "table_caption": "",
+     "name": "Cumulative stress × valence",
+     "description": "Analysis 34775569-ndNZ2YeK5UaW: Cumulative stress × valence\n  Contrast: omnibus, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 112 color emotional images from the Nencki Affective Picture System (NAPS): 48 positive, 48 negative, and 16 neutral pictures; instructions: Use the most suitable, familiar, and effective strategies for each situation; do not modulate emotional responses during passive viewing.\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 × 2 flexible factorial model; general linear model (GLM); terms: cumulative stress index; stimuli valence; regulation goals; cumulative stress × valence; cumulative stress × regulation goal; task condition (+3 more)\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tab1)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "34775569-RPT9X9mHv3a2",
+     "table_id": "tab1",
+     "table_label": "tab1",
+     "table_caption": "",
+     "name": "Mismatched stress × valence",
+     "description": "Analysis 34775569-RPT9X9mHv3a2: Mismatched stress × valence\n  Contrast: omnibus, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 112 color emotional images from the Nencki Affective Picture System (NAPS): 48 positive, 48 negative, and 16 neutral pictures; instructions: Use the most suitable, familiar, and effective strategies for each situation; do not modulate emotional responses during passive viewing.\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 × 2 flexible factorial model; general linear model (GLM); terms: mismatched stress index; stimuli valence; regulation goals; mismatched stress × valence; mismatched stress × regulation goal; task condition (+3 more)\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tab1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "34775569-MhUE2kuyyXF2",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Negative correlation with cumulative stress",
+     "description": "Analysis 34775569-MhUE2kuyyXF2: Negative correlation with cumulative stress\n  Contrast: decrease positive > look positive [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 112 color emotional images from the Nencki Affective Picture System (NAPS): 48 positive, 48 negative, and 16 neutral pictures; instructions: Use the most suitable, familiar, and effective strategies for each situation; do not modulate emotional responses during passive viewing.\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Regression of decrease positive > look positive on cumulative stress; general linear model (GLM); terms: cumulative stress index; task condition; instructions, affect rating, and fixation crosses; head motion; extended head movements\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34775569-MyXgUU4GA2Ei",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Mismatched > cumulative stress",
+     "description": "Analysis 34775569-MyXgUU4GA2Ei: Mismatched > cumulative stress\n  Contrast: mismatched stress; decrease positive > cumulative stress; look positive [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 112 color emotional images from the Nencki Affective Picture System (NAPS): 48 positive, 48 negative, and 16 neutral pictures; instructions: Use the most suitable, familiar, and effective strategies for each situation; do not modulate emotional responses during passive viewing.\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Direct comparison of cumulative and mismatched stress regressors for decrease positive > look positive; Regression of decrease positive > look positive on cumulative stress; Regression of decrease positive > look positive on mismatched stress; general linear model (GLM); terms: stress index; cumulative stress index; mismatched stress index; task condition; instructions, affect rating, and fixation...\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tab2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "34775569-jYq2NKCQvPbq",
+     "table_id": "tab3",
+     "table_label": "tab3",
+     "table_caption": "",
+     "name": "Negative correlation with cumulative stress",
+     "description": "Analysis 34775569-jYq2NKCQvPbq: Negative correlation with cumulative stress\n  Contrast: increase positive > look positive [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 112 color emotional images from the Nencki Affective Picture System (NAPS): 48 positive, 48 negative, and 16 neutral pictures; instructions: Use the most suitable, familiar, and effective strategies for each situation; do not modulate emotional responses during passive viewing.\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Regression of increase positive > look positive on cumulative stress; general linear model (GLM); terms: cumulative stress index; task condition; instructions, affect rating, and fixation crosses; head motion; extended head movements\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "34775569-w9q8B88TK3DW",
+     "table_id": "tab3",
+     "table_label": "tab3",
+     "table_caption": "",
+     "name": "Positive correlation with mismatched stress",
+     "description": "Analysis 34775569-w9q8B88TK3DW: Positive correlation with mismatched stress\n  Contrast: increase positive > look positive [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 112 color emotional images from the Nencki Affective Picture System (NAPS): 48 positive, 48 negative, and 16 neutral pictures; instructions: Use the most suitable, familiar, and effective strategies for each situation; do not modulate emotional responses during passive viewing.\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Regression of increase positive > look positive on mismatched stress; general linear model (GLM); terms: mismatched stress index; task condition; instructions, affect rating, and fixation crosses; head motion; extended head movements\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tab3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "34775569-JzmpLpgt4vwq",
+     "table_id": "tab3",
+     "table_label": "tab3",
+     "table_caption": "",
+     "name": "Mismatched > cumulative stress",
+     "description": "Analysis 34775569-JzmpLpgt4vwq: Mismatched > cumulative stress\n  Contrast: mismatched stress; increase positive > cumulative stress; look positive [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 112 color emotional images from the Nencki Affective Picture System (NAPS): 48 positive, 48 negative, and 16 neutral pictures; instructions: Use the most suitable, familiar, and effective strategies for each situation; do not modulate emotional responses during passive viewing.\n  Participants: n = 83; age mean 21.66, sd 1.83, min 19.0, max 25.0; 41 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Direct comparison of cumulative and mismatched stress regressors for increase positive > look positive; Regression of increase positive > look positive on cumulative stress; Regression of increase positive > look positive on mismatched stress; general linear model (GLM); terms: stress index; cumulative stress index; mismatched stress index; task condition; instructions, affect rating, and fixation...\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tab3)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "34746952": "82c27381709e0eea",
+  "34775569": "64ced363c5c9c967"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0164.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "34746952": "2cc68a773f947bbc",
+  "34775569": "227065bb96001c5c"
+ }
+}

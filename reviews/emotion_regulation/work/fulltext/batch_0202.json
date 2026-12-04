@@ -1,0 +1,155 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0202",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0202.out.jsonl",
+ "items": [
+  {
+   "pmid": "40859879",
+   "title": "Neural mechanisms underlying implicit emotion regulation deficit in relational and nonrelational trauma PTSD: Insights from the Nested Hierarchical Model of Self.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/40859879/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/40859879/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "40859879-N2PwP5r4Wxe6",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Implicit emotional processing",
+     "description": "Analysis 40859879-N2PwP5r4Wxe6: Implicit emotional processing\n  Contrast: male/female > only neutral faces [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 40; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Composite images of angry, fearful, and neutral emotional faces superimposed on indoor or outdoor scenes; Neutral faces or scenes alone; Fixation cross and cue words; instructions: Classify gender or location, or evaluate like/dislike, according to the preceding cue; remain still and awake.\n  Participants: n = 122; patients; age mean 22.12; 20.86; 42.0; 35.2, sd 4.403; 2.31; 13.306; 11.821; 0 female, 50 male; DSM-5; Structured clinical interviews; PCL-5 mean 43.1, SD 10.167; GAD-7 mean 11.02, SD 4.785; PHQ-9 mean 13.86, SD 4.891.; PCL-5 mean 42.66, SD 9.656; GAD-7 mean 10.83, SD 4.986; PHQ-9 mean 12.97, SD 5.791.; PCL-5 mean 6.05, SD 3.592; GAD-7 mean 2.0, SD 1.309; PHQ-9 mean 2.45, SD 1.471.; PCL-5...\n  Medical condition: Posttraumatic stress disorder; Trauma exposure without PTSD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: One-sample t-test; First-level analysis; terms: gender; SEAT condition; Motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40859879-WQMjEYXy8dpG",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Implicit emotional processing (inverse)",
+     "description": "Analysis 40859879-WQMjEYXy8dpG: Implicit emotional processing (inverse)\n  Contrast: only neutral faces > male/female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 40; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Composite images of angry, fearful, and neutral emotional faces superimposed on indoor or outdoor scenes; Neutral faces or scenes alone; Fixation cross and cue words; instructions: Classify gender or location, or evaluate like/dislike, according to the preceding cue; remain still and awake.\n  Participants: n = 122; patients; age mean 22.12; 20.86; 42.0; 35.2, sd 4.403; 2.31; 13.306; 11.821; 0 female, 50 male; DSM-5; Structured clinical interviews; PCL-5 mean 43.1, SD 10.167; GAD-7 mean 11.02, SD 4.785; PHQ-9 mean 13.86, SD 4.891.; PCL-5 mean 42.66, SD 9.656; GAD-7 mean 10.83, SD 4.986; PHQ-9 mean 12.97, SD 5.791.; PCL-5 mean 6.05, SD 3.592; GAD-7 mean 2.0, SD 1.309; PHQ-9 mean 2.45, SD 1.471.; PCL-5...\n  Medical condition: Posttraumatic stress disorder; Trauma exposure without PTSD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: One-sample t-test; First-level analysis; terms: gender; SEAT condition; Motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tab2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "40859879-7xxxdm3tSVT7",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Emotional modulation by attention shifting",
+     "description": "Analysis 40859879-7xxxdm3tSVT7: Emotional modulation by attention shifting\n  Contrast: indoor/outdoor > male/female [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 40; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Composite images of angry, fearful, and neutral emotional faces superimposed on indoor or outdoor scenes; Neutral faces or scenes alone; Fixation cross and cue words; instructions: Classify gender or location, or evaluate like/dislike, according to the preceding cue; remain still and awake.\n  Participants: n = 122; patients; age mean 22.12; 20.86; 42.0; 35.2, sd 4.403; 2.31; 13.306; 11.821; 0 female, 50 male; DSM-5; Structured clinical interviews; PCL-5 mean 43.1, SD 10.167; GAD-7 mean 11.02, SD 4.785; PHQ-9 mean 13.86, SD 4.891.; PCL-5 mean 42.66, SD 9.656; GAD-7 mean 10.83, SD 4.986; PHQ-9 mean 12.97, SD 5.791.; PCL-5 mean 6.05, SD 3.592; GAD-7 mean 2.0, SD 1.309; PHQ-9 mean 2.45, SD 1.471.; PCL-5...\n  Medical condition: Posttraumatic stress disorder; Trauma exposure without PTSD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: One-sample t-test; First-level analysis; terms: gender; SEAT condition; Motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tab2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "40859879-hY2ASkAY3XC7",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Emotional modulation by attention shifting (inverse)",
+     "description": "Analysis 40859879-hY2ASkAY3XC7: Emotional modulation by attention shifting (inverse)\n  Contrast: male/female > indoor/outdoor [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 40; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Composite images of angry, fearful, and neutral emotional faces superimposed on indoor or outdoor scenes; Neutral faces or scenes alone; Fixation cross and cue words; instructions: Classify gender or location, or evaluate like/dislike, according to the preceding cue; remain still and awake.\n  Participants: n = 122; patients; age mean 22.12; 20.86; 42.0; 35.2, sd 4.403; 2.31; 13.306; 11.821; 0 female, 50 male; DSM-5; Structured clinical interviews; PCL-5 mean 43.1, SD 10.167; GAD-7 mean 11.02, SD 4.785; PHQ-9 mean 13.86, SD 4.891.; PCL-5 mean 42.66, SD 9.656; GAD-7 mean 10.83, SD 4.986; PHQ-9 mean 12.97, SD 5.791.; PCL-5 mean 6.05, SD 3.592; GAD-7 mean 2.0, SD 1.309; PHQ-9 mean 2.45, SD 1.471.; PCL-5...\n  Medical condition: Posttraumatic stress disorder; Trauma exposure without PTSD\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: One-sample t-test; First-level analysis; terms: gender; SEAT condition; Motion parameters and their derivatives\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "40859879-GTgxsF4sCcjH",
+     "table_id": "tab2",
+     "table_label": "tab2",
+     "table_caption": "",
+     "name": "Emotion modulation by appraisal",
+     "description": "Analysis 40859879-GTgxsF4sCcjH: Emotion modulation by appraisal\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table tab2)",
+     "n_points": 4
+    }
+   ]
+  },
+  {
+   "pmid": "40921787",
+   "title": "Older and wiser? The neural correlates of worry induction and reappraisal in older adults.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/40921787/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/40921787/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "40921787-Di7qtryN59pK",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Reappraisal > Worry",
+     "description": "Analysis 40921787-Di7qtryN59pK: Reappraisal > Worry\n  Contrast: reappraisal > worry [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation-based cluster-wise FWE correction, with final alpha 0.05 divided by three tests; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: At least 16 personalized worry statements; At least 8 paired worry reappraisal statements; Fact-based, non-worrisome neutral statements; Fixation cross; instructions: Read each statement and rate worry from 1 to 5 during the last 15 seconds using a five-finger MR-compatible glove.\n  Participants: n = 124; patients; age mean 61.1, sd 8.39; 77 female, 47 male; DSM V; structured clinical interview for DSM V (SCID-V); 33 participants (27%) had GAD, 29 (23%) had MDD, and 23 (18.5%) had MCI. PSWQ mean 50.7 (SD 14.6), range 16–80. Other diagnoses are listed in Supplemental Table 1.\n  Medical condition: primary: generalized anxiety disorder; major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxel-wise paired t-tests; general linear model; terms: condition; mean signal; 6 rigid body parameters of motion\n  Coordinate space: MNI\n  Reported peaks: 17 (Table t2)",
+     "n_points": 17
+    },
+    {
+     "analysis_id": "40921787-4Ez2C7J2RWWZ",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Worry > Reappraisal",
+     "description": "Analysis 40921787-4Ez2C7J2RWWZ: Worry > Reappraisal\n  Contrast: worry > reappraisal [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation-based cluster-wise FWE correction, with final alpha 0.05 divided by three tests; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: At least 16 personalized worry statements; At least 8 paired worry reappraisal statements; Fact-based, non-worrisome neutral statements; Fixation cross; instructions: Read each statement and rate worry from 1 to 5 during the last 15 seconds using a five-finger MR-compatible glove.\n  Participants: n = 124; patients; age mean 61.1, sd 8.39; 77 female, 47 male; DSM V; structured clinical interview for DSM V (SCID-V); 33 participants (27%) had GAD, 29 (23%) had MDD, and 23 (18.5%) had MCI. PSWQ mean 50.7 (SD 14.6), range 16–80. Other diagnoses are listed in Supplemental Table 1.\n  Medical condition: primary: generalized anxiety disorder; major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxel-wise paired t-tests; general linear model; terms: condition; mean signal; 6 rigid body parameters of motion\n  Coordinate space: MNI\n  Reported peaks: 22 (Table t2)",
+     "n_points": 22
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "40859879": "badf581d59afe32c",
+  "40921787": "23aa0e822d02fbb5"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0202.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "40859879": "b5f7da4da8932f32",
+  "40921787": "696297bd727ad5a0"
+ }
+}

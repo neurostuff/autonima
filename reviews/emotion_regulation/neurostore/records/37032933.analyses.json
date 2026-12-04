@@ -1,0 +1,130 @@
+{
+ "neurostore": {
+  "base_study_id": "BxZ3ErVQqmyc",
+  "version_id": "tdnNHT8RUEgz",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:14:07.847367+00:00"
+ },
+ "analyses": [
+  {
+   "key": "PzuG3dHpXyU5",
+   "name": "social > non-social",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -3.0,
+      23.0,
+      37.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 37032933-PzuG3dHpXyU5: social > non-social\n  Contrast: social > non-social [contrast, within-group]\n  Result: connectivity\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; p < 0.005; cluster extent 47; cluster-level\n  Regions: aDMN (defined by same study analysis)\n  Task: Rest Task; design: continuous; instructions: Lie still with their eyes closed and not fall asleep.\n  Participants: n = 22; healthy participants; age mean 24.95, sd 2.3; 22 female, 0 male; No reported history of mental or neurological disorders; normal or corrected-to-normal vision.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject\n  Model: two-step principal component analysis followed by group-independent component analysis; terms: social presence condition\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "wKcKLPLKZT2T",
+   "name": "Social > Non-Social",
+   "description": null,
+   "table_id": "s1-table-003",
+   "points": [
+    {
+     "coordinates": [
+      -3.0,
+      23.0,
+      37.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.99,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37032933-wKcKLPLKZT2T: Social > Non-Social\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-003)"
+  },
+  {
+   "key": "bw6D8CtXaZNM",
+   "name": "IAPS Picture Presentation: Social Reappraisal > Social No-Reappraisal",
+   "description": null,
+   "table_id": "s1-table-2",
+   "points": [
+    {
+     "coordinates": [
+      51.0,
+      -58.0,
+      37.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.31,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -61.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.81,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      45.0,
+      29.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.57,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -3.0,
+      -70.0,
+      43.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.24,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -36.0,
+      -61.0,
+      -41.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.83,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37032933-bw6D8CtXaZNM: IAPS Picture Presentation: Social Reappraisal > Social No-Reappraisal\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-2)"
+  }
+ ]
+}

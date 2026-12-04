@@ -1,0 +1,263 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0101",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0101.out.jsonl",
+ "items": [
+  {
+   "pmid": "28273918",
+   "title": "Trait self-consciousness predicts amygdala activation and its functional brain connectivity during emotional suppression: an fMRI analysis.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/28273918/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/28273918/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "28273918-MQbPVKdaPZho",
+     "table_id": "tab1",
+     "table_label": "tab1",
+     "table_caption": "",
+     "name": "Watch-negative > Watch-Neutral",
+     "description": "Analysis 28273918-MQbPVKdaPZho: Watch-negative > Watch-Neutral\n  Contrast: watch-negative > watch-neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Negative and neutral pictures selected from Chinese Affective Picture System, adapted from IAPS; animals, natural scenes and human activity.; instructions: Watch attentively and experience emotions freely; reappraise pictures as Photoshop productions and focus on technical details; or keep the face still so an observer cannot detect the subjective e...\n  Participants: n = 47; healthy participants; age mean 21.0, sd 1.4; 52 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group level, random-effects analyses; general linear model (GLM); terms: period of interest; six head-motion parameters\n  Coordinate space: MNI\n  Reported peaks: 12 (Table tab1)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "28273918-sGMC9FfsjRfm",
+     "table_id": "tab1",
+     "table_label": "tab1",
+     "table_caption": "",
+     "name": "Watch-Neutral > Watch-negative",
+     "description": "Analysis 28273918-sGMC9FfsjRfm: Watch-Neutral > Watch-negative\n  Contrast: watch-neutral > watch-negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Negative and neutral pictures selected from Chinese Affective Picture System, adapted from IAPS; animals, natural scenes and human activity.; instructions: Watch attentively and experience emotions freely; reappraise pictures as Photoshop productions and focus on technical details; or keep the face still so an observer cannot detect the subjective e...\n  Participants: n = 47; healthy participants; age mean 21.0, sd 1.4; 52 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group level, random-effects analyses; general linear model (GLM); terms: period of interest; six head-motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tab1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "28273918-ysxqFGfTTeTL",
+     "table_id": "tab3",
+     "table_label": "tab3",
+     "table_caption": "",
+     "name": "Supp-neg > Watch-neg",
+     "description": "Analysis 28273918-ysxqFGfTTeTL: Supp-neg > Watch-neg\n  Contrast: Supp-neg; suppress-negative > Watch-neg; watch-negative [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions right amygdala\n  Model fit over: whole brain\n  Thresholding: none; uncorrected p < 0.001; cluster extent 10; voxel-level\n  Regions: right amygdala (defined by same study analysis)\n  Task: Emotion Regulation Task; design: block; stimuli: Negative and neutral pictures selected from Chinese Affective Picture System, adapted from IAPS; animals, natural scenes and human activity.; instructions: Watch attentively and experience emotions freely; reappraise pictures as Photoshop productions and focus on technical details; or keep the face still so an observer cannot detect the subjective e...\n  Participants: n = 47; healthy participants; age mean 21.0, sd 1.4; 52 female, 0 male\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2nd-level random analysis; generalized psychophysiological interaction analysis (gPPI); terms: PPI condition; condition onsets; estimated mean time-series; six movement parameters; session mean\n  Coordinate space: MNI\n  Reported peaks: 8 (Table tab3)",
+     "n_points": 8
+    }
+   ]
+  },
+  {
+   "pmid": "28338955",
+   "title": "The role of cognitive reappraisal in placebo analgesia: an fMRI study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/28338955/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/28338955/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "28338955-BqjfGyLcETnS",
+     "table_id": "nsx033-t2",
+     "table_label": "nsx033-t2",
+     "table_caption": "",
+     "name": "Early pain",
+     "description": "Analysis 28338955-BqjfGyLcETnS: Early pain\n  Contrast: control > placebo [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none\n  Task: Pain Stimulation; design: block; stimuli: Thermal noxious stimuli; Inert skin cream presented as analgesic cream; Control skin cream; instructions: Participants were told that all stimuli were at 80% of their tolerance level and believed they were studying a known analgesic cream. They rated stimulus intensity and unpleasantness on a 100-point VAS.\n  Participants: n = 30; healthy participants; age mean 25.7, sd 5.5; 0 female, 13 male; STAI scores were below the cut-off for clinical anxiety.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject; blinding participant blind\n  Model: Placebo versus control activation contrasts; terms: condition; phase\n  Coordinate space: MNI\n  Reported peaks: 1 (Table nsx033-t2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "28338955-FbaBPpks8nYa",
+     "table_id": "nsx033-t2",
+     "table_label": "nsx033-t2",
+     "table_caption": "",
+     "name": "Late pain",
+     "description": "Analysis 28338955-FbaBPpks8nYa: Late pain\n  Contrast: control > placebo [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none\n  Task: Pain Stimulation; design: block; stimuli: Thermal noxious stimuli; Inert skin cream presented as analgesic cream; Control skin cream; instructions: Participants were told that all stimuli were at 80% of their tolerance level and believed they were studying a known analgesic cream. They rated stimulus intensity and unpleasantness on a 100-point VAS.\n  Participants: n = 30; healthy participants; age mean 25.7, sd 5.5; 0 female, 13 male; STAI scores were below the cut-off for clinical anxiety.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject; blinding participant blind\n  Model: Placebo versus control activation contrasts; terms: condition; phase\n  Coordinate space: MNI\n  Reported peaks: 5 (Table nsx033-t2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "28338955-oVXDUA6gxesM",
+     "table_id": "nsx033-t3",
+     "table_label": "nsx033-t3",
+     "table_caption": "",
+     "name": "Anticipation",
+     "description": "Analysis 28338955-oVXDUA6gxesM: Anticipation\n  Contrast: placebo > control [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none\n  Task: Pain Stimulation; design: block; stimuli: Thermal noxious stimuli; Inert skin cream presented as analgesic cream; Control skin cream; instructions: Participants were told that all stimuli were at 80% of their tolerance level and believed they were studying a known analgesic cream. They rated stimulus intensity and unpleasantness on a 100-point VAS.\n  Participants: n = 30; healthy participants; age mean 25.7, sd 5.5; 0 female, 13 male; STAI scores were below the cut-off for clinical anxiety.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject; blinding participant blind\n  Model: Placebo versus control activation contrasts; terms: condition; phase\n  Coordinate space: MNI\n  Reported peaks: 7 (Table nsx033-t3)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "28338955-vAwNy6iGSs5E",
+     "table_id": "nsx033-t3",
+     "table_label": "nsx033-t3",
+     "table_caption": "",
+     "name": "Early pain",
+     "description": "Analysis 28338955-vAwNy6iGSs5E: Early pain\n  Contrast: placebo > control [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none\n  Task: Pain Stimulation; design: block; stimuli: Thermal noxious stimuli; Inert skin cream presented as analgesic cream; Control skin cream; instructions: Participants were told that all stimuli were at 80% of their tolerance level and believed they were studying a known analgesic cream. They rated stimulus intensity and unpleasantness on a 100-point VAS.\n  Participants: n = 30; healthy participants; age mean 25.7, sd 5.5; 0 female, 13 male; STAI scores were below the cut-off for clinical anxiety.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject; blinding participant blind\n  Model: Placebo versus control activation contrasts; terms: condition; phase\n  Coordinate space: MNI\n  Reported peaks: 4 (Table nsx033-t3)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "28338955-iemSG8DRUsaG",
+     "table_id": "nsx033-t4",
+     "table_label": "nsx033-t4",
+     "table_caption": "",
+     "name": "Early pain",
+     "description": "Analysis 28338955-iemSG8DRUsaG: Early pain\n  Contrast: control > placebo [cross subject regression, within-group]\n  Model fit over: whole brain\n  Thresholding: none\n  Task: Pain Stimulation; design: block; stimuli: Thermal noxious stimuli; Inert skin cream presented as analgesic cream; Control skin cream; instructions: Participants were told that all stimuli were at 80% of their tolerance level and believed they were studying a known analgesic cream. They rated stimulus intensity and unpleasantness on a 100-point VAS.\n  Participants: n = 30; healthy participants; age mean 25.7, sd 5.5; 0 female, 13 male; STAI scores were below the cut-off for clinical anxiety.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject; blinding participant blind\n  Model: ERQ correlation with placebo-related reductions during early and late pain; Placebo versus control activation contrasts; terms: ERQ reappraisal sub-score; condition; phase\n  Coordinate space: MNI\n  Reported peaks: 4 (Table nsx033-t4)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "28338955-MyXfXFUtVwZr",
+     "table_id": "nsx033-t4",
+     "table_label": "nsx033-t4",
+     "table_caption": "",
+     "name": "Late pain",
+     "description": "Analysis 28338955-MyXfXFUtVwZr: Late pain\n  Contrast: control > placebo [cross subject regression, within-group]\n  Model fit over: whole brain\n  Thresholding: none\n  Task: Pain Stimulation; design: block; stimuli: Thermal noxious stimuli; Inert skin cream presented as analgesic cream; Control skin cream; instructions: Participants were told that all stimuli were at 80% of their tolerance level and believed they were studying a known analgesic cream. They rated stimulus intensity and unpleasantness on a 100-point VAS.\n  Participants: n = 30; healthy participants; age mean 25.7, sd 5.5; 0 female, 13 male; STAI scores were below the cut-off for clinical anxiety.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject; blinding participant blind\n  Model: ERQ correlation with placebo-related reductions during early and late pain; Placebo versus control activation contrasts; terms: ERQ reappraisal sub-score; condition; phase\n  Coordinate space: MNI\n  Reported peaks: 7 (Table nsx033-t4)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "28338955-qdDhAURn7aSe",
+     "table_id": "nsx033-t5",
+     "table_label": "nsx033-t5",
+     "table_caption": "",
+     "name": "Anticipation",
+     "description": "Analysis 28338955-qdDhAURn7aSe: Anticipation\n  Contrast: placebo > control [cross subject regression, within-group]\n  Model fit over: whole brain\n  Thresholding: none\n  Task: Pain Stimulation; design: block; stimuli: Thermal noxious stimuli; Inert skin cream presented as analgesic cream; Control skin cream; instructions: Participants were told that all stimuli were at 80% of their tolerance level and believed they were studying a known analgesic cream. They rated stimulus intensity and unpleasantness on a 100-point VAS.\n  Participants: n = 30; healthy participants; age mean 25.7, sd 5.5; 0 female, 13 male; STAI scores were below the cut-off for clinical anxiety.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject; blinding participant blind\n  Model: ERQ correlation with placebo-related increases during anticipation, early pain and late pain; Placebo versus control activation contrasts; terms: ERQ reappraisal sub-score; condition; phase\n  Coordinate space: MNI\n  Reported peaks: 9 (Table nsx033-t5)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "28338955-jWQhGzsRzh9i",
+     "table_id": "nsx033-t5",
+     "table_label": "nsx033-t5",
+     "table_caption": "",
+     "name": "Early pain",
+     "description": "Analysis 28338955-jWQhGzsRzh9i: Early pain\n  Contrast: placebo > control [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none\n  Task: Pain Stimulation; design: block; stimuli: Thermal noxious stimuli; Inert skin cream presented as analgesic cream; Control skin cream; instructions: Participants were told that all stimuli were at 80% of their tolerance level and believed they were studying a known analgesic cream. They rated stimulus intensity and unpleasantness on a 100-point VAS.\n  Participants: n = 30; healthy participants; age mean 25.7, sd 5.5; 0 female, 13 male; STAI scores were below the cut-off for clinical anxiety.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject; blinding participant blind\n  Model: ERQ correlation with placebo-related increases during anticipation, early pain and late pain; Placebo versus control activation contrasts; terms: ERQ reappraisal sub-score; condition; phase\n  Coordinate space: MNI\n  Reported peaks: 5 (Table nsx033-t5)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "28338955-Pe2bCRzBFFVX",
+     "table_id": "nsx033-t5",
+     "table_label": "nsx033-t5",
+     "table_caption": "",
+     "name": "Late pain",
+     "description": "Analysis 28338955-Pe2bCRzBFFVX: Late pain\n  Contrast: placebo > control [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none\n  Task: Pain Stimulation; design: block; stimuli: Thermal noxious stimuli; Inert skin cream presented as analgesic cream; Control skin cream; instructions: Participants were told that all stimuli were at 80% of their tolerance level and believed they were studying a known analgesic cream. They rated stimulus intensity and unpleasantness on a 100-point VAS.\n  Participants: n = 30; healthy participants; age mean 25.7, sd 5.5; 0 female, 13 male; STAI scores were below the cut-off for clinical anxiety.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject; blinding participant blind\n  Model: ERQ correlation with placebo-related increases during anticipation, early pain and late pain; Placebo versus control activation contrasts; terms: ERQ reappraisal sub-score; condition; phase\n  Coordinate space: MNI\n  Reported peaks: 1 (Table nsx033-t5)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "28338955-jfxrfkGooLXA",
+     "table_id": "nsx033-t6",
+     "table_label": "nsx033-t6",
+     "table_caption": "",
+     "name": "Anticipation",
+     "description": "Analysis 28338955-jfxrfkGooLXA: Anticipation\n  Contrast: placebo > control [cross subject regression, within-group]\n  Result: association\n  Model fit over: region of interest\n  Thresholding: none\n  Regions: PFC\n  Task: Pain Stimulation; design: block; stimuli: Thermal noxious stimuli; Inert skin cream presented as analgesic cream; Control skin cream; instructions: Participants were told that all stimuli were at 80% of their tolerance level and believed they were studying a known analgesic cream. They rated stimulus intensity and unpleasantness on a 100-point VAS.\n  Participants: n = 30; healthy participants; age mean 25.7, sd 5.5; 0 female, 13 male; STAI scores were below the cut-off for clinical anxiety.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject; blinding participant blind\n  Model: PFC correlation with behavioural placebo response; Placebo versus control activation contrasts; terms: behavioural placebo response; condition; phase\n  Coordinate space: MNI\n  Reported peaks: 4 (Table nsx033-t6)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "28338955-a2NShQnaTLgh",
+     "table_id": "nsx033-t6",
+     "table_label": "nsx033-t6",
+     "table_caption": "",
+     "name": "Early pain",
+     "description": "Analysis 28338955-a2NShQnaTLgh: Early pain\n  Contrast: placebo > control [cross subject regression, within-group]\n  Result: association\n  Model fit over: region of interest\n  Thresholding: none\n  Regions: PFC\n  Task: Pain Stimulation; design: block; stimuli: Thermal noxious stimuli; Inert skin cream presented as analgesic cream; Control skin cream; instructions: Participants were told that all stimuli were at 80% of their tolerance level and believed they were studying a known analgesic cream. They rated stimulus intensity and unpleasantness on a 100-point VAS.\n  Participants: n = 30; healthy participants; age mean 25.7, sd 5.5; 0 female, 13 male; STAI scores were below the cut-off for clinical anxiety.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject; blinding participant blind\n  Model: PFC correlation with behavioural placebo response; Placebo versus control activation contrasts; terms: behavioural placebo response; condition; phase\n  Coordinate space: MNI\n  Reported peaks: 2 (Table nsx033-t6)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "28338955-49j5FQkjCiUM",
+     "table_id": "nsx033-t7",
+     "table_label": "nsx033-t7",
+     "table_caption": "",
+     "name": "Anticipation",
+     "description": "Analysis 28338955-49j5FQkjCiUM: Anticipation\n  Contrast: placebo > control [cross subject regression, within-group]\n  Model fit over: region of interest\n  Thresholding: none\n  Regions: PFC\n  Task: Pain Stimulation; design: block; stimuli: Thermal noxious stimuli; Inert skin cream presented as analgesic cream; Control skin cream; instructions: Participants were told that all stimuli were at 80% of their tolerance level and believed they were studying a known analgesic cream. They rated stimulus intensity and unpleasantness on a 100-point VAS.\n  Participants: n = 30; healthy participants; age mean 25.7, sd 5.5; 0 female, 13 male; STAI scores were below the cut-off for clinical anxiety.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject; blinding participant blind\n  Model: PFC correlations with CRA and ERQ; Placebo versus control activation contrasts; terms: CRA score; ERQ reappraisal sub-score; condition; phase\n  Coordinate space: MNI\n  Reported peaks: 3 (Table nsx033-t7)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "28338955-dT3TeeHCG4Ti",
+     "table_id": "nsx033-t7",
+     "table_label": "nsx033-t7",
+     "table_caption": "",
+     "name": "Early pain",
+     "description": "Analysis 28338955-dT3TeeHCG4Ti: Early pain\n  Contrast: placebo > control [cross subject regression, within-group]\n  Result: association\n  Model fit over: region of interest\n  Thresholding: none\n  Regions: PFC\n  Task: Pain Stimulation; design: block; stimuli: Thermal noxious stimuli; Inert skin cream presented as analgesic cream; Control skin cream; instructions: Participants were told that all stimuli were at 80% of their tolerance level and believed they were studying a known analgesic cream. They rated stimulus intensity and unpleasantness on a 100-point VAS.\n  Participants: n = 30; healthy participants; age mean 25.7, sd 5.5; 0 female, 13 male; STAI scores were below the cut-off for clinical anxiety.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject; blinding participant blind\n  Model: PFC correlations with CRA and ERQ; Placebo versus control activation contrasts; terms: CRA score; ERQ reappraisal sub-score; condition; phase\n  Coordinate space: MNI\n  Reported peaks: 1 (Table nsx033-t7)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "28338955-K35Hz8JK4Jcx",
+     "table_id": "nsx033-t8",
+     "table_label": "nsx033-t8",
+     "table_caption": "",
+     "name": "Regions showing increased task-dependent connectivity with the left dorsolateral prefrontal cortex",
+     "description": "Analysis 28338955-K35Hz8JK4Jcx: Regions showing increased task-dependent connectivity with the left dorsolateral prefrontal cortex\n  Contrast: placebo > control [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions left DLPFC\n  Model fit over: whole brain\n  Thresholding: none\n  Regions: left DLPFC (defined by same study analysis)\n  Task: Pain Stimulation; design: block; stimuli: Thermal noxious stimuli; Inert skin cream presented as analgesic cream; Control skin cream; instructions: Participants were told that all stimuli were at 80% of their tolerance level and believed they were studying a known analgesic cream. They rated stimulus intensity and unpleasantness on a 100-point VAS.\n  Participants: n = 30; healthy participants; age mean 25.7, sd 5.5; 0 female, 13 male; STAI scores were below the cut-off for clinical anxiety.\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure within subject; blinding participant blind\n  Model: group analysis of PPI contrast images; gPPI; terms: condition; phase\n  Coordinate space: MNI\n  Reported peaks: 3 (Table nsx033-t8)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "28338955-AbkWqjJHcxSD",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Rolandic operculum",
+     "description": "Analysis 28338955-AbkWqjJHcxSD: Rolandic operculum\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "28338955-o4eEYgdSdj5p",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Supramarginal gyrus",
+     "description": "Analysis 28338955-o4eEYgdSdj5p: Supramarginal gyrus\n  No features were extracted for this analysis.\n  Reported peaks: 12 (Table s1-table-001)",
+     "n_points": 12
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "28273918": "78bccc00e8e74998",
+  "28338955": "973c3758f415cc06"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0101.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "28273918": "dc986a4daf25251b",
+  "28338955": "d15c15aa3d0ec85d"
+ }
+}

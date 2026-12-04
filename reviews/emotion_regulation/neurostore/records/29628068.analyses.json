@@ -1,0 +1,120 @@
+{
+ "neurostore": {
+  "base_study_id": "PNwbFhX94Xdp",
+  "version_id": "EHTdyc7r8AzK",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:52:05.296542+00:00"
+ },
+ "analyses": [
+  {
+   "key": "SxNno6xYeheF",
+   "name": "MDD patients > control participants",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      0.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.18,
+       "kind": "beta"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29628068-SxNno6xYeheF: MDD patients > control participants\n  Contrast: MDD; immerse; distance (patients) > control (healthy participants) [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Gaussian random field theory small-volume correction; voxel-level\n  Regions: amygdala (defined by atlas)\n  Task: Autobiographical Memory Task; design: event related; stimuli: Negative autobiographical memory cues; Visual arrow cues; instructions: Recall a specific negative autobiographical memory, apply immersive recall or distancing reappraisal, and rate negative affect and memory vividness.\n  Participants: n = 52; patients and healthy participants; age mean 31.6; 32.6, sd 9.9; 8.5; 27 female, 0 male; DSM-IV; Structured Clinical Interview for DSM-IV; HDRS median 20.2, range 16\u201327; 38% had ever used antidepressants; median 12 years since last antidepressant, range 3\u201329.; HDRS median 1.5, range 0\u201311.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; comorbid: anxiety disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Second-level (group) random-effects analyses; First-level (individual) general linear model; terms: group; condition; Memory cue; rating periods; Motion parameters\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "aaE7xwtMzmZS",
+   "name": "MDD patients > control participants: functional connectivity of left hippocampus seed",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      3.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.16,
+       "kind": "beta"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29628068-aaE7xwtMzmZS: MDD patients > control participants: functional connectivity of left hippocampus seed\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "dqEBYVb6yiZa",
+   "name": "MDD patients > control participants: functional connectivity of right hippocampus seed",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      -6.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.17,
+       "kind": "beta"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29628068-dqEBYVb6yiZa: MDD patients > control participants: functional connectivity of right hippocampus seed\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "AfZdDxsk3EBv",
+   "name": "Seed: right amygdala",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      33.0,
+      6.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 29628068-AfZdDxsk3EBv: Seed: right amygdala\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "75PvY6bZw3iw",
+   "name": "group x condition interaction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -30.0,
+      -39.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -0.1,
+       "kind": "beta"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 29628068-75PvY6bZw3iw: group x condition interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  }
+ ]
+}

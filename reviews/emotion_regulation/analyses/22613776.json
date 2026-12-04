@@ -1,0 +1,107 @@
+{
+ "pmid": "22613776",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "22613776-ziLQoZSU7zVp",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "MDD patients > healthy controls: reappraisal vs view for negative images",
+   "description": "Analysis 22613776-ziLQoZSU7zVp: MDD patients > healthy controls: reappraisal vs view for negative images\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -15.0,
+      -1.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.07
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "22613776-Un8tDy7rNfzf",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "MDD patients > healthy controls during reappraisal",
+   "description": "Analysis 22613776-Un8tDy7rNfzf: MDD patients > healthy controls during reappraisal\n  Contrast: MDD patients; reappraisal; reappraisal negative (patients) > healthy controls; view; view negative (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: FWE\n  Regions: middle and inferior OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS): 16 negative, 16 positive highly arousing images and 16 low-arousing neutral images; instructions: Simply view the pictures or down-regulate the emotional response by reappraising stimulus meaning or by distraction through an arithmetic task.\n  Participants: n = 48; patients and healthy participants; age mean 43.65; 43.88, sd 10.12; 11.21; 34 female, 14 male; DSM-IV; Structured Clinical Interview for DSM-IV, SCID-I and -II; Mean 3.61 (SD 2.29) past depressive episodes; mean 32.83 (SD 28.73) months since last episode, range 3–115. Mean HAMD 0.91 (SD 1.38), ADS 12.26 (SD 8.58), BDI 6.26 (SD 6.14).; Mean HAMD 0.04 (SD 0.20), ADS 4.50 (SD 4.10), BDI 0.96...\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: two-sample t-tests; General Linear Model; terms: group; Medication load; experimental condition; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      30.0,
+      44.0,
+      -11.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.91
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "22613776-gMJ5ooZ7pVmp",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "MDD patients > healthy controls during distraction",
+   "description": "Analysis 22613776-gMJ5ooZ7pVmp: MDD patients > healthy controls during distraction\n  Contrast: MDD patients; distraction; distraction negative (patients) > healthy controls; view; view negative (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: FWE\n  Regions: dmPFC/ACC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS): 16 negative, 16 positive highly arousing images and 16 low-arousing neutral images; instructions: Simply view the pictures or down-regulate the emotional response by reappraising stimulus meaning or by distraction through an arithmetic task.\n  Participants: n = 48; patients and healthy participants; age mean 43.65; 43.88, sd 10.12; 11.21; 34 female, 14 male; DSM-IV; Structured Clinical Interview for DSM-IV, SCID-I and -II; Mean 3.61 (SD 2.29) past depressive episodes; mean 32.83 (SD 28.73) months since last episode, range 3–115. Mean HAMD 0.91 (SD 1.38), ADS 12.26 (SD 8.58), BDI 6.26 (SD 6.14).; Mean HAMD 0.04 (SD 0.20), ADS 4.50 (SD 4.10), BDI 0.96...\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: two-sample t-tests; General Linear Model; terms: group; Medication load; experimental condition; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      26.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.9
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "26c1d05e924da6df",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/22613776.analyses.json",
+  "sha256": "04cfe21e708c6efa"
+ }
+}

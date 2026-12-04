@@ -1,0 +1,545 @@
+{
+ "neurostore": {
+  "base_study_id": "4fEmsU73yAu3",
+  "version_id": "hKXHN6Cuz6bU",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:36:43.506396+00:00"
+ },
+ "analyses": [
+  {
+   "key": "DcZHoLtFjavz",
+   "name": "High Load > Low Load Uncorrected",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      8.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.77,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      4.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.33,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      -50.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.55,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      -64.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.18,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      -70.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.63,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      10.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.33,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      53.0,
+      70.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.47,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23750133-DcZHoLtFjavz: High Load > Low Load Uncorrected\n  Contrast: High Load; High Load/Safe; High Load/Threat > Low Load; Low Load/Safe; Low Load/Threat [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; z < 2.3; voxel-level\n  Task: Working Memory Task (unspecified); design: block; stimuli: A box containing one of six letters in one of eight locations, with a random array of letters in the background; Background color indicating Safe or Threat; instructions: Judge whether the box appeared in the same spatial location two or three trials previously and respond with a button press. Safe blocks indicated no possibility of shock;...\n  Participants: n = 18; age mean 25.0, sd 5.0, min 21.0, max 40.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level mixed effect analysis using OLS; fixed effects analysis; First-level GLM; terms: demeaned dichotic listening scores; demeaned belief in receiving a shock; WM Load; Threat; anxiety rating period; six motion parameters\n  Coordinate space: MNI152_T1_2 mm_brain\n  Reported peaks: 7 (Table t1)"
+  },
+  {
+   "key": "XK3PGq9HqB7m",
+   "name": "Threat > Safety",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      22.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.03,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      58.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.67,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      48.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.12,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      14.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.78,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      32.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.39,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      20.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.22,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      64.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.21,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23750133-XK3PGq9HqB7m: Threat > Safety\n  Contrast: Threat; Low Load/Threat; High Load/Threat > Safety; Low Load/Safe; High Load/Safe [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random Field Theory cluster thresholding; z < 2.3; cluster-level\n  Task: Working Memory Task (unspecified); design: block; stimuli: A box containing one of six letters in one of eight locations, with a random array of letters in the background; Background color indicating Safe or Threat; instructions: Judge whether the box appeared in the same spatial location two or three trials previously and respond with a button press. Safe blocks indicated no possibility of shock;...\n  Participants: n = 18; age mean 25.0, sd 5.0, min 21.0, max 40.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level mixed effect analysis using OLS; fixed effects analysis; First-level GLM; terms: demeaned dichotic listening scores; demeaned belief in receiving a shock; WM Load; Threat; anxiety rating period; six motion parameters\n  Coordinate space: MNI152_T1_2 mm_brain\n  Reported peaks: 7 (Table t1)"
+  },
+  {
+   "key": "shjRX7tXUYnn",
+   "name": "Top-down control contrast: WM Load/Threat > Others",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      -50.0,
+      18.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.67,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -58.0,
+      14.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.63,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      34.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.57,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      34.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.1,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      38.0,
+      95.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.67,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      30.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.97,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -10.0,
+      30.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.61,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23750133-shjRX7tXUYnn: Top-down control contrast: WM Load/Threat > Others\n  Contrast: High Load; High Load/Safe; High Load/Threat; Threat; Low Load/Threat > Low Load; Low Load/Safe; Low Load/Threat; Safe; High Load/Safe [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random Field Theory cluster thresholding; z < 2.3; cluster-level\n  Task: Working Memory Task (unspecified); design: block; stimuli: A box containing one of six letters in one of eight locations, with a random array of letters in the background; Background color indicating Safe or Threat; instructions: Judge whether the box appeared in the same spatial location two or three trials previously and respond with a button press. Safe blocks indicated no possibility of shock;...\n  Participants: n = 18; age mean 25.0, sd 5.0, min 21.0, max 40.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level mixed effect analysis using OLS; fixed effects analysis; First-level GLM; terms: demeaned dichotic listening scores; demeaned belief in receiving a shock; WM Load; Threat; anxiety rating period; six motion parameters\n  Coordinate space: MNI152_T1_2 mm_brain\n  Reported peaks: 7 (Table t1)"
+  },
+  {
+   "key": "o3VrM6f5CUbU",
+   "name": "Emotion modulation: Low Load/Threat > Others (bilateral amygdala mask)",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      -22.0,
+      -4.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.24,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -6.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.67,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23750133-o3VrM6f5CUbU: Emotion modulation: Low Load/Threat > Others (bilateral amygdala mask)\n  Contrast: Low Load; Low Load/Safe; Low Load/Threat; Threat; High Load/Threat > High Load; High Load/Safe; High Load/Threat; Safe; Low Load/Safe [interaction, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference over: whole brain\n  Thresholding: Random Field Theory cluster thresholding; z < 2.3; cluster-level\n  Regions: bilateral amygdala mask (defined by atlas)\n  Task: Working Memory Task (unspecified); design: block; stimuli: A box containing one of six letters in one of eight locations, with a random array of letters in the background; Background color indicating Safe or Threat; instructions: Judge whether the box appeared in the same spatial location two or three trials previously and respond with a button press. Safe blocks indicated no possibility of shock;...\n  Participants: n = 18; age mean 25.0, sd 5.0, min 21.0, max 40.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level mixed effect analysis using OLS; fixed effects analysis; First-level GLM; terms: demeaned dichotic listening scores; demeaned belief in receiving a shock; WM Load; Threat; anxiety rating period; six motion parameters\n  Coordinate space: MNI152_T1_2 mm_brain\n  Reported peaks: 2 (Table t1)"
+  },
+  {
+   "key": "n42dCNpqgN74",
+   "name": "Dichotic listening: Top-down control contrast regression analysis",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      2.0,
+      -80.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.46,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -88.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.07,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      16.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.25,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      26.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.74,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -16.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.42,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -34.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.9,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      60.0,
+      -30.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.5,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -30.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.41,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      48.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.11,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      22.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.69,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      -80.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.01,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -46.0,
+      -78.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.41,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 23750133-n42dCNpqgN74: Dichotic listening: Top-down control contrast regression analysis\n  Contrast: High Load; High Load/Safe; High Load/Threat; Threat; Low Load/Threat > Low Load; Low Load/Safe; Low Load/Threat; Safe; High Load/Safe [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Random Field Theory cluster thresholding; z < 2.3; cluster-level\n  Task: Working Memory Task (unspecified); design: block; stimuli: A box containing one of six letters in one of eight locations, with a random array of letters in the background; Background color indicating Safe or Threat; instructions: Judge whether the box appeared in the same spatial location two or three trials previously and respond with a button press. Safe blocks indicated no possibility of shock;...\n  Participants: n = 18; age mean 25.0, sd 5.0, min 21.0, max 40.0; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Higher-level mixed effect analysis using OLS; fixed effects analysis; First-level GLM; terms: demeaned dichotic listening scores; demeaned belief in receiving a shock; WM Load; Threat; anxiety rating period; six motion parameters\n  Coordinate space: MNI152_T1_2 mm_brain\n  Reported peaks: 12 (Table t2)"
+  }
+ ]
+}

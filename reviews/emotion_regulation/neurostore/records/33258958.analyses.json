@@ -1,0 +1,98 @@
+{
+ "neurostore": {
+  "base_study_id": "CSCwteGBcPBa",
+  "version_id": "4MUCRMBZvF2K",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:29:06.878532+00:00"
+ },
+ "analyses": [
+  {
+   "key": "dtBCYCRhN84j",
+   "name": "Math reappraisal vs math look trials",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      14.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.51,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -54.0,
+      24.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.79,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      18.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.95,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -60.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.73,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 33258958-dtBCYCRhN84j: Math reappraisal vs math look trials\n  Contrast: math reappraise; analogy reappraise; reappraise negative; reappraise neutral > math look; analogy look; look negative; look neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FSL cluster correction; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Order-of-operations arithmetic equations; Incomplete analogies; Negative and neutral pictures for young adults; LOOK and REAPPRAISE instruction words; instructions: Judge whether the answer is correct or incorrect. In reappraise blocks, reinterpret stimuli to reduce negative emotion using rethinking or reframing. In look blocks, use one's normal str...\n  Participants: n = 74; age mean 17.49, sd 2.56, min 13.0, max 22.0; 45 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: fixed-effects models; mixed-effects models; terms: ER strategy; stimulus type; other responses during the task\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t1)"
+  },
+  {
+   "key": "3Ln3bMf4jewJ",
+   "name": "Analogy reappraisal vs analogy look trials",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      -28.0,
+      52.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.27,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 33258958-3Ln3bMf4jewJ: Analogy reappraisal vs analogy look trials\n  Contrast: analogy reappraise; math reappraise; reappraise negative; reappraise neutral > analogy look; math look; look negative; look neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FSL cluster correction; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Order-of-operations arithmetic equations; Incomplete analogies; Negative and neutral pictures for young adults; LOOK and REAPPRAISE instruction words; instructions: Judge whether the answer is correct or incorrect. In reappraise blocks, reinterpret stimuli to reduce negative emotion using rethinking or reframing. In look blocks, use one's normal str...\n  Participants: n = 74; age mean 17.49, sd 2.56, min 13.0, max 22.0; 45 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: fixed-effects models; mixed-effects models; terms: ER strategy; stimulus type; other responses during the task\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t1)"
+  }
+ ]
+}

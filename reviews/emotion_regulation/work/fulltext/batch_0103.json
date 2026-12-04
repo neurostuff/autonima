@@ -1,0 +1,173 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0103",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0103.out.jsonl",
+ "items": [
+  {
+   "pmid": "28402571",
+   "title": "Neural correlates of emotion acceptance vs worry or suppression in generalized anxiety disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/28402571/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/28402571/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "28402571-TEeLNwU9RzzR",
+     "table_id": "nsx025-t2",
+     "table_label": "nsx025-t2",
+     "table_caption": "",
+     "name": "Worry > Accept",
+     "description": "Analysis 28402571-TEeLNwU9RzzR: Worry > Accept\n  Contrast: Worry > Accept [contrast, within-group]\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Small-volume correction with AFNI 3dClustSim Monte Carlo simulation; amygdala P < 0.01 and k ≥ 10, cortical P < 0.005; additional moderate-to-large effect-size requirement.; cluster-level\n  Regions: a priori ROIs (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Thirty-six personally relevant worry statements per participant, generated from interviews using the Catastrophic Interview Technique, edited to 6–8 syllables and phrased as What if…? questions; Fixation cross; instructions: Observe and accept; Don’t think or feel; Worry as usual.\n  Participants: n = 21; patients; age mean 29.48, sd 8.44; 21 female, 0 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV—Lifetime Version (ADIS-IV-L); Mini-ADIS-IV; Generalized Anxiety Disorder Questionnaire 4th Edition (GAD-Q-IV)\n  Medical condition: primary: generalized anxiety disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level flexible factorial model; First level fixed-effects general linear modeling; terms: regulation condition; phase of regulation; Statement, Rate and Fixation blocks; Movement and artifact parameters\n  Coordinate space: MNI\n  Reported peaks: 10 (Table nsx025-t2)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "28402571-EqWUkGrkbfiy",
+     "table_id": "nsx025-t2",
+     "table_label": "nsx025-t2",
+     "table_caption": "",
+     "name": "Accept > Worry",
+     "description": "Analysis 28402571-EqWUkGrkbfiy: Accept > Worry\n  Contrast: Accept > Worry [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Small-volume correction with AFNI 3dClustSim Monte Carlo simulation; amygdala P < 0.01 and k ≥ 10, cortical P < 0.005; additional moderate-to-large effect-size requirement.; cluster-level\n  Regions: a priori ROIs (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Thirty-six personally relevant worry statements per participant, generated from interviews using the Catastrophic Interview Technique, edited to 6–8 syllables and phrased as What if…? questions; Fixation cross; instructions: Observe and accept; Don’t think or feel; Worry as usual.\n  Participants: n = 21; patients; age mean 29.48, sd 8.44; 21 female, 0 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV—Lifetime Version (ADIS-IV-L); Mini-ADIS-IV; Generalized Anxiety Disorder Questionnaire 4th Edition (GAD-Q-IV)\n  Medical condition: primary: generalized anxiety disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level flexible factorial model; First level fixed-effects general linear modeling; terms: regulation condition; phase of regulation; Statement, Rate and Fixation blocks; Movement and artifact parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table nsx025-t2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "28402571-xsDVnZieUpr7",
+     "table_id": "nsx025-t3",
+     "table_label": "nsx025-t3",
+     "table_caption": "",
+     "name": "Worry > Suppress",
+     "description": "Analysis 28402571-xsDVnZieUpr7: Worry > Suppress\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table nsx025-t3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "28402571-Yx5VncSkLVPZ",
+     "table_id": "nsx025-t3",
+     "table_label": "nsx025-t3",
+     "table_caption": "",
+     "name": "Suppress > Worry",
+     "description": "Analysis 28402571-Yx5VncSkLVPZ: Suppress > Worry\n  Contrast: Suppress > Worry [contrast, within-group]\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Small-volume correction with AFNI 3dClustSim Monte Carlo simulation; amygdala P < 0.01 and k ≥ 10, cortical P < 0.005; additional moderate-to-large effect-size requirement.; cluster-level\n  Regions: a priori ROIs (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Thirty-six personally relevant worry statements per participant, generated from interviews using the Catastrophic Interview Technique, edited to 6–8 syllables and phrased as What if…? questions; Fixation cross; instructions: Observe and accept; Don’t think or feel; Worry as usual.\n  Participants: n = 21; patients; age mean 29.48, sd 8.44; 21 female, 0 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV—Lifetime Version (ADIS-IV-L); Mini-ADIS-IV; Generalized Anxiety Disorder Questionnaire 4th Edition (GAD-Q-IV)\n  Medical condition: primary: generalized anxiety disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level flexible factorial model; First level fixed-effects general linear modeling; terms: regulation condition; phase of regulation; Statement, Rate and Fixation blocks; Movement and artifact parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table nsx025-t3)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "28402571-3ZfY7T7BHB6V",
+     "table_id": "nsx025-t4",
+     "table_label": "nsx025-t4",
+     "table_caption": "",
+     "name": "Suppress > Accept",
+     "description": "Analysis 28402571-3ZfY7T7BHB6V: Suppress > Accept\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table nsx025-t4)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "28402571-qnQ9r3tqv8cM",
+     "table_id": "nsx025-t4",
+     "table_label": "nsx025-t4",
+     "table_caption": "",
+     "name": "Accept > Suppress",
+     "description": "Analysis 28402571-qnQ9r3tqv8cM: Accept > Suppress\n  Contrast: Accept > Suppress [contrast, within-group]\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Small-volume correction with AFNI 3dClustSim Monte Carlo simulation; amygdala P < 0.01 and k ≥ 10, cortical P < 0.005; additional moderate-to-large effect-size requirement.; cluster-level\n  Regions: a priori ROIs (defined by atlas)\n  Task: Emotion Regulation Task; design: block; stimuli: Thirty-six personally relevant worry statements per participant, generated from interviews using the Catastrophic Interview Technique, edited to 6–8 syllables and phrased as What if…? questions; Fixation cross; instructions: Observe and accept; Don’t think or feel; Worry as usual.\n  Participants: n = 21; patients; age mean 29.48, sd 8.44; 21 female, 0 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV—Lifetime Version (ADIS-IV-L); Mini-ADIS-IV; Generalized Anxiety Disorder Questionnaire 4th Edition (GAD-Q-IV)\n  Medical condition: primary: generalized anxiety disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: second-level flexible factorial model; First level fixed-effects general linear modeling; terms: regulation condition; phase of regulation; Statement, Rate and Fixation blocks; Movement and artifact parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table nsx025-t4)",
+     "n_points": 5
+    }
+   ]
+  },
+  {
+   "pmid": "28501740",
+   "title": "Prefrontal and amygdala engagement during emotional reactivity and regulation in generalized anxiety disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/28501740/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/28501740/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "28501740-4mdDRPYcYEus",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Main effect of Group",
+     "description": "Analysis 28501740-4mdDRPYcYEus: Main effect of Group\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim simulation-based cluster correction; p < 0.001; cluster extent 60; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 64 negative and 32 neutral images from the International Affective Picture System (IAPS); White fixation cross on a black background; instructions: Reappraise negative affect using a cognitive strategy, attend to the emotional state elicited by negative images, or view neutral images. Rate how negative you feel after each block on a five-point scale...\n  Participants: n = 60; patients and healthy participants; age mean 27.2; 25.43, sd 7.57; 10.02; 41 female, 0 male; DSM-IV; Structured Clinical Interview for the DSM-IV (SCID-IV); Comorbidities: social anxiety disorder n=13, major depressive disorder n=6, panic disorder n=3, specific phobia n=3, PTSD n=2, OCD n=2. HAM-A 14.70 (7.24); HAM-D 10.63 (3.59); PSWQ 66.73 (7.16).; HAM-A 0.87 (1.53); HAM-D 0.73 (1.20); PS...\n  Medical condition: primary: generalized anxiety disorder; social phobia; Social Phobia; major depressive disorder; Depressive Disorder; panic disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (Group: HC, GAD) × 2 (Condition: emotional reactivity, emotion regulation) mixed measures ANOVA; general linear model; terms: Group; Condition; motion realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 10 (Table t0010)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "28501740-Fb8KgNmet3bV",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Main effect of Condition",
+     "description": "Analysis 28501740-Fb8KgNmet3bV: Main effect of Condition\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim simulation-based cluster correction; p < 0.001; cluster extent 60; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 64 negative and 32 neutral images from the International Affective Picture System (IAPS); White fixation cross on a black background; instructions: Reappraise negative affect using a cognitive strategy, attend to the emotional state elicited by negative images, or view neutral images. Rate how negative you feel after each block on a five-point scale...\n  Participants: n = 60; patients and healthy participants; age mean 27.2; 25.43, sd 7.57; 10.02; 41 female, 0 male; DSM-IV; Structured Clinical Interview for the DSM-IV (SCID-IV); Comorbidities: social anxiety disorder n=13, major depressive disorder n=6, panic disorder n=3, specific phobia n=3, PTSD n=2, OCD n=2. HAM-A 14.70 (7.24); HAM-D 10.63 (3.59); PSWQ 66.73 (7.16).; HAM-A 0.87 (1.53); HAM-D 0.73 (1.20); PS...\n  Medical condition: primary: generalized anxiety disorder; social phobia; Social Phobia; major depressive disorder; Depressive Disorder; panic disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (Group: HC, GAD) × 2 (Condition: emotional reactivity, emotion regulation) mixed measures ANOVA; general linear model; terms: Group; Condition; motion realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t0010)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "28501740-TjohMboD73UU",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "Group × Condition Interaction",
+     "description": "Analysis 28501740-TjohMboD73UU: Group × Condition Interaction\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim simulation-based cluster correction; p < 0.001; cluster extent 60; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 64 negative and 32 neutral images from the International Affective Picture System (IAPS); White fixation cross on a black background; instructions: Reappraise negative affect using a cognitive strategy, attend to the emotional state elicited by negative images, or view neutral images. Rate how negative you feel after each block on a five-point scale...\n  Participants: n = 60; patients and healthy participants; age mean 27.2; 25.43, sd 7.57; 10.02; 41 female, 0 male; DSM-IV; Structured Clinical Interview for the DSM-IV (SCID-IV); Comorbidities: social anxiety disorder n=13, major depressive disorder n=6, panic disorder n=3, specific phobia n=3, PTSD n=2, OCD n=2. HAM-A 14.70 (7.24); HAM-D 10.63 (3.59); PSWQ 66.73 (7.16).; HAM-A 0.87 (1.53); HAM-D 0.73 (1.20); PS...\n  Medical condition: primary: generalized anxiety disorder; social phobia; Social Phobia; major depressive disorder; Depressive Disorder; panic disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (Group: HC, GAD) × 2 (Condition: emotional reactivity, emotion regulation) mixed measures ANOVA; general linear model; terms: Group; Condition; motion realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t0010)",
+     "n_points": 5
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "28402571": "d58e5c002bf35173",
+  "28501740": "0d7f20ca594412a3"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0103.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "28402571": "9c1e6d473d72d26d",
+  "28501740": "8ba2a248cc90cefc"
+ }
+}

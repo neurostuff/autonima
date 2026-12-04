@@ -1,0 +1,182 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0038",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0038.out.jsonl",
+ "items": [
+  {
+   "pmid": "22483075",
+   "title": "Anomalous functional brain activation following negative mood induction in children with pre-school onset major depression.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/22483075/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/22483075/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "22483075-B2fRBxakcBVU",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Whole-brain",
+     "description": "Analysis 22483075-B2fRBxakcBVU: Whole-brain\n  No features were extracted for this analysis.\n  Reported peaks: 14 (Table s1-table-001)",
+     "n_points": 14
+    },
+    {
+     "analysis_id": "22483075-obyahNouswPo",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "a priori ROI mask",
+     "description": "Analysis 22483075-obyahNouswPo: a priori ROI mask\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-001)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "22483075-AsfBd7XuEtus",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "MDD vs. control children",
+     "description": "Analysis 22483075-AsfBd7XuEtus: MDD vs. control children\n  Contrast: controls; sad mood elaboration; elaboration (healthy participants) > PO-MDD group; baseline; fixation (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; z < 3.0; cluster extent 17; cluster-level\n  Task: Mood / Emotion Induction; design: block; stimuli: Fixation cross; Clip from the film My Girl depicting a young girl at a funeral for her best friend; Structured auditory prompts; instructions: Imagine yourself being in this situation; have you ever been in a similar situation? Think about the clip and the induced sad mood during the next scanning period.\n  Participants: n = 55; patients and healthy participants; age mean 9.8; 9.7, sd 1.04; 0.87; 0 female, 23 male; DSM-IV; Preschool-Age Psychiatric Assessment (PAPA); Childhood and Adolescent Psychiatric Assessment (CAPA); Initial MDD severity mean 7.28 (SD 3.3); average MDD severity 3.55 (1.37); average externalizing symptomology 8.75 (7.19); average internalizing symptomology 4.69 (2.49).; Initial MDD severity me...\n  Medical condition: History of preschool-onset major depression\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain, voxel-wise group t-tests; general linear model (GLM) incorporating regressors for linear trend and baseline shifts; terms: group; condition; linear trend; baseline shifts\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table tbl0010)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "22483075-2Kmfs4bPANDU",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "History of depression — Initial MDD severity",
+     "description": "Analysis 22483075-2Kmfs4bPANDU: History of depression — Initial MDD severity\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table tbl0010)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "22483075-aNzUoRNfUnxA",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "History of depression — Average MDD severity",
+     "description": "Analysis 22483075-aNzUoRNfUnxA: History of depression — Average MDD severity\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table tbl0010)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "22483075-WPatnPT2sy5p",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "Current depression — CDI-parent",
+     "description": "Analysis 22483075-WPatnPT2sy5p: Current depression — CDI-parent\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table tbl0010)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "22483075-8UzeHenAk6qo",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "Current depression — CDI-child",
+     "description": "Analysis 22483075-8UzeHenAk6qo: Current depression — CDI-child\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table tbl0010)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "22586252",
+   "title": "MBSR vs aerobic exercise in social anxiety: fMRI of emotion regulation of negative self-beliefs.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/22586252/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/22586252/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "22586252-FcKyokossMM2",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Observe > react",
+     "description": "Analysis 22586252-FcKyokossMM2: Observe > react\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table 1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "22586252-WXMq29uWa8e9",
+     "table_id": "html-table-2",
+     "table_label": "html-table-2",
+     "table_caption": "",
+     "name": "React NSBs > read neutral",
+     "description": "Analysis 22586252-WXMq29uWa8e9: React NSBs > read neutral\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; p < 0.004; cluster extent 7; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: One experimenter-composed neutral situation about washing a car; Four participant-generated autobiographical social anxiety situations characterized by social anxiety, humiliation and embarrassment; Negative self-beliefs embedded in the unfolding story; instructions: React to NSBs by reflecting on their truth; observe by cultivating present...\n  Participants: n = 42; patients; age mean 32.87; 32.88, sd 8.83; 7.97; 29 female, 0 male; DSM-IV; Anxiety Disorders Interview Schedule for the DSM-IV-Lifetime version (ADIS-IV-L); Current comorbidity counts: generalized anxiety disorder 10, major depressive disorder 5, specific phobia 3, dysthymia 2, panic disorder 2, agoraphobia 1, obsessive-compulsive disorder 1. Past comorbidity: major depressive disorder 9,...\n  Medical condition: primary: generalized anxiety disorder; major depressive disorder; Depressive Disorder; specific phobia; Phobia; dysthymic disorder (+4 more); comorbid: obsessive-compulsive disorder; Obsessive-Compulsive Disorder; eating disorder; substance abuse\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: 2 Group (MBSR, AE) × 2 Time (pre, post) repeated-measures ANOVA; Multiple-regression; terms: Group; Time; condition; mean; linear trend; quadratic trend (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table html-table-2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "22586252-nXRZwd99btF8",
+     "table_id": "html-table-2",
+     "table_label": "html-table-2",
+     "table_caption": "",
+     "name": "Regulate > react NSBs",
+     "description": "Analysis 22586252-nXRZwd99btF8: Regulate > react NSBs\n  Contrast: omnibus, between-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; p < 0.004; cluster extent 7; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: One experimenter-composed neutral situation about washing a car; Four participant-generated autobiographical social anxiety situations characterized by social anxiety, humiliation and embarrassment; Negative self-beliefs embedded in the unfolding story; instructions: React to NSBs by reflecting on their truth; observe by cultivating present...\n  Participants: n = 42; patients; age mean 32.87; 32.88, sd 8.83; 7.97; 29 female, 0 male; DSM-IV; Anxiety Disorders Interview Schedule for the DSM-IV-Lifetime version (ADIS-IV-L); Current comorbidity counts: generalized anxiety disorder 10, major depressive disorder 5, specific phobia 3, dysthymia 2, panic disorder 2, agoraphobia 1, obsessive-compulsive disorder 1. Past comorbidity: major depressive disorder 9,...\n  Medical condition: primary: generalized anxiety disorder; major depressive disorder; Depressive Disorder; specific phobia; Phobia; dysthymic disorder (+4 more); comorbid: obsessive-compulsive disorder; Obsessive-Compulsive Disorder; eating disorder; substance abuse\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: 2 Group (MBSR, AE) × 2 Time (pre, post) repeated-measures ANOVA; Multiple-regression; terms: Group; Time; condition; mean; linear trend; quadratic trend (+1 more)\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table html-table-2)",
+     "n_points": 5
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "22483075": "5f43068370766ea7",
+  "22586252": "a240ec69dd198839"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0038.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "22483075": "5373d5e9b40288ff",
+  "22586252": "4228407a330155b2"
+ }
+}

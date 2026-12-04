@@ -1,0 +1,847 @@
+{
+ "pmid": "39595840",
+ "tables": [
+  {
+   "table_id": "brainsci-14-01077-t001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  },
+  {
+   "table_id": "brainsci-14-01077-t002",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 13,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 13
+  },
+  {
+   "table_id": "brainsci-14-01077-t003",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 6,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 6
+  },
+  {
+   "table_id": "brainsci-14-01077-t004",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "brainsci-14-01077-t005",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  },
+  {
+   "table_id": "brainsci-14-01077-t006",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  },
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "39595840-CzYBD46WTUzz",
+   "table_id": "brainsci-14-01077-t001",
+   "table_label": "brainsci-14-01077-t001",
+   "table_caption": "",
+   "name": "Brain areas with significantly greater activation in the choice than control condition during the selection part.",
+   "description": "Analysis 39595840-CzYBD46WTUzz: Brain areas with significantly greater activation in the choice than control condition during the selection part.\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table brainsci-14-01077-t001)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      -10.0,
+      -78.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      -70.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 8.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -80.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      64.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      10.0,
+      62.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      16.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      50.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      50.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.82
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39595840-XEZKuiPkQf3N",
+   "table_id": "brainsci-14-01077-t002",
+   "table_label": "brainsci-14-01077-t002",
+   "table_caption": "",
+   "name": "Brain areas with significantly greater activation in the forced than control condition during the ER or staying part.",
+   "description": "Analysis 39595840-XEZKuiPkQf3N: Brain areas with significantly greater activation in the forced than control condition during the ER or staying part.\n  Contrast: forced > control [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 picture and text sets depicting daily stressful interpersonal situations; Five text alternatives per trial; Daily stressful interpersonal situations; instructions: Read the scenario, rate stress, choose a strategy or explanatory sentence, perform the selected or forced emotion-regulation strategy, or remain silent in control, then rate st...\n  Participants: n = 40; healthy participants; age mean 22.03, sd 1.37, min 20.0, max 27.0; 22 female, 0 male; NIMH Center for Epidemiologic Studies—Depression Scale (CES-D); Normal or corrected-to-normal vision; CES-D score below the cutoff of 16 points.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: flexible factorial design; terms: ER or staying condition; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 13 (Table brainsci-14-01077-t002)",
+   "n_points": 13,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      12.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      20.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      24.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      4.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      20.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      18.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      20.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      -38.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -24.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -44.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      10.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      14.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -14.0,
+      10.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.1
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39595840-PqpixGvm6Pw3",
+   "table_id": "brainsci-14-01077-t003",
+   "table_label": "brainsci-14-01077-t003",
+   "table_caption": "",
+   "name": "Brain areas with significantly greater activation in the choice than control condition during the ER or staying part.",
+   "description": "Analysis 39595840-PqpixGvm6Pw3: Brain areas with significantly greater activation in the choice than control condition during the ER or staying part.\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table brainsci-14-01077-t003)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      10.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      2.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      14.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      20.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -26.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -16.0,
+      10.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.92
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39595840-wksdHSi3RroM",
+   "table_id": "brainsci-14-01077-t004",
+   "table_label": "brainsci-14-01077-t004",
+   "table_caption": "",
+   "name": "Brain areas with greater activation in the choice than forced condition during the ER or staying part.",
+   "description": "Analysis 39595840-wksdHSi3RroM: Brain areas with greater activation in the choice than forced condition during the ER or staying part.\n  Contrast: choice > forced [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 picture and text sets depicting daily stressful interpersonal situations; Five text alternatives per trial; Daily stressful interpersonal situations; instructions: Read the scenario, rate stress, choose a strategy or explanatory sentence, perform the selected or forced emotion-regulation strategy, or remain silent in control, then rate st...\n  Participants: n = 40; healthy participants; age mean 22.03, sd 1.37, min 20.0, max 27.0; 22 female, 0 male; NIMH Center for Epidemiologic Studies—Depression Scale (CES-D); Normal or corrected-to-normal vision; CES-D score below the cutoff of 16 points.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: flexible factorial design; terms: ER or staying condition; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 3 (Table brainsci-14-01077-t004)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      54.0,
+      -40.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      -46.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -64.0,
+      -16.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.24
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39595840-GmMu9e87ozNY",
+   "table_id": "brainsci-14-01077-t005",
+   "table_label": "brainsci-14-01077-t005",
+   "table_caption": "",
+   "name": "Brain areas with significantly greater activation in the forced than choice condition during the ER or staying part.",
+   "description": "Analysis 39595840-GmMu9e87ozNY: Brain areas with significantly greater activation in the forced than choice condition during the ER or staying part.\n  Contrast: forced > choice [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 picture and text sets depicting daily stressful interpersonal situations; Five text alternatives per trial; Daily stressful interpersonal situations; instructions: Read the scenario, rate stress, choose a strategy or explanatory sentence, perform the selected or forced emotion-regulation strategy, or remain silent in control, then rate st...\n  Participants: n = 40; healthy participants; age mean 22.03, sd 1.37, min 20.0, max 27.0; 22 female, 0 male; NIMH Center for Epidemiologic Studies—Depression Scale (CES-D); Normal or corrected-to-normal vision; CES-D score below the cutoff of 16 points.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: flexible factorial design; terms: ER or staying condition; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 4 (Table brainsci-14-01077-t005)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      -78.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 9.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -80.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      -78.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      -74.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.98
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39595840-JEQHvptfexZK",
+   "table_id": "brainsci-14-01077-t006",
+   "table_label": "brainsci-14-01077-t006",
+   "table_caption": "",
+   "name": "Common brain areas with significant activation in both the choice and forced conditions during the ER or staying part.",
+   "description": "Analysis 39595840-JEQHvptfexZK: Common brain areas with significant activation in both the choice and forced conditions during the ER or staying part.\n  Contrast: choice; forced > control [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 picture and text sets depicting daily stressful interpersonal situations; Five text alternatives per trial; Daily stressful interpersonal situations; instructions: Read the scenario, rate stress, choose a strategy or explanatory sentence, perform the selected or forced emotion-regulation strategy, or remain silent in control, then rate st...\n  Participants: n = 40; healthy participants; age mean 22.03, sd 1.37, min 20.0, max 27.0; 22 female, 0 male; NIMH Center for Epidemiologic Studies—Depression Scale (CES-D); Normal or corrected-to-normal vision; CES-D score below the cutoff of 16 points.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: flexible factorial design; terms: ER or staying condition; six motion regressors\n  Coordinate space: MNI\n  Reported peaks: 8 (Table brainsci-14-01077-t006)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      12.0,
+      62.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -44.0,
+      4.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 7.22
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      20.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      18.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      20.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -52.0,
+      -32.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      -24.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -14.0,
+      10.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.08
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39595840-vcAxEP56Tohh",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "negative correlation with stress values (post ER < pre ER), controlling for stress values before ER, in the choice–control comparison",
+   "description": "Analysis 39595840-vcAxEP56Tohh: negative correlation with stress values (post ER < pre ER), controlling for stress values before ER, in the choice–control comparison\n  No features were extracted for this analysis.\n  Reported peaks: 3",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      10.0,
+      64.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      14.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      20.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "correlation",
+       "value": -0.36
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "5dde3f73f9cb9ee5",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/39595840.analyses.json",
+  "sha256": "9648d2b9fc35cce3"
+ }
+}

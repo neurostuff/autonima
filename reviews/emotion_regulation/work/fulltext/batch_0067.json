@@ -1,0 +1,254 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0067",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0067.out.jsonl",
+ "items": [
+  {
+   "pmid": "24902936",
+   "title": "Neural circuits of emotion regulation: a comparison of mindfulness-based and cognitive reappraisal strategies.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24902936/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24902936/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24902936-kQzNRfjVSYq7",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Exp ng > nt",
+     "description": "Analysis 24902936-kQzNRfjVSYq7: Exp ng > nt\n  Contrast: mindfulness; exp ng (healthy participants) > cognitive control; exp nt (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: bilateral amygdala; DMPFC; V1 (defined by prior literature; anatomical a priori)\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: International Affective Picture System pictures; Valence cues: ∪, ∩, -, |; Fixation cross and blank screen; instructions: Expect and perceive the cued pictures. Apply the assigned regulation strategy only during negative and unknown expectation and perception; observe pleasant and neutral pictures. Mindfulness instructions emphas...\n  Participants: n = 47; healthy participants; semi-structured clinically oriented interview; No clinically relevant depression or anxiety.\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: random effects group comparison; fixed-effects analyses; terms: condition; group\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table 1)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "24902936-YukWxMbsBNwr",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Exp ng > nt (inverse)",
+     "description": "Analysis 24902936-YukWxMbsBNwr: Exp ng > nt (inverse)\n  Contrast: cognitive control; exp ng (healthy participants) > mindfulness; exp nt (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: bilateral anterior MPFC (defined by prior literature)\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: International Affective Picture System pictures; Valence cues: ∪, ∩, -, |; Fixation cross and blank screen; instructions: Expect and perceive the cued pictures. Apply the assigned regulation strategy only during negative and unknown expectation and perception; observe pleasant and neutral pictures. Mindfulness instructions emphas...\n  Participants: n = 47; healthy participants; semi-structured clinically oriented interview; No clinically relevant depression or anxiety.\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: random effects group comparison; fixed-effects analyses; terms: condition; group\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table 1)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "24902936-J9s9fgQYWSej",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Exp uk > nt",
+     "description": "Analysis 24902936-J9s9fgQYWSej: Exp uk > nt\n  Contrast: mindfulness; exp uk (healthy participants) > cognitive control; exp nt (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: bilateral amygdala; DMPFC; V1 (defined by prior literature; anatomical a priori)\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: International Affective Picture System pictures; Valence cues: ∪, ∩, -, |; Fixation cross and blank screen; instructions: Expect and perceive the cued pictures. Apply the assigned regulation strategy only during negative and unknown expectation and perception; observe pleasant and neutral pictures. Mindfulness instructions emphas...\n  Participants: n = 47; healthy participants; semi-structured clinically oriented interview; No clinically relevant depression or anxiety.\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: random effects group comparison; fixed-effects analyses; terms: condition; group\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table 1)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "24902936-2SSV3mswdNxC",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Exp uk > nt (inverse)",
+     "description": "Analysis 24902936-2SSV3mswdNxC: Exp uk > nt (inverse)\n  Contrast: cognitive control; exp uk (healthy participants) > mindfulness; exp nt (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: region-level\n  Regions: bilateral anterior MPFC; V1 (defined by prior literature; anatomical a priori)\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: International Affective Picture System pictures; Valence cues: ∪, ∩, -, |; Fixation cross and blank screen; instructions: Expect and perceive the cued pictures. Apply the assigned regulation strategy only during negative and unknown expectation and perception; observe pleasant and neutral pictures. Mindfulness instructions emphas...\n  Participants: n = 47; healthy participants; semi-structured clinically oriented interview; No clinically relevant depression or anxiety.\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: random effects group comparison; fixed-effects analyses; terms: condition; group\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table 1)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24902936-5akMJkndJRie",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Per ng > nt (inverse)",
+     "description": "Analysis 24902936-5akMJkndJRie: Per ng > nt (inverse)\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table 1)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "24902936-cvaSnnuupDBS",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "A. Expectation of negative emotional stimuli (negative >neutral)",
+     "description": "Analysis 24902936-cvaSnnuupDBS: A. Expectation of negative emotional stimuli (negative >neutral)\n  No features were extracted for this analysis.\n  Reported peaks: 11 (Table 2)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "24902936-2RHPgVzbYXiM",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "B. Expectation of possibly negative emotional stimuli (unknown >neutral)",
+     "description": "Analysis 24902936-2RHPgVzbYXiM: B. Expectation of possibly negative emotional stimuli (unknown >neutral)\n  Contrast: mindfulness; exp uk (healthy participants) > cognitive control; exp nt (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo-Correction; p < 0.005; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: International Affective Picture System pictures; Valence cues: ∪, ∩, -, |; Fixation cross and blank screen; instructions: Expect and perceive the cued pictures. Apply the assigned regulation strategy only during negative and unknown expectation and perception; observe pleasant and neutral pictures. Mindfulness instructions emphas...\n  Participants: n = 47; healthy participants; semi-structured clinically oriented interview; No clinically relevant depression or anxiety.\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: random effects group comparison; fixed-effects analyses; terms: condition; group\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table 2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24902936-vf8DJh2yeFf3",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "C. Perception of negative emotional stimuli (negative >neutral)",
+     "description": "Analysis 24902936-vf8DJh2yeFf3: C. Perception of negative emotional stimuli (negative >neutral)\n  Contrast: cognitive control; per ng (healthy participants) > mindfulness; per nt (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo-Correction; p < 0.005; cluster-level\n  Task: Cued Affective Picture Anticipation; design: event related; stimuli: International Affective Picture System pictures; Valence cues: ∪, ∩, -, |; Fixation cross and blank screen; instructions: Expect and perceive the cued pictures. Apply the assigned regulation strategy only during negative and unknown expectation and perception; observe pleasant and neutral pictures. Mindfulness instructions emphas...\n  Participants: n = 47; healthy participants; semi-structured clinically oriented interview; No clinically relevant depression or anxiety.\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: random effects group comparison; fixed-effects analyses; terms: condition; group\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table 2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24902936-QRMPKwL5xdTC",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "mindful > cognitive control during the expectation of negative versus neutral pictures (exp ng > nt)",
+     "description": "Analysis 24902936-QRMPKwL5xdTC: mindful > cognitive control during the expectation of negative versus neutral pictures (exp ng > nt)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "24936178",
+   "title": "The neural correlates of regulating another person's emotions: an exploratory fMRI study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24936178/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24936178/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24936178-wfSdiNFBy2Qe",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "intrapersonal emotion regulation (reappraisal and suppression combined) > watch",
+     "description": "Analysis 24936178-wfSdiNFBy2Qe: intrapersonal emotion regulation (reappraisal and suppression combined) > watch\n  Contrast: reappraise; suppress > watch [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 30; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad and disgusting videos selected from previous research and public online resources such as YouTube; Three neutral videos; Embedded video of a familiarized person watching and responding to the videos; Video titles and suggested regulation phrases; Sadness; Disgust (+1 more); instructions: Select one suggested strategy, vocalize it during...\n  Participants: n = 20; healthy participants; age mean 23.0, min 18.0, max 30.0; 10 female, 10 male; Healthy participants; psychiatric or neurological disorders and contraindications to MR imaging were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level, flexible factorial design; first level, fixed-effects analyses; terms: scan; participant; regulation strategy; movement parameters\n  Coordinate space: Talairach and Tournoux (1988)\n  Reported peaks: 23 (Table t1)",
+     "n_points": 23
+    },
+    {
+     "analysis_id": "24936178-8AKrXkKGZYCq",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "interpersonal emotion regulation (reappraisal and suppression combined) > watch",
+     "description": "Analysis 24936178-8AKrXkKGZYCq: interpersonal emotion regulation (reappraisal and suppression combined) > watch\n  Contrast: reappraise; suppress > watch [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 30; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad and disgusting videos selected from previous research and public online resources such as YouTube; Three neutral videos; Embedded video of a familiarized person watching and responding to the videos; Video titles and suggested regulation phrases; Sadness; Disgust (+1 more); instructions: Select one suggested strategy, vocalize it during...\n  Participants: n = 20; healthy participants; age mean 23.0, min 18.0, max 30.0; 10 female, 10 male; Healthy participants; psychiatric or neurological disorders and contraindications to MR imaging were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level, flexible factorial design; first level, fixed-effects analyses; terms: scan; participant; regulation strategy; movement parameters\n  Coordinate space: Talairach and Tournoux (1988)\n  Reported peaks: 21 (Table t2)",
+     "n_points": 21
+    },
+    {
+     "analysis_id": "24936178-VbLEzSYHx9Ck",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Conjunction analysis showing areas involved in both intrapersonal and interpersonal conditions.",
+     "description": "Analysis 24936178-VbLEzSYHx9Ck: Conjunction analysis showing areas involved in both intrapersonal and interpersonal conditions.\n  Contrast: intrapersonal; interpersonal; reappraise; suppress > watch [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 30; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad and disgusting videos selected from previous research and public online resources such as YouTube; Three neutral videos; Embedded video of a familiarized person watching and responding to the videos; Video titles and suggested regulation phrases; Sadness; Disgust (+1 more); instructions: Select one suggested strategy, vocalize it during...\n  Participants: n = 20; healthy participants; age mean 23.0, min 18.0, max 30.0; 10 female, 10 male; Healthy participants; psychiatric or neurological disorders and contraindications to MR imaging were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level, flexible factorial design; first level, fixed-effects analyses; terms: scan; participant; regulation strategy; movement parameters\n  Coordinate space: Talairach and Tournoux (1988)\n  Reported peaks: 3 (Table t3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24936178-DuhuPxheNpiu",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "Areas activated by the main effect of intrapersonal emotion regulation (intrapersonal emotion regulation - watch > interpersonal emotion regulation > watch).",
+     "description": "Analysis 24936178-DuhuPxheNpiu: Areas activated by the main effect of intrapersonal emotion regulation (intrapersonal emotion regulation - watch > interpersonal emotion regulation > watch).\n  Contrast: intrapersonal; reappraise; suppress > interpersonal; watch [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad and disgusting videos selected from previous research and public online resources such as YouTube; Three neutral videos; Embedded video of a familiarized person watching and responding to the videos; Video titles and suggested regulation phrases; Sadness; Disgust (+1 more); instructions: Select one suggested strategy, vocalize it during...\n  Participants: n = 20; healthy participants; age mean 23.0, min 18.0, max 30.0; 10 female, 10 male; Healthy participants; psychiatric or neurological disorders and contraindications to MR imaging were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level, flexible factorial design; first level, fixed-effects analyses; terms: scan; participant; regulation strategy; movement parameters\n  Coordinate space: Talairach and Tournoux (1988)\n  Reported peaks: 19 (Table t4)",
+     "n_points": 19
+    },
+    {
+     "analysis_id": "24936178-ZpttTaatcHon",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "Areas activated by the main effect of interpersonal emotion regulation (interpersonal emotion regulation - watch > intrapersonal emotion regulation > watch).",
+     "description": "Analysis 24936178-ZpttTaatcHon: Areas activated by the main effect of interpersonal emotion regulation (interpersonal emotion regulation - watch > intrapersonal emotion regulation > watch).\n  Contrast: interpersonal; reappraise; suppress > intrapersonal; watch [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad and disgusting videos selected from previous research and public online resources such as YouTube; Three neutral videos; Embedded video of a familiarized person watching and responding to the videos; Video titles and suggested regulation phrases; Sadness; Disgust (+1 more); instructions: Select one suggested strategy, vocalize it during...\n  Participants: n = 20; healthy participants; age mean 23.0, min 18.0, max 30.0; 10 female, 10 male; Healthy participants; psychiatric or neurological disorders and contraindications to MR imaging were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level, flexible factorial design; first level, fixed-effects analyses; terms: scan; participant; regulation strategy; movement parameters\n  Coordinate space: Talairach and Tournoux (1988)\n  Reported peaks: 9 (Table t5)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "24936178-uCLUTeyG3JLF",
+     "table_id": "t6",
+     "table_label": "t6",
+     "table_caption": "",
+     "name": "INTERPERSONAL REAPPRAISAL > WATCH",
+     "description": "Analysis 24936178-uCLUTeyG3JLF: INTERPERSONAL REAPPRAISAL > WATCH\n  Contrast: INTERPERSONAL REAPPRAISAL; reappraise > WATCH [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad and disgusting videos selected from previous research and public online resources such as YouTube; Three neutral videos; Embedded video of a familiarized person watching and responding to the videos; Video titles and suggested regulation phrases; Sadness; Disgust (+1 more); instructions: Select one suggested strategy, vocalize it during...\n  Participants: n = 20; healthy participants; age mean 23.0, min 18.0, max 30.0; 10 female, 10 male; Healthy participants; psychiatric or neurological disorders and contraindications to MR imaging were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level, flexible factorial design; first level, fixed-effects analyses; terms: scan; participant; regulation strategy; movement parameters\n  Coordinate space: Talairach and Tournoux (1988)\n  Reported peaks: 10 (Table t6)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "24936178-5NhVgCoRd7Kv",
+     "table_id": "t6",
+     "table_label": "t6",
+     "table_caption": "",
+     "name": "INTERPERSONAL SUPPRESSION > WATCH",
+     "description": "Analysis 24936178-5NhVgCoRd7Kv: INTERPERSONAL SUPPRESSION > WATCH\n  Contrast: INTERPERSONAL SUPPRESSION; suppress > WATCH [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad and disgusting videos selected from previous research and public online resources such as YouTube; Three neutral videos; Embedded video of a familiarized person watching and responding to the videos; Video titles and suggested regulation phrases; Sadness; Disgust (+1 more); instructions: Select one suggested strategy, vocalize it during...\n  Participants: n = 20; healthy participants; age mean 23.0, min 18.0, max 30.0; 10 female, 10 male; Healthy participants; psychiatric or neurological disorders and contraindications to MR imaging were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level, flexible factorial design; first level, fixed-effects analyses; terms: scan; participant; regulation strategy; movement parameters\n  Coordinate space: Talairach and Tournoux (1988)\n  Reported peaks: 10 (Table t6)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "24936178-iqSymk5ZPVpx",
+     "table_id": "t6",
+     "table_label": "t6",
+     "table_caption": "",
+     "name": "INTERPERSONAL REAPPRAISAL > INTRAPERSONAL REAPPRAISAL",
+     "description": "Analysis 24936178-iqSymk5ZPVpx: INTERPERSONAL REAPPRAISAL > INTRAPERSONAL REAPPRAISAL\n  Contrast: interpersonal > intrapersonal [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad and disgusting videos selected from previous research and public online resources such as YouTube; Three neutral videos; Embedded video of a familiarized person watching and responding to the videos; Video titles and suggested regulation phrases; Sadness; Disgust (+1 more); instructions: Select one suggested strategy, vocalize it during...\n  Participants: n = 20; healthy participants; age mean 23.0, min 18.0, max 30.0; 10 female, 10 male; Healthy participants; psychiatric or neurological disorders and contraindications to MR imaging were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level, flexible factorial design; first level, fixed-effects analyses; terms: scan; participant; regulation strategy; movement parameters\n  Coordinate space: Talairach and Tournoux (1988)\n  Reported peaks: 9 (Table t6)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "24936178-oGkya4dUXJxV",
+     "table_id": "t6",
+     "table_label": "t6",
+     "table_caption": "",
+     "name": "INTERPERSONAL SUPPRESSION > INTRAPERSONAL SUPPRESSION",
+     "description": "Analysis 24936178-oGkya4dUXJxV: INTERPERSONAL SUPPRESSION > INTRAPERSONAL SUPPRESSION\n  Contrast: interpersonal > intrapersonal [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad and disgusting videos selected from previous research and public online resources such as YouTube; Three neutral videos; Embedded video of a familiarized person watching and responding to the videos; Video titles and suggested regulation phrases; Sadness; Disgust (+1 more); instructions: Select one suggested strategy, vocalize it during...\n  Participants: n = 20; healthy participants; age mean 23.0, min 18.0, max 30.0; 10 female, 10 male; Healthy participants; psychiatric or neurological disorders and contraindications to MR imaging were exclusion criteria.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level, flexible factorial design; first level, fixed-effects analyses; terms: scan; participant; regulation strategy; movement parameters\n  Coordinate space: Talairach and Tournoux (1988)\n  Reported peaks: 4 (Table t6)",
+     "n_points": 4
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "24902936": "d64ef8b018a53d03",
+  "24936178": "db2b9c9e0354e0cf"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0067.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "24902936": "59481016ebfca355",
+  "24936178": "cc32e516439ee4ac"
+ }
+}

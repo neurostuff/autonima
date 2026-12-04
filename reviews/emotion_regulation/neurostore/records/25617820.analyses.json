@@ -1,0 +1,437 @@
+{
+ "neurostore": {
+  "base_study_id": "6zFsj3mMopsP",
+  "version_id": "UUnVrpFac8YV",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T15:21:14.742763+00:00"
+ },
+ "analyses": [
+  {
+   "key": "cyQLjMhfsErw",
+   "name": "Control",
+   "description": null,
+   "table_id": "1",
+   "points": [
+    {
+     "coordinates": [
+      -14.0,
+      58.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.17,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      44.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.86,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -26.0,
+      44.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.14,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      44.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.22,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      24.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.25,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      28.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.33,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      26.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.94,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      60.0,
+      18.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.05,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25617820-cyQLjMhfsErw: Control\n  Contrast: accept > view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; A normed set of sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate during view; accept thoughts and feelings without changing them during accept; reinterpret the image to reduce its negative impact during rea...\n  Participants: n = 19; healthy participants; age mean 27.9, sd 6.3; 12 female, 7 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I semi-structured interview; BDI mean 1.4 (SD 2.4).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects higher level analysis; General linear models; terms: trial type\n  Coordinate space: MNI\n  Reported peaks: 8 (Table 1)"
+  },
+  {
+   "key": "zmYmFNxPumou",
+   "name": "rMDD",
+   "description": null,
+   "table_id": "1",
+   "points": [
+    {
+     "coordinates": [
+      -38.0,
+      24.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.15,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      30.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.15,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      54.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.39,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -14.0,
+      66.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.14,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      18.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.05,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25617820-zmYmFNxPumou: rMDD\n  Contrast: accept > view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; A normed set of sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate during view; accept thoughts and feelings without changing them during accept; reinterpret the image to reduce its negative impact during rea...\n  Participants: n = 18; patients; age mean 24.8, sd 4.7; 14 female, 4 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I semi-structured interview; BDI mean 2.9 (SD 5.0); previous depressive episodes 1.6 (SD 0.9); months since previous episode 40.4 (SD 46.2). Two participants were receiving psychotherapy.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects higher level analysis; General linear models; terms: trial type\n  Coordinate space: MNI\n  Reported peaks: 5 (Table 1)"
+  },
+  {
+   "key": "53mKUGdv5bVm",
+   "name": "rMDD < control",
+   "description": null,
+   "table_id": "1",
+   "points": [
+    {
+     "coordinates": [
+      44.0,
+      38.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.22,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25617820-53mKUGdv5bVm: rMDD < control\n  Contrast: control; accept (healthy participants) > rMDD; view (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; A normed set of sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate during view; accept thoughts and feelings without changing them during accept; reinterpret the image to reduce its negative impact during rea...\n  Participants: n = 37; patients and healthy participants; age mean 24.8; 27.9, sd 4.7; 6.3; 26 female, 11 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I semi-structured interview; BDI mean 2.9 (SD 5.0); previous depressive episodes 1.6 (SD 0.9); months since previous episode 40.4 (SD 46.2). Two participants were receiving psychotherapy.; BDI mean 1.4 (SD 2.4).\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects higher level analysis; General linear models; terms: Group; trial type\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 1)"
+  },
+  {
+   "key": "SgPeyUMYPHKA",
+   "name": "Control",
+   "description": null,
+   "table_id": "2",
+   "points": [
+    {
+     "coordinates": [
+      -42.0,
+      -6.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.18,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      -14.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.32,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25617820-SgPeyUMYPHKA: Control\n  Contrast: accept > reappraise [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; A normed set of sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate during view; accept thoughts and feelings without changing them during accept; reinterpret the image to reduce its negative impact during rea...\n  Participants: n = 19; healthy participants; age mean 27.9, sd 6.3; 12 female, 7 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I semi-structured interview; BDI mean 1.4 (SD 2.4).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects higher level analysis; General linear models; terms: trial type\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 2)"
+  },
+  {
+   "key": "QdRRn52ABJFu",
+   "name": "rMDD < control",
+   "description": null,
+   "table_id": "2",
+   "points": [
+    {
+     "coordinates": [
+      6.0,
+      40.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.14,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      26.0,
+      28.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.0,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25617820-QdRRn52ABJFu: rMDD < control\n  Contrast: control; accept (healthy participants) > rMDD; reappraise (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; A normed set of sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate during view; accept thoughts and feelings without changing them during accept; reinterpret the image to reduce its negative impact during rea...\n  Participants: n = 37; patients and healthy participants; age mean 24.8; 27.9, sd 4.7; 6.3; 26 female, 11 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I semi-structured interview; BDI mean 2.9 (SD 5.0); previous depressive episodes 1.6 (SD 0.9); months since previous episode 40.4 (SD 46.2). Two participants were receiving psychotherapy.; BDI mean 1.4 (SD 2.4).\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects higher level analysis; General linear models; terms: Group; trial type\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 2)"
+  },
+  {
+   "key": "ggQviM8K47x5",
+   "name": "Control",
+   "description": null,
+   "table_id": "3",
+   "points": [
+    {
+     "coordinates": [
+      14.0,
+      56.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.24,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      44.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.31,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25617820-ggQviM8K47x5: Control\n  Contrast: reappraise > accept [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; A normed set of sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate during view; accept thoughts and feelings without changing them during accept; reinterpret the image to reduce its negative impact during rea...\n  Participants: n = 19; healthy participants; age mean 27.9, sd 6.3; 12 female, 7 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I semi-structured interview; BDI mean 1.4 (SD 2.4).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects higher level analysis; General linear models; terms: trial type\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 3)"
+  },
+  {
+   "key": "8njHfsGsuWSx",
+   "name": "rMDD",
+   "description": null,
+   "table_id": "3",
+   "points": [
+    {
+     "coordinates": [
+      52.0,
+      28.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.49,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      52.0,
+      18.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.31,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      12.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.25,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      44.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.94,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      24.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.39,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      18.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.67,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25617820-8njHfsGsuWSx: rMDD\n  Contrast: reappraise > accept [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dClustSim; p, uncorrected < 0.005; cluster extent 35; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Sad images from the International Affective Picture System based on normative sadness ratings; A normed set of sad and neutral images used in previous MDD imaging studies; instructions: Do not regulate during view; accept thoughts and feelings without changing them during accept; reinterpret the image to reduce its negative impact during rea...\n  Participants: n = 18; patients; age mean 24.8, sd 4.7; 14 female, 4 male; DSM-IV; Structured Clinical Interview for DSM-IV Axis I semi-structured interview; BDI mean 2.9 (SD 5.0); previous depressive episodes 1.6 (SD 0.9); months since previous episode 40.4 (SD 46.2). Two participants were receiving psychotherapy.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects higher level analysis; General linear models; terms: trial type\n  Coordinate space: MNI\n  Reported peaks: 6 (Table 3)"
+  }
+ ]
+}

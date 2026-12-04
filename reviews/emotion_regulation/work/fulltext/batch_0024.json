@@ -1,0 +1,470 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0024",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0024.out.jsonl",
+ "items": [
+  {
+   "pmid": "21079747",
+   "title": "The neural substrate of positive bias in spontaneous emotional processing.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/21079747/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/21079747/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "21079747-zPGWLViv5mLx",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "sentence condition x instruction interaction",
+     "description": "Analysis 21079747-zPGWLViv5mLx: sentence condition x instruction interaction\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "21079747-Dp6oNfTTFGQ6",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "emotional > neutral in instructed participants",
+     "description": "Analysis 21079747-Dp6oNfTTFGQ6: emotional > neutral in instructed participants\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "21079747-kwxC53BAUNoe",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "group x condition interaction",
+     "description": "Analysis 21079747-kwxC53BAUNoe: group x condition interaction\n  No features were extracted for this analysis.\n  Reported peaks: 6",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "21079747-SBdViNXyAuJW",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "task as whole",
+     "description": "Analysis 21079747-SBdViNXyAuJW: task as whole\n  Contrast: sentence formation; emotional; neutral > rest [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Permutation-based peak-level strong familywise error correction; voxel-level\n  Task: emotion; design: block; stimuli: German translations of 40 scrambled sentences, presented in white lowercase letters on a black screen through goggles; instructions: Build sentences in mind and press a button to confirm completion. Instructed participants were asked to form positive sentences and avoid the negative alternative in emotional blocks; spontaneous participants were not told about emoti...\n  Participants: n = 60; healthy participants; individualized interview; Centre for Epidemiologic Studies Depression Scale (CES-D); CES-D scores were all low and in the normal range.\n  Measure: cerebral blood flow (perfusion)\n  Design: allocation randomized; assignment structure parallel\n  Model: Whole-brain task perfusion analysis; terms: task state\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21079747-5zNb5mavvfVP",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "spontaneous group exposed to emotional material",
+     "description": "Analysis 21079747-5zNb5mavvfVP: spontaneous group exposed to emotional material\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21079747-355VSiPLgBdc",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "instructed participants exposed to emotional material",
+     "description": "Analysis 21079747-355VSiPLgBdc: instructed participants exposed to emotional material\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21079747-eooXJ6pFwCHM",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "1",
+     "description": "Analysis 21079747-eooXJ6pFwCHM: 1\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table s1-table-001)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "21079747-hkRmaQkQgwL5",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "2",
+     "description": "Analysis 21079747-hkRmaQkQgwL5: 2\n  No features were extracted for this analysis.\n  Reported peaks: 11 (Table s1-table-001)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "21079747-rJS5xrbXmedt",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "3",
+     "description": "Analysis 21079747-rJS5xrbXmedt: 3\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-001)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "21079747-ZUZqMcABjGG3",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "4",
+     "description": "Analysis 21079747-ZUZqMcABjGG3: 4\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21079747-nojX6w3YatCJ",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "5",
+     "description": "Analysis 21079747-nojX6w3YatCJ: 5\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-001)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "21079747-W2S2P8kyyjGc",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "6",
+     "description": "Analysis 21079747-W2S2P8kyyjGc: 6\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21079747-Rfu34iXQn5TP",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "7",
+     "description": "Analysis 21079747-Rfu34iXQn5TP: 7\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21079747-5joB3ofgcPpf",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "8",
+     "description": "Analysis 21079747-5joB3ofgcPpf: 8\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21079747-RPtysALg2ate",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "9",
+     "description": "Analysis 21079747-RPtysALg2ate: 9\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-001)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "21079747-MjrhGXwfrAwJ",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "10",
+     "description": "Analysis 21079747-MjrhGXwfrAwJ: 10\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21079747-2Y7Wqbo98MPZ",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "11",
+     "description": "Analysis 21079747-2Y7Wqbo98MPZ: 11\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21079747-AVByTsTwBwVc",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "12",
+     "description": "Analysis 21079747-AVByTsTwBwVc: 12\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21079747-edN4CVjfV3ZN",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Cl #",
+     "description": "Analysis 21079747-edN4CVjfV3ZN: Cl #\n  No features were extracted for this analysis.\n  Reported peaks: 43 (Table s1-table-002)",
+     "n_points": 43
+    },
+    {
+     "analysis_id": "21079747-pNprh7vXP7sD",
+     "table_id": "s2-table-001",
+     "table_label": "s2-table-001",
+     "table_caption": "",
+     "name": "Supplementary file 2 (pone.0015454.s002.doc)",
+     "description": "Analysis 21079747-pNprh7vXP7sD: Supplementary file 2 (pone.0015454.s002.doc)\n  No features were extracted for this analysis.\n  Reported peaks: 31 (Table s2-table-001)",
+     "n_points": 31
+    },
+    {
+     "analysis_id": "21079747-eyBdRQk2TNaL",
+     "table_id": "s2-table-002",
+     "table_label": "s2-table-002",
+     "table_caption": "",
+     "name": "Supplementary file 2 (pone.0015454.s002.doc)",
+     "description": "Analysis 21079747-eyBdRQk2TNaL: Supplementary file 2 (pone.0015454.s002.doc)\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table s2-table-002)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "21079747-EhTCaFFM5yAB",
+     "table_id": "s3-table-001",
+     "table_label": "s3-table-001",
+     "table_caption": "",
+     "name": "Supplementary file 3 (pone.0015454.s003.doc)",
+     "description": "Analysis 21079747-EhTCaFFM5yAB: Supplementary file 3 (pone.0015454.s003.doc)\n  No features were extracted for this analysis.\n  Reported peaks: 11 (Table s3-table-001)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "21079747-qN47wTf7sK9g",
+     "table_id": "s3-table-002",
+     "table_label": "s3-table-002",
+     "table_caption": "",
+     "name": "Supplementary file 3 (pone.0015454.s003.doc)",
+     "description": "Analysis 21079747-qN47wTf7sK9g: Supplementary file 3 (pone.0015454.s003.doc)\n  No features were extracted for this analysis.\n  Reported peaks: 25 (Table s3-table-002)",
+     "n_points": 25
+    },
+    {
+     "analysis_id": "21079747-ieaf8Gsv3iRG",
+     "table_id": "s4-table-001",
+     "table_label": "s4-table-001",
+     "table_caption": "",
+     "name": "Supplementary file 4 (pone.0015454.s004.doc)",
+     "description": "Analysis 21079747-ieaf8Gsv3iRG: Supplementary file 4 (pone.0015454.s004.doc)\n  No features were extracted for this analysis.\n  Reported peaks: 28 (Table s4-table-001)",
+     "n_points": 28
+    },
+    {
+     "analysis_id": "21079747-faZEU74sK8B2",
+     "table_id": "s4-table-002",
+     "table_label": "s4-table-002",
+     "table_caption": "",
+     "name": "Supplementary file 4 (pone.0015454.s004.doc)",
+     "description": "Analysis 21079747-faZEU74sK8B2: Supplementary file 4 (pone.0015454.s004.doc)\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s4-table-002)",
+     "n_points": 6
+    }
+   ]
+  },
+  {
+   "pmid": "21106812",
+   "title": "Acute and sustained effects of cognitive emotion regulation in major depression.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/21106812/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/21106812/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "21106812-F8cV3QpodRZZ",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "PPI with left amygdala seed: regulation > no regulation, healthy controls",
+     "description": "Analysis 21106812-F8cV3QpodRZZ: PPI with left amygdala seed: regulation > no regulation, healthy controls\n  No features were extracted for this analysis.\n  Reported peaks: 4",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "21106812-zFYLi7En3hqj",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "left amygdala seed coupling: patients < controls",
+     "description": "Analysis 21106812-zFYLi7En3hqj: left amygdala seed coupling: patients < controls\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21106812-CrmthT5RgtLF",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Negative > neutral",
+     "description": "Analysis 21106812-CrmthT5RgtLF: Negative > neutral\n  Contrast: negative; nonregulated negative; regulated negative > neutral; nonregulated neutral; regulated neutral [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System; Cue words permit and regulate; instructions: Permit emotions or take the position of a detached observer; after picture presentation, stop regulating and relax.\n  Participants: n = 17; patients; age mean 43.53, sd 10.9; 8 female, 0 male; DSM-IV; Mild to moderately depressed; HAMD 18.5 ± 4.4; BDI 25.4 ± 13.4; depressive episodes 4.1 ± 3.2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis; full factorial design (ANOVA); first-level regression model; terms: group; valence; regulation condition; residual motion; instruction\n  Coordinate space: MNI\n  Reported peaks: 15 (Table table-2)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "21106812-3VEUKg7d4LC8",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Regulation > no regulation",
+     "description": "Analysis 21106812-3VEUKg7d4LC8: Regulation > no regulation\n  Contrast: regulation; regulated negative; regulated neutral > no regulation; nonregulated negative; nonregulated neutral [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System; Cue words permit and regulate; instructions: Permit emotions or take the position of a detached observer; after picture presentation, stop regulating and relax.\n  Participants: n = 17; patients; age mean 43.53, sd 10.9; 8 female, 0 male; DSM-IV; Mild to moderately depressed; HAMD 18.5 ± 4.4; BDI 25.4 ± 13.4; depressive episodes 4.1 ± 3.2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis; full factorial design (ANOVA); first-level regression model; terms: group; valence; regulation condition; residual motion; instruction\n  Coordinate space: MNI\n  Reported peaks: 5 (Table table-2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "21106812-bbLFhAw3LuHp",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "No regulation negative > neutral",
+     "description": "Analysis 21106812-bbLFhAw3LuHp: No regulation negative > neutral\n  Contrast: negative; nonregulated negative; regulated negative > neutral; nonregulated neutral; regulated neutral [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System; Cue words permit and regulate; instructions: Permit emotions or take the position of a detached observer; after picture presentation, stop regulating and relax.\n  Participants: n = 17; patients; age mean 43.53, sd 10.9; 8 female, 0 male; DSM-IV; Mild to moderately depressed; HAMD 18.5 ± 4.4; BDI 25.4 ± 13.4; depressive episodes 4.1 ± 3.2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis; full factorial design (ANOVA); first-level regression model; terms: group; valence; regulation condition; residual motion; instruction\n  Coordinate space: MNI\n  Reported peaks: 12 (Table table-2)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "21106812-abzcBgr5F9Gk",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Negative no regulation > regulation",
+     "description": "Analysis 21106812-abzcBgr5F9Gk: Negative no regulation > regulation\n  Contrast: no regulation; nonregulated negative; nonregulated neutral > regulation; regulated negative; regulated neutral [contrast, within-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System; Cue words permit and regulate; instructions: Permit emotions or take the position of a detached observer; after picture presentation, stop regulating and relax.\n  Participants: n = 17; patients; age mean 43.53, sd 10.9; 8 female, 0 male; DSM-IV; Mild to moderately depressed; HAMD 18.5 ± 4.4; BDI 25.4 ± 13.4; depressive episodes 4.1 ± 3.2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis; full factorial design (ANOVA); first-level regression model; terms: group; valence; regulation condition; residual motion; instruction\n  Coordinate space: MNI\n  Reported peaks: 12 (Table table-2)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "21106812-HoiKgGpGsDbr",
+     "table_id": "table-2",
+     "table_label": "table-2",
+     "table_caption": "",
+     "name": "Negative regulation > no regulation",
+     "description": "Analysis 21106812-HoiKgGpGsDbr: Negative regulation > no regulation\n  Contrast: regulation; regulated negative; regulated neutral > no regulation; nonregulated negative; nonregulated neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System; Cue words permit and regulate; instructions: Permit emotions or take the position of a detached observer; after picture presentation, stop regulating and relax.\n  Participants: n = 17; healthy participants; age mean 43.9, sd 10.1; 8 female, 0 male; BDI 3.6 (3.1); STAI-T 33.5 (5.7); STAI-S (I) 33.1 (6.3); STAI-S (II) 31.8 (7.6).\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis; full factorial design (ANOVA); first-level regression model; terms: group; valence; regulation condition; residual motion; instruction\n  Coordinate space: MNI\n  Reported peaks: 4 (Table table-2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "21106812-GjZwV3TvCUAD",
+     "table_id": "table-2-2",
+     "table_label": "table-2-2",
+     "table_caption": "",
+     "name": "MDD patients",
+     "description": "Analysis 21106812-GjZwV3TvCUAD: MDD patients\n  Contrast: regulation; regulated negative; regulated neutral > no regulation; nonregulated negative; nonregulated neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System; Cue words permit and regulate; instructions: Permit emotions or take the position of a detached observer; after picture presentation, stop regulating and relax.\n  Participants: n = 17; patients; age mean 43.53, sd 10.9; 8 female, 0 male; DSM-IV; Mild to moderately depressed; HAMD 18.5 ± 4.4; BDI 25.4 ± 13.4; depressive episodes 4.1 ± 3.2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis; full factorial design (ANOVA); first-level regression model; terms: group; valence; regulation condition; residual motion; instruction\n  Coordinate space: MNI\n  Reported peaks: 2 (Table table-2-2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "21106812-U3pnqLjB9VKd",
+     "table_id": "table-2-2",
+     "table_label": "table-2-2",
+     "table_caption": "",
+     "name": "Healthy control subjects > MDD patients",
+     "description": "Analysis 21106812-U3pnqLjB9VKd: Healthy control subjects > MDD patients\n  Contrast: Healthy control subjects; regulation; regulated negative; regulated neutral (healthy participants) > MDD patients; no regulation; nonregulated negative; nonregulated neutral (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System; Cue words permit and regulate; instructions: Permit emotions or take the position of a detached observer; after picture presentation, stop regulating and relax.\n  Participants: n = 34; patients and healthy participants; age mean 43.9; 43.53, sd 10.1; 10.9; 16 female, 0 male; DSM-IV; BDI 3.6 (3.1); STAI-T 33.5 (5.7); STAI-S (I) 33.1 (6.3); STAI-S (II) 31.8 (7.6).; Mild to moderately depressed; HAMD 18.5 ± 4.4; BDI 25.4 ± 13.4; depressive episodes 4.1 ± 3.2.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects group analysis; full factorial design (ANOVA); first-level regression model; terms: group; valence; regulation condition; residual motion; instruction\n  Coordinate space: MNI\n  Reported peaks: 1 (Table table-2-2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21106812-ufrcnfjTiRja",
+     "table_id": "table-2-2",
+     "table_label": "table-2-2",
+     "table_caption": "",
+     "name": "Negative > Neutral (Regulation > No Regulation) — Healthy control subjects",
+     "description": "Analysis 21106812-ufrcnfjTiRja: Negative > Neutral (Regulation > No Regulation) — Healthy control subjects\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table table-2-2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "21106812-LudJGS8JmTNk",
+     "table_id": "table-2-2",
+     "table_label": "table-2-2",
+     "table_caption": "",
+     "name": "Negative > Neutral (Regulation > No Regulation) — MDD patients",
+     "description": "Analysis 21106812-LudJGS8JmTNk: Negative > Neutral (Regulation > No Regulation) — MDD patients\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table table-2-2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "21106812-vNakL8ka5r8L",
+     "table_id": "table-2-2",
+     "table_label": "table-2-2",
+     "table_caption": "",
+     "name": "Regional brain activation during task 2 (passive viewing) — Negative > neutral — Healthy control subjects",
+     "description": "Analysis 21106812-vNakL8ka5r8L: Regional brain activation during task 2 (passive viewing) — Negative > neutral — Healthy control subjects\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table table-2-2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "21106812-pBxQgdSDzVQd",
+     "table_id": "table-2-2",
+     "table_label": "table-2-2",
+     "table_caption": "",
+     "name": "Regional brain activation during task 2 (passive viewing) — Negative > neutral — MDD patients",
+     "description": "Analysis 21106812-pBxQgdSDzVQd: Regional brain activation during task 2 (passive viewing) — Negative > neutral — MDD patients\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table table-2-2)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "21106812-AFAfD3n6DXFk",
+     "table_id": "table-2-2",
+     "table_label": "table-2-2",
+     "table_caption": "",
+     "name": "Regional brain activation during task 2 (passive viewing) — Negative no regulation > regulation — Healthy control subjects",
+     "description": "Analysis 21106812-AFAfD3n6DXFk: Regional brain activation during task 2 (passive viewing) — Negative no regulation > regulation — Healthy control subjects\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table table-2-2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "21106812-xTjLCQH8j2Li",
+     "table_id": "table-2-2",
+     "table_label": "table-2-2",
+     "table_caption": "",
+     "name": "Regional brain activation during task 2 (passive viewing) — Negative no regulation > regulation — Healthy control subjects > MDD patients",
+     "description": "Analysis 21106812-xTjLCQH8j2Li: Regional brain activation during task 2 (passive viewing) — Negative no regulation > regulation — Healthy control subjects > MDD patients\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table table-2-2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "21106812-eoqcKsBbmLYZ",
+     "table_id": "table-2-2",
+     "table_label": "table-2-2",
+     "table_caption": "",
+     "name": "Regional brain activation during task 2 (passive viewing) — Negative > neutral (regulation > no regulation) — Healthy control subjects",
+     "description": "Analysis 21106812-eoqcKsBbmLYZ: Regional brain activation during task 2 (passive viewing) — Negative > neutral (regulation > no regulation) — Healthy control subjects\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table table-2-2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "21106812-XkDJ4EqiHgQf",
+     "table_id": "table-2-2",
+     "table_label": "table-2-2",
+     "table_caption": "",
+     "name": "Regional brain activation during task 2 (passive viewing) — Negative > neutral (regulation > no regulation) — Healthy control subjects > MDD patients",
+     "description": "Analysis 21106812-XkDJ4EqiHgQf: Regional brain activation during task 2 (passive viewing) — Negative > neutral (regulation > no regulation) — Healthy control subjects > MDD patients\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table table-2-2)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "21079747": "ed6b5047ac0c1e9b",
+  "21106812": "2ed0aa3ea4d8ee0a"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0024.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "21079747": "a24d53c78d6b4f9d",
+  "21106812": "e2093e573a9cdb0d"
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0188",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0188.out.jsonl",
+ "items": [
+  {
+   "pmid": "38544432",
+   "title": "Resting-state effective connectivity is systematically linked to reappraisal success of high- and low-intensity negative emotions.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/38544432/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/38544432/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "38544432-f3UcKpXe6fuT",
+     "table_id": "hbm26667-tbl-0001",
+     "table_label": "hbm26667-tbl-0001",
+     "table_caption": "",
+     "name": "Results of the parametric modulation of intensity ratings during the decrease condition masked by the parametric modulation effect of intensity ratings during the Look condition.",
+     "description": "Analysis 38544432-f3UcKpXe6fuT: Results of the parametric modulation of intensity ratings during the decrease condition masked by the parametric modulation effect of intensity ratings during the Look condition.\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 240 aversive images: 81 from IAPS and 159 from NAPS; Instruction cues and fixation crosses; instructions: Maintain emotional responses in Look; in Decrease, distance oneself from the image, take a professional observer's perspective, or think the depicted situation is not real.\n  Participants: n = 28; healthy participants; age mean 22.75, sd 3.17, min 19.0, max 35.0; 23 female, 5 male; standard MRI screening questionnaire\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects analyses of the single-subject contrast images; first-level general linear model; terms: session; regulation condition; instruction; rating phase; intensity ratings during Decrease; intensity ratings during Look (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 11 (Table hbm26667-tbl-0001)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "38544432-jVMi7xnkeKxE",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Decrease — Intensity +",
+     "description": "Analysis 38544432-jVMi7xnkeKxE: Decrease — Intensity +\n  No features were extracted for this analysis.\n  Reported peaks: 27 (Table s1-table-001)",
+     "n_points": 27
+    },
+    {
+     "analysis_id": "38544432-8bh59eaThNMJ",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Look — Intensity +",
+     "description": "Analysis 38544432-8bh59eaThNMJ: Look — Intensity +\n  No features were extracted for this analysis.\n  Reported peaks: 24 (Table s1-table-001)",
+     "n_points": 24
+    },
+    {
+     "analysis_id": "38544432-mGV9UobKkwYn",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Look — Intensity -",
+     "description": "Analysis 38544432-mGV9UobKkwYn: Look — Intensity -\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "38544432-BuPLToK4RzG3",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Decrease — Valence -",
+     "description": "Analysis 38544432-BuPLToK4RzG3: Decrease — Valence -\n  No features were extracted for this analysis.\n  Reported peaks: 24 (Table s1-table-002)",
+     "n_points": 24
+    },
+    {
+     "analysis_id": "38544432-3nTkS7d9bmSt",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Look — Valence +",
+     "description": "Analysis 38544432-3nTkS7d9bmSt: Look — Valence +\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-002)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "38544432-b7bfN7qEpgCJ",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Look — Valence -",
+     "description": "Analysis 38544432-b7bfN7qEpgCJ: Look — Valence -\n  No features were extracted for this analysis.\n  Reported peaks: 15 (Table s1-table-002)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "38544432-R6sWT4WQLaKe",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Decrease — Ratings -",
+     "description": "Analysis 38544432-R6sWT4WQLaKe: Decrease — Ratings -\n  No features were extracted for this analysis.\n  Reported peaks: 21 (Table s1-table-003)",
+     "n_points": 21
+    },
+    {
+     "analysis_id": "38544432-NtyjDMJwKbHx",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Look — Ratings +",
+     "description": "Analysis 38544432-NtyjDMJwKbHx: Look — Ratings +\n  No features were extracted for this analysis.\n  Reported peaks: 14 (Table s1-table-003)",
+     "n_points": 14
+    },
+    {
+     "analysis_id": "38544432-aaJK7zQUhFiC",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "Look — Ratings -",
+     "description": "Analysis 38544432-aaJK7zQUhFiC: Look — Ratings -\n  No features were extracted for this analysis.\n  Reported peaks: 23 (Table s1-table-003)",
+     "n_points": 23
+    }
+   ]
+  },
+  {
+   "pmid": "38775085",
+   "title": "Brain activity during reappraisal and associations with psychotherapy response in social anxiety and major depression: a randomized trial.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/38775085/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/38775085/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "38775085-TqxUvMVHh92C",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Slope × Arm interaction",
+     "description": "Analysis 38775085-TqxUvMVHh92C: Slope × Arm interaction\n  Contrast: CBT [interaction, between-group]\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: 3dClustSim simulation using the autocorrelation function estimated with 3dFWHMx; p < 0.005; cluster extent 271; cluster-level\n  Regions: a priori fronto-temporal mask (defined by prior literature)\n  Task: Emotion Regulation Task; design: block; stimuli: Neutral or negative images from the International Affective Picture System (IAPS); Fixation cross; instructions: Look Neutral, Look Negative, or Reappraise Negative; reappraisal training used thinking about the image in more positive terms or rationalizing its content.\n  Participants: n = 45; patients; DSM-5; Structured Clinical Interview for DSM-5; Other diagnostic comorbidity was allowed; comorbid SAD was excluded.; Other diagnostic comorbidity was allowed; comorbid MDD was excluded.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding assessor blind\n  Model: full factorial analyses; terms: diagnosis-specific symptom slope; Arm; Slope × Arm; age; ethnicity; baseline diagnosis-specific symptoms\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "38775085-7bMPz9t2p8Gm",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "main effect of reappraisal slope on baseline activation",
+     "description": "Analysis 38775085-7bMPz9t2p8Gm: main effect of reappraisal slope on baseline activation\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "38544432": "11f15b19013eec7e",
+  "38775085": "522a198cab45c1f7"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0188.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "38544432": "2e30263d8f279d34",
+  "38775085": "1c64b51869336293"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "neurostore": {
+  "base_study_id": "BHykfebRShkU",
+  "version_id": "4BXVTuegDeG3",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T13:13:45.480021+00:00"
+ },
+ "analyses": [
+  {
+   "key": "MBo42uxoBVkj",
+   "name": "pDMN",
+   "description": null,
+   "table_id": "tbl0010",
+   "points": [
+    {
+     "coordinates": [
+      -3.0,
+      -33.0,
+      45.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.75,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 39855474-MBo42uxoBVkj: pDMN\n  Contrast: NSSI (patients) > HC (healthy participants) [contrast, between-group]\n  Result: connectivity\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: cluster-level FWE; p < 0.001; cluster-level\n  Regions: pDMN (defined by same study analysis)\n  Task: Rest Task; design: continuous; instructions: Lie still in the scanner with eyes closed, stay awake, and minimize head movement.\n  Participants: n = 89; patients and healthy participants; age mean 15.83; 16.02, sd 1.55; 1.81; 60 female, 29 male; DSM-5; 17-item Hamilton Depression Scale (HAMD); NSSI behavior and function scale; HAMD 23.83 \u00b1 5.57; CRSNSSI 2.57 \u00b1 1.23.; HAMD 1.62 \u00b1 2.11; CRSNSSI 0.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: component loading (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Voxel-wise intra-network functional connectivity group comparison; group ICA (GICA); terms: group\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0010)"
+  },
+  {
+   "key": "TZWFZp4tLrkM",
+   "name": "lFPN",
+   "description": null,
+   "table_id": "tbl0010",
+   "points": [
+    {
+     "coordinates": [
+      39.0,
+      24.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.51,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 39855474-TZWFZp4tLrkM: lFPN\n  Contrast: NSSI (patients) > HC (healthy participants) [contrast, between-group]\n  Result: connectivity\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: cluster-level FWE; p < 0.001; cluster-level\n  Regions: lFPN (defined by same study analysis)\n  Task: Rest Task; design: continuous; instructions: Lie still in the scanner with eyes closed, stay awake, and minimize head movement.\n  Participants: n = 89; patients and healthy participants; age mean 15.83; 16.02, sd 1.55; 1.81; 60 female, 29 male; DSM-5; 17-item Hamilton Depression Scale (HAMD); NSSI behavior and function scale; HAMD 23.83 \u00b1 5.57; CRSNSSI 2.57 \u00b1 1.23.; HAMD 1.62 \u00b1 2.11; CRSNSSI 0.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: component loading (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Voxel-wise intra-network functional connectivity group comparison; group ICA (GICA); terms: group\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0010)"
+  },
+  {
+   "key": "hJsn4REc4ZPD",
+   "name": "aDMN",
+   "description": null,
+   "table_id": "tbl0010",
+   "points": [
+    {
+     "coordinates": [
+      33.0,
+      -57.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": -4.02,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 39855474-hJsn4REc4ZPD: aDMN\n  Contrast: HC (healthy participants) > NSSI (patients) [contrast, between-group]\n  Result: connectivity\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: cluster-level FWE; p < 0.001; cluster-level\n  Regions: aDMN (defined by same study analysis)\n  Task: Rest Task; design: continuous; instructions: Lie still in the scanner with eyes closed, stay awake, and minimize head movement.\n  Participants: n = 89; patients and healthy participants; age mean 15.83; 16.02, sd 1.55; 1.81; 60 female, 29 male; DSM-5; 17-item Hamilton Depression Scale (HAMD); NSSI behavior and function scale; HAMD 23.83 \u00b1 5.57; CRSNSSI 2.57 \u00b1 1.23.; HAMD 1.62 \u00b1 2.11; CRSNSSI 0.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: component loading (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Voxel-wise intra-network functional connectivity group comparison; group ICA (GICA); terms: group\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0010)"
+  }
+ ]
+}

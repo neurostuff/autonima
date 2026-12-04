@@ -1,0 +1,168 @@
+{
+ "neurostore": {
+  "base_study_id": "D9Zhuyuj3BMy",
+  "version_id": "RcRhLU9EMAjd",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:54:52.132670+00:00"
+ },
+ "analyses": [
+  {
+   "key": "KmCWpEiPwu3A",
+   "name": "Regulation > observation",
+   "description": null,
+   "table_id": "t0030",
+   "points": [
+    {
+     "coordinates": [
+      -8.0,
+      -96.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.64,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      44.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.47,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      26.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.45,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      0.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.39,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      -44.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.94,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      58.0,
+      -50.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.85,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      12.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.76,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      42.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.63,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      10.0,
+      -52.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.16,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42784899-KmCWpEiPwu3A: Regulation > observation\n  Contrast: Regulation; Regulate emotion > observation; Observe emotion [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; t < 3.21; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Nencki Affective Picture System (NAPS): 16 unpleasant pictures and 8 neutral pictures; instructions: Use the best strategy to regulate, while avoiding closing the eyes or looking away.\n  Participants: n = 73; patients; age mean 38.27; 35.08, sd 12.69; 10.78; 0 female, 73 male; DSM-V proposed, but ultimately rejected, category of hypersexual disorder; Hypersexual Behavior Inventory - 19 (HBI-19); HBI-19: 72.96 (10.6).; HBI-19: 29.58 (9.3).\n  Medical condition: comorbid: substance abuse; anxiety; Anxiety\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effect analysis; General Linear Model (GLM); terms: group; experimental condition; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table t0030)"
+  },
+  {
+   "key": "oLrPrH2bJJxC",
+   "name": "Observation > regulation",
+   "description": null,
+   "table_id": "t0030",
+   "points": [
+    {
+     "coordinates": [
+      36.0,
+      -86.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.33,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 42784899-oLrPrH2bJJxC: Observation > regulation\n  Contrast: Observation; Observe emotion > regulation; Regulate emotion [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; t < 3.21; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Nencki Affective Picture System (NAPS): 16 unpleasant pictures and 8 neutral pictures; instructions: Use the best strategy to regulate, while avoiding closing the eyes or looking away.\n  Participants: n = 73; patients; age mean 38.27; 35.08, sd 12.69; 10.78; 0 female, 73 male; DSM-V proposed, but ultimately rejected, category of hypersexual disorder; Hypersexual Behavior Inventory - 19 (HBI-19); HBI-19: 72.96 (10.6).; HBI-19: 29.58 (9.3).\n  Medical condition: comorbid: substance abuse; anxiety; Anxiety\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effect analysis; General Linear Model (GLM); terms: group; experimental condition; movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0030)"
+  }
+ ]
+}

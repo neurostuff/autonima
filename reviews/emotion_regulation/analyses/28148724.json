@@ -1,0 +1,110 @@
+{
+ "pmid": "28148724",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 7,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 7
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "28148724-ujs9thfTBRHu",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "positive correlation with reappraisal choice frequency",
+   "description": "Analysis 28148724-ujs9thfTBRHu: positive correlation with reappraisal choice frequency\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim; p < 0.0025; cluster extent 103; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 20 International Affective Picture System images depicting illness and injury, human and animal waste, acts of aggression, members of hate groups, and transportation accidents; illness and injury; human and animal waste; acts of aggression; members of hate groups; transportation accidents; instructions: Attend to and rate responses to images...\n  Participants: n = 20; age mean 24.6, sd 4.5; 12 female, 8 male\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation single arm; assignment structure single group\n  Model: follow-up whole-brain analysis; First-level (individual participant) GLM; terms: reappraisal choice frequency; trial period; motion parameters\n  Coordinate space: MNI\n  Reported peaks: 7",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      -39.0,
+      36.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      57.0,
+      36.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      21.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      18.0,
+      33.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      33.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      9.0,
+      -33.0,
+      39.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      21.0,
+      -33.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "723eac92354ce5fc",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/28148724.analyses.json",
+  "sha256": "5c7d3a93d3f83014"
+ }
+}

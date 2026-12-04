@@ -1,0 +1,193 @@
+{
+ "pmid": "36894538",
+ "tables": [
+  {
+   "table_id": "tab2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 8,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 8
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "36894538-DyRvakyUzwyw",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "Emotional Faces (Conscious) task",
+   "description": "Analysis 36894538-DyRvakyUzwyw: Emotional Faces (Conscious) task\n  Contrast: post-treatment; angry; fearful; happy; sad; disgust > pre-treatment [cross subject regression, within-group]\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: Emotional face processing task-specific ROI mask (defined by atlas and prior meta-analyses)\n  Task: Face Processing Task; design: block; stimuli: Faces with angry, fearful, happy, sad, disgust or neutral expressions; instructions: Passive viewing of faces.\n  Participants: n = 27; patients; age mean 40.9, sd 11.8; 13 female, 14 male; DSM-IV; Clinician Administered PTSD Scale (CAPS); Baseline CAPS 73.3 ± 18.1; posttreatment CAPS 26.3 ± 19.4. Nineteen participants (70.4%) reduced symptoms by more than 50%. Time since trauma 18.5 ± 15.0 months.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; social phobia; Social Phobia; panic disorder; Panic Disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: Voxel-wise correlations with CAPS-change scores; First level general linear models; terms: CAPS-change score; Time of scan; emotion\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tab2)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -26.0,
+      26.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -36.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      -26.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.26
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36894538-pQh5jidh7kPs",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "Cognitive Reappraisal task",
+   "description": "Analysis 36894538-pQh5jidh7kPs: Cognitive Reappraisal task\n  Contrast: post-treatment; Think > pre-treatment; Watch [cross subject regression, within-group]\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE; voxel-level\n  Regions: Cognitive reappraisal task-specific ROI mask (defined by prior literature)\n  Task: Emotion Regulation Task; stimuli: Traumatic and neutral images; instructions: Reappraise or watch stimuli, and rate how negative the image made them feel.\n  Participants: n = 27; patients; age mean 40.9, sd 11.8; 13 female, 14 male; DSM-IV; Clinician Administered PTSD Scale (CAPS); Baseline CAPS 73.3 ± 18.1; posttreatment CAPS 26.3 ± 19.4. Nineteen participants (70.4%) reduced symptoms by more than 50%. Time since trauma 18.5 ± 15.0 months.\n  Medical condition: primary: major depressive disorder; Depressive Disorder; social phobia; Social Phobia; panic disorder; Panic Disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation non randomized; assignment structure parallel\n  Model: Voxel-wise correlations with CAPS-change scores; terms: CAPS-change score; Time of scan; task condition\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tab2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -38.0,
+      24.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.51
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36894538-HVAA898ta7Ks",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "Emotional Faces (Conscious) task — Left Hippocampus seed",
+   "description": "Analysis 36894538-HVAA898ta7Ks: Emotional Faces (Conscious) task — Left Hippocampus seed\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table tab2)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      20.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      -4.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      48.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.79
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "36894538-KowHfuBA4Aod",
+   "table_id": "tab2",
+   "table_label": "tab2",
+   "table_caption": "",
+   "name": "Emotional Faces (Conscious) task — Right Insula (Anterior) seed",
+   "description": "Analysis 36894538-KowHfuBA4Aod: Emotional Faces (Conscious) task — Right Insula (Anterior) seed\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table tab2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -60.0,
+      14.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.31
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "8efba7b4a0e0b62e",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/36894538.analyses.json",
+  "sha256": "c12e3fcad8c70e39"
+ }
+}

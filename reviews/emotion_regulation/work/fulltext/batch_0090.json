@@ -1,0 +1,191 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0090",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0090.out.jsonl",
+ "items": [
+  {
+   "pmid": "27095057",
+   "title": "How do you make me feel better? Social cognitive emotion regulation and the default mode network.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/27095057/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/27095057/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "27095057-XS6VJwGZHGjX",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Social-Look > Social-Reg",
+     "description": "Analysis 27095057-XS6VJwGZHGjX: Social-Look > Social-Reg\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "27095057-kjK9PsUimURp",
+     "table_id": "s1-table-005",
+     "table_label": "s1-table-005",
+     "table_caption": "",
+     "name": "Self-Reg > Self-Look",
+     "description": "Analysis 27095057-kjK9PsUimURp: Self-Reg > Self-Look\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-005)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "27095057-FVfPrPQp7DJA",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Social-Reg>Social-Look",
+     "description": "Analysis 27095057-FVfPrPQp7DJA: Social-Reg>Social-Look\n  Contrast: Social-Reg; Self-Reg > Social-Look; Self-Look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 70; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) aversive pictures; Video clips of a female psychotherapist; Fixation cross; 7-point emotional rating scale; Aversive pictures; instructions: Listen carefully to the psychotherapist's instructions and follow them during picture presentation; entrust her with regulation, do not judge the instructio...\n  Participants: n = 19; healthy participants; age mean 24.95, sd 2.3, min 22.0, max 32.0; 22 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: flexible factorial model; General Linear Model; terms: instruction; task; subject; picture presentation phase; other stimuli; 6 movement parameters\n  Coordinate space: MNI\n  Reported peaks: 16 (Table t0005)",
+     "n_points": 16
+    },
+    {
+     "analysis_id": "27095057-scTWaRpdeqiw",
+     "table_id": "t0010",
+     "table_label": "t0010",
+     "table_caption": "",
+     "name": "(Reg>Look)Social∩(Reg>Look)Self",
+     "description": "Analysis 27095057-scTWaRpdeqiw: (Reg>Look)Social∩(Reg>Look)Self\n  Contrast: Reg; Social-Reg; Self-Reg > Look; Social-Look; Self-Look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: FWE; p for each contrast < 0.01; cluster extent 266; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) aversive pictures; Video clips of a female psychotherapist; Fixation cross; 7-point emotional rating scale; Aversive pictures; Written cues: Distance and Attend; instructions: Listen carefully to the psychotherapist's instructions and follow them during picture presentation; entrust her with regu...\n  Participants: n = 19; healthy participants; age mean 24.95, sd 2.3, min 22.0, max 32.0; 22 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: flexible factorial model; General Linear Model; terms: instruction; task; subject; picture presentation phase; other stimuli; 6 movement parameters\n  Coordinate space: MNI\n  Reported peaks: 8 (Table t0010)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "27095057-TdFzx2LhUZ49",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "Distinct areas recruited by Social-Reg: (Reg>Look)Social>(Reg>Look)Self∩(Reg>Look)social",
+     "description": "Analysis 27095057-TdFzx2LhUZ49: Distinct areas recruited by Social-Reg: (Reg>Look)Social>(Reg>Look)Self∩(Reg>Look)social\n  Contrast: Reg; Social-Reg; Self-Reg; Social; Social-Look > Look; Social-Look; Self-Look; Self; Self-Reg [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Fisher method of combining p values; p < 0.001; cluster extent 15; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) aversive pictures; Video clips of a female psychotherapist; Fixation cross; 7-point emotional rating scale; Aversive pictures; Written cues: Distance and Attend; instructions: Listen carefully to the psychotherapist's instructions and follow them during picture presentation; entrust her with regu...\n  Participants: n = 19; healthy participants; age mean 24.95, sd 2.3, min 22.0, max 32.0; 22 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: flexible factorial model; General Linear Model; terms: instruction; task; subject; picture presentation phase; other stimuli; 6 movement parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table t0015)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "27095057-ixvCCR7SZsYS",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "Distinct areas recruited by Self-Reg: (Reg>Look)Self>(Reg>Look)social∩(Reg>Look)Self",
+     "description": "Analysis 27095057-ixvCCR7SZsYS: Distinct areas recruited by Self-Reg: (Reg>Look)Self>(Reg>Look)social∩(Reg>Look)Self\n  Contrast: Reg; Social-Reg; Self-Reg; Self; Self-Look > Look; Social-Look; Self-Look; Social; Social-Reg [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: Fisher method of combining p values; p < 0.001; cluster extent 15; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) aversive pictures; Video clips of a female psychotherapist; Fixation cross; 7-point emotional rating scale; Aversive pictures; Written cues: Distance and Attend; instructions: Listen carefully to the psychotherapist's instructions and follow them during picture presentation; entrust her with regu...\n  Participants: n = 19; healthy participants; age mean 24.95, sd 2.3, min 22.0, max 32.0; 22 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: flexible factorial model; General Linear Model; terms: instruction; task; subject; picture presentation phase; other stimuli; 6 movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t0015)",
+     "n_points": 2
+    }
+   ]
+  },
+  {
+   "pmid": "27217113",
+   "title": "Emotion regulation changes the duration of the BOLD response to emotional stimuli.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/27217113/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/27217113/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "27217113-omPmghbnHQ9X",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Negative > Neutral: Height",
+     "description": "Analysis 27217113-omPmghbnHQ9X: Negative > Neutral: Height\n  Contrast: Negative; Look Negative > Neutral; Look Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Monte Carlo simulation; AlphaSim; p < 0.001; cluster extent 42; cluster-level\n  Regions: emotional brain mask (defined by prior literature)\n  Task: Emotional Face Matching Task; design: event related; stimuli: International Affective Picture System (IAPS) negative and neutral images; Fixation cross; Four-point emotion rating scales; instructions: Look at and react naturally to the images without reappraising; rate negative feeling, positive feeling and arousal.\n  Participants: n = 47; age mean 27.98, sd 4.22, min 19.0, max 35.0; 47 female, 0 male\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: robust regression; random effects analyses; inverse logit (IL) modeling; terms: baseline condition\n  Coordinate space: Talairach\n  Reported peaks: 12 (Table 1)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "27217113-AunqmEmyzqSE",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Neutral > Negative: Height",
+     "description": "Analysis 27217113-AunqmEmyzqSE: Neutral > Negative: Height\n  Contrast: Neutral; Look Neutral > Negative; Look Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Monte Carlo simulation; AlphaSim; p < 0.001; cluster extent 42; cluster-level\n  Regions: emotional brain mask (defined by prior literature)\n  Task: Emotional Face Matching Task; design: event related; stimuli: International Affective Picture System (IAPS) negative and neutral images; Fixation cross; Four-point emotion rating scales; instructions: Look at and react naturally to the images without reappraising; rate negative feeling, positive feeling and arousal.\n  Participants: n = 47; age mean 27.98, sd 4.22, min 19.0, max 35.0; 47 female, 0 male\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: robust regression; random effects analyses; inverse logit (IL) modeling; terms: baseline condition\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table 1)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "27217113-CSo6YfJrbUKa",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Negative > Neutral: Width",
+     "description": "Analysis 27217113-CSo6YfJrbUKa: Negative > Neutral: Width\n  Contrast: Negative; Look Negative > Neutral; Look Neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Monte Carlo simulation; AlphaSim; p < 0.001; cluster extent 42; cluster-level\n  Regions: emotional brain mask (defined by prior literature)\n  Task: Emotional Face Matching Task; design: event related; stimuli: International Affective Picture System (IAPS) negative and neutral images; Fixation cross; Four-point emotion rating scales; instructions: Look at and react naturally to the images without reappraising; rate negative feeling, positive feeling and arousal.\n  Participants: n = 47; age mean 27.98, sd 4.22, min 19.0, max 35.0; 47 female, 0 male\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: robust regression; random effects analyses; inverse logit (IL) modeling; terms: baseline condition\n  Coordinate space: Talairach\n  Reported peaks: 12 (Table 1)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "27217113-Syonk6FFoWgB",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "Neutral > Negative: Width",
+     "description": "Analysis 27217113-Syonk6FFoWgB: Neutral > Negative: Width\n  Contrast: Neutral; Look Neutral > Negative; Look Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Monte Carlo simulation; AlphaSim; p < 0.001; cluster extent 42; cluster-level\n  Regions: emotional brain mask (defined by prior literature)\n  Task: Emotional Face Matching Task; design: event related; stimuli: International Affective Picture System (IAPS) negative and neutral images; Fixation cross; Four-point emotion rating scales; instructions: Look at and react naturally to the images without reappraising; rate negative feeling, positive feeling and arousal.\n  Participants: n = 47; age mean 27.98, sd 4.22, min 19.0, max 35.0; 47 female, 0 male\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: robust regression; random effects analyses; inverse logit (IL) modeling; terms: baseline condition\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table 1)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "27217113-3YyKJwf3sAGQ",
+     "table_id": "1",
+     "table_label": "1",
+     "table_caption": "",
+     "name": "A priori ROIs",
+     "description": "Analysis 27217113-3YyKJwf3sAGQ: A priori ROIs\n  Contrast: Negative; Look Negative > Neutral; Look Neutral [contrast, within-group]\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: Monte Carlo simulation; AlphaSim; p < 0.001; cluster extent 42; cluster-level\n  Regions: L. Amygdala; R. Amygdala (defined by atlas)\n  Task: Emotional Face Matching Task; design: event related; stimuli: International Affective Picture System (IAPS) negative and neutral images; Fixation cross; Four-point emotion rating scales; instructions: Look at and react naturally to the images without reappraising; rate negative feeling, positive feeling and arousal.\n  Participants: n = 47; age mean 27.98, sd 4.22, min 19.0, max 35.0; 47 female, 0 male\n  Measure: bold derived metric (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: robust regression; random effects analyses; inverse logit (IL) modeling; terms: baseline condition\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table 1)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "27095057": "8c5586fc520bd008",
+  "27217113": "ea6c62ce674f8f15"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0090.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "27095057": "d45326a2f9eecdaa",
+  "27217113": "4f8ff84eec8f9ed7"
+ }
+}

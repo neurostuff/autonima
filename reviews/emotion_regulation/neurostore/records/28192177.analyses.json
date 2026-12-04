@@ -1,0 +1,173 @@
+{
+ "neurostore": {
+  "base_study_id": "5Bv8WpW5JsEH",
+  "version_id": "pjrhDJUVkveG",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:48:21.075834+00:00"
+ },
+ "analyses": [
+  {
+   "key": "8gsbbg2zyDSW",
+   "name": "NNEG-DES>NEG-DES",
+   "description": null,
+   "table_id": "t0005",
+   "points": [
+    {
+     "coordinates": [
+      -36.0,
+      21.0,
+      48.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.46,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      24.0,
+      51.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.57,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -43.0,
+      43.0,
+      -22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.61,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      29.0,
+      37.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.02,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -36.0,
+      -23.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.26,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      -26.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.54,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      66.0,
+      -50.0,
+      -9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.87,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -59.0,
+      -35.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.51,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -43.0,
+      -63.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.76,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      40.0,
+      -68.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.74,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      -83.0,
+      -37.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.24,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 28192177-8gsbbg2zyDSW: NNEG-DES>NEG-DES\n  Contrast: NNEG-DES; NNEG-DESC > NEG-DES; NEG-DESC [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo simulations with contrast-specific smoothness of residual errors; p < 0.001; cluster extent 60; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 50 unpleasant images from the International Affective Picture System (IAPS), with 10 additional practice images; Chinese negative and non-negative descriptions; Pixel-wise scrambled versions of each image and a black fixation cross; instructions: Passively view the negative image; rate emotional valence from 1 (not at all unpleasant) to 4 (v...\n  Participants: n = 25; healthy participants; age mean 35.2, sd 6.7; 12 female, 13 male; Structured Clinical Interview for the Non-Patient; Hamilton Anxiety Rating Scale: 2.32 \u00b1 2.12; Hamilton Depression Rating Scale: 3.52 \u00b1 1.83; Mini Mental State Examination: 29.6 \u00b1 0.82.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: paired t tests; generalized linear model (GLM); terms: condition; subject reading of the image descriptions; head movement\n  Coordinate space: MNI\n  Reported peaks: 11 (Table t0005)"
+  }
+ ]
+}

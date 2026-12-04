@@ -1,0 +1,1625 @@
+{
+ "pmid": "29163097",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  },
+  {
+   "table_id": "s2-table-001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 9,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 9
+  },
+  {
+   "table_id": "t3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 19,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 19
+  },
+  {
+   "table_id": "t4",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 17,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 17
+  },
+  {
+   "table_id": "t5",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 31,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 31
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "29163097-9WttysHZwUR5",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "group x motivation interaction",
+   "description": "Analysis 29163097-9WttysHZwUR5: group x motivation interaction\n  Contrast: Control (healthy participants) > MDD (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim; p < 0.05; cluster extent 54; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Picture System (IAPS) pictures; Different affect-arousing images for practice; instructions: Attend naturally; detach by interpreting the scene as fake or unreal; immerse by imagining oneself or a loved one in the scene. Rate emotional intensity on a four-point scale.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV-TR; SCID I; BDI 26.17 ± 12.65; SDS 64.08 ± 12.60; HAMD-24 25.17 ± 5.18. Previous episodes: one in 9/12, two in 2/12, three in 1/12.; BDI 4.27 ± 4.23; SDS 36.54 ± 5.74.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxel-wise analysis of covariance (ANCOVA); multiple linear regression model; terms: group; BIS/BAS subscale scores; ER; emotion; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      -32.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.82
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-GU28xvuQJHv4",
+   "table_id": "s2-table-001",
+   "table_label": "s2-table-001",
+   "table_caption": "",
+   "name": "Postive/detach — BASR — Control>MDD",
+   "description": "Analysis 29163097-GU28xvuQJHv4: Postive/detach — BASR — Control>MDD\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s2-table-001)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      16.0,
+      -6.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      -4.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.68
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-YvogspAajmL5",
+   "table_id": "s2-table-001",
+   "table_label": "s2-table-001",
+   "table_caption": "",
+   "name": "Negative/detach — A.BASR — Control>MDD",
+   "description": "Analysis 29163097-YvogspAajmL5: Negative/detach — A.BASR — Control>MDD\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -2.0,
+      -14.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.29
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-CJkxR3ZeMBkS",
+   "table_id": "s2-table-001",
+   "table_label": "s2-table-001",
+   "table_caption": "",
+   "name": "Negative/detach — B.BASF — Control>MDD",
+   "description": "Analysis 29163097-CJkxR3ZeMBkS: Negative/detach — B.BASF — Control>MDD\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      32.0,
+      -14.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 1.98
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-kbWATJum547F",
+   "table_id": "s2-table-001",
+   "table_label": "s2-table-001",
+   "table_caption": "",
+   "name": "Positive/immerse — A.BASF — MDD>Control",
+   "description": "Analysis 29163097-kbWATJum547F: Positive/immerse — A.BASF — MDD>Control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      16.0,
+      -16.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 1.99
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-wae2f78GuFEE",
+   "table_id": "s2-table-001",
+   "table_label": "s2-table-001",
+   "table_caption": "",
+   "name": "Positive/immerse — B.BIS — MDD>Control",
+   "description": "Analysis 29163097-wae2f78GuFEE: Positive/immerse — B.BIS — MDD>Control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      20.0,
+      -2.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 1.91
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-R3PecijyWUnZ",
+   "table_id": "s2-table-001",
+   "table_label": "s2-table-001",
+   "table_caption": "",
+   "name": "Negative/immerse — A.BASF — MDD>Control",
+   "description": "Analysis 29163097-R3PecijyWUnZ: Negative/immerse — A.BASF — MDD>Control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      16.0,
+      -16.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 1.99
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-zgqriZ6bSXAS",
+   "table_id": "s2-table-001",
+   "table_label": "s2-table-001",
+   "table_caption": "",
+   "name": "Negative/immerse — B.BIS — MDD>Control",
+   "description": "Analysis 29163097-zgqriZ6bSXAS: Negative/immerse — B.BIS — MDD>Control\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s2-table-001)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      20.0,
+      -2.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 1.91
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      -20.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.66
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-A2M2eWig8DAm",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "A. POSITIVE(DETACH-ATTEND) — MDD<control",
+   "description": "Analysis 29163097-A2M2eWig8DAm: A. POSITIVE(DETACH-ATTEND) — MDD<control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      22.0,
+      -64.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.33
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-GPDnmdkiU6Nm",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "A. POSITIVE(DETACH-ATTEND) — MDD > control",
+   "description": "Analysis 29163097-GPDnmdkiU6Nm: A. POSITIVE(DETACH-ATTEND) — MDD > control\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      -60.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      -36.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.42
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-b58U6kaP7JS2",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "B. NEGATIVE(DETACH-ATTEND) — MDD<control",
+   "description": "Analysis 29163097-b58U6kaP7JS2: B. NEGATIVE(DETACH-ATTEND) — MDD<control\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t3)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -22.0,
+      -62.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -26.0,
+      -50.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -66.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      -52.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.51
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-98cv2B6naRgR",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "B. NEGATIVE(DETACH-ATTEND) — MDD > control",
+   "description": "Analysis 29163097-98cv2B6naRgR: B. NEGATIVE(DETACH-ATTEND) — MDD > control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -52.0,
+      -46.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.13
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-EEsmC7aBDU9E",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "C. POSITIVE(IMMERSE-ATTEND) — MDD<control",
+   "description": "Analysis 29163097-EEsmC7aBDU9E: C. POSITIVE(IMMERSE-ATTEND) — MDD<control\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      32.0,
+      -40.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      -82.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 1.7
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-cRtnxZDoMJTa",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "C. POSITIVE(IMMERSE-ATTEND) — MDD > control",
+   "description": "Analysis 29163097-cRtnxZDoMJTa: C. POSITIVE(IMMERSE-ATTEND) — MDD > control\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t3)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -54.0,
+      -28.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -6.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      -28.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.07
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      2.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.31
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-4QHbAkpCLEJE",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "D. NEGATIVE(IMMERSE-ATTEND) — MDD<control",
+   "description": "Analysis 29163097-4QHbAkpCLEJE: D. NEGATIVE(IMMERSE-ATTEND) — MDD<control\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t3)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -26.0,
+      -44.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -44.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 1.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      -62.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.0
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-Bc8qiuGyfafg",
+   "table_id": "t3",
+   "table_label": "t3",
+   "table_caption": "",
+   "name": "D. NEGATIVE(IMMERSE-ATTEND) — MDD > control",
+   "description": "Analysis 29163097-Bc8qiuGyfafg: D. NEGATIVE(IMMERSE-ATTEND) — MDD > control\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      50.0,
+      -38.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.38
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      -26.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 1.98
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-EwtL5tewftih",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "A. BASD — Control > MDD",
+   "description": "Analysis 29163097-EwtL5tewftih: A. BASD — Control > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table t4)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      -28.0,
+      34.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -34.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -44.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      -20.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      -34.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      -66.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -54.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 1.82
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-XWgGWKGwfnq9",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "B. BASR — Control > MDD",
+   "description": "Analysis 29163097-XWgGWKGwfnq9: B. BASR — Control > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t4)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      46.0,
+      22.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      -46.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      -70.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      40.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-YMk8jV6CDvyC",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "C. BASF — Control > MDD",
+   "description": "Analysis 29163097-YMk8jV6CDvyC: C. BASF — Control > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t4)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      -36.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -46.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 1.82
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-DupWabSsmmRw",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "C. BASF — MDD > Control",
+   "description": "Analysis 29163097-DupWabSsmmRw: C. BASF — MDD > Control\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t4)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -28.0,
+      -8.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.12
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -2.0,
+      -20.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -8.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 1.82
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-CfDDS27zenwA",
+   "table_id": "t4",
+   "table_label": "t4",
+   "table_caption": "",
+   "name": "D. BIS — Control > MDD",
+   "description": "Analysis 29163097-CfDDS27zenwA: D. BIS — Control > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t4)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      28.0,
+      8.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.32
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-3ub53KrJGreD",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "A. POSITIVE (DETACH-ATTEND) — Control — [BIS]",
+   "description": "Analysis 29163097-3ub53KrJGreD: A. POSITIVE (DETACH-ATTEND) — Control — [BIS]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      46.0,
+      22.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      54.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.11
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-vTB6gACi7ZXx",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "A. POSITIVE (DETACH-ATTEND) — Control — [BASR]",
+   "description": "Analysis 29163097-vTB6gACi7ZXx: A. POSITIVE (DETACH-ATTEND) — Control — [BASR]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      26.0,
+      32.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      -12.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.44
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-HfWsKEZCsHf2",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "A. POSITIVE (DETACH-ATTEND) — Control — [BASD]",
+   "description": "Analysis 29163097-HfWsKEZCsHf2: A. POSITIVE (DETACH-ATTEND) — Control — [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      -30.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.04
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-tfFSc7BjF6np",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "A. POSITIVE (DETACH-ATTEND) — MDD — [BIS]",
+   "description": "Analysis 29163097-tfFSc7BjF6np: A. POSITIVE (DETACH-ATTEND) — MDD — [BIS]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      14.0,
+      -58.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      22.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.02
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-5iPF45ZU97Zv",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "B. NEGATIVE (DETACH-ATTEND) — Control — [BASD]",
+   "description": "Analysis 29163097-5iPF45ZU97Zv: B. NEGATIVE (DETACH-ATTEND) — Control — [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t5)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      6.0,
+      56.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      36.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      -24.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.66
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-pEbtaSYygwGt",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "B. NEGATIVE (DETACH-ATTEND) — Control — [BASR]",
+   "description": "Analysis 29163097-pEbtaSYygwGt: B. NEGATIVE (DETACH-ATTEND) — Control — [BASR]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -26.0,
+      -46.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      14.0,
+      54.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.36
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-sX7rNLAszfEX",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "B. NEGATIVE (DETACH-ATTEND) — MDD — [BASD]",
+   "description": "Analysis 29163097-sX7rNLAszfEX: B. NEGATIVE (DETACH-ATTEND) — MDD — [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -40.0,
+      20.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      28.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.32
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-Gv4LKn4e3xrW",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "B. NEGATIVE (DETACH-ATTEND) — MDD — [BASR]",
+   "description": "Analysis 29163097-Gv4LKn4e3xrW: B. NEGATIVE (DETACH-ATTEND) — MDD — [BASR]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      -18.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -62.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.2
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-rH3PvKRE7Gde",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "C. POSITIVE (IMMERSE-ATTEND) — Control — [BASD]",
+   "description": "Analysis 29163097-rH3PvKRE7Gde: C. POSITIVE (IMMERSE-ATTEND) — Control — [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      4.0,
+      -24.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.66
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-Uy9v7XJ9pcRE",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "C. POSITIVE (IMMERSE-ATTEND) — Control — [BASR]",
+   "description": "Analysis 29163097-Uy9v7XJ9pcRE: C. POSITIVE (IMMERSE-ATTEND) — Control — [BASR]\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t5)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      6.0,
+      -24.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      34.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.42
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      4.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -26.0,
+      -4.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.25
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-gB85atBXHDaC",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "C. POSITIVE (IMMERSE-ATTEND) — Control — [BASF]",
+   "description": "Analysis 29163097-gB85atBXHDaC: C. POSITIVE (IMMERSE-ATTEND) — Control — [BASF]\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t5)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      40.0,
+      40.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      52.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      40.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.41
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-cTT3Sj7egZaX",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "C. POSITIVE (IMMERSE-ATTEND) — MDD — [BASD]",
+   "description": "Analysis 29163097-cTT3Sj7egZaX: C. POSITIVE (IMMERSE-ATTEND) — MDD — [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      2.0,
+      -2.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.03
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-nQAWffG2kMc2",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "C. POSITIVE (IMMERSE-ATTEND) — MDD — [BASF]",
+   "description": "Analysis 29163097-nQAWffG2kMc2: C. POSITIVE (IMMERSE-ATTEND) — MDD — [BASF]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      32.0,
+      -12.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.02
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-Gj9VxKTRDYQc",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "C. POSITIVE (IMMERSE-ATTEND) — MDD — [BIS]",
+   "description": "Analysis 29163097-Gj9VxKTRDYQc: C. POSITIVE (IMMERSE-ATTEND) — MDD — [BIS]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -20.0,
+      44.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.36
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-EFnE8ms3BEa9",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "D. NEGATIVE (IMMERSE-ATTEND) — Control — [BIS]",
+   "description": "Analysis 29163097-EFnE8ms3BEa9: D. NEGATIVE (IMMERSE-ATTEND) — Control — [BIS]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -4.0,
+      -8.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 2.76
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "29163097-yAor5syiyy5X",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "D. NEGATIVE (IMMERSE-ATTEND) — MDD — [BASD]",
+   "description": "Analysis 29163097-yAor5syiyy5X: D. NEGATIVE (IMMERSE-ATTEND) — MDD — [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t5)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -42.0,
+      18.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.39
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -26.0,
+      -4.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      44.0,
+      -24.0,
+      44.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.14
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "e8eeb5f6f3247dde",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/29163097.analyses.json",
+  "sha256": "28c277c534d9b1b7"
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0061",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0061.out.jsonl",
+ "items": [
+  {
+   "pmid": "24517388",
+   "title": "Emotion regulation in social anxiety disorder: behavioral and neural responses to three socio-emotional tasks.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24517388/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24517388/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24517388-JfCTmiPQh9Cy",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "HC > SAD: Reappraise > React",
+     "description": "Analysis 24517388-JfCTmiPQh9Cy: HC > SAD: Reappraise > React\n  Contrast: HC; Reappraise (healthy participants) > SAD; React (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 6; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Color photographs of faces displaying Ekman facial action coded anger and contempt, appearing to move closer to the participant; Angry and contemptuous faces; instructions: React normally or actively reinterpret the emotion-inducing stimulus to down regulate negative emotion; rate negative emotion after each trial.\n  Participants: n = 54; patients and healthy participants; age mean 31.1; 32.6, sd 7.6; 9.5; 25 female, 0 male; DSM-IV-TR; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV-TR Lifetime version (ADIS-IV-L); LSAS-SR 99.3 ± 11.8; selected subgroup range 85–102. Thirteen reported non-CBT psychotherapy ending more than one year earlier; seven reported past pharmacotherapy.; LSAS-SR 15.3 ± 9.1.\n  Medical condition: comorbid: generalized anxiety disorder; dysthymic disorder; Mood Disorder; specific phobia; Phobia; major depressive disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Whole-brain 2 Group between-group t-test; Multiple-regression; terms: Group; Faces condition; Mean, linear, and quadratic trends; Motion-related variance\n  Coordinate space: Talairach and Tournoux\n  Reported peaks: 3 (Table t2)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24517388-6gMMHgkpZuyz",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "SAD only: Reappraise > React",
+     "description": "Analysis 24517388-6gMMHgkpZuyz: SAD only: Reappraise > React\n  Contrast: Reappraise > React [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 6; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Color photographs of faces displaying Ekman facial action coded anger and contempt, appearing to move closer to the participant; Angry and contemptuous faces; instructions: React normally or actively reinterpret the emotion-inducing stimulus to down regulate negative emotion; rate negative emotion after each trial.\n  Participants: n = 27; patients; age mean 31.1, sd 7.6; 12 female, 0 male; DSM-IV-TR; Anxiety Disorders Interview Schedule for DSM-IV-TR Lifetime version (ADIS-IV-L); LSAS-SR 99.3 ± 11.8; selected subgroup range 85–102. Thirteen reported non-CBT psychotherapy ending more than one year earlier; seven reported past pharmacotherapy.\n  Medical condition: comorbid: generalized anxiety disorder; dysthymic disorder; Mood Disorder; specific phobia; Phobia; major depressive disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; Multiple-regression; terms: Faces condition; Mean, linear, and quadratic trends; Motion-related variance\n  Coordinate space: Talairach and Tournoux\n  Reported peaks: 14 (Table t2)",
+     "n_points": 14
+    },
+    {
+     "analysis_id": "24517388-7Dw6ibpQSaHU",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "HC only: Reappraise > React",
+     "description": "Analysis 24517388-7Dw6ibpQSaHU: HC only: Reappraise > React\n  Contrast: Reappraise > React [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 6; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Color photographs of faces displaying Ekman facial action coded anger and contempt, appearing to move closer to the participant; Angry and contemptuous faces; instructions: React normally or actively reinterpret the emotion-inducing stimulus to down regulate negative emotion; rate negative emotion after each trial.\n  Participants: n = 27; healthy participants; age mean 32.6, sd 9.5; 13 female, 0 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV-TR Lifetime version (ADIS-IV-L); LSAS-SR 15.3 ± 9.1.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; Multiple-regression; terms: Faces condition; Mean, linear, and quadratic trends; Motion-related variance\n  Coordinate space: Talairach and Tournoux\n  Reported peaks: 11 (Table t2)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "24517388-2P8Bg6G7Pjbs",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "HC > SAD: Reappraise > React",
+     "description": "Analysis 24517388-2P8Bg6G7Pjbs: HC > SAD: Reappraise > React\n  Contrast: HC; Reappraise (healthy participants) > SAD; React (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 6; cluster-level\n  Task: social cognition and games; design: event related; stimuli: Videotaped actors delivering social criticism and social praise with harsh or happy evaluation-congruent facial expressions; five male and five female actors; Social criticism; Social praise; instructions: Just Watch or Reframe during the video; rate current negative emotion after each clip.\n  Participants: n = 54; patients and healthy participants; age mean 31.1; 32.6, sd 7.6; 9.5; 25 female, 0 male; DSM-IV-TR; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV-TR Lifetime version (ADIS-IV-L); LSAS-SR 99.3 ± 11.8; selected subgroup range 85–102. Thirteen reported non-CBT psychotherapy ending more than one year earlier; seven reported past pharmacotherapy.; LSAS-SR 15.3 ± 9.1.\n  Medical condition: comorbid: generalized anxiety disorder; dysthymic disorder; Mood Disorder; specific phobia; Phobia; major depressive disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Whole-brain 2 Group between-group t-test; Multiple-regression; terms: Group; Criticism condition; Mean, linear, and quadratic trends; Motion-related variance\n  Coordinate space: Talairach and Tournoux\n  Reported peaks: 7 (Table t3)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "24517388-B5r6qFL2ZPcc",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "SAD only: Reappraise > React",
+     "description": "Analysis 24517388-B5r6qFL2ZPcc: SAD only: Reappraise > React\n  Contrast: Reappraise > React [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 6; cluster-level\n  Task: social cognition and games; design: event related; stimuli: Videotaped actors delivering social criticism and social praise with harsh or happy evaluation-congruent facial expressions; five male and five female actors; Social criticism; Social praise; instructions: Just Watch or Reframe during the video; rate current negative emotion after each clip.\n  Participants: n = 27; patients; age mean 31.1, sd 7.6; 12 female, 0 male; DSM-IV-TR; Anxiety Disorders Interview Schedule for DSM-IV-TR Lifetime version (ADIS-IV-L); LSAS-SR 99.3 ± 11.8; selected subgroup range 85–102. Thirteen reported non-CBT psychotherapy ending more than one year earlier; seven reported past pharmacotherapy.\n  Medical condition: comorbid: generalized anxiety disorder; dysthymic disorder; Mood Disorder; specific phobia; Phobia; major depressive disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; Multiple-regression; terms: Criticism condition; Mean, linear, and quadratic trends; Motion-related variance\n  Coordinate space: Talairach and Tournoux\n  Reported peaks: 4 (Table t3)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24517388-cDiiuAxTTm5X",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "HC only: Reappraise > React",
+     "description": "Analysis 24517388-cDiiuAxTTm5X: HC only: Reappraise > React\n  Contrast: Reappraise > React [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 6; cluster-level\n  Task: social cognition and games; design: event related; stimuli: Videotaped actors delivering social criticism and social praise with harsh or happy evaluation-congruent facial expressions; five male and five female actors; Social criticism; Social praise; instructions: Just Watch or Reframe during the video; rate current negative emotion after each clip.\n  Participants: n = 27; healthy participants; age mean 32.6, sd 9.5; 13 female, 0 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV-TR Lifetime version (ADIS-IV-L); LSAS-SR 15.3 ± 9.1.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; Multiple-regression; terms: Criticism condition; Mean, linear, and quadratic trends; Motion-related variance\n  Coordinate space: Talairach and Tournoux\n  Reported peaks: 21 (Table t3)",
+     "n_points": 21
+    },
+    {
+     "analysis_id": "24517388-fcuRrbnErfvF",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "HC > SAD: Reappraise > React",
+     "description": "Analysis 24517388-fcuRrbnErfvF: HC > SAD: Reappraise > React\n  Contrast: HC; Reappraise (healthy participants) > SAD; React (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 6; cluster-level\n  Task: social cognition and games; design: event related; stimuli: Participant-generated autobiographical social anxiety situations and situation-specific negative self-beliefs; Experimenter-composed neutral situation; Autobiographical social anxiety situations; Negative self-beliefs; Neutral statements; instructions: React to or Reframe negative self-beliefs; rate negative emotion after each belief.\n  Participants: n = 54; patients and healthy participants; age mean 31.1; 32.6, sd 7.6; 9.5; 25 female, 0 male; DSM-IV-TR; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV-TR Lifetime version (ADIS-IV-L); LSAS-SR 99.3 ± 11.8; selected subgroup range 85–102. Thirteen reported non-CBT psychotherapy ending more than one year earlier; seven reported past pharmacotherapy.; LSAS-SR 15.3 ± 9.1.\n  Medical condition: comorbid: generalized anxiety disorder; dysthymic disorder; Mood Disorder; specific phobia; Phobia; major depressive disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Whole-brain 2 Group between-group t-test; Multiple-regression; terms: Group; Beliefs condition; Mean, linear, and quadratic trends; Motion-related variance\n  Coordinate space: Talairach and Tournoux\n  Reported peaks: 1 (Table t4)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24517388-zfTKF74Ss5tF",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "SAD only: Reappraise > React",
+     "description": "Analysis 24517388-zfTKF74Ss5tF: SAD only: Reappraise > React\n  Contrast: Reappraise > React [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 6; cluster-level\n  Task: social cognition and games; design: event related; stimuli: Participant-generated autobiographical social anxiety situations and situation-specific negative self-beliefs; Experimenter-composed neutral situation; Autobiographical social anxiety situations; Negative self-beliefs; Neutral statements; instructions: React to or Reframe negative self-beliefs; rate negative emotion after each belief.\n  Participants: n = 27; patients; age mean 31.1, sd 7.6; 12 female, 0 male; DSM-IV-TR; Anxiety Disorders Interview Schedule for DSM-IV-TR Lifetime version (ADIS-IV-L); LSAS-SR 99.3 ± 11.8; selected subgroup range 85–102. Thirteen reported non-CBT psychotherapy ending more than one year earlier; seven reported past pharmacotherapy.\n  Medical condition: comorbid: generalized anxiety disorder; dysthymic disorder; Mood Disorder; specific phobia; Phobia; major depressive disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; Multiple-regression; terms: Beliefs condition; Mean, linear, and quadratic trends; Motion-related variance\n  Coordinate space: Talairach and Tournoux\n  Reported peaks: 3 (Table t4)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "24517388-bt86UA6yHBcn",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "HC only: Reappraise > React",
+     "description": "Analysis 24517388-bt86UA6yHBcn: HC only: Reappraise > React\n  Contrast: Reappraise > React [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI AlphaSim Monte Carlo simulation; voxel-wise and cluster-volume joint-probability threshold; p < 0.005; cluster extent 6; cluster-level\n  Task: social cognition and games; design: event related; stimuli: Participant-generated autobiographical social anxiety situations and situation-specific negative self-beliefs; Experimenter-composed neutral situation; Autobiographical social anxiety situations; Negative self-beliefs; Neutral statements; instructions: React to or Reframe negative self-beliefs; rate negative emotion after each belief.\n  Participants: n = 27; healthy participants; age mean 32.6, sd 9.5; 13 female, 0 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV-TR Lifetime version (ADIS-IV-L); LSAS-SR 15.3 ± 9.1.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; Multiple-regression; terms: Beliefs condition; Mean, linear, and quadratic trends; Motion-related variance\n  Coordinate space: Talairach and Tournoux\n  Reported peaks: 1 (Table t4)",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "24603024",
+   "title": "Bad and worse: neural systems underlying reappraisal of high- and low-intensity negative emotions.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24603024/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24603024/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24603024-eg6tVesmxYqh",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "positive correlation with stimulus intensity during reappraisal",
+     "description": "Analysis 24603024-eg6tVesmxYqh: positive correlation with stimulus intensity during reappraisal\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 20; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Neutral images; Negative images classified as high- or low-intensity emotional responses; Instructional cues; Fixation cross; Negative affect rating screen; instructions: On reappraisal trials, re-interpret the possible antecedents, outcomes and/or reality of the events so that the emotional response is decreased. Do not look away or distrac...\n  Participants: n = 30; age mean 21.97; 13 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject\n  Model: follow-up parametric analysis; First-level GLM; terms: mean ratings of emotional intensity; trial type; trial portion\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "24517388": "3efecc14d7e024d1",
+  "24603024": "adc9878436586fc2"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0061.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "24517388": "c6446d150943b05b",
+  "24603024": "0b30ece644ad46e6"
+ }
+}

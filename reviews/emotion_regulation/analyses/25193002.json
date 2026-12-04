@@ -1,0 +1,462 @@
+{
+ "pmid": "25193002",
+ "tables": [
+  {
+   "table_id": "tbl2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 11,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 11
+  },
+  {
+   "table_id": "tbl4",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 12,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 12
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "25193002-A85CGNUhdBDz",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "React praise (vs. asterisk-counting)",
+   "description": "Analysis 25193002-A85CGNUhdBDz: React praise (vs. asterisk-counting)\n  Contrast: CBT; Post; react praise (patients) > WL; Pre; asterisk-counting (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dFWHMx and 3dClustSim joint probability threshold; p < 0.005; cluster extent 6; cluster-level\n  Task: Social Evaluative Feedback Task; design: event related; stimuli: 12 s video clips of 5 male and 5 female actors delivering social criticism or praise with harsh or happy evaluation-congruent facial expressions; Asterisks on screen; instructions: Just Watch: react naturally without attempting to modify the situation; Reframe: reappraise or reinterpret the situation to reduce any negative response t...\n  Participants: n = 59; patients; age mean 33.7; 33.3, sd 7.9; 10.1; 0 female, 40 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV: Lifetime Version; Age at symptom onset 14.0 ± 8.4 years; years since onset 20.1 ± 11.7. Comorbidities: generalized anxiety disorder 5, specific phobia 3, panic disorder 2, dysthymic disorder 1.; Age at symptom onset 12.9 ± 6.1 years; years since onset 20.3 ± 12.5. Comorb...\n  Medical condition: primary: generalized anxiety disorder; specific phobia; Phobia; panic disorder; Panic Disorder; dysthymic disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: whole-brain voxel-wise independent-sample t-tests on pre-to-post BOLD change scores; multiple-regression; terms: Group; Time; task condition; mean, linear, and quadratic trends; motion-related variance\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table tbl2)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      55.0,
+      12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -48.0,
+      53.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      52.0,
+      5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -75.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.8
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25193002-4z66L97PJ2Ky",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "React criticism (vs. asterisk-counting)",
+   "description": "Analysis 25193002-4z66L97PJ2Ky: React criticism (vs. asterisk-counting)\n  Contrast: CBT; Post; react criticism (patients) > WL; Pre; asterisk-counting (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dFWHMx and 3dClustSim joint probability threshold; p < 0.005; cluster extent 6; cluster-level\n  Task: Social Evaluative Feedback Task; design: event related; stimuli: 12 s video clips of 5 male and 5 female actors delivering social criticism or praise with harsh or happy evaluation-congruent facial expressions; Asterisks on screen; instructions: Just Watch: react naturally without attempting to modify the situation; Reframe: reappraise or reinterpret the situation to reduce any negative response t...\n  Participants: n = 59; patients; age mean 33.7; 33.3, sd 7.9; 10.1; 0 female, 40 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV: Lifetime Version; Age at symptom onset 14.0 ± 8.4 years; years since onset 20.1 ± 11.7. Comorbidities: generalized anxiety disorder 5, specific phobia 3, panic disorder 2, dysthymic disorder 1.; Age at symptom onset 12.9 ± 6.1 years; years since onset 20.3 ± 12.5. Comorb...\n  Medical condition: primary: generalized anxiety disorder; specific phobia; Phobia; panic disorder; Panic Disorder; dysthymic disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: whole-brain voxel-wise independent-sample t-tests on pre-to-post BOLD change scores; multiple-regression; terms: Group; Time; task condition; mean, linear, and quadratic trends; motion-related variance\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table tbl2)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      24.0,
+      56.0,
+      12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.66
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -48.0,
+      46.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      -58.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.81
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25193002-wzHnfMPyfaZk",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "React criticism (vs. asterisk-counting) (inverse)",
+   "description": "Analysis 25193002-wzHnfMPyfaZk: React criticism (vs. asterisk-counting) (inverse)\n  Contrast: WL; Post; react criticism (patients) > CBT; Pre; asterisk-counting (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dFWHMx and 3dClustSim joint probability threshold; p < 0.005; cluster extent 6; cluster-level\n  Task: Social Evaluative Feedback Task; design: event related; stimuli: 12 s video clips of 5 male and 5 female actors delivering social criticism or praise with harsh or happy evaluation-congruent facial expressions; Asterisks on screen; instructions: Just Watch: react naturally without attempting to modify the situation; Reframe: reappraise or reinterpret the situation to reduce any negative response t...\n  Participants: n = 59; patients; age mean 33.7; 33.3, sd 7.9; 10.1; 0 female, 40 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV: Lifetime Version; Age at symptom onset 14.0 ± 8.4 years; years since onset 20.1 ± 11.7. Comorbidities: generalized anxiety disorder 5, specific phobia 3, panic disorder 2, dysthymic disorder 1.; Age at symptom onset 12.9 ± 6.1 years; years since onset 20.3 ± 12.5. Comorb...\n  Medical condition: primary: generalized anxiety disorder; specific phobia; Phobia; panic disorder; Panic Disorder; dysthymic disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: whole-brain voxel-wise independent-sample t-tests on pre-to-post BOLD change scores; multiple-regression; terms: Group; Time; task condition; mean, linear, and quadratic trends; motion-related variance\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table tbl2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -45.0,
+      -48.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.42
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25193002-GfBLupmGzqgX",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Reappraise criticism (vs. asterisk-counting)",
+   "description": "Analysis 25193002-GfBLupmGzqgX: Reappraise criticism (vs. asterisk-counting)\n  Contrast: CBT; Post; reappraise criticism (patients) > WL; Pre; asterisk-counting (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dFWHMx and 3dClustSim joint probability threshold; p < 0.005; cluster extent 6; cluster-level\n  Task: Social Evaluative Feedback Task; design: event related; stimuli: 12 s video clips of 5 male and 5 female actors delivering social criticism or praise with harsh or happy evaluation-congruent facial expressions; Asterisks on screen; instructions: Just Watch: react naturally without attempting to modify the situation; Reframe: reappraise or reinterpret the situation to reduce any negative response t...\n  Participants: n = 59; patients; age mean 33.7; 33.3, sd 7.9; 10.1; 0 female, 40 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV: Lifetime Version; Age at symptom onset 14.0 ± 8.4 years; years since onset 20.1 ± 11.7. Comorbidities: generalized anxiety disorder 5, specific phobia 3, panic disorder 2, dysthymic disorder 1.; Age at symptom onset 12.9 ± 6.1 years; years since onset 20.3 ± 12.5. Comorb...\n  Medical condition: primary: generalized anxiety disorder; specific phobia; Phobia; panic disorder; Panic Disorder; dysthymic disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: whole-brain voxel-wise independent-sample t-tests on pre-to-post BOLD change scores; multiple-regression; terms: Group; Time; task condition; mean, linear, and quadratic trends; motion-related variance\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table tbl2)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      21.0,
+      56.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -72.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.12
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25193002-6qgMRXNGyQ4d",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Reappraise criticism (vs. asterisk-counting) (inverse)",
+   "description": "Analysis 25193002-6qgMRXNGyQ4d: Reappraise criticism (vs. asterisk-counting) (inverse)\n  Contrast: WL; Post; reappraise criticism (patients) > CBT; Pre; asterisk-counting (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dFWHMx and 3dClustSim joint probability threshold; p < 0.005; cluster extent 6; cluster-level\n  Task: Social Evaluative Feedback Task; design: event related; stimuli: 12 s video clips of 5 male and 5 female actors delivering social criticism or praise with harsh or happy evaluation-congruent facial expressions; Asterisks on screen; instructions: Just Watch: react naturally without attempting to modify the situation; Reframe: reappraise or reinterpret the situation to reduce any negative response t...\n  Participants: n = 59; patients; age mean 33.7; 33.3, sd 7.9; 10.1; 0 female, 40 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV: Lifetime Version; Age at symptom onset 14.0 ± 8.4 years; years since onset 20.1 ± 11.7. Comorbidities: generalized anxiety disorder 5, specific phobia 3, panic disorder 2, dysthymic disorder 1.; Age at symptom onset 12.9 ± 6.1 years; years since onset 20.3 ± 12.5. Comorb...\n  Medical condition: primary: generalized anxiety disorder; specific phobia; Phobia; panic disorder; Panic Disorder; dysthymic disorder (+1 more)\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: whole-brain voxel-wise independent-sample t-tests on pre-to-post BOLD change scores; multiple-regression; terms: Group; Time; task condition; mean, linear, and quadratic trends; motion-related variance\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table tbl2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -45.0,
+      -48.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.51
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25193002-FprLATZZnRpP",
+   "table_id": "tbl4",
+   "table_label": "tbl4",
+   "table_caption": "",
+   "name": "Reappraise > React",
+   "description": "Analysis 25193002-FprLATZZnRpP: Reappraise > React\n  Contrast: reappraise criticism > react criticism [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method context-dependent functional connectivity; inference target connectivity parameter; seed regions right anterior medial PFC\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dFWHMx and 3dClustSim; p < 0.001; cluster extent 5; cluster-level\n  Regions: right anterior medial PFC (defined by same study analysis)\n  Task: Social Evaluative Feedback Task; design: event related; stimuli: 12 s video clips of 5 male and 5 female actors delivering social criticism or praise with harsh or happy evaluation-congruent facial expressions; Asterisks on screen; instructions: Just Watch: react naturally without attempting to modify the situation; Reframe: reappraise or reinterpret the situation to reduce any negative response t...\n  Participants: n = 31; patients; age mean 33.7, sd 7.9; 0 female, 20 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV: Lifetime Version; Age at symptom onset 14.0 ± 8.4 years; years since onset 20.1 ± 11.7. Comorbidities: generalized anxiety disorder 5, specific phobia 3, panic disorder 2, dysthymic disorder 1.\n  Medical condition: primary: generalized anxiety disorder; specific phobia; Phobia; panic disorder; Panic Disorder; dysthymic disorder (+1 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: paired-samples t-test; terms: post-CBT task condition\n  Coordinate space: Talairach\n  Reported peaks: 11 (Table tbl4)",
+   "n_points": 11,
+   "points": [
+    {
+     "xyz": [
+      -45.0,
+      7.0,
+      46.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.08
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -7.0,
+      11.0,
+      60.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.68
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -7.0,
+      18.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -34.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      11.0,
+      -23.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -51.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -10.0,
+      -58.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -17.0,
+      14.0,
+      12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.87
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      11.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -7.0,
+      -48.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      -55.0,
+      -19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.21
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25193002-5Hd2TKevRGHz",
+   "table_id": "tbl4",
+   "table_label": "tbl4",
+   "table_caption": "",
+   "name": "Reappraise < React",
+   "description": "Analysis 25193002-5Hd2TKevRGHz: Reappraise < React\n  Contrast: react criticism > reappraise criticism [contrast, within-group]\n  Result: connectivity\n  Connectivity: connectivity method context-dependent functional connectivity; inference target connectivity parameter; seed regions right anterior medial PFC\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dFWHMx and 3dClustSim; p < 0.001; cluster extent 5; cluster-level\n  Regions: right anterior medial PFC (defined by same study analysis)\n  Task: Social Evaluative Feedback Task; design: event related; stimuli: 12 s video clips of 5 male and 5 female actors delivering social criticism or praise with harsh or happy evaluation-congruent facial expressions; Asterisks on screen; instructions: Just Watch: react naturally without attempting to modify the situation; Reframe: reappraise or reinterpret the situation to reduce any negative response t...\n  Participants: n = 31; patients; age mean 33.7, sd 7.9; 0 female, 20 male; DSM-IV; Anxiety Disorders Interview Schedule for DSM-IV: Lifetime Version; Age at symptom onset 14.0 ± 8.4 years; years since onset 20.1 ± 11.7. Comorbidities: generalized anxiety disorder 5, specific phobia 3, panic disorder 2, dysthymic disorder 1.\n  Medical condition: primary: generalized anxiety disorder; specific phobia; Phobia; panic disorder; Panic Disorder; dysthymic disorder (+1 more)\n  Measure: connectivity strength (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: paired-samples t-test; terms: post-CBT task condition\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table tbl4)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -55.0,
+      -65.0,
+      5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.32
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "cbc38df690c5d2fa",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/25193002.analyses.json",
+  "sha256": "a5b6f55f5f3e3711"
+ }
+}

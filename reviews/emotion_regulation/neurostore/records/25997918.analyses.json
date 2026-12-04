@@ -1,0 +1,111 @@
+{
+ "neurostore": {
+  "base_study_id": "fqpouCpwfsTs",
+  "version_id": "2tn5AerwnypK",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:09:53.118204+00:00"
+ },
+ "analyses": [
+  {
+   "key": "bjFWq2Ei96XL",
+   "name": "conjunction of negative and neutral Decrease > Look in BD group",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -50.0,
+      34.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.15,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -46.0,
+      -52.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.49,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25997918-bjFWq2Ei96XL: conjunction of negative and neutral Decrease > Look in BD group\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "LmJerKNL9yjF",
+   "name": "instruction x valence x group interaction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -50.0,
+      42.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.32,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25997918-LmJerKNL9yjF: instruction x valence x group interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "FHkwEcoCxgZT",
+   "name": "Negative Decrease > Negative Look, HC",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      20.0,
+      -4.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.71,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25997918-FHkwEcoCxgZT: Negative Decrease > Negative Look, HC\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "BRAiGjFabeVG",
+   "name": "Negative Look > Negative Decrease in HC",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      20.0,
+      -4.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 25997918-BRAiGjFabeVG: Negative Look > Negative Decrease in HC\n  Contrast: Look; Neutral Look; Negative Look > Decrease; Neutral Decrease; Negative Decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; no cluster extent threshold for the amygdala; p < 0.005; cluster extent 0; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 48 negative and 48 neutral images selected from the International Affective Pictorial System (IAPS); instructions: Look: let emotions flow spontaneously. Decrease: reinterpret the event as having a positive outcome. Rate negative affect after each image.\n  Participants: n = 17; healthy participants; Structured Clinical Interview for Psychiatric Disorders of Axis I and II of the Diagnostic and Statistical Manual of the American Psychiatric Association (SCID-I DSM-IV)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects second-level ANOVA; event-related general linear model; terms: time; instruction; valence; group; experimental category; six realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1"
+  }
+ ]
+}

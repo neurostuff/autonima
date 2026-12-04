@@ -1,0 +1,615 @@
+{
+ "pmid": "16087352",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "tbl1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 10,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 10
+  },
+  {
+   "table_id": "tbl2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 19,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 19
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "16087352-miiGa6DNWiZb",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "regression of Don't Think Relationship > Think Relationship on avoidance score",
+   "description": "Analysis 16087352-miiGa6DNWiZb: regression of Don't Think Relationship > Think Relationship on avoidance score\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -38.0,
+      12.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.36
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16087352-hV2Jooi6GVaD",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Don't Think Negative > Think Negative, regressed on avoidance",
+   "description": "Analysis 16087352-hV2Jooi6GVaD: Don't Think Negative > Think Negative, regressed on avoidance\n  Contrast: Don't Think Negative > Think Negative [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 5; voxel-level\n  Task: memory control; design: block; stimuli: Traffic lights; Written scenario instructions; Five relationship scenarios; instructions: Green light: think about the scenario and report shifts in thought. Red light: suppress the scenario and report intrusions. Green light with 2: free thinking and report intrusions. Yellow light: press the button.\n  Participants: n = 20; healthy participants; age mean 20.0, min 18.0, max 25.0; 20 female, 0 male; Healthy; no prior history of neurological or psychiatric disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: regression; general linear model; terms: attachment avoidance; task condition; basis set of cosine functions; session effects\n  Coordinate space: MNI305\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -38.0,
+      12.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.14
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16087352-8nDqmgm6txsv",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "(A) Thought suppression group contrast (Don't Think > Think)",
+   "description": "Analysis 16087352-8nDqmgm6txsv: (A) Thought suppression group contrast (Don't Think > Think)\n  Contrast: Don't Think > Think [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: memory control; design: block; stimuli: Traffic lights; Written scenario instructions; Five relationship scenarios; instructions: Green light: think about the scenario and report shifts in thought. Red light: suppress the scenario and report intrusions. Green light with 2: free thinking and report intrusions. Yellow light: press the button.\n  Participants: n = 20; healthy participants; age mean 20.0, min 18.0, max 25.0; 20 female, 0 male; Healthy; no prior history of neurological or psychiatric disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-tailed t tests; general linear model; terms: task condition; basis set of cosine functions; session effects\n  Coordinate space: MNI305\n  Reported peaks: 2 (Table tbl1)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -10.0,
+      18.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.92
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      58.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.32
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16087352-QmbrUpeCGBA9",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "(B) Attachment-related thought suppression (Don't Think Relationship > Think Relationship)",
+   "description": "Analysis 16087352-QmbrUpeCGBA9: (B) Attachment-related thought suppression (Don't Think Relationship > Think Relationship)\n  Contrast: Don't Think Relationship > Think Relationship [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: memory control; design: block; stimuli: Traffic lights; Written scenario instructions; Five relationship scenarios; instructions: Green light: think about the scenario and report shifts in thought. Red light: suppress the scenario and report intrusions. Green light with 2: free thinking and report intrusions. Yellow light: press the button.\n  Participants: n = 20; healthy participants; age mean 20.0, min 18.0, max 25.0; 20 female, 0 male; Healthy; no prior history of neurological or psychiatric disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-tailed t tests; general linear model; terms: task condition; basis set of cosine functions; session effects\n  Coordinate space: MNI305\n  Reported peaks: 2 (Table tbl1)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -10.0,
+      18.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      56.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.13
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16087352-zyawrdNM5V3d",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "(C) Negative thought suppression group contrast (Don't Think Negative > Think Negative)",
+   "description": "Analysis 16087352-zyawrdNM5V3d: (C) Negative thought suppression group contrast (Don't Think Negative > Think Negative)\n  Contrast: Don't Think Negative > Think Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: memory control; design: block; stimuli: Traffic lights; Written scenario instructions; Five relationship scenarios; instructions: Green light: think about the scenario and report shifts in thought. Red light: suppress the scenario and report intrusions. Green light with 2: free thinking and report intrusions. Yellow light: press the button.\n  Participants: n = 20; healthy participants; age mean 20.0, min 18.0, max 25.0; 20 female, 0 male; Healthy; no prior history of neurological or psychiatric disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-tailed t tests; general linear model; terms: task condition; basis set of cosine functions; session effects\n  Coordinate space: MNI305\n  Reported peaks: 2 (Table tbl1)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -14.0,
+      20.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      56.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.36
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16087352-TADkgD9PyQWQ",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "(D) Regions in which the difference in activation between Think Negative and Think Neutral was correlated with attachment anxiety",
+   "description": "Analysis 16087352-TADkgD9PyQWQ: (D) Regions in which the difference in activation between Think Negative and Think Neutral was correlated with attachment anxiety\n  Contrast: Think Negative > Think Neutral [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: memory control; design: block; stimuli: Traffic lights; Written scenario instructions; Five relationship scenarios; instructions: Green light: think about the scenario and report shifts in thought. Red light: suppress the scenario and report intrusions. Green light with 2: free thinking and report intrusions. Yellow light: press the button.\n  Participants: n = 20; healthy participants; age mean 20.0, min 18.0, max 25.0; 20 female, 0 male; Healthy; no prior history of neurological or psychiatric disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: regression analysis; general linear model; terms: attachment anxiety; task condition; basis set of cosine functions; session effects\n  Coordinate space: MNI305\n  Reported peaks: 3 (Table tbl1)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -38.0,
+      2.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -32.0,
+      -24.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.47
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      24.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16087352-FvcPpVCiwB8b",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "(E) Region in which the difference in activation between Don't Think and Think was correlated with attachment avoidance",
+   "description": "Analysis 16087352-FvcPpVCiwB8b: (E) Region in which the difference in activation between Don't Think and Think was correlated with attachment avoidance\n  Contrast: Don't Think > Think [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 5; voxel-level\n  Task: memory control; design: block; stimuli: Traffic lights; Written scenario instructions; Five relationship scenarios; instructions: Green light: think about the scenario and report shifts in thought. Red light: suppress the scenario and report intrusions. Green light with 2: free thinking and report intrusions. Yellow light: press the button.\n  Participants: n = 20; healthy participants; age mean 20.0, min 18.0, max 25.0; 20 female, 0 male; Healthy; no prior history of neurological or psychiatric disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: regression; general linear model; terms: attachment avoidance; task condition; basis set of cosine functions; session effects\n  Coordinate space: MNI305\n  Reported peaks: 1 (Table tbl1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      22.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.21
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16087352-y5Begt9NYcKo",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "(A) Regions in which the difference in activation between Think Negative and Think Neutral was correlated with general anxiety",
+   "description": "Analysis 16087352-y5Begt9NYcKo: (A) Regions in which the difference in activation between Think Negative and Think Neutral was correlated with general anxiety\n  Contrast: Think Negative > Think Neutral [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel-level\n  Task: memory control; design: block; stimuli: Traffic lights; Written scenario instructions; Five relationship scenarios; instructions: Green light: think about the scenario and report shifts in thought. Red light: suppress the scenario and report intrusions. Green light with 2: free thinking and report intrusions. Yellow light: press the button.\n  Participants: n = 20; healthy participants; age mean 20.0, min 18.0, max 25.0; 20 female, 0 male; Healthy; no prior history of neurological or psychiatric disorders.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: regression; general linear model; terms: general anxiety; task condition; basis set of cosine functions; session effects\n  Coordinate space: MNI305\n  Reported peaks: 4 (Table tbl2)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      32.0,
+      -52.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      20.0,
+      -42.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -20.0,
+      -72.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      46.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.99
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "16087352-m77YbQzr5FUw",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "(B) Regions in which the difference in activation between Think Negative and Think Neutral was correlated with neuroticism",
+   "description": "Analysis 16087352-m77YbQzr5FUw: (B) Regions in which the difference in activation between Think Negative and Think Neutral was correlated with neuroticism\n  No features were extracted for this analysis.\n  Reported peaks: 15 (Table tbl2)",
+   "n_points": 15,
+   "points": [
+    {
+     "xyz": [
+      32.0,
+      -52.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -42.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      -40.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.16
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      -28.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      46.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -40.0,
+      38.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      38.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -42.0,
+      40.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      34.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.48
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      50.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -26.0,
+      50.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      50.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      58.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      32.0,
+      28.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      26.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.76
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "9869585acd447dfd",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/16087352.analyses.json",
+  "sha256": "d1aafa5ba5d73ca4"
+ }
+}

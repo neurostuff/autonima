@@ -1,0 +1,344 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0068",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0068.out.jsonl",
+ "items": [
+  {
+   "pmid": "24993897",
+   "title": "Common and differential neural networks of emotion regulation by Detachment, Reinterpretation, Distraction, and Expressive Suppression: a comparative fMRI investigation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/24993897/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/24993897/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "24993897-p4q3TDfJp9Ge",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Valence effect (negative – neutral), all groups, FWE corr. (< .001), N = 74",
+     "description": "Analysis 24993897-p4q3TDfJp9Ge: Valence effect (negative – neutral), all groups, FWE corr. (< .001), N = 74\n  No features were extracted for this analysis.\n  Reported peaks: 19 (Table s1-table-001)",
+     "n_points": 19
+    },
+    {
+     "analysis_id": "24993897-VUmoqH3sik5b",
+     "table_id": "s2-table-001",
+     "table_label": "s2-table-001",
+     "table_caption": "",
+     "name": "‘Regulate Negative’ vs. ‘Permit Negative’",
+     "description": "Analysis 24993897-VUmoqH3sik5b: ‘Regulate Negative’ vs. ‘Permit Negative’\n  Contrast: Regulate Negative > Permit Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 16; healthy participants; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: T-test; general linear model; terms: experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 12 (Table s2-table-001)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "24993897-xqsbJYoSobWZ",
+     "table_id": "s2-table-001",
+     "table_label": "s2-table-001",
+     "table_caption": "",
+     "name": "‘Regulate Negative’ vs. ‘Permit Negative’ Distraction vs. all other strategies",
+     "description": "Analysis 24993897-xqsbJYoSobWZ: ‘Regulate Negative’ vs. ‘Permit Negative’ Distraction vs. all other strategies\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s2-table-001)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "24993897-8aucxX7BVBsh",
+     "table_id": "s2-table-001",
+     "table_label": "s2-table-001",
+     "table_caption": "",
+     "name": "‘Permit Negative’ vs. ‘Regulate Negative’",
+     "description": "Analysis 24993897-8aucxX7BVBsh: ‘Permit Negative’ vs. ‘Regulate Negative’\n  Contrast: Permit Negative > Regulate Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 16; healthy participants; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: T-test; general linear model; terms: experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 16 (Table s2-table-001)",
+     "n_points": 16
+    },
+    {
+     "analysis_id": "24993897-UVyY8sWHrzBf",
+     "table_id": "s3-table-001",
+     "table_label": "s3-table-001",
+     "table_caption": "",
+     "name": "‘Regulate Negative’ vs. ‘Permit Negative’",
+     "description": "Analysis 24993897-UVyY8sWHrzBf: ‘Regulate Negative’ vs. ‘Permit Negative’\n  Contrast: Regulate Negative > Permit Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 22; healthy participants; 22 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: T-test; general linear model; terms: experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table s3-table-001)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "24993897-vQXU7pafUDu9",
+     "table_id": "s3-table-001",
+     "table_label": "s3-table-001",
+     "table_caption": "",
+     "name": "‘Regulate Negative’ vs. ‘Permit Negative’ Expressive Suppression vs. all other strategies",
+     "description": "Analysis 24993897-vQXU7pafUDu9: ‘Regulate Negative’ vs. ‘Permit Negative’ Expressive Suppression vs. all other strategies\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s3-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24993897-dWJbhqFFCkFu",
+     "table_id": "s3-table-001",
+     "table_label": "s3-table-001",
+     "table_caption": "",
+     "name": "‘Permit Negative’ vs. ‘Regulate Negative’",
+     "description": "Analysis 24993897-dWJbhqFFCkFu: ‘Permit Negative’ vs. ‘Regulate Negative’\n  Contrast: Permit Negative > Regulate Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 22; healthy participants; 22 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: T-test; general linear model; terms: experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 11 (Table s3-table-001)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "24993897-HvTG8rQZbJaA",
+     "table_id": "s4-table-001",
+     "table_label": "s4-table-001",
+     "table_caption": "",
+     "name": "‘Regulate Negative’ vs. ‘Permit Negative’",
+     "description": "Analysis 24993897-HvTG8rQZbJaA: ‘Regulate Negative’ vs. ‘Permit Negative’\n  Contrast: Regulate Negative > Permit Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 19; healthy participants; 19 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: T-test; general linear model; terms: experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 17 (Table s4-table-001)",
+     "n_points": 17
+    },
+    {
+     "analysis_id": "24993897-fzoTKKYtvec2",
+     "table_id": "s4-table-001",
+     "table_label": "s4-table-001",
+     "table_caption": "",
+     "name": "‘Regulate Negative’ vs. ‘Permit Negative’ Reinterpretation vs. all other strategies",
+     "description": "Analysis 24993897-fzoTKKYtvec2: ‘Regulate Negative’ vs. ‘Permit Negative’ Reinterpretation vs. all other strategies\n  Contrast: Reinterpretation; Regulate Negative (healthy participants) > Detachment; Expressive Suppression; Distraction; Permit Negative (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 74; healthy participants; 74 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: group-level random-effects models using separate one-way ANOVAs; general linear model; terms: strategy; experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 25 (Table s4-table-001)",
+     "n_points": 25
+    },
+    {
+     "analysis_id": "24993897-W2LyLEu4MXc4",
+     "table_id": "s4-table-001",
+     "table_label": "s4-table-001",
+     "table_caption": "",
+     "name": "‘Permit Negative’ vs. ‘Regulate Negative’",
+     "description": "Analysis 24993897-W2LyLEu4MXc4: ‘Permit Negative’ vs. ‘Regulate Negative’\n  Contrast: Permit Negative > Regulate Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 19; healthy participants; 19 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: T-test; general linear model; terms: experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 11 (Table s4-table-001)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "24993897-92zGnEpWQhaA",
+     "table_id": "s5-table-001",
+     "table_label": "s5-table-001",
+     "table_caption": "",
+     "name": "‘Regulate Negative’ vs. ‘Permit Negative’",
+     "description": "Analysis 24993897-92zGnEpWQhaA: ‘Regulate Negative’ vs. ‘Permit Negative’\n  Contrast: Regulate Negative > Permit Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 17; healthy participants; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: T-test; general linear model; terms: experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 10 (Table s5-table-001)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "24993897-NcPTt9VdHDSB",
+     "table_id": "s5-table-001",
+     "table_label": "s5-table-001",
+     "table_caption": "",
+     "name": "‘Regulate Negative’ vs. ‘Permit Negative’ Detachment vs. all other strategies",
+     "description": "Analysis 24993897-NcPTt9VdHDSB: ‘Regulate Negative’ vs. ‘Permit Negative’ Detachment vs. all other strategies\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s5-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24993897-pfZf59JaMXa8",
+     "table_id": "s5-table-001",
+     "table_label": "s5-table-001",
+     "table_caption": "",
+     "name": "‘Permit Negative’ vs. ‘Regulate Negative’",
+     "description": "Analysis 24993897-pfZf59JaMXa8: ‘Permit Negative’ vs. ‘Regulate Negative’\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s5-table-001)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "24993897-dwEdARNAxms7",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Detachment vs. Reint",
+     "description": "Analysis 24993897-dwEdARNAxms7: Detachment vs. Reint\n  No features were extracted for this analysis.\n  Reported peaks: 24 (Table t0005)",
+     "n_points": 24
+    },
+    {
+     "analysis_id": "24993897-ZNyiBQfQQWim",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Reint vs. Expr Supp",
+     "description": "Analysis 24993897-ZNyiBQfQQWim: Reint vs. Expr Supp\n  No features were extracted for this analysis.\n  Reported peaks: 24 (Table t0005)",
+     "n_points": 24
+    },
+    {
+     "analysis_id": "24993897-VjcqiYwuBUem",
+     "table_id": "t0005",
+     "table_label": "t0005",
+     "table_caption": "",
+     "name": "Expr Supp vs. Distr",
+     "description": "Analysis 24993897-VjcqiYwuBUem: Expr Supp vs. Distr\n  No features were extracted for this analysis.\n  Reported peaks: 24 (Table t0005)",
+     "n_points": 24
+    },
+    {
+     "analysis_id": "24993897-t9yuspA2FQ3n",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "‘Regulate Negative’ vs. ‘Permit Negative’",
+     "description": "Analysis 24993897-t9yuspA2FQ3n: ‘Regulate Negative’ vs. ‘Permit Negative’\n  Contrast: Regulate Negative > Permit Negative [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 74; healthy participants; 74 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: T-test; general linear model; terms: experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 25 (Table t0015)",
+     "n_points": 25
+    },
+    {
+     "analysis_id": "24993897-dpf5SZRu5MbU",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "‘Regulate Negative’ vs. ‘Permit Negative’ Conjunction Detachment. Expressive Suppression and Distraction group",
+     "description": "Analysis 24993897-dpf5SZRu5MbU: ‘Regulate Negative’ vs. ‘Permit Negative’ Conjunction Detachment. Expressive Suppression and Distraction group\n  Contrast: Regulate Negative > Permit Negative [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 55; healthy participants; 55 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: conjunction analysis; T-test; general linear model; terms: experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t0015)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "24993897-DJ9BcGuAoAa8",
+     "table_id": "t0015",
+     "table_label": "t0015",
+     "table_caption": "",
+     "name": "‘Permit Negative’ vs. ‘Regulate Negative’",
+     "description": "Analysis 24993897-DJ9BcGuAoAa8: ‘Permit Negative’ vs. ‘Regulate Negative’\n  Contrast: Permit Negative > Regulate Negative [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 74; healthy participants; 74 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: T-test; general linear model; terms: experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 23 (Table t0015)",
+     "n_points": 23
+    },
+    {
+     "analysis_id": "24993897-QbXXygN5aaCe",
+     "table_id": "t0025",
+     "table_label": "t0025",
+     "table_caption": "",
+     "name": "‘Regulate Negative’ vs. ‘Permit Negative’; Detachment vs. all other strategies",
+     "description": "Analysis 24993897-QbXXygN5aaCe: ‘Regulate Negative’ vs. ‘Permit Negative’; Detachment vs. all other strategies\n  Contrast: Detachment; Regulate Negative (healthy participants) > Reinterpretation; Expressive Suppression; Distraction; Permit Negative (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 74; healthy participants; 74 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: group-level random-effects models using separate one-way ANOVAs; general linear model; terms: strategy; experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0025)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24993897-AYmPPo5Ttuoo",
+     "table_id": "t0025",
+     "table_label": "t0025",
+     "table_caption": "",
+     "name": "‘Permit Negative’ vs. ‘Regulate Negative’",
+     "description": "Analysis 24993897-AYmPPo5Ttuoo: ‘Permit Negative’ vs. ‘Regulate Negative’\n  Contrast: Permit Negative > Regulate Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 17; healthy participants; 17 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: T-test; general linear model; terms: experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t0025)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "24993897-8wygozH3AtJy",
+     "table_id": "t0035",
+     "table_label": "t0035",
+     "table_caption": "",
+     "name": "‘Regulate Negative’ vs. ‘Permit Negative’; Expressive Suppression vs. all other strategies",
+     "description": "Analysis 24993897-8wygozH3AtJy: ‘Regulate Negative’ vs. ‘Permit Negative’; Expressive Suppression vs. all other strategies\n  Contrast: Expressive Suppression; Regulate Negative (healthy participants) > Detachment; Reinterpretation; Distraction; Permit Negative (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 74; healthy participants; 74 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: group-level random-effects models using separate one-way ANOVAs; general linear model; terms: strategy; experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t0035)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "24993897-eCntpjrVY6MK",
+     "table_id": "t0040",
+     "table_label": "t0040",
+     "table_caption": "",
+     "name": "‘Regulate Negative’ vs. ‘Permit Negative’; Distraction vs. all other strategies",
+     "description": "Analysis 24993897-eCntpjrVY6MK: ‘Regulate Negative’ vs. ‘Permit Negative’; Distraction vs. all other strategies\n  Contrast: Distraction; Regulate Negative (healthy participants) > Detachment; Reinterpretation; Expressive Suppression; Permit Negative (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 74; healthy participants; 74 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: group-level random-effects models using separate one-way ANOVAs; general linear model; terms: strategy; experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t0040)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "24993897-9VvcWdTU9Vv5",
+     "table_id": "t0045",
+     "table_label": "t0045",
+     "table_caption": "",
+     "name": "Valence effect (negative—neutral), all groups, p<0.001 FWE corr., N=74.",
+     "description": "Analysis 24993897-9VvcWdTU9Vv5: Valence effect (negative—neutral), all groups, p<0.001 FWE corr., N=74.\n  Contrast: Permit Negative > Permit Neutral [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE based on Random Field Theory; FWE-corrected p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 negative or neutral pictures from the International Affective Picture System (IAPS); permit/regulate cue words; fixation cross; instructions: Look at every picture. Permit emotions in Permit conditions. In Regulate Negative, use Detachment, Reinterpretation, Expressive Suppression or silent rehearsal of a nine-digit number according to as...\n  Participants: n = 74; healthy participants; 74 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: T-test; general linear model; terms: experimental condition; instruction phase; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 19 (Table t0045)",
+     "n_points": 19
+    }
+   ]
+  },
+  {
+   "pmid": "25048028",
+   "title": "Neural basis of anticipatory anxiety reappraisals.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/25048028/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/25048028/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "25048028-qJiCtHiSBmsu",
+     "table_id": "pone-0102836-t001",
+     "table_label": "pone-0102836-t001",
+     "table_caption": "",
+     "name": "anxiety vs. control",
+     "description": "Analysis 25048028-qJiCtHiSBmsu: anxiety vs. control\n  Contrast: anxiety > control [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 20; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Green, red, and white countdowns displaying numerals from 6 down to 1; Intraepidermal electrical stimulation of the left forearm; instructions: Regulate anxiety by reinterpreting the anxious situation, such as thinking realistically about the probability of pain, without distraction; in anxiety experience emotion naturally; in control view the white...\n  Participants: n = 15; healthy participants; age mean 23.3, sd 2.2; 9 female, 6 male; DSM disorders; Structural Clinical Interview for DSM disorders (SCID); Normal vision and motor functioning; no psychiatric disorders on SCID screening.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects model; one-sample t-tests; whole-brain voxel-by-voxel multiple linear regression model; terms: condition; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table pone-0102836-t001)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "25048028-nik7FvJiJXHd",
+     "table_id": "pone-0102836-t001",
+     "table_label": "pone-0102836-t001",
+     "table_caption": "",
+     "name": "regulation vs. control",
+     "description": "Analysis 25048028-nik7FvJiJXHd: regulation vs. control\n  Contrast: regulation > control [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 20; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Green, red, and white countdowns displaying numerals from 6 down to 1; Intraepidermal electrical stimulation of the left forearm; instructions: Regulate anxiety by reinterpreting the anxious situation, such as thinking realistically about the probability of pain, without distraction; in anxiety experience emotion naturally; in control view the white...\n  Participants: n = 15; healthy participants; age mean 23.3, sd 2.2; 9 female, 6 male; DSM disorders; Structural Clinical Interview for DSM disorders (SCID); Normal vision and motor functioning; no psychiatric disorders on SCID screening.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects model; one-sample t-tests; whole-brain voxel-by-voxel multiple linear regression model; terms: condition; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 10 (Table pone-0102836-t001)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "25048028-yTvWrW7fxkQr",
+     "table_id": "pone-0102836-t001",
+     "table_label": "pone-0102836-t001",
+     "table_caption": "",
+     "name": "anxiety vs. regulation",
+     "description": "Analysis 25048028-yTvWrW7fxkQr: anxiety vs. regulation\n  Contrast: anxiety > regulation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 20; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Green, red, and white countdowns displaying numerals from 6 down to 1; Intraepidermal electrical stimulation of the left forearm; instructions: Regulate anxiety by reinterpreting the anxious situation, such as thinking realistically about the probability of pain, without distraction; in anxiety experience emotion naturally; in control view the white...\n  Participants: n = 15; healthy participants; age mean 23.3, sd 2.2; 9 female, 6 male; DSM disorders; Structural Clinical Interview for DSM disorders (SCID); Normal vision and motor functioning; no psychiatric disorders on SCID screening.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects model; one-sample t-tests; whole-brain voxel-by-voxel multiple linear regression model; terms: condition; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table pone-0102836-t001)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "25048028-yVweTuAg7V8G",
+     "table_id": "pone-0102836-t001",
+     "table_label": "pone-0102836-t001",
+     "table_caption": "",
+     "name": "regulation vs. anxiety",
+     "description": "Analysis 25048028-yVweTuAg7V8G: regulation vs. anxiety\n  Contrast: regulation > anxiety [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 20; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: Green, red, and white countdowns displaying numerals from 6 down to 1; Intraepidermal electrical stimulation of the left forearm; instructions: Regulate anxiety by reinterpreting the anxious situation, such as thinking realistically about the probability of pain, without distraction; in anxiety experience emotion naturally; in control view the white...\n  Participants: n = 15; healthy participants; age mean 23.3, sd 2.2; 9 female, 6 male; DSM disorders; Structural Clinical Interview for DSM disorders (SCID); Normal vision and motor functioning; no psychiatric disorders on SCID screening.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random effects model; one-sample t-tests; whole-brain voxel-by-voxel multiple linear regression model; terms: condition; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 7 (Table pone-0102836-t001)",
+     "n_points": 7
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "24993897": "588505579dd85a5c",
+  "25048028": "0b7711c9f4b069fd"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0068.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "24993897": "a9fa161fd500f669",
+  "25048028": "07dd9a577b1f576a"
+ }
+}

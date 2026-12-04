@@ -1,0 +1,391 @@
+{
+ "neurostore": {
+  "base_study_id": "8C2KwfUFbYBf",
+  "version_id": "zvagPcicQZNt",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:48:21.027864+00:00"
+ },
+ "analyses": [
+  {
+   "key": "7Px8onQ9kUJh",
+   "name": "group x condition interaction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -60.0,
+      -58.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.35,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30594682-7Px8onQ9kUJh: group x condition interaction\n  Contrast: regulation; regulation-positive; regulation-neutral; positive; viewing-positive > viewing; viewing-positive; viewing-neutral; neutral; regulation-neutral [interaction, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: peak-level FWE small volume correction; uncorrected p < 0.005; peak-level\n  Task: Emotion Regulation Task; design: block; stimuli: 112 positive-social photographs and 112 neutral photographs from IAPS, NAPS and GAPED; instructions: View or regulate according to the 4-second instruction; focus on image content during viewing and imagine first-person engagement during regulation. Breathe steadily and remain still.\n  Participants: n = 23; healthy participants; age mean 27.7, sd 6.2; 11 female, 12 male; No prior history of neurological or psychiatric diseases; normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain group level analysis without age and gender covariates; general linear models; terms: task; stimuli; head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "qNed8oZxmDck",
+   "name": "regulation > viewing",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -12.0,
+      54.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.81,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30594682-qNed8oZxmDck: regulation > viewing\n  Contrast: regulation; regulation-positive; regulation-neutral > viewing; viewing-positive; viewing-neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: peak-level FWE small volume correction; uncorrected p < 0.005; peak-level\n  Task: Emotion Regulation Task; design: block; stimuli: 112 positive-social photographs and 112 neutral photographs from IAPS, NAPS and GAPED; instructions: View or regulate according to the 4-second instruction; focus on image content during viewing and imagine first-person engagement during regulation. Breathe steadily and remain still.\n  Participants: n = 23; healthy participants; age mean 27.7, sd 6.2; 11 female, 12 male; No prior history of neurological or psychiatric diseases; normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain group level analysis without age and gender covariates; general linear models; terms: task; stimuli; head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "CJDsJWk5KSix",
+   "name": "positive > neutral",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      6.0,
+      50.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.81,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      58.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.97,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      -8.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.21,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30594682-CJDsJWk5KSix: positive > neutral\n  Contrast: positive; viewing-positive; regulation-positive > neutral; viewing-neutral; regulation-neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 112 positive-social photographs and 112 neutral photographs from IAPS, NAPS and GAPED; instructions: View or regulate according to the 4-second instruction; focus on image content during viewing and imagine first-person engagement during regulation. Breathe steadily and remain still.\n  Participants: n = 23; healthy participants; age mean 27.7, sd 6.2; 11 female, 12 male; No prior history of neurological or psychiatric diseases; normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: whole-brain group level analysis without age and gender covariates; general linear models; terms: task; stimuli; head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 3"
+  },
+  {
+   "key": "BpXVZCCdi3VE",
+   "name": "Interaction task \u00d7 stimuli regulation > viewing",
+   "description": null,
+   "table_id": "tbl1",
+   "points": [
+    {
+     "coordinates": [
+      -58.0,
+      -56.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.0,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -14.0,
+      56.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.91,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30594682-BpXVZCCdi3VE: Interaction task \u00d7 stimuli regulation > viewing\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table tbl1)"
+  },
+  {
+   "key": "Vi56WjiaVgUX",
+   "name": "positive > neutral",
+   "description": null,
+   "table_id": "tbl1",
+   "points": [
+    {
+     "coordinates": [
+      -42.0,
+      -54.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.76,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      -56.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.28,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      50.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.48,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      58.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.29,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      -8.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.28,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      -6.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.94,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -72.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.93,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      -74.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 16.96,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      -102.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.37,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      -96.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 10.11,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      -52.0,
+      -20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.52,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      -52.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 13.43,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      -58.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.42,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -68.0,
+      -12.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.64,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      -10.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.44,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      12.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.95,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      16.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.33,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 30594682-Vi56WjiaVgUX: positive > neutral\n  Contrast: positive; viewing-positive; regulation-positive > neutral; viewing-neutral; regulation-neutral [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; voxel-level\n  Task: Emotion Regulation Task; design: block; stimuli: 112 positive-social photographs and 112 neutral photographs from IAPS, NAPS and GAPED; instructions: View or regulate according to the 4-second instruction; focus on image content during viewing and imagine first-person engagement during regulation. Breathe steadily and remain still.\n  Participants: n = 23; healthy participants; age mean 27.7, sd 6.2; 11 female, 12 male; No prior history of neurological or psychiatric diseases; normal or corrected-to-normal vision.\n  Measure: bold response (functional bold)\n  Design: this analysis is itself a meta-analysis; allocation not applicable; assignment structure observational cohorts\n  Model: factorial 2-way ANOVA; general linear models; terms: age; gender; task; stimuli; head movement parameters\n  Coordinate space: MNI\n  Reported peaks: 17 (Table tbl1)"
+  }
+ ]
+}

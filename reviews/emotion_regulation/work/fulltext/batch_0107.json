@@ -1,0 +1,470 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0107",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0107.out.jsonl",
+ "items": [
+  {
+   "pmid": "29163097",
+   "title": "The Role of Motivation in Cognitive Reappraisal for Depressed Patients.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/29163097/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/29163097/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "29163097-9WttysHZwUR5",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "group x motivation interaction",
+     "description": "Analysis 29163097-9WttysHZwUR5: group x motivation interaction\n  Contrast: Control (healthy participants) > MDD (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim; p < 0.05; cluster extent 54; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: International Affective Picture System (IAPS) pictures; Different affect-arousing images for practice; instructions: Attend naturally; detach by interpreting the scene as fake or unreal; immerse by imagining oneself or a loved one in the scene. Rate emotional intensity on a four-point scale.\n  Participants: n = 27; patients and healthy participants; age mean 29.5; 25.8, sd 8.46; 5.89; 15 female, 12 male; DSM-IV-TR; SCID I; BDI 26.17 ± 12.65; SDS 64.08 ± 12.60; HAMD-24 25.17 ± 5.18. Previous episodes: one in 9/12, two in 2/12, three in 1/12.; BDI 4.27 ± 4.23; SDS 36.54 ± 5.74.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: voxel-wise analysis of covariance (ANCOVA); multiple linear regression model; terms: group; BIS/BAS subscale scores; ER; emotion; realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29163097-GU28xvuQJHv4",
+     "table_id": "s2-table-001",
+     "table_label": "s2-table-001",
+     "table_caption": "",
+     "name": "Postive/detach — BASR — Control>MDD",
+     "description": "Analysis 29163097-GU28xvuQJHv4: Postive/detach — BASR — Control>MDD\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s2-table-001)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "29163097-YvogspAajmL5",
+     "table_id": "s2-table-001",
+     "table_label": "s2-table-001",
+     "table_caption": "",
+     "name": "Negative/detach — A.BASR — Control>MDD",
+     "description": "Analysis 29163097-YvogspAajmL5: Negative/detach — A.BASR — Control>MDD\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29163097-CJkxR3ZeMBkS",
+     "table_id": "s2-table-001",
+     "table_label": "s2-table-001",
+     "table_caption": "",
+     "name": "Negative/detach — B.BASF — Control>MDD",
+     "description": "Analysis 29163097-CJkxR3ZeMBkS: Negative/detach — B.BASF — Control>MDD\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29163097-kbWATJum547F",
+     "table_id": "s2-table-001",
+     "table_label": "s2-table-001",
+     "table_caption": "",
+     "name": "Positive/immerse — A.BASF — MDD>Control",
+     "description": "Analysis 29163097-kbWATJum547F: Positive/immerse — A.BASF — MDD>Control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29163097-wae2f78GuFEE",
+     "table_id": "s2-table-001",
+     "table_label": "s2-table-001",
+     "table_caption": "",
+     "name": "Positive/immerse — B.BIS — MDD>Control",
+     "description": "Analysis 29163097-wae2f78GuFEE: Positive/immerse — B.BIS — MDD>Control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29163097-R3PecijyWUnZ",
+     "table_id": "s2-table-001",
+     "table_label": "s2-table-001",
+     "table_caption": "",
+     "name": "Negative/immerse — A.BASF — MDD>Control",
+     "description": "Analysis 29163097-R3PecijyWUnZ: Negative/immerse — A.BASF — MDD>Control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s2-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29163097-zgqriZ6bSXAS",
+     "table_id": "s2-table-001",
+     "table_label": "s2-table-001",
+     "table_caption": "",
+     "name": "Negative/immerse — B.BIS — MDD>Control",
+     "description": "Analysis 29163097-zgqriZ6bSXAS: Negative/immerse — B.BIS — MDD>Control\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s2-table-001)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "29163097-A2M2eWig8DAm",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "A. POSITIVE(DETACH-ATTEND) — MDD<control",
+     "description": "Analysis 29163097-A2M2eWig8DAm: A. POSITIVE(DETACH-ATTEND) — MDD<control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29163097-GPDnmdkiU6Nm",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "A. POSITIVE(DETACH-ATTEND) — MDD > control",
+     "description": "Analysis 29163097-GPDnmdkiU6Nm: A. POSITIVE(DETACH-ATTEND) — MDD > control\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "29163097-b58U6kaP7JS2",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "B. NEGATIVE(DETACH-ATTEND) — MDD<control",
+     "description": "Analysis 29163097-b58U6kaP7JS2: B. NEGATIVE(DETACH-ATTEND) — MDD<control\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t3)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "29163097-98cv2B6naRgR",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "B. NEGATIVE(DETACH-ATTEND) — MDD > control",
+     "description": "Analysis 29163097-98cv2B6naRgR: B. NEGATIVE(DETACH-ATTEND) — MDD > control\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t3)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29163097-EEsmC7aBDU9E",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "C. POSITIVE(IMMERSE-ATTEND) — MDD<control",
+     "description": "Analysis 29163097-EEsmC7aBDU9E: C. POSITIVE(IMMERSE-ATTEND) — MDD<control\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "29163097-cRtnxZDoMJTa",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "C. POSITIVE(IMMERSE-ATTEND) — MDD > control",
+     "description": "Analysis 29163097-cRtnxZDoMJTa: C. POSITIVE(IMMERSE-ATTEND) — MDD > control\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t3)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "29163097-4QHbAkpCLEJE",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "D. NEGATIVE(IMMERSE-ATTEND) — MDD<control",
+     "description": "Analysis 29163097-4QHbAkpCLEJE: D. NEGATIVE(IMMERSE-ATTEND) — MDD<control\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t3)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "29163097-Bc8qiuGyfafg",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "D. NEGATIVE(IMMERSE-ATTEND) — MDD > control",
+     "description": "Analysis 29163097-Bc8qiuGyfafg: D. NEGATIVE(IMMERSE-ATTEND) — MDD > control\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t3)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "29163097-EwtL5tewftih",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "A. BASD — Control > MDD",
+     "description": "Analysis 29163097-EwtL5tewftih: A. BASD — Control > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table t4)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "29163097-XWgGWKGwfnq9",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "B. BASR — Control > MDD",
+     "description": "Analysis 29163097-XWgGWKGwfnq9: B. BASR — Control > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t4)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "29163097-YMk8jV6CDvyC",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "C. BASF — Control > MDD",
+     "description": "Analysis 29163097-YMk8jV6CDvyC: C. BASF — Control > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t4)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "29163097-DupWabSsmmRw",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "C. BASF — MDD > Control",
+     "description": "Analysis 29163097-DupWabSsmmRw: C. BASF — MDD > Control\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t4)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "29163097-CfDDS27zenwA",
+     "table_id": "t4",
+     "table_label": "t4",
+     "table_caption": "",
+     "name": "D. BIS — Control > MDD",
+     "description": "Analysis 29163097-CfDDS27zenwA: D. BIS — Control > MDD\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t4)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29163097-3ub53KrJGreD",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "A. POSITIVE (DETACH-ATTEND) — Control — [BIS]",
+     "description": "Analysis 29163097-3ub53KrJGreD: A. POSITIVE (DETACH-ATTEND) — Control — [BIS]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "29163097-vTB6gACi7ZXx",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "A. POSITIVE (DETACH-ATTEND) — Control — [BASR]",
+     "description": "Analysis 29163097-vTB6gACi7ZXx: A. POSITIVE (DETACH-ATTEND) — Control — [BASR]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "29163097-HfWsKEZCsHf2",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "A. POSITIVE (DETACH-ATTEND) — Control — [BASD]",
+     "description": "Analysis 29163097-HfWsKEZCsHf2: A. POSITIVE (DETACH-ATTEND) — Control — [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29163097-tfFSc7BjF6np",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "A. POSITIVE (DETACH-ATTEND) — MDD — [BIS]",
+     "description": "Analysis 29163097-tfFSc7BjF6np: A. POSITIVE (DETACH-ATTEND) — MDD — [BIS]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "29163097-5iPF45ZU97Zv",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "B. NEGATIVE (DETACH-ATTEND) — Control — [BASD]",
+     "description": "Analysis 29163097-5iPF45ZU97Zv: B. NEGATIVE (DETACH-ATTEND) — Control — [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t5)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "29163097-pEbtaSYygwGt",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "B. NEGATIVE (DETACH-ATTEND) — Control — [BASR]",
+     "description": "Analysis 29163097-pEbtaSYygwGt: B. NEGATIVE (DETACH-ATTEND) — Control — [BASR]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "29163097-sX7rNLAszfEX",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "B. NEGATIVE (DETACH-ATTEND) — MDD — [BASD]",
+     "description": "Analysis 29163097-sX7rNLAszfEX: B. NEGATIVE (DETACH-ATTEND) — MDD — [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "29163097-Gv4LKn4e3xrW",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "B. NEGATIVE (DETACH-ATTEND) — MDD — [BASR]",
+     "description": "Analysis 29163097-Gv4LKn4e3xrW: B. NEGATIVE (DETACH-ATTEND) — MDD — [BASR]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table t5)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "29163097-rH3PvKRE7Gde",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "C. POSITIVE (IMMERSE-ATTEND) — Control — [BASD]",
+     "description": "Analysis 29163097-rH3PvKRE7Gde: C. POSITIVE (IMMERSE-ATTEND) — Control — [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29163097-Uy9v7XJ9pcRE",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "C. POSITIVE (IMMERSE-ATTEND) — Control — [BASR]",
+     "description": "Analysis 29163097-Uy9v7XJ9pcRE: C. POSITIVE (IMMERSE-ATTEND) — Control — [BASR]\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table t5)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "29163097-gB85atBXHDaC",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "C. POSITIVE (IMMERSE-ATTEND) — Control — [BASF]",
+     "description": "Analysis 29163097-gB85atBXHDaC: C. POSITIVE (IMMERSE-ATTEND) — Control — [BASF]\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t5)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "29163097-cTT3Sj7egZaX",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "C. POSITIVE (IMMERSE-ATTEND) — MDD — [BASD]",
+     "description": "Analysis 29163097-cTT3Sj7egZaX: C. POSITIVE (IMMERSE-ATTEND) — MDD — [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29163097-nQAWffG2kMc2",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "C. POSITIVE (IMMERSE-ATTEND) — MDD — [BASF]",
+     "description": "Analysis 29163097-nQAWffG2kMc2: C. POSITIVE (IMMERSE-ATTEND) — MDD — [BASF]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29163097-Gj9VxKTRDYQc",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "C. POSITIVE (IMMERSE-ATTEND) — MDD — [BIS]",
+     "description": "Analysis 29163097-Gj9VxKTRDYQc: C. POSITIVE (IMMERSE-ATTEND) — MDD — [BIS]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29163097-EFnE8ms3BEa9",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "D. NEGATIVE (IMMERSE-ATTEND) — Control — [BIS]",
+     "description": "Analysis 29163097-EFnE8ms3BEa9: D. NEGATIVE (IMMERSE-ATTEND) — Control — [BIS]\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table t5)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "29163097-yAor5syiyy5X",
+     "table_id": "t5",
+     "table_label": "t5",
+     "table_caption": "",
+     "name": "D. NEGATIVE (IMMERSE-ATTEND) — MDD — [BASD]",
+     "description": "Analysis 29163097-yAor5syiyy5X: D. NEGATIVE (IMMERSE-ATTEND) — MDD — [BASD]\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t5)",
+     "n_points": 3
+    }
+   ]
+  },
+  {
+   "pmid": "29321971",
+   "title": "Processing and regulation of negative emotions in anorexia nervosa: An fMRI study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/29321971/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/29321971/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "29321971-k84uUoNBs23h",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative watch > neutral watch",
+     "description": "Analysis 29321971-k84uUoNBs23h: negative watch > neutral watch\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "29321971-tEzzMbWrFH7m",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative watch > negative distance",
+     "description": "Analysis 29321971-tEzzMbWrFH7m: negative watch > negative distance\n  Contrast: negative watch > negative distance [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Task: Emotion Regulation Task; design: event related; stimuli: Negative, positive and neutral pictures, filtered to exclude eating-disorder-related pictures; Instruction words overlaid on pictures; Fixation cross; instructions: Simply view the picture without trying to modulate associated feelings, or downregulate feelings via detachment by taking the position of a noninvolved observer. Rate current aro...\n  Participants: n = 72; patients and healthy participants; age mean 16.63; 16.9, sd 3.85; 3.82, min 12.1, max 29.2; 29.0; 72 female, 0 male; DSM-V; Three patients (8.3%) had the binge-purge subtype; the sample was predominantly restrictive. Assessments occurred within 96 hours after beginning nutritional rehabilitation.; Normal weight and eumenorrhoeic; BMI at or above the 10th age percentile if 18 years or young...\n  Medical condition: primary: anorexia nervosa\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: main effect of regulation; general linear model (GLM); terms: condition; six motion parameters; motion or intensity outlier volumes\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "29321971-aMk4fxshuyMz",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative watch < negative distance",
+     "description": "Analysis 29321971-aMk4fxshuyMz: negative watch < negative distance\n  Contrast: negative distance > negative watch [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Task: Emotion Regulation Task; design: event related; stimuli: Negative, positive and neutral pictures, filtered to exclude eating-disorder-related pictures; Instruction words overlaid on pictures; Fixation cross; instructions: Simply view the picture without trying to modulate associated feelings, or downregulate feelings via detachment by taking the position of a noninvolved observer. Rate current aro...\n  Participants: n = 72; patients and healthy participants; age mean 16.63; 16.9, sd 3.85; 3.82, min 12.1, max 29.2; 29.0; 72 female, 0 male; DSM-V; Three patients (8.3%) had the binge-purge subtype; the sample was predominantly restrictive. Assessments occurred within 96 hours after beginning nutritional rehabilitation.; Normal weight and eumenorrhoeic; BMI at or above the 10th age percentile if 18 years or young...\n  Medical condition: primary: anorexia nervosa\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: main effect of regulation; general linear model (GLM); terms: condition; six motion parameters; motion or intensity outlier volumes\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "29321971-qaxwriwL587J",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative watch > neutral",
+     "description": "Analysis 29321971-qaxwriwL587J: negative watch > neutral\n  Contrast: AN; negative watch (patients) > HC; neutral watch (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE correction using 3DClustSim Monte Carlo simulations; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Negative, positive and neutral pictures, filtered to exclude eating-disorder-related pictures; Instruction words overlaid on pictures; Fixation cross; instructions: Simply view the picture without trying to modulate associated feelings, or downregulate feelings via detachment by taking the position of a noninvolved observer. Rate current aro...\n  Participants: n = 72; patients and healthy participants; age mean 16.63; 16.9, sd 3.85; 3.82, min 12.1, max 29.2; 29.0; 72 female, 0 male; DSM-V; Three patients (8.3%) had the binge-purge subtype; the sample was predominantly restrictive. Assessments occurred within 96 hours after beginning nutritional rehabilitation.; Normal weight and eumenorrhoeic; BMI at or above the 10th age percentile if 18 years or young...\n  Medical condition: primary: anorexia nervosa\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: independent two-sample t-tests; general linear model (GLM); terms: group; condition; six motion parameters; motion or intensity outlier volumes\n  Coordinate space: MNI\n  Reported peaks: 5",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "29321971-i9A5gYtEDA2Q",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "negative watch>neutral",
+     "description": "Analysis 29321971-i9A5gYtEDA2Q: negative watch>neutral\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-001)",
+     "n_points": 7
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "29163097": "e8eeb5f6f3247dde",
+  "29321971": "40cf438d718b03da"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0107.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "29163097": "cff58fd50911f275",
+  "29321971": "70e00923d365d7c1"
+ }
+}

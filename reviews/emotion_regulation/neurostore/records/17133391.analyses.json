@@ -1,0 +1,958 @@
+{
+ "neurostore": {
+  "base_study_id": "3WjcSEzAbi9a",
+  "version_id": "yLirph3FUdPq",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:40:43.997014+00:00"
+ },
+ "analyses": [
+  {
+   "key": "vGVgwR2HGjZw",
+   "name": "negative picture set > neutral picture set, 2.5-s induction phase",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -24.0,
+      -3.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.94,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -3.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.29,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17133391-vGVgwR2HGjZw: negative picture set > neutral picture set, 2.5-s induction phase\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "GWAAjPGDgrwj",
+   "name": "positive correlation with success ratings in the increase condition",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -18.0,
+      -3.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.32,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      -3.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.17,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17133391-GWAAjPGDgrwj: positive correlation with success ratings in the increase condition\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory small-volume correction; p < 0.05; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: trial-by-trial correlation analyses; General Linear Model; terms: in-scan success ratings in the increase condition; picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "4wUzXRMD3Zza",
+   "name": "positive correlation with success ratings in the decrease condition",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      3.0,
+      54.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.1,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      51.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.53,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17133391-4wUzXRMD3Zza: positive correlation with success ratings in the decrease condition\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory small-volume correction; p < 0.05; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: trial-by-trial correlation analyses; General Linear Model; terms: in-scan success ratings in the decrease condition; picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "y388e3ChsbFH",
+   "name": "negative correlation with post-scan success ratings in the decrease condition",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -30.0,
+      -3.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 2.92,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      27.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.08,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17133391-y388e3ChsbFH: negative correlation with post-scan success ratings in the decrease condition\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory small-volume correction; p < 0.05; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: correlation analysis across subjects; random-effects analysis; General Linear Model; terms: post-scan success ratings in the decrease condition; picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "bcA4GhH9VmMw",
+   "name": "Contrast: decrease-minus-view",
+   "description": null,
+   "table_id": "table-ii",
+   "points": [
+    {
+     "coordinates": [
+      0.0,
+      18.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.45,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      24.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.41,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      30.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.93,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17133391-bcA4GhH9VmMw: Contrast: decrease-minus-view\n  Contrast: decrease; negative-decrease > view; neutral-view; negative-view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: random field theory; p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects analysis; General Linear Model; terms: picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 3 (Table table-ii)"
+  },
+  {
+   "key": "7iEojuQD9g9X",
+   "name": "Contrast: increase-minus-view",
+   "description": null,
+   "table_id": "table-ii",
+   "points": [
+    {
+     "coordinates": [
+      12.0,
+      -48.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.83,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      15.0,
+      57.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.71,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -39.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.38,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      -33.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.35,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      27.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.09,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -63.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.08,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -12.0,
+      63.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.04,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -9.0,
+      -51.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.99,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      15.0,
+      9.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.98,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -21.0,
+      -51.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.85,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -27.0,
+      -57.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.85,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      9.0,
+      -6.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.7,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17133391-7iEojuQD9g9X: Contrast: increase-minus-view\n  Contrast: increase; negative-increase > view; neutral-view; negative-view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: random field theory; p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects analysis; General Linear Model; terms: picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 12 (Table table-ii)"
+  },
+  {
+   "key": "t3mrG5HhZEYa",
+   "name": "Contrast: view-minus-decrease",
+   "description": null,
+   "table_id": "table-iii",
+   "points": [
+    {
+     "coordinates": [
+      -27.0,
+      -3.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.88,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17133391-t3mrG5HhZEYa: Contrast: view-minus-decrease\n  Contrast: view; neutral-view; negative-view > decrease; negative-decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory small-volume correction; p < 0.05; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects analysis; General Linear Model; terms: picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 1 (Table table-iii)"
+  },
+  {
+   "key": "xsHuv5qgZNm6",
+   "name": "Contrast: decrease-minus-view",
+   "description": null,
+   "table_id": "table-iii",
+   "points": [
+    {
+     "coordinates": [
+      -45.0,
+      15.0,
+      3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.42,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -42.0,
+      21.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.15,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      3.0,
+      57.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.05,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -60.0,
+      24.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.94,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      30.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.93,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -3.0,
+      24.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.9,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -45.0,
+      18.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.16,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17133391-xsHuv5qgZNm6: Contrast: decrease-minus-view\n  Contrast: decrease; negative-decrease > view; neutral-view; negative-view [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory small-volume correction; p < 0.05; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects analysis; General Linear Model; terms: picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 7 (Table table-iii)"
+  },
+  {
+   "key": "w2EfrB4QWivm",
+   "name": "Contrast: increase-minus-view",
+   "description": null,
+   "table_id": "table-iii",
+   "points": [
+    {
+     "coordinates": [
+      21.0,
+      3.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.97,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      0.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.15,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      9.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.23,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -15.0,
+      9.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.15,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      0.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.93,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      15.0,
+      9.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.98,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      15.0,
+      -3.0,
+      75.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.56,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      51.0,
+      9.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.02,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      27.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.09,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      18.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.12,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      30.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.02,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -9.0,
+      33.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.93,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -45.0,
+      18.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.25,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      12.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.89,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17133391-w2EfrB4QWivm: Contrast: increase-minus-view\n  No features were extracted for this analysis.\n  Reported peaks: 14 (Table table-iii)"
+  },
+  {
+   "key": "BZKbdHikZJhs",
+   "name": "Conjunction: [(increase-minus-view) (decrease-minus-view)]",
+   "description": null,
+   "table_id": "table-iv",
+   "points": [
+    {
+     "coordinates": [
+      -48.0,
+      18.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.99,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -30.0,
+      3.0,
+      54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.91,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      18.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.12,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      30.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.93,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -9.0,
+      33.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.76,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -45.0,
+      18.0,
+      -3.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.16,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17133391-BZKbdHikZJhs: Conjunction: [(increase-minus-view) (decrease-minus-view)]\n  Contrast: increase; negative-increase; decrease; negative-decrease > view; neutral-view; negative-view [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory small-volume correction; p < 0.05; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects analysis; General Linear Model; terms: picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 6 (Table table-iv)"
+  },
+  {
+   "key": "NkpjYDmkzEHg",
+   "name": "Increase-minus-decrease masked inclusively by increase-minus-view",
+   "description": null,
+   "table_id": "table-iv",
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      0.0,
+      -21.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.76,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      -9.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.37,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      57.0,
+      -6.0,
+      51.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.13,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      27.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.29,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      24.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.63,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      24.0,
+      -15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.08,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      39.0,
+      24.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.83,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17133391-NkpjYDmkzEHg: Increase-minus-decrease masked inclusively by increase-minus-view\n  Contrast: increase; negative-increase > decrease; negative-decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: random field theory small-volume correction; p < 0.05; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects analysis; General Linear Model; terms: picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 7 (Table table-iv)"
+  },
+  {
+   "key": "gcrh5o7NzW8V",
+   "name": "Decrease-minus-increase masked inclusively by decrease-minus-view*",
+   "description": null,
+   "table_id": "table-iv",
+   "points": [
+    {
+     "coordinates": [
+      -51.0,
+      36.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.71,
+       "kind": "z-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      36.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.52,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 17133391-gcrh5o7NzW8V: Decrease-minus-increase masked inclusively by decrease-minus-view*\n  Contrast: decrease; negative-decrease > increase; negative-increase [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Regions: amygdala; ACC; DLPFC; OFC (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 12 neutral IAPS pictures; 36 threat-related IAPS pictures; View, increase, and decrease instructions; Red fixation crosshair; 50-ms white-noise startle bursts; Rating scale (+1 more); instructions: View pictures attentively throughout, keep eyes open, fixate the crosshair during regulation, and rate regulation success from 1 to 5. Press the...\n  Participants: n = 24; healthy participants; age mean 23.3, min 18.0, max 28.0; 24 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation single arm; assignment structure within subject\n  Model: random-effects analysis; General Linear Model; terms: picture set; trial phase; instruction; startle probe\n  Coordinate space: MNI\n  Reported peaks: 2 (Table table-iv)"
+  }
+ ]
+}

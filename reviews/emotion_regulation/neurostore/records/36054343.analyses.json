@@ -1,0 +1,47 @@
+{
+ "neurostore": {
+  "base_study_id": "VLPXgZbDYLyE",
+  "version_id": "6zeHWX5762oc",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:49:59.961789+00:00"
+ },
+ "analyses": [
+  {
+   "key": "doKKwq285TxT",
+   "name": "Main effect of group HC > BD",
+   "description": null,
+   "table_id": "acps13488-tbl-0003",
+   "points": [
+    {
+     "coordinates": [
+      -2.0,
+      14.0,
+      60.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.03,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      16.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 0.04,
+       "kind": "p-value"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 36054343-doKKwq285TxT: Main effect of group HC > BD\n  Contrast: HC; dampen negative (healthy participants) > BD; passive view negative (patients) [interaction, between-group]\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian Random Field (GRF) theory; Z < 2.57; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: 24 neutral and 48 unpleasant International Affective Picture System (IAPS) images; Fixation cross on a blank screen; instructions: View the images in passive view conditions; dampen emotions in dampen negative conditions. Rate unpleasantness from 1 (not at all unpleasant) to 5 (very unpleasant).\n  Participants: n = 81; patients and healthy participants; age mean 26.69; 29.95; 49 female, 0 male; ICD-10; Schedules for Clinical Assessment in Neuropsychiatry (SCAN); Full or partial remission; baseline HDRS 4.64 (0.57), YMRS 2.12 (0.43).; Baseline HDRS 0.82 (0.18), YMRS 0.55 (0.20).\n  Medical condition: primary: bipolar disorder; Bipolar Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: three-level FEAT analysis; fixed-effect analysis; subject (1st level) analysis general linear model (GLM); terms: group; condition; six standard motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table acps13488-tbl-0003)"
+  }
+ ]
+}

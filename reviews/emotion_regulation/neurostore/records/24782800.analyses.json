@@ -1,0 +1,673 @@
+{
+ "neurostore": {
+  "base_study_id": "7J3bYZBoj4dT",
+  "version_id": "wppVeCkPuYrT",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:31:17.209775+00:00"
+ },
+ "analyses": [
+  {
+   "key": "57697JPGwMWD",
+   "name": "Age x Condition interaction (passive viewing vs emotion regulation)",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -46.0,
+      31.0,
+      32.0
+     ],
+     "space": "TAL",
+     "values": []
+    }
+   ],
+   "document": "Analysis 24782800-57697JPGwMWD: Age x Condition interaction (passive viewing vs emotion regulation)\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "ynWLASatj8hU",
+   "name": "Age x Condition x Phase interaction",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      25.0,
+      -13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 0.003,
+       "kind": "p-value"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -22.0,
+      31.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 0.008,
+       "kind": "p-value"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 24782800-ynWLASatj8hU: Age x Condition x Phase interaction\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "zbxs9yg9o3qi",
+   "name": "A. REGIONS OBSERVED IN THE PASSIVE VIEWING > EMOTION REGULATION CONTRAST (COLLAPSED ACROSS AGE)",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -42.0,
+      -20.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.23,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      2.0,
+      12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.24,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      31.0,
+      37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 2.89,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      45.0,
+      36.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 2.96,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 24782800-zbxs9yg9o3qi: A. REGIONS OBSERVED IN THE PASSIVE VIEWING > EMOTION REGULATION CONTRAST (COLLAPSED ACROSS AGE)\n  Contrast: passive viewing > selective attention; reappraisal [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 64; healthy participants; age mean 23.79; 68.47, sd 4.33; 8.14, min 18.0; 55.0, max 35.0; 85.0; 36 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Age \u00d7 Condition ANOVA; general linear model; terms: Age; viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t2)"
+  },
+  {
+   "key": "rmTEUY5H6Fo8",
+   "name": "B. REGIONS OBSERVED IN THE EMOTION REGULATION > PASSIVE VIEWING CONTRAST (COLLAPSED ACROSS AGE)",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -20.0,
+      -3.0,
+      50.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.75,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -1.0,
+      48.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.12,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      34.0,
+      2.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.66,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 24782800-rmTEUY5H6Fo8: B. REGIONS OBSERVED IN THE EMOTION REGULATION > PASSIVE VIEWING CONTRAST (COLLAPSED ACROSS AGE)\n  Contrast: selective attention; reappraisal > passive viewing [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 64; healthy participants; age mean 23.79; 68.47, sd 4.33; 8.14, min 18.0; 55.0, max 35.0; 85.0; 36 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Age \u00d7 Condition ANOVA; general linear model; terms: Age; viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table t2)"
+  },
+  {
+   "key": "yr4MDaobmhHY",
+   "name": "C. REGIONS OBSERVED IN THE PASSIVE VIEWING > EMOTION REGULATION CONTRAST FOR OLDER ADULTS",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -51.0,
+      20.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.22,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -10.0,
+      50.0,
+      36.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.03,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      51.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.12,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      0.0,
+      56.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.89,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 24782800-yr4MDaobmhHY: C. REGIONS OBSERVED IN THE PASSIVE VIEWING > EMOTION REGULATION CONTRAST FOR OLDER ADULTS\n  Contrast: passive viewing > selective attention; reappraisal [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 30; healthy participants; age mean 68.47, sd 8.14, min 55.0, max 85.0; 20 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Older adults' condition contrasts; general linear model; terms: viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t2)"
+  },
+  {
+   "key": "UbsUTbKM9E43",
+   "name": "D. REGIONS OBSERVED IN THE EMOTION REGULATION > PASSIVE VIEWING CONTRAST FOR OLDER ADULTS",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      32.0,
+      15.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.74,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 24782800-UbsUTbKM9E43: D. REGIONS OBSERVED IN THE EMOTION REGULATION > PASSIVE VIEWING CONTRAST FOR OLDER ADULTS\n  Contrast: selective attention; reappraisal > passive viewing [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 30; healthy participants; age mean 68.47, sd 8.14, min 55.0, max 85.0; 20 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Older adults' condition contrasts; general linear model; terms: viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table t2)"
+  },
+  {
+   "key": "DaUfPjiLc2Af",
+   "name": "E. REGIONS OBSERVED IN THE PASSIVE VIEWING > EMOTION REGULATION CONTRAST FOR YOUNGER ADULTS",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      42.0,
+      -6.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.3,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 24782800-DaUfPjiLc2Af: E. REGIONS OBSERVED IN THE PASSIVE VIEWING > EMOTION REGULATION CONTRAST FOR YOUNGER ADULTS\n  Contrast: passive viewing > selective attention; reappraisal [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 34; healthy participants; age mean 23.79, sd 4.33, min 18.0, max 35.0; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Younger adults' condition contrasts; general linear model; terms: viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table t2)"
+  },
+  {
+   "key": "kg5Q7d66jV9x",
+   "name": "F. REGIONS OBSERVED IN THE EMOTION REGULATION > PASSIVE VIEWING CONTRAST FOR YOUNGER ADULTS",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -10.0,
+      21.0,
+      38.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.1,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -34.0,
+      25.0,
+      -6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.5,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      29.0,
+      34.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.41,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      42.0,
+      33.0,
+      37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.69,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      48.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.48,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      67.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.19,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 24782800-kg5Q7d66jV9x: F. REGIONS OBSERVED IN THE EMOTION REGULATION > PASSIVE VIEWING CONTRAST FOR YOUNGER ADULTS\n  Contrast: selective attention; reappraisal > passive viewing [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 34; healthy participants; age mean 23.79, sd 4.33, min 18.0, max 35.0; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Younger adults' condition contrasts; general linear model; terms: viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table t2)"
+  },
+  {
+   "key": "t93tGYujj9bK",
+   "name": "G. REGIONS SHOWING AN AGE \u00d7 CONDITION INTERACTION (COMBINED EMOTION REGULATION VS. PASSIVE VIEWING)",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -46.0,
+      31.0,
+      42.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 11.89,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      35.0,
+      33.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 9.7,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      28.0,
+      52.0,
+      29.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 15.42,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 24782800-t93tGYujj9bK: G. REGIONS SHOWING AN AGE \u00d7 CONDITION INTERACTION (COMBINED EMOTION REGULATION VS. PASSIVE VIEWING)\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t2)"
+  },
+  {
+   "key": "d7uTd99YEPNp",
+   "name": "A. REGIONS OBSERVED IN THE REAPPRAISAL > SELECTIVE ATTENTION CONTRAST FOR OLDER ADULTS",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -16.0,
+      -33.0,
+      40.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.34,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      9.0,
+      35.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.21,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      34.0,
+      11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.81,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -20.0,
+      40.0,
+      -12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.92,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      42.0,
+      -12.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.6,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      6.0,
+      43.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.35,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 24782800-d7uTd99YEPNp: A. REGIONS OBSERVED IN THE REAPPRAISAL > SELECTIVE ATTENTION CONTRAST FOR OLDER ADULTS\n  Contrast: reappraisal > selective attention [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 30; healthy participants; age mean 68.47, sd 8.14, min 55.0, max 85.0; 20 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Older adults' condition contrasts; general linear model; terms: viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table t3)"
+  },
+  {
+   "key": "RUtCW6UmPk7x",
+   "name": "B. REGIONS OBSERVED IN THE SELECTIVE ATTENTION > REAPPRAISAL CONTRAST FOR YOUNGER ADULTS",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -22.0,
+      10.0,
+      47.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.57,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -24.0,
+      40.0,
+      27.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.13,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -10.0,
+      21.0,
+      30.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 4.06,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -36.0,
+      25.0,
+      -5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.53,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      29.0,
+      30.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.37,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      31.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 3.79,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 24782800-RUtCW6UmPk7x: B. REGIONS OBSERVED IN THE SELECTIVE ATTENTION > REAPPRAISAL CONTRAST FOR YOUNGER ADULTS\n  Contrast: selective attention > reappraisal [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.005; cluster extent 10; voxel-level\n  Regions: amygdala-PFC mask (defined by atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 45 film clips: 18 positive, 18 negative, and 9 neutral, obtained from television programs, feature films, and documentaries; Fixation cross; On-screen instructions: view, avoid negative, decrease negative; instructions: Passive viewing: view naturally. Selective attention: focus on areas of the screen to increase positive and decrease negati...\n  Participants: n = 34; healthy participants; age mean 23.79, sd 4.33, min 18.0, max 35.0; 16 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Younger adults' condition contrasts; general linear model; terms: viewing condition; run\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table t3)"
+  },
+  {
+   "key": "asr9inUepJrB",
+   "name": "C. REGIONS SHOWING AN AGE \u00d7 REGULATION CONDITION INTERACTION (REAPPRAISAL VS. SELECTIVE ATTENTION)",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      -44.0,
+      33.0,
+      32.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 7.0,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      31.0,
+      33.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 6.13,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      12.0,
+      45.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "value": 6.47,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 24782800-asr9inUepJrB: C. REGIONS SHOWING AN AGE \u00d7 REGULATION CONDITION INTERACTION (REAPPRAISAL VS. SELECTIVE ATTENTION)\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table t3)"
+  }
+ ]
+}

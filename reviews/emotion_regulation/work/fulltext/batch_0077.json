@@ -1,0 +1,173 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0077",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0077.out.jsonl",
+ "items": [
+  {
+   "pmid": "25997918",
+   "title": "Emotion regulation in bipolar disorder type I: an fMRI study.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/25997918/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/25997918/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "25997918-bjFWq2Ei96XL",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "conjunction of negative and neutral Decrease > Look in BD group",
+     "description": "Analysis 25997918-bjFWq2Ei96XL: conjunction of negative and neutral Decrease > Look in BD group\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "25997918-LmJerKNL9yjF",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "instruction x valence x group interaction",
+     "description": "Analysis 25997918-LmJerKNL9yjF: instruction x valence x group interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "25997918-FHkwEcoCxgZT",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Negative Decrease > Negative Look, HC",
+     "description": "Analysis 25997918-FHkwEcoCxgZT: Negative Decrease > Negative Look, HC\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "25997918-BRAiGjFabeVG",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "Negative Look > Negative Decrease in HC",
+     "description": "Analysis 25997918-BRAiGjFabeVG: Negative Look > Negative Decrease in HC\n  Contrast: Look; Neutral Look; Negative Look > Decrease; Neutral Decrease; Negative Decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations; no cluster extent threshold for the amygdala; p < 0.005; cluster extent 0; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 48 negative and 48 neutral images selected from the International Affective Pictorial System (IAPS); instructions: Look: let emotions flow spontaneously. Decrease: reinterpret the event as having a positive outcome. Rate negative affect after each image.\n  Participants: n = 17; healthy participants; Structured Clinical Interview for Psychiatric Disorders of Axis I and II of the Diagnostic and Statistical Manual of the American Psychiatric Association (SCID-I DSM-IV)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects second-level ANOVA; event-related general linear model; terms: time; instruction; valence; group; experimental category; six realignment parameters\n  Coordinate space: MNI\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "26083379",
+   "title": "Neural Networks for Mindfulness and Emotion Suppression.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/26083379/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/26083379/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "26083379-VjP5QwaVLAeQ",
+     "table_id": "pone-0128005-t001",
+     "table_label": "pone-0128005-t001",
+     "table_caption": "",
+     "name": "Suppress negative > Look negative",
+     "description": "Analysis 26083379-VjP5QwaVLAeQ: Suppress negative > Look negative\n  Contrast: Suppress negative; Suppress-negative > Look negative; Look-negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 21 neutral and 63 negative International Affective Picture System (IAPS) pictures; Look, Suppress, and Observe cue words; 9-point negative-affect Likert scale; Fixation cross; instructions: Look naturally, suppress emotional responses, or objectively observe and mentally describe internal experiences without suppressing emotions, according t...\n  Participants: n = 21; healthy participants; age mean 25.1, sd 5.5, min 20.0, max 41.0; 11 female, 10 male; None reported a history of neurological or psychiatric disorders or current use of medication.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects model; general linear model (GLM); terms: task condition\n  Coordinate space: MNI\n  Reported peaks: 3 (Table pone-0128005-t001)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "26083379-BW3xqGmbM4Bp",
+     "table_id": "pone-0128005-t002",
+     "table_label": "pone-0128005-t002",
+     "table_caption": "",
+     "name": "Observe negative > Look negative",
+     "description": "Analysis 26083379-BW3xqGmbM4Bp: Observe negative > Look negative\n  Contrast: Observe negative; Observe-negative > Look negative; Look-negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel with cluster extent threshold-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 21 neutral and 63 negative International Affective Picture System (IAPS) pictures; Look, Suppress, and Observe cue words; 9-point negative-affect Likert scale; Fixation cross; instructions: Look naturally, suppress emotional responses, or objectively observe and mentally describe internal experiences without suppressing emotions, according t...\n  Participants: n = 21; healthy participants; age mean 25.1, sd 5.5, min 20.0, max 41.0; 11 female, 10 male; None reported a history of neurological or psychiatric disorders or current use of medication.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level random effects model; general linear model (GLM); terms: task condition\n  Coordinate space: MNI\n  Reported peaks: 22 (Table pone-0128005-t002)",
+     "n_points": 22
+    },
+    {
+     "analysis_id": "26083379-Erz89Fg3Mygv",
+     "table_id": "pone-0128005-t003",
+     "table_label": "pone-0128005-t003",
+     "table_caption": "",
+     "name": "Observe negative > Look negative",
+     "description": "Analysis 26083379-Erz89Fg3Mygv: Observe negative > Look negative\n  Contrast: cross subject regression, within-group\n  Result: association\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left AMG\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel with cluster extent threshold-level\n  Regions: left AMG (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 21 neutral and 63 negative International Affective Picture System (IAPS) pictures; Look, Suppress, and Observe cue words; 9-point negative-affect Likert scale; Fixation cross; instructions: Look naturally, suppress emotional responses, or objectively observe and mentally describe internal experiences without suppressing emotions, according t...\n  Participants: n = 21; healthy participants; age mean 25.1, sd 5.5, min 20.0, max 41.0; 11 female, 10 male; None reported a history of neurological or psychiatric disorders or current use of medication.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Correlation between regional AMG activity and functional connectivity to the AMG; seed-based functional connectivity analysis; general linear model (GLM); terms: Observe-negative minus Look-negative AMG response; AMG BOLD time series; WM signals; CSF signals; motion parameters; task condition\n  Coordinate space: MNI\n  Reported peaks: 9 (Table pone-0128005-t003)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "26083379-7VSvCgstGf8B",
+     "table_id": "pone-0128005-t004",
+     "table_label": "pone-0128005-t004",
+     "table_caption": "",
+     "name": "Suppress negative > Look negative",
+     "description": "Analysis 26083379-7VSvCgstGf8B: Suppress negative > Look negative\n  Contrast: cross subject regression, within-group\n  Result: association\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left AMG\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 5; voxel with cluster extent threshold-level\n  Regions: left AMG (defined by same study analysis)\n  Task: Emotion Regulation Task; design: event related; stimuli: 21 neutral and 63 negative International Affective Picture System (IAPS) pictures; Look, Suppress, and Observe cue words; 9-point negative-affect Likert scale; Fixation cross; instructions: Look naturally, suppress emotional responses, or objectively observe and mentally describe internal experiences without suppressing emotions, according t...\n  Participants: n = 21; healthy participants; age mean 25.1, sd 5.5, min 20.0, max 41.0; 11 female, 10 male; None reported a history of neurological or psychiatric disorders or current use of medication.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Correlation between regional AMG activity and functional connectivity to the AMG; seed-based functional connectivity analysis; general linear model (GLM); terms: Suppress-negative minus Look-negative AMG response; AMG BOLD time series; WM signals; CSF signals; motion parameters; task condition\n  Coordinate space: MNI\n  Reported peaks: 17 (Table pone-0128005-t004)",
+     "n_points": 17
+    },
+    {
+     "analysis_id": "26083379-hhXDQw9iA8ia",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Look negative > Look neutral",
+     "description": "Analysis 26083379-hhXDQw9iA8ia: Look negative > Look neutral\n  No features were extracted for this analysis.\n  Reported peaks: 41 (Table s1-table-001)",
+     "n_points": 41
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "25997918": "d3f8e0eab99267b1",
+  "26083379": "edba48f8d83f7c82"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0077.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "25997918": "faba1434fcaa8d59",
+  "26083379": "b1ea90aefbb3ce3d"
+ }
+}

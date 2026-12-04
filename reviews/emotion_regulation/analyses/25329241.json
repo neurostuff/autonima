@@ -1,0 +1,205 @@
+{
+ "pmid": "25329241",
+ "tables": [
+  {
+   "table_id": "1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "25329241-CTj9J9E7t8Gr",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "Active>Control",
+   "description": "Analysis 25329241-CTj9J9E7t8Gr: Active>Control\n  Contrast: Active; post-nf (patients) > Control; pre-nf (patients) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left amygdala (LA)\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; p < 0.005; cluster extent 30; cluster-level\n  Regions: left amygdala (LA) (defined by anatomical a priori)\n  Task: Rest Task; design: continuous; stimuli: Fixation cross; instructions: Open eyes and fixate on a cross; relax and not think about anything in particular.\n  Participants: n = 27; patients; age mean 38.0; 35.0, sd 10.0; 8.0; 22 female, 0 male; DSM-IV-TR; Structural Clinical Interview for DSM-IV Disorders; Pre HDRS 20.64±4.63; post HDRS 17.42±5.28. Two participants lacked post-neurofeedback ratings.; Pre HDRS 23.69±4.96; post HDRS 20.92±6.02.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure parallel; blinding double blind\n  Model: unpaired two-sided t test of post-versus-pre connectivity changes; Seed-based resting-state functional connectivity; terms: neurofeedback group; scan occasion; LA seed time course\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table 1)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      38.4,
+      57.2,
+      -3.1
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.6,
+      -25.3,
+      -12.5
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.24
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25329241-EGexnKVjATwg",
+   "table_id": "1",
+   "table_label": "1",
+   "table_caption": "",
+   "name": "Control>Active",
+   "description": "Analysis 25329241-EGexnKVjATwg: Control>Active\n  Contrast: Control; post-nf (patients) > Active; pre-nf (patients) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions left amygdala (LA)\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; p < 0.005; cluster extent 30; cluster-level\n  Regions: left amygdala (LA) (defined by anatomical a priori)\n  Task: Rest Task; design: continuous; stimuli: Fixation cross; instructions: Open eyes and fixate on a cross; relax and not think about anything in particular.\n  Participants: n = 27; patients; age mean 38.0; 35.0, sd 10.0; 8.0; 22 female, 0 male; DSM-IV-TR; Structural Clinical Interview for DSM-IV Disorders; Pre HDRS 20.64±4.63; post HDRS 17.42±5.28. Two participants lacked post-neurofeedback ratings.; Pre HDRS 23.69±4.96; post HDRS 20.92±6.02.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure parallel; blinding double blind\n  Model: unpaired two-sided t test of post-versus-pre connectivity changes; Seed-based resting-state functional connectivity; terms: neurofeedback group; scan occasion; LA seed time course\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table 1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      17.8,
+      -81.6,
+      -5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -3.24
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25329241-QmpibfM9hqup",
+   "table_id": "2",
+   "table_label": "2",
+   "table_caption": "",
+   "name": "Active>Control",
+   "description": "Analysis 25329241-QmpibfM9hqup: Active>Control\n  Contrast: Active; post-nf (patients) > Control; pre-nf (patients) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions pgACC\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AFNI 3dClustSim; p < 0.005; cluster extent 30; cluster-level\n  Regions: pgACC (defined by prior literature)\n  Task: Rest Task; design: continuous; stimuli: Fixation cross; instructions: Open eyes and fixate on a cross; relax and not think about anything in particular.\n  Participants: n = 27; patients; age mean 38.0; 35.0, sd 10.0; 8.0; 22 female, 0 male; DSM-IV-TR; Structural Clinical Interview for DSM-IV Disorders; Pre HDRS 20.64±4.63; post HDRS 17.42±5.28. Two participants lacked post-neurofeedback ratings.; Pre HDRS 23.69±4.96; post HDRS 20.92±6.02.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: connectivity strength (functional bold)\n  Design: assignment structure parallel; blinding double blind\n  Model: unpaired two-sided t test of post-versus-pre connectivity changes; Seed-based resting-state functional connectivity; terms: neurofeedback group; scan occasion; pgACC seed time course\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table 2)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -23.4,
+      -44.1,
+      2.5
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.61
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -19.7,
+      60.9,
+      -1.2
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.72
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.9,
+      -10.3,
+      -6.9
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.0
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "25329241-tBSSkpAgRhqT",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "conjunction analysis: decreased amygdala connectivity in MDD subjects relative to healthy subjects, negatively correlated with HDRS",
+   "description": "Analysis 25329241-tBSSkpAgRhqT: conjunction analysis: decreased amygdala connectivity in MDD subjects relative to healthy subjects, negatively correlated with HDRS\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -0.9,
+      44.1,
+      0.6
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      10.3,
+      -87.2,
+      -3.1
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "a33ecf28b3d96799",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/25329241.analyses.json",
+  "sha256": "e385efa187f15619"
+ }
+}

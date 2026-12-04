@@ -1,0 +1,209 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0129",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0129.out.jsonl",
+ "items": [
+  {
+   "pmid": "31397551",
+   "title": "Attentional bias modification is associated with fMRI response toward negative stimuli in individuals with residual depression: a randomized controlled trial.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/31397551/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/31397551/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "31397551-kHbjn9aXfyNq",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "AttendNegative > AttendNeutral, placebo-treated > ABM-treated",
+     "description": "Analysis 31397551-kHbjn9aXfyNq: AttendNegative > AttendNeutral, placebo-treated > ABM-treated\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31397551-m623kaHAafc4",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "ABM < placebo: AttendNegative > AttendNeutral",
+     "description": "Analysis 31397551-m623kaHAafc4: ABM < placebo: AttendNegative > AttendNeutral\n  No features were extracted for this analysis.\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31397551-HE48RpL5ozmW",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "RegulateNegative > AttendNegative",
+     "description": "Analysis 31397551-HE48RpL5ozmW: RegulateNegative > AttendNegative\n  Contrast: RegulateNegative > AttendNegative [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: small volume correction (SVC); z < 2.3; cluster-level\n  Regions: predefined emotion regulation circuitry (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Emotional Picture Set; instructions: Attend or Regulate; downregulate emotional responses using reappraisal or allow attention to the pictures without trying to influence emotional reactions. Rate emotional intensity after each image.\n  Participants: n = 134; patients; age mean 39.09; 39.65, sd 12.8; 13.54; 91 female, 0 male; DSM 296.30–296.36 recurrent/ICD-10 F33.x; Mini International Neuropsychiatric Interview (MINI 6.0.0); Mean 4.79 ± 7.56 major depressive episodes; baseline HAM-D 9.56 ± 6.38 and BDI-II 17.12 ± 11.62.; Mean 4.48 ± 5.30 major depressive episodes; baseline HAM-D 7.53 ± 4.69 and BDI-II 12.09 ± 8.66.\n  Medical condition: Recurrent major depressive disorder, previously treated, with residual symptoms\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding assessor blind\n  Model: second-level analysis; intermediate fixed-effect model; time-series statistical analysis using FILM; terms: intervention; baseline HAM-D; experimental condition; physiologic noise from pulse and respiration\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31397551-eS5QRYuy7RyS",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "AttendNegative > RegulateNegative",
+     "description": "Analysis 31397551-eS5QRYuy7RyS: AttendNegative > RegulateNegative\n  Contrast: AttendNegative > RegulateNegative [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: small volume correction (SVC); z < 2.3; cluster-level\n  Regions: predefined emotion regulation circuitry (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Emotional Picture Set; instructions: Attend or Regulate; downregulate emotional responses using reappraisal or allow attention to the pictures without trying to influence emotional reactions. Rate emotional intensity after each image.\n  Participants: n = 134; patients; age mean 39.09; 39.65, sd 12.8; 13.54; 91 female, 0 male; DSM 296.30–296.36 recurrent/ICD-10 F33.x; Mini International Neuropsychiatric Interview (MINI 6.0.0); Mean 4.79 ± 7.56 major depressive episodes; baseline HAM-D 9.56 ± 6.38 and BDI-II 17.12 ± 11.62.; Mean 4.48 ± 5.30 major depressive episodes; baseline HAM-D 7.53 ± 4.69 and BDI-II 12.09 ± 8.66.\n  Medical condition: Recurrent major depressive disorder, previously treated, with residual symptoms\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding assessor blind\n  Model: second-level analysis; intermediate fixed-effect model; time-series statistical analysis using FILM; terms: intervention; baseline HAM-D; experimental condition; physiologic noise from pulse and respiration\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31397551-PkJbNq6ZEu7G",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "interaction between passive viewing of negative images (AttendNegative > AttendNeutral), the intervention and the degree of attentional bias change",
+     "description": "Analysis 31397551-PkJbNq6ZEu7G: interaction between passive viewing of negative images (AttendNegative > AttendNeutral), the intervention and the degree of attentional bias change\n  Contrast: AttendNegative > ABM; AttendNeutral [interaction, between-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster significance; z < 2.3; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System; Emotional Picture Set; instructions: Attend or Regulate; downregulate emotional responses using reappraisal or allow attention to the pictures without trying to influence emotional reactions. Rate emotional intensity after each image.\n  Participants: n = 134; patients; age mean 39.09; 39.65, sd 12.8; 13.54; 91 female, 0 male; DSM 296.30–296.36 recurrent/ICD-10 F33.x; Mini International Neuropsychiatric Interview (MINI 6.0.0); Mean 4.79 ± 7.56 major depressive episodes; baseline HAM-D 9.56 ± 6.38 and BDI-II 17.12 ± 11.62.; Mean 4.48 ± 5.30 major depressive episodes; baseline HAM-D 7.53 ± 4.69 and BDI-II 12.09 ± 8.66.\n  Medical condition: Recurrent major depressive disorder, previously treated, with residual symptoms\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding assessor blind\n  Model: interaction analysis; intermediate fixed-effect model; time-series statistical analysis using FILM; terms: intervention; degree of attentional bias change; attentional bias change × intervention; experimental condition; physiologic noise from pulse and respiration\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31397551-3hRHcSU9iaRT",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "interaction between passive viewing (AttendNegative > AttendNeutral), the intervention and the degree of symptom change (HAM-D)",
+     "description": "Analysis 31397551-3hRHcSU9iaRT: interaction between passive viewing (AttendNegative > AttendNeutral), the intervention and the degree of symptom change (HAM-D)\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    }
+   ]
+  },
+  {
+   "pmid": "31414234",
+   "title": "Attention control and its emotion-specific association with cognitive emotion regulation in depression.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/31414234/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/31414234/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "31414234-HpxGvFJcs6iD",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "Sad",
+     "description": "Analysis 31414234-HpxGvFJcs6iD: Sad\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table 2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31414234-wqjMdL9xpZhw",
+     "table_id": "2",
+     "table_label": "2",
+     "table_caption": "",
+     "name": "Happy",
+     "description": "Analysis 31414234-wqjMdL9xpZhw: Happy\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table 2)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "31414234-wHrWTpEtsuLG",
+     "table_id": "4",
+     "table_label": "4",
+     "table_caption": "",
+     "name": "Condition effect — HC+MDD — Incongruent > Congruent",
+     "description": "Analysis 31414234-wHrWTpEtsuLG: Condition effect — HC+MDD — Incongruent > Congruent\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table 4)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "31414234-RyuUdGs6wiV2",
+     "table_id": "4",
+     "table_label": "4",
+     "table_caption": "",
+     "name": "Condition effect — MDD — Sad>Happy",
+     "description": "Analysis 31414234-RyuUdGs6wiV2: Condition effect — MDD — Sad>Happy\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table 4)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31414234-9QKHuVBbLLmG",
+     "table_id": "5",
+     "table_label": "5",
+     "table_caption": "",
+     "name": "Regulation > View",
+     "description": "Analysis 31414234-9QKHuVBbLLmG: Regulation > View\n  Contrast: increase; decrease > view [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo correction using AFNI 3dClustSim; p < 0.001; cluster extent 91; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 sad and 60 happy Caucasian faces from the FACES database, not used in the Stroop task; Sad and happy facial expressions; instructions: Rate how sad or happy you feel; apply the instructed causal-attribution strategy in increase and decrease conditions, and no regulation in view.\n  Participants: n = 52; patients and healthy participants; 28 female, 24 male; DSM-IV; Structured Clinical Interview for DSM-IV; 10 current and 16 (partially) remitted cases; 22 received antidepressant treatment.; Healthy controls excluded for current or lifetime axis I psychiatric disorders or first-degree relatives with psychotic or bipolar disorder.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial GLM; event-related GLM; terms: group; condition; emotion; rating phase; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table 5)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31414234-bA4Qhz6Pzjdh",
+     "table_id": "5",
+     "table_label": "5",
+     "table_caption": "",
+     "name": "Regulation Happy > View Happy",
+     "description": "Analysis 31414234-bA4Qhz6Pzjdh: Regulation Happy > View Happy\n  Contrast: increase; decrease > view [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo correction using AFNI 3dClustSim; p < 0.001; cluster extent 91; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 sad and 60 happy Caucasian faces from the FACES database, not used in the Stroop task; Sad and happy facial expressions; instructions: Rate how sad or happy you feel; apply the instructed causal-attribution strategy in increase and decrease conditions, and no regulation in view.\n  Participants: n = 52; patients and healthy participants; 28 female, 24 male; DSM-IV; Structured Clinical Interview for DSM-IV; 10 current and 16 (partially) remitted cases; 22 received antidepressant treatment.; Healthy controls excluded for current or lifetime axis I psychiatric disorders or first-degree relatives with psychotic or bipolar disorder.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial GLM; event-related GLM; terms: group; condition; emotion; rating phase; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 5)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31414234-Efs8nsCLcV3n",
+     "table_id": "5",
+     "table_label": "5",
+     "table_caption": "",
+     "name": "Regulation Sad > View Sad",
+     "description": "Analysis 31414234-Efs8nsCLcV3n: Regulation Sad > View Sad\n  Contrast: increase; decrease > view [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte-Carlo correction using AFNI 3dClustSim; p < 0.001; cluster extent 91; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 sad and 60 happy Caucasian faces from the FACES database, not used in the Stroop task; Sad and happy facial expressions; instructions: Rate how sad or happy you feel; apply the instructed causal-attribution strategy in increase and decrease conditions, and no regulation in view.\n  Participants: n = 52; patients and healthy participants; 28 female, 24 male; DSM-IV; Structured Clinical Interview for DSM-IV; 10 current and 16 (partially) remitted cases; 22 received antidepressant treatment.; Healthy controls excluded for current or lifetime axis I psychiatric disorders or first-degree relatives with psychotic or bipolar disorder.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: full factorial GLM; event-related GLM; terms: group; condition; emotion; rating phase; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table 5)",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "31397551": "e04c2a89bfd8edeb",
+  "31414234": "123eccdd07e31909"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0129.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "31397551": "6461363439a7b985",
+  "31414234": "a317d263d5a2b5dc"
+ }
+}

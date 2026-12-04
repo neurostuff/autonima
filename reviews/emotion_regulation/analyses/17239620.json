@@ -1,0 +1,1038 @@
+{
+ "pmid": "17239620",
+ "tables": [
+  {
+   "table_id": "tbl2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 26,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 26
+  },
+  {
+   "table_id": "tbl3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 16,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 16
+  },
+  {
+   "table_id": "tbl4",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 15,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 15
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "17239620-R8eyFeGVyXxD",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Main effect emotion",
+   "description": "Analysis 17239620-R8eyFeGVyXxD: Main effect emotion\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo simulations; p < 0.005; cluster-level\n  Task: Emotional Stroop Task; design: event related; stimuli: Two, three, four, or five 1s, 2s, 3s, 4s, 5s, or 6s randomly presented within a 9-point grid of * symbols; 40 positive, 40 negative, and 40 neutral pictures selected from the IAPS; instructions: Determine which numerical display contains the greater numerosity; press a button with the left hand for the first display and the right hand for the...\n  Participants: n = 22; healthy participants; age mean 27.95, min 21.0, max 42.0; 12 female, 10 male; In good health, with no history of psychiatric or neurological disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (emotion: negative, neutral) by 3 (task: view, congruent, incongruent) ANOVA; random effects general linear model; terms: emotion; task; response type; linear drift; quadratic trend\n  Coordinate space: Talairach–Tournoux\n  Reported peaks: 6 (Table tbl2)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      -34.0,
+      21.0,
+      -7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 15.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      45.0,
+      39.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 13.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -19.0,
+      -6.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 6.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -5.0,
+      -21.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 6.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -75.0,
+      -5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 38.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      45.0,
+      -71.0,
+      -2.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 43.41
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "17239620-XEXSwJAmjonv",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Main effect task",
+   "description": "Analysis 17239620-XEXSwJAmjonv: Main effect task\n  No features were extracted for this analysis.\n  Reported peaks: 13 (Table tbl2)",
+   "n_points": 13,
+   "points": [
+    {
+     "xyz": [
+      -31.0,
+      48.0,
+      27.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 11.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      38.0,
+      33.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 12.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      19.0,
+      50.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 13.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -20.0,
+      47.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      52.0,
+      9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 9.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      16.0,
+      28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 7.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -2.0,
+      10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 9.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      37.0,
+      21.0,
+      0.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 9.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -55.0,
+      3.0,
+      29.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 10.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      7.0,
+      17.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 10.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -42.0,
+      58.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 38.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      10.0,
+      -19.0,
+      -7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      52.0,
+      9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 9.38
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "17239620-gh6KU5yMKhPV",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "View>congruent=incongruent",
+   "description": "Analysis 17239620-gh6KU5yMKhPV: View>congruent=incongruent\n  Contrast: view; negative view; neutral view > congruent; negative congruent; neutral congruent; incongruent; negative incongruent; neutral incongruent [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo simulations; p < 0.005; cluster-level\n  Task: Emotional Stroop Task; design: event related; stimuli: Two, three, four, or five 1s, 2s, 3s, 4s, 5s, or 6s randomly presented within a 9-point grid of * symbols; 40 positive, 40 negative, and 40 neutral pictures selected from the IAPS; instructions: Determine which numerical display contains the greater numerosity; press a button with the left hand for the first display and the right hand for the...\n  Participants: n = 22; healthy participants; age mean 27.95, min 21.0, max 42.0; 12 female, 10 male; In good health, with no history of psychiatric or neurological disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (emotion: negative, neutral) by 3 (task: view, congruent, incongruent) ANOVA; random effects general linear model; terms: emotion; task; response type; linear drift; quadratic trend\n  Coordinate space: Talairach–Tournoux\n  Reported peaks: 4 (Table tbl2)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -37.0,
+      19.0,
+      -4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -17.0,
+      28.0,
+      53.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 9.34
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      -76.0,
+      36.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 14.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      3.0,
+      -50.0,
+      32.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 13.98
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "17239620-2jAL9eNcPcj2",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "View>congruent>incongruent",
+   "description": "Analysis 17239620-2jAL9eNcPcj2: View>congruent>incongruent\n  Contrast: view; negative view; neutral view > congruent; negative congruent; neutral congruent; incongruent; negative incongruent; neutral incongruent [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: none; p < 0.05; voxel-level\n  Task: Emotional Stroop Task; design: event related; stimuli: Two, three, four, or five 1s, 2s, 3s, 4s, 5s, or 6s randomly presented within a 9-point grid of * symbols; 40 positive, 40 negative, and 40 neutral pictures selected from the IAPS; instructions: Determine which numerical display contains the greater numerosity; press a button with the left hand for the first display and the right hand for the...\n  Participants: n = 22; healthy participants; age mean 27.95, min 21.0, max 42.0; 12 female, 10 male; In good health, with no history of psychiatric or neurological disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (emotion: negative, neutral) by 3 (task: view, congruent, incongruent) ANOVA; random effects general linear model; terms: emotion; task; response type; linear drift; quadratic trend\n  Coordinate space: Talairach–Tournoux\n  Reported peaks: 2 (Table tbl2)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      20.0,
+      -8.0,
+      -15.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 5.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -26.0,
+      1.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 4.03
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "17239620-H7eRBSvUmMwQ",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Interaction emotion×task",
+   "description": "Analysis 17239620-H7eRBSvUmMwQ: Interaction emotion×task\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; voxel-level\n  Task: Emotional Stroop Task; design: event related; stimuli: Two, three, four, or five 1s, 2s, 3s, 4s, 5s, or 6s randomly presented within a 9-point grid of * symbols; 40 positive, 40 negative, and 40 neutral pictures selected from the IAPS; instructions: Determine which numerical display contains the greater numerosity; press a button with the left hand for the first display and the right hand for the...\n  Participants: n = 22; healthy participants; age mean 27.95, min 21.0, max 42.0; 12 female, 10 male; In good health, with no history of psychiatric or neurological disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (emotion: negative, neutral) by 3 (task: view, congruent, incongruent) ANOVA; random effects general linear model; terms: emotion; task; response type; linear drift; quadratic trend\n  Coordinate space: Talairach–Tournoux\n  Reported peaks: 1 (Table tbl2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      37.0,
+      55.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 6.93
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "17239620-HZBUUDLP5Amf",
+   "table_id": "tbl3",
+   "table_label": "tbl3",
+   "table_caption": "",
+   "name": "Main effect emotion",
+   "description": "Analysis 17239620-HZBUUDLP5Amf: Main effect emotion\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; voxel-level\n  Task: Emotional Stroop Task; design: event related; stimuli: Two, three, four, or five 1s, 2s, 3s, 4s, 5s, or 6s randomly presented within a 9-point grid of * symbols; 40 positive, 40 negative, and 40 neutral pictures selected from the IAPS; instructions: Determine which numerical display contains the greater numerosity; press a button with the left hand for the first display and the right hand for the...\n  Participants: n = 22; healthy participants; age mean 27.95, min 21.0, max 42.0; 12 female, 10 male; In good health, with no history of psychiatric or neurological disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (emotion: positive, neutral) by 3 (task: view, congruent, incongruent) ANOVA; random effects general linear model; terms: emotion; task; response type; linear drift; quadratic trend\n  Coordinate space: Talairach–Tournoux\n  Reported peaks: 1 (Table tbl3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      48.0,
+      -81.0,
+      -5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 14.65
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "17239620-jmecUpn3mhVH",
+   "table_id": "tbl3",
+   "table_label": "tbl3",
+   "table_caption": "",
+   "name": "Incongruent=congruent>view",
+   "description": "Analysis 17239620-jmecUpn3mhVH: Incongruent=congruent>view\n  Contrast: incongruent; positive incongruent; neutral incongruent; congruent; positive congruent; neutral congruent > view; positive view; neutral view [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo simulations; p < 0.005; cluster-level\n  Task: Emotional Stroop Task; design: event related; stimuli: Two, three, four, or five 1s, 2s, 3s, 4s, 5s, or 6s randomly presented within a 9-point grid of * symbols; 40 positive, 40 negative, and 40 neutral pictures selected from the IAPS; instructions: Determine which numerical display contains the greater numerosity; press a button with the left hand for the first display and the right hand for the...\n  Participants: n = 22; healthy participants; age mean 27.95, min 21.0, max 42.0; 12 female, 10 male; In good health, with no history of psychiatric or neurological disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (emotion: positive, neutral) by 3 (task: view, congruent, incongruent) ANOVA; random effects general linear model; terms: emotion; task; response type; linear drift; quadratic trend\n  Coordinate space: Talairach–Tournoux\n  Reported peaks: 11 (Table tbl3)",
+   "n_points": 11,
+   "points": [
+    {
+     "xyz": [
+      39.0,
+      34.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 19.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      49.0,
+      27.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 15.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      31.0,
+      51.0,
+      7.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 10.51
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -21.0,
+      45.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 9.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      29.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 9.46
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      22.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 16.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      35.0,
+      22.0,
+      0.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 16.57
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -56.0,
+      5.0,
+      13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 11.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      37.0,
+      4.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 13.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      61.0,
+      -26.0,
+      19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 13.97
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -60.0,
+      -19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 47.57
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "17239620-HWvRbVL29vnV",
+   "table_id": "tbl3",
+   "table_label": "tbl3",
+   "table_caption": "",
+   "name": "View>congruent=incongruent",
+   "description": "Analysis 17239620-HWvRbVL29vnV: View>congruent=incongruent\n  Contrast: view; positive view; neutral view > congruent; positive congruent; neutral congruent; incongruent; positive incongruent; neutral incongruent [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo simulations; p < 0.005; cluster-level\n  Task: Emotional Stroop Task; design: event related; stimuli: Two, three, four, or five 1s, 2s, 3s, 4s, 5s, or 6s randomly presented within a 9-point grid of * symbols; 40 positive, 40 negative, and 40 neutral pictures selected from the IAPS; instructions: Determine which numerical display contains the greater numerosity; press a button with the left hand for the first display and the right hand for the...\n  Participants: n = 22; healthy participants; age mean 27.95, min 21.0, max 42.0; 12 female, 10 male; In good health, with no history of psychiatric or neurological disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (emotion: positive, neutral) by 3 (task: view, congruent, incongruent) ANOVA; random effects general linear model; terms: emotion; task; response type; linear drift; quadratic trend\n  Coordinate space: Talairach–Tournoux\n  Reported peaks: 2 (Table tbl3)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -16.0,
+      27.0,
+      53.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 16.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -49.0,
+      32.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 10.47
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "17239620-sewENFqr4Yof",
+   "table_id": "tbl3",
+   "table_label": "tbl3",
+   "table_caption": "",
+   "name": "View>congruent>incongruent",
+   "description": "Analysis 17239620-sewENFqr4Yof: View>congruent>incongruent\n  Contrast: view; positive view; neutral view > congruent; positive congruent; neutral congruent; incongruent; positive incongruent; neutral incongruent [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo simulations; p < 0.005; cluster-level\n  Task: Emotional Stroop Task; design: event related; stimuli: Two, three, four, or five 1s, 2s, 3s, 4s, 5s, or 6s randomly presented within a 9-point grid of * symbols; 40 positive, 40 negative, and 40 neutral pictures selected from the IAPS; instructions: Determine which numerical display contains the greater numerosity; press a button with the left hand for the first display and the right hand for the...\n  Participants: n = 22; healthy participants; age mean 27.95, min 21.0, max 42.0; 12 female, 10 male; In good health, with no history of psychiatric or neurological disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (emotion: positive, neutral) by 3 (task: view, congruent, incongruent) ANOVA; random effects general linear model; terms: emotion; task; response type; linear drift; quadratic trend\n  Coordinate space: Talairach–Tournoux\n  Reported peaks: 1 (Table tbl3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -47.0,
+      -75.0,
+      37.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 14.57
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "17239620-7ZvaLXDJC6sC",
+   "table_id": "tbl3",
+   "table_label": "tbl3",
+   "table_caption": "",
+   "name": "Interaction emotion×task",
+   "description": "Analysis 17239620-7ZvaLXDJC6sC: Interaction emotion×task\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; voxel-level\n  Task: Emotional Stroop Task; design: event related; stimuli: Two, three, four, or five 1s, 2s, 3s, 4s, 5s, or 6s randomly presented within a 9-point grid of * symbols; 40 positive, 40 negative, and 40 neutral pictures selected from the IAPS; instructions: Determine which numerical display contains the greater numerosity; press a button with the left hand for the first display and the right hand for the...\n  Participants: n = 22; healthy participants; age mean 27.95, min 21.0, max 42.0; 12 female, 10 male; In good health, with no history of psychiatric or neurological disease.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: 2 (emotion: positive, neutral) by 3 (task: view, congruent, incongruent) ANOVA; random effects general linear model; terms: emotion; task; response type; linear drift; quadratic trend\n  Coordinate space: Talairach–Tournoux\n  Reported peaks: 1 (Table tbl3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      34.0,
+      52.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 8.11
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "17239620-daopKeoanvPQ",
+   "table_id": "tbl4",
+   "table_label": "tbl4",
+   "table_caption": "",
+   "name": "Positive connectivity",
+   "description": "Analysis 17239620-daopKeoanvPQ: Positive connectivity\n  Contrast: parametric modulation, within-group\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions right superior frontal cortex (BA 9)\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo simulations; p < 0.005; cluster-level\n  Regions: right superior frontal cortex (BA 9) (defined by same study analysis)\n  Task: Emotional Stroop Task; design: event related; stimuli: Two, three, four, or five 1s, 2s, 3s, 4s, 5s, or 6s randomly presented within a 9-point grid of * symbols; 40 positive, 40 negative, and 40 neutral pictures selected from the IAPS; instructions: Determine which numerical display contains the greater numerosity; press a button with the left hand for the first display and the right hand for the...\n  Participants: n = 22; healthy participants; age mean 27.95, min 21.0, max 42.0; 12 female, 10 male; In good health, with no history of psychiatric or neurological disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; voxel-wise correlation analysis; terms: BA 9 seed time series; global signal\n  Coordinate space: Talairach–Tournoux\n  Reported peaks: 8 (Table tbl4)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      39.0,
+      37.0,
+      32.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 24.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -31.0,
+      35.0,
+      32.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 6.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      1.0,
+      40.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 5.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      7.0,
+      17.0,
+      36.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 6.05
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      55.0,
+      -47.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 4.94
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -55.0,
+      40.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 5.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -59.0,
+      -65.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 4.23
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -49.0,
+      -77.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 4.14
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "17239620-ZrFQ2JBcmCJT",
+   "table_id": "tbl4",
+   "table_label": "tbl4",
+   "table_caption": "",
+   "name": "Negative connectivity",
+   "description": "Analysis 17239620-ZrFQ2JBcmCJT: Negative connectivity\n  Contrast: parametric modulation, within-group\n  Result: connectivity\n  Connectivity: connectivity method seed based; inference target connectivity parameter; seed regions right superior frontal cortex (BA 9)\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: AlphaSim Monte Carlo simulations; p < 0.005; cluster-level\n  Regions: right superior frontal cortex (BA 9) (defined by same study analysis)\n  Task: Emotional Stroop Task; design: event related; stimuli: Two, three, four, or five 1s, 2s, 3s, 4s, 5s, or 6s randomly presented within a 9-point grid of * symbols; 40 positive, 40 negative, and 40 neutral pictures selected from the IAPS; instructions: Determine which numerical display contains the greater numerosity; press a button with the left hand for the first display and the right hand for the...\n  Participants: n = 22; healthy participants; age mean 27.95, min 21.0, max 42.0; 12 female, 10 male; In good health, with no history of psychiatric or neurological disease.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; voxel-wise correlation analysis; terms: BA 9 seed time series; global signal\n  Coordinate space: Talairach–Tournoux\n  Reported peaks: 7 (Table tbl4)",
+   "n_points": 7,
+   "points": [
+    {
+     "xyz": [
+      -39.0,
+      25.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 7.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -47.0,
+      23.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 4.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -27.0,
+      -3.0,
+      -16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 3.43
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -15.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 4.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -1.0,
+      -53.0,
+      14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 6.13
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -53.0,
+      -9.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 5.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      59.0,
+      -59.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "f-statistic",
+       "value": 5.02
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "b758f1d2b3364584",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/17239620.analyses.json",
+  "sha256": "577c6fc532256961"
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0152",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0152.out.jsonl",
+ "items": [
+  {
+   "pmid": "33227135",
+   "title": "Lasting effects of cognitive emotion regulation: neural correlates of reinterpretation and distancing.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/33227135/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/33227135/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "33227135-DKZ6X5L6VhnY",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "previous reinterpretation > previous look aversive during re-exposure",
+     "description": "Analysis 33227135-DKZ6X5L6VhnY: previous reinterpretation > previous look aversive during re-exposure\n  Contrast: previous reinterpretation > previous look aversive [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; uncorrected p < 0.001; voxel-level\n  Regions: bilateral amygdala; vmPFC (defined by atlas; prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: 16 pictures from day 1: 12 aversive and 4 neutral; 4 new aversive pictures; 4 new neutral pictures; instructions: Attentively look at the pictures without any specific regulation task.\n  Participants: n = 85; healthy participants; age mean 23.15, sd 2.65, min 18.0, max 31.0; 94 female, 0 male; DSM-5; Diagnostic Interview for mental disorders (DIPS) for DSM-5; Clinician-Administered PTSD Scale; Screened for mental disorders and traumatic experiences; participants with any mental disorder or specified traumatic experiences were excluded.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: day 2 condition; rating period day 2; day 2 movement parameters; day 2 high-displacement volumes\n  Coordinate space: MNI\n  Reported peaks: 2",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "33227135-dQPikC7gYRyF",
+     "table_id": "record",
+     "table_label": "record",
+     "table_caption": "",
+     "name": "negative feelings for distancing minus look aversive predicting negative feelings for previous distancing minus previous look aversive",
+     "description": "Analysis 33227135-dQPikC7gYRyF: negative feelings for distancing minus look aversive predicting negative feelings for previous distancing minus previous look aversive\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "33227135-moEFxCWJ2iWv",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Reinterpretation minus look aversive",
+     "description": "Analysis 33227135-moEFxCWJ2iWv: Reinterpretation minus look aversive\n  Contrast: reinterpretation > look aversive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Aversive pictures: homeless person, domestic violence, ill person in hospital, accident scene; Neutral pictures: everyday scenes; Selected from the International Affective Picture System or the Internet; instructions: Watch all stimuli attentively, avoid focusing on single details, and perform the instructed regulation strategy during pictur...\n  Participants: n = 85; healthy participants; age mean 23.15, sd 2.65, min 18.0, max 31.0; 94 female, 0 male; DSM-5; Diagnostic Interview for mental disorders (DIPS) for DSM-5; Clinician-Administered PTSD Scale; Screened for mental disorders and traumatic experiences; participants with any mental disorder or specified traumatic experiences were excluded.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: day 1 condition; instruction period; rating period day 1; day 1 movement parameters; day 1 high-displacement volumes\n  Coordinate space: MNI\n  Reported peaks: 14 (Table t1)",
+     "n_points": 14
+    },
+    {
+     "analysis_id": "33227135-CLjd5UUyfhqv",
+     "table_id": "t1",
+     "table_label": "t1",
+     "table_caption": "",
+     "name": "Look aversive minus reinterpretation",
+     "description": "Analysis 33227135-CLjd5UUyfhqv: Look aversive minus reinterpretation\n  Contrast: look aversive > reinterpretation [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Aversive pictures: homeless person, domestic violence, ill person in hospital, accident scene; Neutral pictures: everyday scenes; Selected from the International Affective Picture System or the Internet; instructions: Watch all stimuli attentively, avoid focusing on single details, and perform the instructed regulation strategy during pictur...\n  Participants: n = 85; healthy participants; age mean 23.15, sd 2.65, min 18.0, max 31.0; 94 female, 0 male; DSM-5; Diagnostic Interview for mental disorders (DIPS) for DSM-5; Clinician-Administered PTSD Scale; Screened for mental disorders and traumatic experiences; participants with any mental disorder or specified traumatic experiences were excluded.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: day 1 condition; instruction period; rating period day 1; day 1 movement parameters; day 1 high-displacement volumes\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t1)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "33227135-NSCfWBbgaJ7D",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Distancing minus look aversive",
+     "description": "Analysis 33227135-NSCfWBbgaJ7D: Distancing minus look aversive\n  Contrast: distancing > look aversive [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Aversive pictures: homeless person, domestic violence, ill person in hospital, accident scene; Neutral pictures: everyday scenes; Selected from the International Affective Picture System or the Internet; instructions: Watch all stimuli attentively, avoid focusing on single details, and perform the instructed regulation strategy during pictur...\n  Participants: n = 85; healthy participants; age mean 23.15, sd 2.65, min 18.0, max 31.0; 94 female, 0 male; DSM-5; Diagnostic Interview for mental disorders (DIPS) for DSM-5; Clinician-Administered PTSD Scale; Screened for mental disorders and traumatic experiences; participants with any mental disorder or specified traumatic experiences were excluded.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: day 1 condition; instruction period; rating period day 1; day 1 movement parameters; day 1 high-displacement volumes\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "33227135-tn5WpBXh8pEx",
+     "table_id": "t2",
+     "table_label": "t2",
+     "table_caption": "",
+     "name": "Look aversive minus distancing",
+     "description": "Analysis 33227135-tn5WpBXh8pEx: Look aversive minus distancing\n  Contrast: look aversive > distancing [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Aversive pictures: homeless person, domestic violence, ill person in hospital, accident scene; Neutral pictures: everyday scenes; Selected from the International Affective Picture System or the Internet; instructions: Watch all stimuli attentively, avoid focusing on single details, and perform the instructed regulation strategy during pictur...\n  Participants: n = 85; healthy participants; age mean 23.15, sd 2.65, min 18.0, max 31.0; 94 female, 0 male; DSM-5; Diagnostic Interview for mental disorders (DIPS) for DSM-5; Clinician-Administered PTSD Scale; Screened for mental disorders and traumatic experiences; participants with any mental disorder or specified traumatic experiences were excluded.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: day 1 condition; instruction period; rating period day 1; day 1 movement parameters; day 1 high-displacement volumes\n  Coordinate space: MNI\n  Reported peaks: 4 (Table t2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "33227135-XtrmH4KPt4pb",
+     "table_id": "t3",
+     "table_label": "t3",
+     "table_caption": "",
+     "name": "Reinterpretation minus distancing",
+     "description": "Analysis 33227135-XtrmH4KPt4pb: Reinterpretation minus distancing\n  Contrast: reinterpretation > distancing [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; FWE-corrected p < 0.05; cluster extent 10; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Aversive pictures: homeless person, domestic violence, ill person in hospital, accident scene; Neutral pictures: everyday scenes; Selected from the International Affective Picture System or the Internet; instructions: Watch all stimuli attentively, avoid focusing on single details, and perform the instructed regulation strategy during pictur...\n  Participants: n = 85; healthy participants; age mean 23.15, sd 2.65, min 18.0, max 31.0; 94 female, 0 male; DSM-5; Diagnostic Interview for mental disorders (DIPS) for DSM-5; Clinician-Administered PTSD Scale; Screened for mental disorders and traumatic experiences; participants with any mental disorder or specified traumatic experiences were excluded.\n  Measure: bold response (functional bold)\n  Design: assignment structure within subject\n  Model: general linear model; terms: day 1 condition; instruction period; rating period day 1; day 1 movement parameters; day 1 high-displacement volumes\n  Coordinate space: MNI\n  Reported peaks: 5 (Table t3)",
+     "n_points": 5
+    }
+   ]
+  },
+  {
+   "pmid": "33229248",
+   "title": "Labeling Emotional Stimuli in Early Childhood Predicts Neural and Behavioral Indicators of Emotion Regulation in Late Adolescence.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/33229248/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/33229248/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "33229248-osKdTe2AnVtp",
+     "table_id": "s1-table-005",
+     "table_label": "s1-table-005",
+     "table_caption": "",
+     "name": "Relationship between Emotion Recognition and Amygdala and Ventral Insula Activation (View Negative > View Neutral) (controlling for baseline negative emotion regulation, age, and sex)",
+     "description": "Analysis 33229248-osKdTe2AnVtp: Relationship between Emotion Recognition and Amygdala and Ventral Insula Activation (View Negative > View Neutral) (controlling for baseline negative emotion regulation, age, and sex)\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table s1-table-005)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "33229248-T3hfsn4PLkXz",
+     "table_id": "s1-table-006",
+     "table_label": "s1-table-006",
+     "table_caption": "",
+     "name": "Relationship between Growth in Emotion Recognition Cortical Activity (Reappraise Negative vs. View Negative) (controlling for baseline negative emotion regulation, age, and sex)",
+     "description": "Analysis 33229248-T3hfsn4PLkXz: Relationship between Growth in Emotion Recognition Cortical Activity (Reappraise Negative vs. View Negative) (controlling for baseline negative emotion regulation, age, and sex)\n  No features were extracted for this analysis.\n  Reported peaks: 23 (Table s1-table-006)",
+     "n_points": 23
+    },
+    {
+     "analysis_id": "33229248-8WTrUqtr9b4U",
+     "table_id": "s1-table-008",
+     "table_label": "s1-table-008",
+     "table_caption": "",
+     "name": "Relationship between Early Emotion Recognition (Intercepts) and Cortical Activity (Reappraise Negative vs. View Negative) (controlling for age, and sex)",
+     "description": "Analysis 33229248-8WTrUqtr9b4U: Relationship between Early Emotion Recognition (Intercepts) and Cortical Activity (Reappraise Negative vs. View Negative) (controlling for age, and sex)\n  No features were extracted for this analysis.\n  Reported peaks: 23 (Table s1-table-008)",
+     "n_points": 23
+    },
+    {
+     "analysis_id": "33229248-QmEQNho9C2Tz",
+     "table_id": "s1-table-009",
+     "table_label": "s1-table-009",
+     "table_caption": "",
+     "name": "Relationship between Growth in Emotion Recognition Cortical Activity (Reappraise Negative vs. View Negative) (controlling for age, and sex)",
+     "description": "Analysis 33229248-QmEQNho9C2Tz: Relationship between Growth in Emotion Recognition Cortical Activity (Reappraise Negative vs. View Negative) (controlling for age, and sex)\n  No features were extracted for this analysis.\n  Reported peaks: 23 (Table s1-table-009)",
+     "n_points": 23
+    },
+    {
+     "analysis_id": "33229248-YHHqiNDm8ADq",
+     "table_id": "s1-table-010",
+     "table_label": "s1-table-010",
+     "table_caption": "",
+     "name": "Surprise Intercept associations with BOLD signal to Reappraise Sad vs. View Sad in whole brain analysis",
+     "description": "Analysis 33229248-YHHqiNDm8ADq: Surprise Intercept associations with BOLD signal to Reappraise Sad vs. View Sad in whole brain analysis\n  No features were extracted for this analysis.\n  Reported peaks: 31 (Table s1-table-010)",
+     "n_points": 31
+    },
+    {
+     "analysis_id": "33229248-mUStAvTT6dXg",
+     "table_id": "s1-table-010",
+     "table_label": "s1-table-010",
+     "table_caption": "",
+     "name": "Surprise Intercept associations with BOLD signal to Reappraise Sad vs. View Sad in whole brain analysis (inverse)",
+     "description": "Analysis 33229248-mUStAvTT6dXg: Surprise Intercept associations with BOLD signal to Reappraise Sad vs. View Sad in whole brain analysis (inverse)\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-010)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "33229248-FeijTPspaoiY",
+     "table_id": "s1-table-011",
+     "table_label": "s1-table-011",
+     "table_caption": "",
+     "name": "Fear Intercept associations with BOLD signal to Reappraise Sad vs. View Sad in whole brain analysis",
+     "description": "Analysis 33229248-FeijTPspaoiY: Fear Intercept associations with BOLD signal to Reappraise Sad vs. View Sad in whole brain analysis\n  No features were extracted for this analysis.\n  Reported peaks: 10 (Table s1-table-011)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "33229248-6oVWHqqQjeP7",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Relationship Between Early Emotion Recognition (Intercepts) and Cortical Activity (Reappraise Negative vs. View Negative), Controlling for Baseline Negative Emotion Regulation, Age, and Sex",
+     "description": "Analysis 33229248-6oVWHqqQjeP7: Relationship Between Early Emotion Recognition (Intercepts) and Cortical Activity (Reappraise Negative vs. View Negative), Controlling for Baseline Negative Emotion Regulation, Age, and Sex\n  No features were extracted for this analysis.\n  Reported peaks: 23 (Table tbl2)",
+     "n_points": 23
+    },
+    {
+     "analysis_id": "33229248-9FBXXgDgaUTt",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Fear Intercept",
+     "description": "Analysis 33229248-9FBXXgDgaUTt: Fear Intercept\n  Contrast: reappraise negative; reappraise sad > view negative; view sad [cross subject regression, within-group]\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FDR; region-level\n  Regions: Regions with more than one emotion predictor (defined by same study analysis)\n  Task: Emotion Regulation Task; stimuli: International Affective Picture Series; In-house images appropriate for children, including photos of other children crying; Valence scores less than 4 and arousal scores greater than 4; instructions: Passively view neutral or sad images, or decrease experienced negative emotion by looking on the bright side and imagining a good outcome; rate affect from 1 to 4 af...\n  Participants: n = 139\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Specificity Analyses; terms: Fear Intercept; Surprise Intercept; task condition; age; sex; Baseline Negative Emotion Regulation\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl3)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "33229248-5PSKnMJtFQub",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Surprise Intercept",
+     "description": "Analysis 33229248-5PSKnMJtFQub: Surprise Intercept\n  Contrast: reappraise negative; reappraise sad > view negative; view sad [cross subject regression, within-group]\n  Result: association\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FDR; region-level\n  Regions: Regions with more than one emotion predictor (defined by same study analysis)\n  Task: Emotion Regulation Task; stimuli: International Affective Picture Series; In-house images appropriate for children, including photos of other children crying; Valence scores less than 4 and arousal scores greater than 4; instructions: Passively view neutral or sad images, or decrease experienced negative emotion by looking on the bright side and imagining a good outcome; rate affect from 1 to 4 af...\n  Participants: n = 139\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Specificity Analyses; terms: Fear Intercept; Surprise Intercept; task condition; age; sex; Baseline Negative Emotion Regulation\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl3)",
+     "n_points": 4
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "33227135": "ec4cbdfc815f9c85",
+  "33229248": "c95f42ebf10ac38c"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0152.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "33227135": "decf4289df97777a",
+  "33229248": "ef13c729d6fb62ee"
+ }
+}

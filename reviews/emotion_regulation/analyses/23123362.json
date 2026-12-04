@@ -1,0 +1,728 @@
+{
+ "pmid": "23123362",
+ "tables": [
+  {
+   "table_id": "t0005",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 10,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 10
+  },
+  {
+   "table_id": "t0010",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 18,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 18
+  },
+  {
+   "table_id": "t0015",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 5,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 5
+  },
+  {
+   "table_id": "t0020",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 7,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 7
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "23123362-yyDP6ZFTuePb",
+   "table_id": "t0005",
+   "table_label": "t0005",
+   "table_caption": "",
+   "name": "Brain regions activated in both (CUP−PU)−(CNP−PN) and (CUR−RU)−(CNR−RN).",
+   "description": "Analysis 23123362-yyDP6ZFTuePb: Brain regions activated in both (CUP−PU)−(CNP−PN) and (CUR−RU)−(CNR−RN).\n  Contrast: control; CU; CN; unpleasant; RU; PU > regulatory conditions; RU; RN; PU; PN; neutral (+1 more) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 high-arousal unpleasant IAPS pictures; 60 low-arousal neutral IAPS pictures; Fixation cross; instructions: View each picture during its 3-s presentation period; reappraise negative events in a less negative way in the reappraisal group. Report unpleasantness after each block.\n  Participants: n = 26; healthy participants; age mean 21.75; 20.7, sd 1.27; 1.21; 46 female, 8 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: 2 × 2 × 2 full factorial analysis of variance; general linear models; terms: groups; experimental condition; emotional picture type; motion realignment parameters\n  Coordinate space: Talairach\n  Reported peaks: 10 (Table t0005)",
+   "n_points": 10,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      -3.0,
+      58.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -15.0,
+      -4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.75
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -1.0,
+      -13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -23.0,
+      59.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -5.0,
+      11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.59
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      30.0,
+      -14.0,
+      17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.56
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      0.0,
+      -1.0,
+      47.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      59.0,
+      -5.0,
+      9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -8.0,
+      22.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -25.0,
+      29.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.3
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23123362-rt7xyPJUrqaW",
+   "table_id": "t0010",
+   "table_label": "t0010",
+   "table_caption": "",
+   "name": "CU-PU>CU-RU",
+   "description": "Analysis 23123362-rt7xyPJUrqaW: CU-PU>CU-RU\n  Contrast: placebo; control; CU; CN (healthy participants) > reappraisal; placebo/reappraisal; RU; RN; PU; PN (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 high-arousal unpleasant IAPS pictures; 60 low-arousal neutral IAPS pictures; Fixation cross; instructions: View each picture during its 3-s presentation period; reappraise negative events in a less negative way in the reappraisal group. Report unpleasantness after each block.\n  Participants: n = 26; healthy participants; age mean 21.75; 20.7, sd 1.27; 1.21; 46 female, 8 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: 2 × 2 × 2 full factorial analysis of variance; general linear models; terms: groups; experimental condition; emotional picture type; motion realignment parameters\n  Coordinate space: Talairach\n  Reported peaks: 10 (Table t0010)",
+   "n_points": 10,
+   "points": [
+    {
+     "xyz": [
+      50.0,
+      -21.0,
+      -19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      2.0,
+      -13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.27
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      -10.0,
+      -20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.21
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -11.0,
+      20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      -1.0,
+      -20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.18
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      26.0,
+      -14.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.01
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      17.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.9
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      -3.0,
+      -5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      -46.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      11.0,
+      -6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.49
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23123362-j4HR6ibbrFXx",
+   "table_id": "t0010",
+   "table_label": "t0010",
+   "table_caption": "",
+   "name": "(CUP-PU)-(CNP-PN)>(CUR-RU)-(CNR-RN)",
+   "description": "Analysis 23123362-j4HR6ibbrFXx: (CUP-PU)-(CNP-PN)>(CUR-RU)-(CNR-RN)\n  Contrast: placebo; control; CU; CN; unpleasant; RU (+1 more) (healthy participants) > reappraisal; placebo/reappraisal; RU; RN; PU; PN (+2 more) (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 high-arousal unpleasant IAPS pictures; 60 low-arousal neutral IAPS pictures; Fixation cross; instructions: View each picture during its 3-s presentation period; reappraise negative events in a less negative way in the reappraisal group. Report unpleasantness after each block.\n  Participants: n = 26; healthy participants; age mean 21.75; 20.7, sd 1.27; 1.21; 46 female, 8 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: 2 × 2 × 2 full factorial analysis of variance; general linear models; terms: groups; experimental condition; emotional picture type; motion realignment parameters\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table t0010)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      -30.0,
+      24.0,
+      4.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.32
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      5.0,
+      -20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      25.0,
+      -16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.0
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -45.0,
+      19.0,
+      -19.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.79
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      39.0,
+      19.0,
+      -24.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.76
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      11.0,
+      35.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      -21.0,
+      48.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.63
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      33.0,
+      -11.0,
+      20.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.63
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23123362-mqCzWrXaj4JK",
+   "table_id": "t0015",
+   "table_label": "t0015",
+   "table_caption": "",
+   "name": "Brain regions activated in both PU–CU and RU–CU.",
+   "description": "Analysis 23123362-mqCzWrXaj4JK: Brain regions activated in both PU–CU and RU–CU.\n  Contrast: placebo/reappraisal; RU; RN; PU; PN > control; CU; CN [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.05; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 high-arousal unpleasant IAPS pictures; 60 low-arousal neutral IAPS pictures; Fixation cross; instructions: View each picture during its 3-s presentation period; reappraise negative events in a less negative way in the reappraisal group. Report unpleasantness after each block.\n  Participants: n = 26; healthy participants; age mean 21.75; 20.7, sd 1.27; 1.21; 46 female, 8 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: 2 × 2 × 2 full factorial analysis of variance; general linear models; terms: groups; experimental condition; emotional picture type; motion realignment parameters\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table t0015)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -9.0,
+      43.0,
+      -17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      15.0,
+      14.0,
+      -16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -12.0,
+      -1.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.17
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -59.0,
+      -60.0,
+      28.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 1.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      5.0,
+      -18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 1.92
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23123362-qSKoySFEopow",
+   "table_id": "t0020",
+   "table_label": "t0020",
+   "table_caption": "",
+   "name": "PU–CU>RU–CU",
+   "description": "Analysis 23123362-qSKoySFEopow: PU–CU>RU–CU\n  Contrast: placebo; placebo/reappraisal; RU; RN; PU; PN (healthy participants) > reappraisal; control; CU; CN (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 high-arousal unpleasant IAPS pictures; 60 low-arousal neutral IAPS pictures; Fixation cross; instructions: View each picture during its 3-s presentation period; reappraise negative events in a less negative way in the reappraisal group. Report unpleasantness after each block.\n  Participants: n = 26; healthy participants; age mean 21.75; 20.7, sd 1.27; 1.21; 46 female, 8 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: 2 × 2 × 2 full factorial analysis of variance; general linear models; terms: groups; experimental condition; emotional picture type; motion realignment parameters\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table t0020)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -12.0,
+      17.0,
+      -13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.99
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -9.0,
+      20.0,
+      -6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.89
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "23123362-3s9ZRZ44tEcg",
+   "table_id": "t0020",
+   "table_label": "t0020",
+   "table_caption": "",
+   "name": "RU–CU>PU–CU",
+   "description": "Analysis 23123362-3s9ZRZ44tEcg: RU–CU>PU–CU\n  Contrast: reappraisal; placebo/reappraisal; RU; RN; PU; PN (healthy participants) > placebo; control; CU; CN (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 60 high-arousal unpleasant IAPS pictures; 60 low-arousal neutral IAPS pictures; Fixation cross; instructions: View each picture during its 3-s presentation period; reappraise negative events in a less negative way in the reappraisal group. Report unpleasantness after each block.\n  Participants: n = 26; healthy participants; age mean 21.75; 20.7, sd 1.27; 1.21; 46 female, 8 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel\n  Model: 2 × 2 × 2 full factorial analysis of variance; general linear models; terms: groups; experimental condition; emotional picture type; motion realignment parameters\n  Coordinate space: Talairach\n  Reported peaks: 5 (Table t0020)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -15.0,
+      2.0,
+      -10.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      26.0,
+      -9.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      24.0,
+      42.0,
+      17.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      16.0,
+      -29.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.86
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      -3.0,
+      -5.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 2.83
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "714165d9580a4df3",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/23123362.analyses.json",
+  "sha256": "2f91e4115b964b7f"
+ }
+}

@@ -1,0 +1,124 @@
+NEUROSTORE RECORD
+
+Title: Patterns of shared and differential neural activity in misophonia and non-misophonic clinical emotional dysregulation.
+
+Abstract: Misophonia is a poorly understood clinical condition characterized by reduced tolerance to select trigger sounds. Whether misophonic distress and its regulation involve unique neural mechanisms compared to other forms of emotion dysregulation remains unclear. We used functional magnetic resonance imaging (fMRI) to identify putative neural signatures of misophonic reactivity and regulation compared to a transdiagnostic clinical control group. Twenty-nine adults with misophonia and 30 with high emotional dysregulation and a DSM-5 psychiatric disorder underwent an fMRI session. After the presentation of misophonic, aversive, or neutral sound cues, they either experienced emotions naturally or reduced negative affect through cognitive reappraisal. Compared to controls, participants with misophonia showed greater distress after listening to or downregulating misophonic sounds and lower distress when listening to non-misophonic aversive sounds. Listening to misophonic sounds elicited lower functional connectivity between the right insula and the left dorsomedial prefrontal cortex (dmPFC), and between the left insula and the right superior temporal sulcus, in the misophonia group compared with controls. During the regulation of misophonic sounds, the misophonia group showed increased left insula connectivity with the anterior cingulate cortex and increased right insula connectivity with the bilateral dmPFC and other sensorimotor regions compared to controls. In the misophonia group only, higher emotion dysregulation and lower habitual use of reappraisal were respectively associated with increased insula-dmPFC connectivity and with increased insula connectivity with the dorsolateral prefrontal cortex. Prefrontal cortex activation during regulation of misophonic distress was not significantly different between the two groups. Insula activity and connectivity may be key features that distinguish misophonia from other forms of emotional dysregulation. These novel findings identify candidate neural processes that may be selectively associated with misophonia, as well as processes that may be shared between misophonia and other forms of emotion dysregulation.
+
+Analyses (11). Each lists only what NeuroStore's extraction states; a feature it is silent on is left out. 'Model fit over' is where the model was estimated (an estimate at every voxel of the whole brain, or of a region only). 'Inference over' or 'Inference restricted to' is where significance was tested, which can be a subset of where the model was fit, as in a small-volume correction.
+
+Shared by all analyses:
+  Model fit over: whole brain
+  Inference over: whole brain
+  Task: Emotion Regulation Task; design: block; stimuli: Top 10 most distressing personalized misophonic sounds; Top 10 personalized aversive sounds; Random selection of 4 neutral sounds; Fixation cross, arrows, and regulation/listening cues; instructions: Fixate on a cross, indicate arrow direction, then downregulate emotional distress or passively listen according to the cue, and rate distress from 0 to...
+  Design: allocation not applicable; assignment structure observational cohorts
+  Coordinate space: MNI
+
+Analysis 42374317-ftMbijPVk9ho: Downregulate aversive > Listen aversive
+  Contrast: Downregulate aversive > Listen aversive [contrast, within-group]
+  Thresholding: Permutation testing with TFCE; resulting TFCE T-statistic images thresholded at p=.01; voxel-level
+  Participants: n = 27; patients; DSM-5; Difficulties in Emotion Regulation Scale (DERS); Structured Clinical Interview for DSM-5 Disorders (SCID-5); High emotion dysregulation served as a transdiagnostic marker of psychopathology.
+  Medical condition: High emotional dysregulation; Transdiagnostic DSM-5 psychiatric disorders
+  Measure: bold response (functional bold)
+  Model: whole-brain activation analyses; second-level fixed-effects models; general linear model (GLM); terms: group; task condition
+  Reported peaks: 10 (Table tab1)
+
+Analysis 42374317-p4zYF9mMyKuB: Listen misophonic > Listen aversive
+  Contrast: Listen misophonic > Listen aversive [contrast, within-group]
+  Thresholding: Permutation testing with TFCE; resulting TFCE T-statistic images thresholded at p=.01; voxel-level
+  Participants: n = 27; patients; DSM-5; Difficulties in Emotion Regulation Scale (DERS); Structured Clinical Interview for DSM-5 Disorders (SCID-5); High emotion dysregulation served as a transdiagnostic marker of psychopathology.
+  Medical condition: High emotional dysregulation; Transdiagnostic DSM-5 psychiatric disorders
+  Measure: bold response (functional bold)
+  Model: whole-brain activation analyses; second-level fixed-effects models; general linear model (GLM); terms: group; task condition
+  Reported peaks: 8 (Table tab1)
+
+Analysis 42374317-EqTiJbFLYxiG: Listen misophonic > Listen neutral
+  Contrast: Listen misophonic > Listen neutral [contrast, within-group]
+  Thresholding: Permutation testing with TFCE; resulting TFCE T-statistic images thresholded at p=.01; voxel-level
+  Participants: n = 27; patients; DSM-5; Difficulties in Emotion Regulation Scale (DERS); Structured Clinical Interview for DSM-5 Disorders (SCID-5); High emotion dysregulation served as a transdiagnostic marker of psychopathology.
+  Medical condition: High emotional dysregulation; Transdiagnostic DSM-5 psychiatric disorders
+  Measure: bold response (functional bold)
+  Model: whole-brain activation analyses; second-level fixed-effects models; general linear model (GLM); terms: group; task condition
+  Reported peaks: 9 (Table tab1)
+
+Analysis 42374317-ZFU9LTiooR88: Downregulate misophonic > Listen misophonic
+  Contrast: Downregulate misophonic > Listen misophonic [contrast, within-group]
+  Result: contrast
+  Thresholding: Permutation testing with TFCE; resulting TFCE T-statistic images thresholded at p=.01; voxel-level
+  Participants: n = 27; patients; DSM-5; Difficulties in Emotion Regulation Scale (DERS); Structured Clinical Interview for DSM-5 Disorders (SCID-5); High emotion dysregulation served as a transdiagnostic marker of psychopathology.
+  Medical condition: High emotional dysregulation; Transdiagnostic DSM-5 psychiatric disorders
+  Measure: bold response (functional bold)
+  Model: whole-brain activation analyses; second-level fixed-effects models; general linear model (GLM); terms: group; task condition
+  Reported peaks: 1 (Table tab1)
+
+Analysis 42374317-DewY3KYvx6rw: Downregulate misophonic > Downregulate aversive
+  Contrast: Downregulate misophonic > Downregulate aversive [contrast, within-group]
+  Thresholding: Permutation testing with TFCE; resulting TFCE T-statistic images thresholded at p=.01; voxel-level
+  Participants: n = 27; patients; DSM-5; Difficulties in Emotion Regulation Scale (DERS); Structured Clinical Interview for DSM-5 Disorders (SCID-5); High emotion dysregulation served as a transdiagnostic marker of psychopathology.
+  Medical condition: High emotional dysregulation; Transdiagnostic DSM-5 psychiatric disorders
+  Measure: bold response (functional bold)
+  Model: whole-brain activation analyses; second-level fixed-effects models; general linear model (GLM); terms: group; task condition
+  Reported peaks: 7 (Table tab1)
+
+Analysis 42374317-mkXGfH7vGMnR: Downregulate aversive > Downregulate misophonic
+  Contrast: Downregulate aversive > Downregulate misophonic [contrast, within-group]
+  Thresholding: Permutation testing with TFCE; resulting TFCE T-statistic images thresholded at p=.01; voxel-level
+  Participants: n = 27; patients; DSM-5; Difficulties in Emotion Regulation Scale (DERS); Structured Clinical Interview for DSM-5 Disorders (SCID-5); High emotion dysregulation served as a transdiagnostic marker of psychopathology.
+  Medical condition: High emotional dysregulation; Transdiagnostic DSM-5 psychiatric disorders
+  Measure: bold response (functional bold)
+  Model: whole-brain activation analyses; second-level fixed-effects models; general linear model (GLM); terms: group; task condition
+  Reported peaks: 4 (Table tab1)
+
+Analysis 42374317-hmTZLSTPhqkN: Downregulate aversive > Listen aversive
+  Contrast: Downregulate aversive > Listen aversive [contrast, within-group]
+  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions Left insula
+  Thresholding: cluster-wise FWE correction; z < 2.3; cluster-level
+  Regions: Left insula (defined by anatomical a priori)
+  Participants: n = 27; patients; Misophonia Questionnaire (MQ); Significant misophonic severity defined by MQ scores; heightened emotional dysregulation was not an exclusion criterion.
+  Medical condition: Misophonia
+  Measure: connectivity strength (functional bold)
+  Model: whole-brain gPPI analyses; general linear model (GLM); terms: group; task condition
+  Reported peaks: 4 (Table tab2)
+
+Analysis 42374317-9jHDAMn6G3sa: Listen misophonic > Listen aversive
+  Contrast: Listen misophonic > Listen aversive [contrast, within-group]
+  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions Right insula
+  Thresholding: cluster-wise FWE correction; z < 2.3; cluster-level
+  Regions: Right insula (defined by anatomical a priori)
+  Participants: n = 27; patients; Misophonia Questionnaire (MQ); Significant misophonic severity defined by MQ scores; heightened emotional dysregulation was not an exclusion criterion.
+  Medical condition: Misophonia
+  Measure: connectivity strength (functional bold)
+  Model: whole-brain gPPI analyses; general linear model (GLM); terms: group; task condition
+  Reported peaks: 4 (Table tab2)
+
+Analysis 42374317-7JGpEbLkCETP: Listen misophonic > Listen neutral
+  Contrast: Listen misophonic > Listen neutral [contrast, within-group]
+  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions Right insula
+  Thresholding: cluster-wise FWE correction; z < 2.3; cluster-level
+  Regions: Right insula (defined by anatomical a priori)
+  Participants: n = 27; patients; Misophonia Questionnaire (MQ); Significant misophonic severity defined by MQ scores; heightened emotional dysregulation was not an exclusion criterion.
+  Medical condition: Misophonia
+  Measure: connectivity strength (functional bold)
+  Model: whole-brain gPPI analyses; general linear model (GLM); terms: group; task condition
+  Reported peaks: 5 (Table tab2)
+
+Analysis 42374317-KrZ2M422KAXT: Downregulate misophonic > Listen misophonic
+  Contrast: Downregulate misophonic > Listen misophonic [contrast, within-group]
+  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions Right insula
+  Thresholding: cluster-wise FWE correction; z < 2.3; cluster-level
+  Regions: Right insula (defined by anatomical a priori)
+  Participants: n = 27; patients; Misophonia Questionnaire (MQ); Significant misophonic severity defined by MQ scores; heightened emotional dysregulation was not an exclusion criterion.
+  Medical condition: Misophonia
+  Measure: connectivity strength (functional bold)
+  Model: whole-brain gPPI analyses; general linear model (GLM); terms: group; task condition
+  Reported peaks: 21 (Table tab2)
+
+Analysis 42374317-gjqLUYTyqMad: Downregulate misophonic > Downregulate aversive
+  Contrast: Downregulate misophonic > Downregulate aversive [contrast, within-group]
+  Connectivity: connectivity method gppi; inference target connectivity parameter; seed regions Right insula
+  Thresholding: cluster-wise FWE correction; z < 2.3; cluster-level
+  Regions: Right insula (defined by anatomical a priori)
+  Participants: n = 27; patients; Misophonia Questionnaire (MQ); Significant misophonic severity defined by MQ scores; heightened emotional dysregulation was not an exclusion criterion.
+  Medical condition: Misophonia
+  Measure: connectivity strength (functional bold)
+  Model: whole-brain gPPI analyses; general linear model (GLM); terms: group; task condition
+  Reported peaks: 2 (Table tab2)

@@ -1,0 +1,1022 @@
+{
+ "neurostore": {
+  "base_study_id": "SWsjCU9Xo57j",
+  "version_id": "xzG3AcWViWov",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T12:16:01.301823+00:00"
+ },
+ "analyses": [
+  {
+   "key": "SxzXY3Mijghk",
+   "name": "negative > neutral pictures",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      22.0,
+      8.0,
+      -10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 15.51,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      16.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 24.92,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37275340-SxzXY3Mijghk: negative > neutral pictures\n  Contrast: view negative > view neutral [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; voxel-level\n  Regions: bilateral amygdala ROI; dorsolateral PFC (dlPFC); ventrolateral PFC (vlPFC); dorsomedial PFC (dmPFC); insula; anterior cingulate cortex (ACC) (defined by prior literature; atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 30 negative and 10 neutral landscape pictures from the Nencki Affective Picture System; Instructional cues: view, decrease, increase; White fixation cross on a black screen; instructions: Follow view, decrease or increase cues; rate the intensity of evoked negative emotions on a seven-point scale from not at all to very strong.\n  Participants: n = 105; 51 female, 54 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: full factorial model; general linear model; terms: timing; treatment; sex; condition; button presses, instructional cues and intensity ratings; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 2"
+  },
+  {
+   "key": "4m2qbpzDPNsX",
+   "name": "negative > neutral pictures: women > men",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -18.0,
+      -10.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 18.34,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      16.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 17.99,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37275340-4m2qbpzDPNsX: negative > neutral pictures: women > men\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "7t5iRH6TreMF",
+   "name": "downregulate > view negative, men > women",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      28.0,
+      2.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 31.7,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37275340-7t5iRH6TreMF: downregulate > view negative, men > women\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "ZDvbTheuJiji",
+   "name": "upregulate > view negative",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      16.0,
+      -6.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 19.02,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      0.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 29.26,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -38.0,
+      10.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 71.12,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -14.0,
+      62.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 51.73,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      16.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 46.32,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      44.0,
+      36.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 21.21,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37275340-ZDvbTheuJiji: upregulate > view negative\n  Contrast: upregulate > view negative [contrast, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; voxel-level\n  Regions: bilateral amygdala ROI; dorsolateral PFC (dlPFC); ventrolateral PFC (vlPFC); dorsomedial PFC (dmPFC); insula; anterior cingulate cortex (ACC) (defined by prior literature; atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 30 negative and 10 neutral landscape pictures from the Nencki Affective Picture System; Instructional cues: view, decrease, increase; White fixation cross on a black screen; instructions: Follow view, decrease or increase cues; rate the intensity of evoked negative emotions on a seven-point scale from not at all to very strong.\n  Participants: n = 105; 51 female, 54 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: full factorial model; general linear model; terms: timing; treatment; sex; condition; button presses, instructional cues and intensity ratings; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 6"
+  },
+  {
+   "key": "xQbUtFcVbh7F",
+   "name": "men > women",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -18.0,
+      -8.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 15.37,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37275340-xQbUtFcVbh7F: men > women\n  Contrast: men; upregulate > women; view negative [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; voxel-level\n  Regions: bilateral amygdala ROI; dorsolateral PFC (dlPFC); ventrolateral PFC (vlPFC); dorsomedial PFC (dmPFC); insula; anterior cingulate cortex (ACC) (defined by prior literature; atlas)\n  Task: Emotion Regulation Task; design: event related; stimuli: 30 negative and 10 neutral landscape pictures from the Nencki Affective Picture System; Instructional cues: view, decrease, increase; White fixation cross on a black screen; instructions: Follow view, decrease or increase cues; rate the intensity of evoked negative emotions on a seven-point scale from not at all to very strong.\n  Participants: n = 105; 51 female, 54 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: full factorial model; general linear model; terms: timing; treatment; sex; condition; button presses, instructional cues and intensity ratings; six movement parameters\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "GpHguBjgnxG6",
+   "name": "treatment x timing interaction: downregulate > upregulate",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      26.0,
+      2.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 13.72,
+       "kind": "f-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      40.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 19.79,
+       "kind": "f-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37275340-GpHguBjgnxG6: treatment x timing interaction: downregulate > upregulate\n  No features were extracted for this analysis.\n  Reported peaks: 2"
+  },
+  {
+   "key": "juvrTiwmsrsi",
+   "name": "downregulate > upregulate in the immediate dataset",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      2.0,
+      -28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.26,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37275340-juvrTiwmsrsi: downregulate > upregulate in the immediate dataset\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "M3fxAjiJk5Bs",
+   "name": "placebo vs delayed cortisol group",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      34.0,
+      -4.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.36,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37275340-M3fxAjiJk5Bs: placebo vs delayed cortisol group\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "K5Lh75CqFroC",
+   "name": "Seed: right amygdala",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      26.0,
+      2.0,
+      -30.0
+     ],
+     "space": "MNI",
+     "values": []
+    }
+   ],
+   "document": "Analysis 37275340-K5Lh75CqFroC: Seed: right amygdala\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "FPTv6Y9utztS",
+   "name": "treatment x timing interaction: right amygdala seed connectivity with dlPFC",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -20.0,
+      52.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.23,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37275340-FPTv6Y9utztS: treatment x timing interaction: right amygdala seed connectivity with dlPFC\n  No features were extracted for this analysis.\n  Reported peaks: 1"
+  },
+  {
+   "key": "a7CXw5QfsHah",
+   "name": "(A) Emotion induction contrast \u2014 [view negative vs. view neutral]",
+   "description": null,
+   "table_id": "tbl1",
+   "points": [
+    {
+     "coordinates": [
+      -44.0,
+      -78.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 11.57,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      2.0,
+      -60.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.63,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      -26.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.71,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      -76.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.42,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -20.0,
+      2.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.4,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37275340-a7CXw5QfsHah: (A) Emotion induction contrast \u2014 [view negative vs. view neutral]\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table tbl1)"
+  },
+  {
+   "key": "qeQKjVHMhUtB",
+   "name": "(B) Pure downregulation contrast \u2014 [downregulate vs. view negative]",
+   "description": null,
+   "table_id": "tbl1",
+   "points": [
+    {
+     "coordinates": [
+      -2.0,
+      4.0,
+      66.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.66,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -48.0,
+      -58.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.38,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -50.0,
+      22.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.46,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      66.0,
+      -16.0,
+      -16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.39,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      52.0,
+      12.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.17,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      54.0,
+      34.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.69,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      -74.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.44,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      -82.0,
+      -42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.42,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -64.0,
+      -54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.3,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      56.0,
+      -60.0,
+      26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.23,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -18.0,
+      52.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.84,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      52.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.77,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      46.0,
+      -32.0,
+      -2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.59,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      22.0,
+      44.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.56,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -58.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.39,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37275340-qeQKjVHMhUtB: (B) Pure downregulation contrast \u2014 [downregulate vs. view negative]\n  No features were extracted for this analysis.\n  Reported peaks: 15 (Table tbl1)"
+  },
+  {
+   "key": "YBPNrD6JPhcQ",
+   "name": "(C) Pure upregulation contrast \u2014 [upregulate vs. view negative]",
+   "description": null,
+   "table_id": "tbl1",
+   "points": [
+    {
+     "coordinates": [
+      -50.0,
+      -60.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.74,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -80.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.2,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -40.0,
+      8.0,
+      52.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 9.2,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      4.0,
+      70.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.65,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      30.0,
+      -66.0,
+      -54.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.36,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      -52.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 8.25,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      18.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.34,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      12.0,
+      -96.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.85,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -60.0,
+      0.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.74,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -20.0,
+      -20.0,
+      -14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.73,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -46.0,
+      -70.0,
+      -26.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.19,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      20.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.06,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -2.0,
+      -56.0,
+      72.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.05,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      -104.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.94,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      -76.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.77,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      16.0,
+      -12.0,
+      -18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.77,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      -40.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.74,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -56.0,
+      -36.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.73,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -6.0,
+      -84.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.49,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      18.0,
+      -84.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.44,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37275340-YBPNrD6JPhcQ: (C) Pure upregulation contrast \u2014 [upregulate vs. view negative]\n  No features were extracted for this analysis.\n  Reported peaks: 20 (Table tbl1)"
+  },
+  {
+   "key": "asjQjVcCFFcq",
+   "name": "(D) Regulation differentiation contrast \u2014 [downregulate vs. upregulate]",
+   "description": null,
+   "table_id": "tbl1",
+   "points": [
+    {
+     "coordinates": [
+      16.0,
+      30.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 7.16,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      50.0,
+      -60.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.99,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      52.0,
+      30.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.99,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37275340-asjQjVcCFFcq: (D) Regulation differentiation contrast \u2014 [downregulate vs. upregulate]\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table tbl1)"
+  },
+  {
+   "key": "PjJsqsYwqajt",
+   "name": "(D) Regulation differentiation contrast \u2014 [upregulate vs. downregulate]",
+   "description": null,
+   "table_id": "tbl1",
+   "points": [
+    {
+     "coordinates": [
+      20.0,
+      -100.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.96,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      -58.0,
+      10.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.92,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 37275340-PjJsqsYwqajt: (D) Regulation differentiation contrast \u2014 [upregulate vs. downregulate]\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table tbl1)"
+  }
+ ]
+}

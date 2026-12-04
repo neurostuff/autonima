@@ -1,0 +1,982 @@
+{
+ "pmid": "33432545",
+ "tables": [
+  {
+   "table_id": "t1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 25,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 25
+  },
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 29,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 29
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "33432545-mB9WPSxyYKJQ",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Negative Decrease > Negative Look",
+   "description": "Analysis 33432545-mB9WPSxyYKJQ: Negative Decrease > Negative Look\n  Contrast: negative decrease > negative look [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 positive, 36 negative, and 18 neutral photographs from the International Affective Picture System; instructions: Look means to look at the image and naturally experience the emotional response; Decrease means to tell oneself something that decreases the emotional response, avoiding superficial strategies such as closing the eyes. Rate emo...\n  Participants: n = 37; patients and healthy participants; age mean 24.11; 23.94, sd 5.53; 4.57; 29 female, 8 male; DSM-IV; Structural Clinical Interview for DSM-IV-II (SCID-II); Moderate-to-severe MDD; depression status and absence of other psychiatric comorbidity confirmed by a clinician.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxel-wise multiple linear regression; terms: condition; instructions and null events; six motion parameters and their derivatives; eroded CSF mask signal\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table t1)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      28.0,
+      41.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -51.0,
+      38.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -51.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      53.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      23.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.96
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      48.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.73
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      8.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.1
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -58.0,
+      -51.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.0
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33432545-TnojnFqbKqLv",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Negative Look > Negative Decrease",
+   "description": "Analysis 33432545-TnojnFqbKqLv: Negative Look > Negative Decrease\n  Contrast: negative look > negative decrease [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 positive, 36 negative, and 18 neutral photographs from the International Affective Picture System; instructions: Look means to look at the image and naturally experience the emotional response; Decrease means to tell oneself something that decreases the emotional response, avoiding superficial strategies such as closing the eyes. Rate emo...\n  Participants: n = 37; patients and healthy participants; age mean 24.11; 23.94, sd 5.53; 4.57; 29 female, 8 male; DSM-IV; Structural Clinical Interview for DSM-IV-II (SCID-II); Moderate-to-severe MDD; depression status and absence of other psychiatric comorbidity confirmed by a clinician.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxel-wise multiple linear regression; terms: condition; instructions and null events; six motion parameters and their derivatives; eroded CSF mask signal\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table t1)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -8.0,
+      -53.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -53.0,
+      -16.0,
+      11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.22
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33432545-5PytL5tiZebm",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Positive Decrease > Positive Look",
+   "description": "Analysis 33432545-5PytL5tiZebm: Positive Decrease > Positive Look\n  Contrast: positive decrease > positive look [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 positive, 36 negative, and 18 neutral photographs from the International Affective Picture System; instructions: Look means to look at the image and naturally experience the emotional response; Decrease means to tell oneself something that decreases the emotional response, avoiding superficial strategies such as closing the eyes. Rate emo...\n  Participants: n = 37; patients and healthy participants; age mean 24.11; 23.94, sd 5.53; 4.57; 29 female, 8 male; DSM-IV; Structural Clinical Interview for DSM-IV-II (SCID-II); Moderate-to-severe MDD; depression status and absence of other psychiatric comorbidity confirmed by a clinician.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxel-wise multiple linear regression; terms: condition; instructions and null events; six motion parameters and their derivatives; eroded CSF mask signal\n  Coordinate space: Talairach\n  Reported peaks: 11 (Table t1)",
+   "n_points": 11,
+   "points": [
+    {
+     "xyz": [
+      43.0,
+      16.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.55
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      56.0,
+      -53.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 6.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -41.0,
+      -53.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.81
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      43.0,
+      41.0,
+      -1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.65
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -61.0,
+      -31.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -33.0,
+      56.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.74
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      63.0,
+      -23.0,
+      -8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      43.0,
+      33.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.85
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      -58.0,
+      -41.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.33
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -41.0,
+      21.0,
+      48.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      16.0,
+      -13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.13
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33432545-RTXEUqrSwRRi",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Positive Look > Positive Decrease",
+   "description": "Analysis 33432545-RTXEUqrSwRRi: Positive Look > Positive Decrease\n  Contrast: positive look > positive decrease [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 positive, 36 negative, and 18 neutral photographs from the International Affective Picture System; instructions: Look means to look at the image and naturally experience the emotional response; Decrease means to tell oneself something that decreases the emotional response, avoiding superficial strategies such as closing the eyes. Rate emo...\n  Participants: n = 37; patients and healthy participants; age mean 24.11; 23.94, sd 5.53; 4.57; 29 female, 8 male; DSM-IV; Structural Clinical Interview for DSM-IV-II (SCID-II); Moderate-to-severe MDD; depression status and absence of other psychiatric comorbidity confirmed by a clinician.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxel-wise multiple linear regression; terms: condition; instructions and null events; six motion parameters and their derivatives; eroded CSF mask signal\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table t1)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      8.0,
+      -61.0,
+      13.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.67
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      -16.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      38.0,
+      -61.0,
+      -1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.54
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33432545-EsiEMrjGUyJa",
+   "table_id": "t1",
+   "table_label": "t1",
+   "table_caption": "",
+   "name": "Regulation × group interaction (negative pictures)",
+   "description": "Analysis 33432545-EsiEMrjGUyJa: Regulation × group interaction (negative pictures)\n  Contrast: healthy controls; negative look (healthy participants) > MDD patients; negative decrease (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 positive, 36 negative, and 18 neutral photographs from the International Affective Picture System; instructions: Look means to look at the image and naturally experience the emotional response; Decrease means to tell oneself something that decreases the emotional response, avoiding superficial strategies such as closing the eyes. Rate emo...\n  Participants: n = 37; patients and healthy participants; age mean 24.11; 23.94, sd 5.53; 4.57; 29 female, 8 male; DSM-IV; Structural Clinical Interview for DSM-IV-II (SCID-II); Moderate-to-severe MDD; depression status and absence of other psychiatric comorbidity confirmed by a clinician.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding participant blind\n  Model: mixed-effect group analysis; voxel-wise multiple linear regression; terms: group; condition; instructions and null events; six motion parameters and their derivatives; eroded CSF mask signal\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table t1)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      16.0,
+      -81.0,
+      -1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.75
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33432545-855TT6AjaxJk",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Negative Decrease > Negative Look (controls)",
+   "description": "Analysis 33432545-855TT6AjaxJk: Negative Decrease > Negative Look (controls)\n  Contrast: negative decrease > negative look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 positive, 36 negative, and 18 neutral photographs from the International Affective Picture System; instructions: Look means to look at the image and naturally experience the emotional response; Decrease means to tell oneself something that decreases the emotional response, avoiding superficial strategies such as closing the eyes. Rate emo...\n  Participants: n = 18; healthy participants; age mean 23.94, sd 4.57; 12 female, 6 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxel-wise multiple linear regression; terms: condition; instructions and null events; six motion parameters and their derivatives; eroded CSF mask signal\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t2)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      -3.0,
+      18.0,
+      38.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      -61.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.77
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      48.0,
+      23.0,
+      41.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.11
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      18.0,
+      36.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.34
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33432545-pCUcZ5LcoDhz",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Negative Look > Negative Decrease (controls)",
+   "description": "Analysis 33432545-pCUcZ5LcoDhz: Negative Look > Negative Decrease (controls)\n  Contrast: negative look > negative decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 positive, 36 negative, and 18 neutral photographs from the International Affective Picture System; instructions: Look means to look at the image and naturally experience the emotional response; Decrease means to tell oneself something that decreases the emotional response, avoiding superficial strategies such as closing the eyes. Rate emo...\n  Participants: n = 18; healthy participants; age mean 23.94, sd 4.57; 12 female, 6 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxel-wise multiple linear regression; terms: condition; instructions and null events; six motion parameters and their derivatives; eroded CSF mask signal\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table t2)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      18.0,
+      -68.0,
+      11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -61.0,
+      -8.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.2
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      -58.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.55
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33432545-dR638nbyVm9u",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Positive Decrease > Positive Look (controls)",
+   "description": "Analysis 33432545-dR638nbyVm9u: Positive Decrease > Positive Look (controls)\n  Contrast: positive decrease > positive look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 positive, 36 negative, and 18 neutral photographs from the International Affective Picture System; instructions: Look means to look at the image and naturally experience the emotional response; Decrease means to tell oneself something that decreases the emotional response, avoiding superficial strategies such as closing the eyes. Rate emo...\n  Participants: n = 18; healthy participants; age mean 23.94, sd 4.57; 12 female, 6 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxel-wise multiple linear regression; terms: condition; instructions and null events; six motion parameters and their derivatives; eroded CSF mask signal\n  Coordinate space: Talairach\n  Reported peaks: 8 (Table t2)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      48.0,
+      16.0,
+      38.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.15
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -53.0,
+      38.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.93
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -56.0,
+      -53.0,
+      41.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.95
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      43.0,
+      41.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.29
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      66.0,
+      -36.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.14
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -53.0,
+      -28.0,
+      -6.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -46.0,
+      -1.0,
+      -23.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.4
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -36.0,
+      56.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.06
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33432545-DwF6sxuuHEuW",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Positive Look > Positive Decrease (controls)",
+   "description": "Analysis 33432545-DwF6sxuuHEuW: Positive Look > Positive Decrease (controls)\n  Contrast: positive look > positive decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 positive, 36 negative, and 18 neutral photographs from the International Affective Picture System; instructions: Look means to look at the image and naturally experience the emotional response; Decrease means to tell oneself something that decreases the emotional response, avoiding superficial strategies such as closing the eyes. Rate emo...\n  Participants: n = 18; healthy participants; age mean 23.94, sd 4.57; 12 female, 6 male\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxel-wise multiple linear regression; terms: condition; instructions and null events; six motion parameters and their derivatives; eroded CSF mask signal\n  Coordinate space: Talairach\n  Reported peaks: 3 (Table t2)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -13.0,
+      -86.0,
+      -11.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.83
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -58.0,
+      1.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.24
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -41.0,
+      -16.0,
+      18.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.89
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33432545-LNvsvjProURd",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Negative Decrease > Negative Look (patients)",
+   "description": "Analysis 33432545-LNvsvjProURd: Negative Decrease > Negative Look (patients)\n  Contrast: negative decrease > negative look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 positive, 36 negative, and 18 neutral photographs from the International Affective Picture System; instructions: Look means to look at the image and naturally experience the emotional response; Decrease means to tell oneself something that decreases the emotional response, avoiding superficial strategies such as closing the eyes. Rate emo...\n  Participants: n = 19; patients; age mean 24.11, sd 5.53; 17 female, 2 male; DSM-IV; Structural Clinical Interview for DSM-IV-II (SCID-II); Moderate-to-severe MDD; depression status and absence of other psychiatric comorbidity confirmed by a clinician.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxel-wise multiple linear regression; terms: condition; instructions and null events; six motion parameters and their derivatives; eroded CSF mask signal\n  Coordinate space: Talairach\n  Reported peaks: 6 (Table t2)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      48.0,
+      -53.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 5.03
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -6.0,
+      31.0,
+      41.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      28.0,
+      41.0,
+      33.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -48.0,
+      -51.0,
+      43.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.36
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -28.0,
+      53.0,
+      3.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.19
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      18.0,
+      8.0,
+      66.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.82
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33432545-rC3Lz2HSYXeP",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Positive Decrease > Positive Look (patients)",
+   "description": "Analysis 33432545-rC3Lz2HSYXeP: Positive Decrease > Positive Look (patients)\n  Contrast: positive decrease > positive look [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 positive, 36 negative, and 18 neutral photographs from the International Affective Picture System; instructions: Look means to look at the image and naturally experience the emotional response; Decrease means to tell oneself something that decreases the emotional response, avoiding superficial strategies such as closing the eyes. Rate emo...\n  Participants: n = 19; patients; age mean 24.11, sd 5.53; 17 female, 2 male; DSM-IV; Structural Clinical Interview for DSM-IV-II (SCID-II); Moderate-to-severe MDD; depression status and absence of other psychiatric comorbidity confirmed by a clinician.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxel-wise multiple linear regression; terms: condition; instructions and null events; six motion parameters and their derivatives; eroded CSF mask signal\n  Coordinate space: Talairach\n  Reported peaks: 4 (Table t2)",
+   "n_points": 4,
+   "points": [
+    {
+     "xyz": [
+      56.0,
+      -53.0,
+      31.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.53
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      46.0,
+      23.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -41.0,
+      -53.0,
+      26.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.52
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -58.0,
+      -31.0,
+      8.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.55
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "33432545-6NatMxeqVBfi",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Positive Look > Positive Decrease (patients)",
+   "description": "Analysis 33432545-6NatMxeqVBfi: Positive Look > Positive Decrease (patients)\n  Contrast: positive look > positive decrease [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using AFNI 3dClustSim; p < 0.02; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 36 positive, 36 negative, and 18 neutral photographs from the International Affective Picture System; instructions: Look means to look at the image and naturally experience the emotional response; Decrease means to tell oneself something that decreases the emotional response, avoiding superficial strategies such as closing the eyes. Rate emo...\n  Participants: n = 19; patients; age mean 24.11, sd 5.53; 17 female, 2 male; DSM-IV; Structural Clinical Interview for DSM-IV-II (SCID-II); Moderate-to-severe MDD; depression status and absence of other psychiatric comorbidity confirmed by a clinician.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: assignment structure parallel; blinding participant blind\n  Model: random effects analysis; voxel-wise multiple linear regression; terms: condition; instructions and null events; six motion parameters and their derivatives; eroded CSF mask signal\n  Coordinate space: Talairach\n  Reported peaks: 1 (Table t2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      11.0,
+      -66.0,
+      16.0
+     ],
+     "space": "TAL",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.34
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "8b1fbe59f34f6c16",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/33432545.analyses.json",
+  "sha256": "1603e6b59cca429c"
+ }
+}

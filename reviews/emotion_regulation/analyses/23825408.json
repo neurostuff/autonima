@@ -1,0 +1,70 @@
+{
+ "pmid": "23825408",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "23825408-KRWMLkqXZv4L",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "Positive Experience > Positive-Regulate",
+   "description": "Analysis 23825408-KRWMLkqXZv4L: Positive Experience > Positive-Regulate\n  Contrast: Positive Experience; Positive-Experience > Positive-Regulate [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: cluster-corrected significance; z < 2.3; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) images; Experience or Detach cue; Experience or Decrease in Exp2; Fixation cross; instructions: Imagine yourself as an objective observer to the situation depicted or imagine the event as having no personal relevance to you; in Experience trials, experience emotions naturally. Rate how positive o...\n  Participants: n = 73; age mean 25.0; 23.0; 69.0, min 19.0; 59.0, max 40.0; 33.0; 73.0; 0 female, 31 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: mixed-effects analysis (FLAME 1); fixed-effects model; general linear model; terms: trial type; initial presentation of the picture; response period\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      4.0,
+      22.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -4.0,
+      44.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.61
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "b10ae988d3c61367",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/23825408.analyses.json",
+  "sha256": "be8a00aaab2620d4"
+ }
+}

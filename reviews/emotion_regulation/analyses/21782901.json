@@ -1,0 +1,313 @@
+{
+ "pmid": "21782901",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "tbl1",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 14,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 14
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "21782901-K9YuYG7Drdko",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "unpleasant > neutral pictures in the fictitious context",
+   "description": "Analysis 21782901-K9YuYG7Drdko: unpleasant > neutral pictures in the fictitious context\n  Contrast: unpleasant; judging unpleasant pictures (real context); judging unpleasant pictures (fictitious context) > neutral; judging neutral pictures (real context); judging neutral pictures (fictitious context) [contrast, within-group]\n  Result: contrast\n  Model fit over: region of interest\n  Thresholding: none; p < 0.05; region-level\n  Regions: amygdala; insula (defined by same study analysis)\n  Task: Evaluative / Valence Judgment Task; design: block; stimuli: 72 neutral photographs of people in normal life; 72 unpleasant photographs of mutilated bodies; International Affective Picture System (IAPS), World Wide Web photographs, and photographs taken by the authors; Written descriptions of the source of forthcoming pictures; Fixation cross and gray-scale checkerboard; instructions: Respond as qu...\n  Participants: n = 22; healthy participants; age mean 26.61, sd 4.72; 0 female, 12 male; Normal or corrected-to-normal vision; no reported psychiatric or neurologic problems; not taking medication with nervous system action.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding Participants were naive as to the purpose of the experiment\n  Model: paired t-test; general linear model; terms: context; valence\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      34.0,
+      -2.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      -22.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "p-value",
+       "value": 0.5
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21782901-k8xHamgYQ9V8",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "Real context (unpleasant>neutral)",
+   "description": "Analysis 21782901-k8xHamgYQ9V8: Real context (unpleasant>neutral)\n  Contrast: unpleasant; judging unpleasant pictures (real context); judging unpleasant pictures (fictitious context) > neutral; judging neutral pictures (real context); judging neutral pictures (fictitious context) [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Evaluative / Valence Judgment Task; design: block; stimuli: 72 neutral photographs of people in normal life; 72 unpleasant photographs of mutilated bodies; International Affective Picture System (IAPS), World Wide Web photographs, and photographs taken by the authors; Written descriptions of the source of forthcoming pictures; Fixation cross and gray-scale checkerboard; instructions: Respond as qu...\n  Participants: n = 22; healthy participants; age mean 26.61, sd 4.72; 0 female, 12 male; Normal or corrected-to-normal vision; no reported psychiatric or neurologic problems; not taking medication with nervous system action.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding Participants were naive as to the purpose of the experiment\n  Model: standard two-stage mixed-effects analysis; general linear model; terms: context; valence\n  Coordinate space: MNI\n  Reported peaks: 8 (Table tbl1)",
+   "n_points": 8,
+   "points": [
+    {
+     "xyz": [
+      32.0,
+      -76.0,
+      -34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.89
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      -52.0,
+      -34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.26
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -14.0,
+      -40.0,
+      50.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -34.0,
+      -22.0,
+      18.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.06
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      34.0,
+      -2.0,
+      -24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.54
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -22.0,
+      14.0,
+      42.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      6.0,
+      22.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.84
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      4.0,
+      38.0,
+      46.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.13
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "21782901-eJa9LSVxevV6",
+   "table_id": "tbl1",
+   "table_label": "tbl1",
+   "table_caption": "",
+   "name": "Fictitious context (unpleasant>neutral)",
+   "description": "Analysis 21782901-eJa9LSVxevV6: Fictitious context (unpleasant>neutral)\n  Contrast: unpleasant; judging unpleasant pictures (real context); judging unpleasant pictures (fictitious context) > neutral; judging neutral pictures (real context); judging neutral pictures (fictitious context) [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 10; voxel-level\n  Task: Evaluative / Valence Judgment Task; design: block; stimuli: 72 neutral photographs of people in normal life; 72 unpleasant photographs of mutilated bodies; International Affective Picture System (IAPS), World Wide Web photographs, and photographs taken by the authors; Written descriptions of the source of forthcoming pictures; Fixation cross and gray-scale checkerboard; instructions: Respond as qu...\n  Participants: n = 22; healthy participants; age mean 26.61, sd 4.72; 0 female, 12 male; Normal or corrected-to-normal vision; no reported psychiatric or neurologic problems; not taking medication with nervous system action.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure within subject; blinding Participants were naive as to the purpose of the experiment\n  Model: standard two-stage mixed-effects analysis; general linear model; terms: context; valence\n  Coordinate space: MNI\n  Reported peaks: 6 (Table tbl1)",
+   "n_points": 6,
+   "points": [
+    {
+     "xyz": [
+      -8.0,
+      -46.0,
+      2.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.41
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -20.0,
+      12.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 6.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      22.0,
+      26.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.49
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      40.0,
+      32.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.7
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -30.0,
+      40.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.88
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -24.0,
+      50.0,
+      6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.26
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "34535cc220b9d1fd",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/21782901.analyses.json",
+  "sha256": "0bb23c07fe97382f"
+ }
+}

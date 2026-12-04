@@ -1,0 +1,122 @@
+{
+ "pmid": "37924935",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 1,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 1
+  },
+  {
+   "table_id": "tbl0015",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "37924935-JmiVvyqF8DRk",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "maltreated group vs control group, cognitive reappraisal condition",
+   "description": "Analysis 37924935-JmiVvyqF8DRk: maltreated group vs control group, cognitive reappraisal condition\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      28.0,
+      54.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.58
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "37924935-3EDSSDCVpCQd",
+   "table_id": "tbl0015",
+   "table_label": "tbl0015",
+   "table_caption": "",
+   "name": "Maltreated group > Control group",
+   "description": "Analysis 37924935-3EDSSDCVpCQd: Maltreated group > Control group\n  Contrast: maltreated group; cognitive reappraisal; reappraisal-negative image (healthy participants) > control group; viewing-negative image (healthy participants) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions bilateral amygdala\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE correction of nonstationary superthreshold cluster size distribution calculated by Monte Carlo simulation; p < 0.001; cluster-level\n  Regions: bilateral amygdala (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) database; instructions: Generate reappraisals of negative pictures after training; suppress emotional expression in the suppression condition.\n  Participants: n = 57; healthy participants; age mean 19.54; 19.3, sd 0.81; 0.66, min 18.0; 19.0, max 21.0; 0 female, 14 male; Short Form of Childhood Trauma Questionnaire (CTQ-SF); Childhood maltreatment 44.55 ± 6.81; depressive symptoms 18.32 ± 8.97 in the retained sample.; Childhood maltreatment 28.90 ± 3.52; depressive symptoms 5.90 ± 3.61 in the retained sample.\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: independent-samples t-tests; Psychophysiological interaction (PPI); terms: group; condition; amygdala physiological signal; interaction term\n  Coordinate space: MNI\n  Reported peaks: 3 (Table tbl0015)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -46.0,
+      18.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.44
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      2.0,
+      -40.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      42.0,
+      30.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.78
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "c47732bf763b03c0",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/37924935.analyses.json",
+  "sha256": "1d20bee5d42aee53"
+ }
+}

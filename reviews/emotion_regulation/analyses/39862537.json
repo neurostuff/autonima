@@ -1,0 +1,201 @@
+{
+ "pmid": "39862537",
+ "tables": [
+  {
+   "table_id": "tbl0001",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 10,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 10
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "39862537-KfKNr9VWi5hM",
+   "table_id": "tbl0001",
+   "table_label": "tbl0001",
+   "table_caption": "",
+   "name": "Positive contrast",
+   "description": "Analysis 39862537-KfKNr9VWi5hM: Positive contrast\n  Contrast: Reappraise Negative > Look Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dFWHMx and 3dClustSim, an adaptation of AlphaSim in AFNI; mixed autocorrelation function (ACF); p < 0.05; cluster extent 38; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Negative and neutral images from the International Affective Picture System; instructions: Look naturally at neutral or negative images without changing emotional response, or reinterpret negative scenarios in a less negative way to reduce negative affect.\n  Participants: n = 80; patients; age mean 28.14, sd 10.8; 46 female, 0 male; DSM-5; Structured Clinical Interview for DSM-5 Disorders (SCID-5); Lifetime MDD 76.3%; current MDD 35.5%; lifetime PTSD 27.6%. Past-week Beck SSI 12.78 (5.6); SCS-R 25.89 (12.5); CTQ-SF total 47.13 (16.1).\n  Medical condition: primary: major depressive disorder; Depressive Disorder; generalized anxiety disorder; social phobia; Social Phobia; panic disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; general linear model (GLM); terms: task condition; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0001)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      -78.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 10.78
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -18.0,
+      -3.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.5
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      54.0,
+      -9.0,
+      -12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.6
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      57.0,
+      36.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.37
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      27.0,
+      63.0,
+      15.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.03
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "39862537-JhBEzVqXc44g",
+   "table_id": "tbl0001",
+   "table_label": "tbl0001",
+   "table_caption": "",
+   "name": "Negative contrast",
+   "description": "Analysis 39862537-JhBEzVqXc44g: Negative contrast\n  Contrast: Look Negative > Reappraise Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Monte Carlo simulations using 3dFWHMx and 3dClustSim, an adaptation of AlphaSim in AFNI; mixed autocorrelation function (ACF); p < 0.05; cluster extent 38; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Negative and neutral images from the International Affective Picture System; instructions: Look naturally at neutral or negative images without changing emotional response, or reinterpret negative scenarios in a less negative way to reduce negative affect.\n  Participants: n = 80; patients; age mean 28.14, sd 10.8; 46 female, 0 male; DSM-5; Structured Clinical Interview for DSM-5 Disorders (SCID-5); Lifetime MDD 76.3%; current MDD 35.5%; lifetime PTSD 27.6%. Past-week Beck SSI 12.78 (5.6); SCS-R 25.89 (12.5); CTQ-SF total 47.13 (16.1).\n  Medical condition: primary: major depressive disorder; Depressive Disorder; generalized anxiety disorder; social phobia; Social Phobia; panic disorder (+5 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: one-sample t-test; general linear model (GLM); terms: task condition; Movement parameters\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl0001)",
+   "n_points": 5,
+   "points": [
+    {
+     "xyz": [
+      -18.0,
+      -42.0,
+      69.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.31
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      51.0,
+      -3.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -54.0,
+      0.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 5.25
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -27.0,
+      69.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.28
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -15.0,
+      -9.0,
+      63.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.27
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "17c625d2ed3465d2",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/39862537.analyses.json",
+  "sha256": "282648ddee015403"
+ }
+}

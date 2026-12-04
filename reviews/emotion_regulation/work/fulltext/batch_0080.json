@@ -1,0 +1,191 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0080",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0080.out.jsonl",
+ "items": [
+  {
+   "pmid": "26299297",
+   "title": "Child Maltreatment and Neural Systems Underlying Emotion Regulation.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/26299297/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/26299297/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "26299297-hi3LJKYBWBE9",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Look Negative > Look Neutral",
+     "description": "Analysis 26299297-hi3LJKYBWBE9: Look Negative > Look Neutral\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table s1-table-002)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "26299297-NUeNheDQDLdJ",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Look Positive > Look Neutral",
+     "description": "Analysis 26299297-NUeNheDQDLdJ: Look Positive > Look Neutral\n  No features were extracted for this analysis.\n  Reported peaks: 10 (Table s1-table-002)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "26299297-3tEGdu2bGPvk",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Decrease Negative > Look Negative",
+     "description": "Analysis 26299297-3tEGdu2bGPvk: Decrease Negative > Look Negative\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-002)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "26299297-5JeJ4pmTpzgv",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Increase Positive > Look Positive",
+     "description": "Analysis 26299297-5JeJ4pmTpzgv: Increase Positive > Look Positive\n  No features were extracted for this analysis.\n  Reported peaks: 10 (Table s1-table-002)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "26299297-xwWpfXo5E95T",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Look negative > look neutral",
+     "description": "Analysis 26299297-xwWpfXo5E95T: Look negative > look neutral\n  Contrast: maltreated participants; look negative (patients) > non-maltreated participants; look neutral (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Cluster-level correction in FSL; z < 2.3; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) neutral, negative, and positive images; Instructional cues: look, decrease, increase; instructions: Look: allow emotions to unfold naturally without active modification. Decrease: imagine the scene far away, not involving oneself, or people as actors. Increase: imagine the scene close, real, and...\n  Participants: n = 42; patients; age mean 16.26; 16.89, sd 1.43; 1.35; 26 female, 0 male; Childhood Trauma Questionnaire (CTQ); Childhood Experiences of Care and Abuse (CECA); Diagnostic Interview Schedule for Children Version IV (DISC-IV); Lifetime internalizing disorder: 7/21; lifetime externalizing disorder: 7/21. Internalizing symptoms 26.71 (SD 13.07); externalizing symptoms 19.67 (SD 9.70).; Lifetime inter...\n  Medical condition: primary: specific phobia; Phobia; separation anxiety disorder; generalized anxiety disorder; post-traumatic stress disorder; Post-Traumatic Stress Disorder (+6 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects models; general linear model; terms: maltreatment; highest parent educational attainment; race/ethnicity; current internalizing psychopathology symptoms; current externalizing psychopathology symptoms; trial type (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 5 (Table tbl3)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "26299297-TCR9FqMQSyKA",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Decrease > look negative",
+     "description": "Analysis 26299297-TCR9FqMQSyKA: Decrease > look negative\n  Contrast: maltreated participants; decrease (patients) > non-maltreated participants; look negative (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Cluster-level correction in FSL; z < 2.3; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture System (IAPS) neutral, negative, and positive images; Instructional cues: look, decrease, increase; instructions: Look: allow emotions to unfold naturally without active modification. Decrease: imagine the scene far away, not involving oneself, or people as actors. Increase: imagine the scene close, real, and...\n  Participants: n = 42; patients; age mean 16.26; 16.89, sd 1.43; 1.35; 26 female, 0 male; Childhood Trauma Questionnaire (CTQ); Childhood Experiences of Care and Abuse (CECA); Diagnostic Interview Schedule for Children Version IV (DISC-IV); Lifetime internalizing disorder: 7/21; lifetime externalizing disorder: 7/21. Internalizing symptoms 26.71 (SD 13.07); externalizing symptoms 19.67 (SD 9.70).; Lifetime inter...\n  Medical condition: primary: specific phobia; Phobia; separation anxiety disorder; generalized anxiety disorder; post-traumatic stress disorder; Post-Traumatic Stress Disorder (+6 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: group-level random effects models; general linear model; terms: maltreatment; highest parent educational attainment; race/ethnicity; current internalizing psychopathology symptoms; current externalizing psychopathology symptoms; trial type (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl3)",
+     "n_points": 4
+    }
+   ]
+  },
+  {
+   "pmid": "26299299",
+   "title": "Neural Activation During Cognitive Emotion Regulation in Previously Depressed Compared to Healthy Children: Evidence of Specific Alterations.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/26299299/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/26299299/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "26299299-bxG3SVX6sazw",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Healthy Always",
+     "description": "Analysis 26299299-bxG3SVX6sazw: Healthy Always\n  Contrast: omnibus, within-group\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FDR; region-level\n  Regions: 23 Diekhof ROIs (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Series (IAPS); In-house images appropriate for children, including photographs of other children crying; 20 neutral and 40 sad pictures; instructions: Passively view negative or neutral images, or decrease negative emotions in response to sad images using cognitive reappraisal. VIEW indicates nonregulation; MA...\n  Participants: n = 27; healthy participants; age mean 10.8, sd 2.0; 14 female, 0 male; DSM-IV; Preschool-Age Psychiatric Assessment (PAPA); Childhood and Adolescent Psychiatric Assessment (CAPA); MDD severity at closest annual wave: mean 1.5, SD 1.45; ERC emotion regulation: mean 29.06, SD 2.33.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: repeated-measures ANOVA; general linear model (GLM); terms: condition; time\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table tbl2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "26299299-WdTCG9PgLAYb",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "MDD-Ever",
+     "description": "Analysis 26299299-WdTCG9PgLAYb: MDD-Ever\n  Contrast: omnibus, within-group\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FDR; region-level\n  Regions: 23 Diekhof ROIs (defined by prior literature)\n  Task: Emotion Regulation Task; design: event related; stimuli: International Affective Picture Series (IAPS); In-house images appropriate for children, including photographs of other children crying; 20 neutral and 40 sad pictures; instructions: Passively view negative or neutral images, or decrease negative emotions in response to sad images using cognitive reappraisal. VIEW indicates nonregulation; MA...\n  Participants: n = 28; patients; age mean 11.4, sd 1.6; 16 female, 0 male; DSM-IV; Preschool-Age Psychiatric Assessment (PAPA); Childhood and Adolescent Psychiatric Assessment (CAPA); No MDD diagnosis at scan; 2 had MDD within 6 months and 14 within 2 years. MDD severity at closest annual wave: mean 2.7, SD 1.68; ERC emotion regulation: mean 26.48, SD 3.31.\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: repeated-measures ANOVA; general linear model (GLM); terms: condition; time\n  Coordinate space: Talairach\n  Reported peaks: 2 (Table tbl2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "26299299-XiDDBNtrNKjW",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Healthy Always",
+     "description": "Analysis 26299299-XiDDBNtrNKjW: Healthy Always\n  No features were extracted for this analysis.\n  Reported peaks: 22 (Table tbl3)",
+     "n_points": 22
+    },
+    {
+     "analysis_id": "26299299-NQjRei8MXkyp",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "MDD-Ever",
+     "description": "Analysis 26299299-NQjRei8MXkyp: MDD-Ever\n  No features were extracted for this analysis.\n  Reported peaks: 22 (Table tbl3)",
+     "n_points": 22
+    },
+    {
+     "analysis_id": "26299299-T9Tv6t8ar5GW",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Group Comparison",
+     "description": "Analysis 26299299-T9Tv6t8ar5GW: Group Comparison\n  No features were extracted for this analysis.\n  Reported peaks: 22 (Table tbl3)",
+     "n_points": 22
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "26299297": "d3e26fe2cd399f94",
+  "26299299": "1a2e0dda4cee0577"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0080.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "26299297": "e17624ee9af9c35f",
+  "26299299": "493212ccbe93d0c5"
+ }
+}

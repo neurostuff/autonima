@@ -1,0 +1,96 @@
+{
+ "pmid": "35290819",
+ "tables": [
+  {
+   "table_id": "tbl2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "35290819-63ZBoxbg5SbH",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Factor 1 - Immediate State Anxiety",
+   "description": "Analysis 35290819-63ZBoxbg5SbH: Factor 1 - Immediate State Anxiety\n  Contrast: Incongruent > Congruent [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: SPM random field theory cluster-extent FWE and topological FDR; results reported for both correction schemes.; p, uncorrected < 0.001; cluster-level\n  Task: Conflict/Interference (unspecified); stimuli: Fearful or happy emotional faces; Emotional words FEAR or HAPPY superimposed on faces; instructions: Respond fear when the face is fearful and happy when the face is happy, judging the facial expression while disregarding the word.\n  Participants: n = 172; patients; age mean 35.8, sd 12.6; 124 female, 48 male; DSM-IV-TR; Structured Clinical Interview for DSM-IV-TR (SCID-I); Baseline depressive symptoms in the moderate-to-severe range; HRSD17 mean 18.8 (SD 4.4), QIDS16 mean 18.0 (SD 2.7).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: whole-brain, voxel-wise multiple regression; terms: immediate state anxiety; task condition; age; sex; site; handedness (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -50.0,
+      -6.0,
+      14.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.4
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "35290819-vjsDBquytzvb",
+   "table_id": "tbl2",
+   "table_label": "tbl2",
+   "table_caption": "",
+   "name": "Factor 2 - Physiological/Panic",
+   "description": "Analysis 35290819-vjsDBquytzvb: Factor 2 - Physiological/Panic\n  Contrast: Incongruent > Congruent [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: SPM random field theory cluster-extent FWE and topological FDR; results reported for both correction schemes.; p, uncorrected < 0.001; cluster-level\n  Task: Conflict/Interference (unspecified); stimuli: Fearful or happy emotional faces; Emotional words FEAR or HAPPY superimposed on faces; instructions: Respond fear when the face is fearful and happy when the face is happy, judging the facial expression while disregarding the word.\n  Participants: n = 171; patients; age mean 35.8, sd 12.6; 124 female, 48 male; DSM-IV-TR; Structured Clinical Interview for DSM-IV-TR (SCID-I); Baseline depressive symptoms in the moderate-to-severe range; HRSD17 mean 18.8 (SD 4.4), QIDS16 mean 18.0 (SD 2.7).\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding double blind\n  Model: whole-brain, voxel-wise multiple regression; terms: physiological/panic anxiety; task condition; age; sex; site; handedness (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl2)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      0.0,
+      -54.0,
+      30.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.3
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      50.0,
+      -60.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.7
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "13e05496bf9fc5d9",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/35290819.analyses.json",
+  "sha256": "f9def23bdc909456"
+ }
+}

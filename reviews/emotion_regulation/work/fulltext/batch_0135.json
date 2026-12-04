@@ -1,0 +1,263 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0135",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0135.out.jsonl",
+ "items": [
+  {
+   "pmid": "31892465",
+   "title": "Regulation of Craving and Negative Emotion in Alcohol Use Disorder.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/31892465/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/31892465/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "31892465-krqttq7cwfyv",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "A. ROC [LATER>NOW]",
+     "description": "Analysis 31892465-krqttq7cwfyv: A. ROC [LATER>NOW]\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-001)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "31892465-rcTmWtv34iYC",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "A. ROC [LATER>NOW] (inverse)",
+     "description": "Analysis 31892465-rcTmWtv34iYC: A. ROC [LATER>NOW] (inverse)\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-001)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31892465-Ai8UHycpznK5",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "B. ER [REAPPRAISE-Negative>LOOK-Negative]",
+     "description": "Analysis 31892465-Ai8UHycpznK5: B. ER [REAPPRAISE-Negative>LOOK-Negative]\n  No features were extracted for this analysis.\n  Reported peaks: 4 (Table s1-table-001)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "31892465-F4Xbt2euuxE6",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "B. ER [REAPPRAISE-Negative>LOOK-Negative] (inverse)",
+     "description": "Analysis 31892465-F4Xbt2euuxE6: B. ER [REAPPRAISE-Negative>LOOK-Negative] (inverse)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-001)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31892465-rdXaRfdgSuZV",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "C. ROC Parametric Analysis",
+     "description": "Analysis 31892465-rdXaRfdgSuZV: C. ROC Parametric Analysis\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-001)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31892465-uSyzu4sDyefd",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "D. Conjunction: ROC [LATER>NOW] & ER [REAPPRAISE-Negative>LOOK-Negative]",
+     "description": "Analysis 31892465-uSyzu4sDyefd: D. Conjunction: ROC [LATER>NOW] & ER [REAPPRAISE-Negative>LOOK-Negative]\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-001)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "31892465-58x3kdm7ivjk",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "ROC (LATER>NOW)",
+     "description": "Analysis 31892465-58x3kdm7ivjk: ROC (LATER>NOW)\n  Contrast: LATER > NOW [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 27; combined voxelwise and cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Unique pictures of alcohol and food; instructions: NOW: think about the immediate effects of consuming the item; LATER: think about the long-term effects of regularly consuming the item. Participants were not explicitly told to reduce craving.\n  Participants: n = 17; patients; DSM-IV; Structured Clinical Interview for DSM-IV Axis I Disorders; ROC sample: dependence 76.5%, abuse 23.5%; time since last drink 18.60 ± 14.35 hours; average drinks/day during past month 8.22 ± 5.02. ER sample: dependence 73.3%, abuse 26.7%; time since last drink 19.79 ± 15.42 hours; average drinks/day during past month 7.63 ± 4.76.\n  Medical condition: Alcohol use disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Second-level contrasts; general linear model; terms: ROC condition; ROC rating period; ROC motion parameters; ROC motion parameters squared; ROC high-pass filter parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31892465-SiZ3MGmJNGtj",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "ROC (LATER>NOW) (inverse)",
+     "description": "Analysis 31892465-SiZ3MGmJNGtj: ROC (LATER>NOW) (inverse)\n  Contrast: NOW > LATER [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; p < 0.005; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Unique pictures of alcohol and food; instructions: NOW: think about the immediate effects of consuming the item; LATER: think about the long-term effects of regularly consuming the item. Participants were not explicitly told to reduce craving.\n  Participants: n = 17; patients; DSM-IV; Structured Clinical Interview for DSM-IV Axis I Disorders; ROC sample: dependence 76.5%, abuse 23.5%; time since last drink 18.60 ± 14.35 hours; average drinks/day during past month 8.22 ± 5.02. ER sample: dependence 73.3%, abuse 26.7%; time since last drink 19.79 ± 15.42 hours; average drinks/day during past month 7.63 ± 4.76.\n  Medical condition: Alcohol use disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Second-level contrasts; general linear model; terms: ROC condition; ROC rating period; ROC motion parameters; ROC motion parameters squared; ROC high-pass filter parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31892465-SE4paqoBgN2b",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "ER (REAPPRAISE-Negative>LOOK-Negative)",
+     "description": "Analysis 31892465-SE4paqoBgN2b: ER (REAPPRAISE-Negative>LOOK-Negative)\n  Contrast: REAPPRAISE-Negative > LOOK-Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 27; combined voxelwise and cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Unique negative and neutral pictures from the International Affective Picture System; instructions: LOOK: simply look at the picture; REAPPRAISE: think about the image in a less negative way.\n  Participants: n = 15; patients; DSM-IV; Structured Clinical Interview for DSM-IV Axis I Disorders; ROC sample: dependence 76.5%, abuse 23.5%; time since last drink 18.60 ± 14.35 hours; average drinks/day during past month 8.22 ± 5.02. ER sample: dependence 73.3%, abuse 26.7%; time since last drink 19.79 ± 15.42 hours; average drinks/day during past month 7.63 ± 4.76.\n  Medical condition: Alcohol use disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Second-level contrasts; general linear model; terms: ER condition; ER rating period; ER motion parameters; ER motion parameters squared; ER high-pass filter parameters\n  Coordinate space: MNI\n  Reported peaks: 4 (Table tbl2)",
+     "n_points": 4
+    },
+    {
+     "analysis_id": "31892465-hmfGnTxdzJcQ",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "ER (REAPPRAISE-Negative>LOOK-Negative) (inverse)",
+     "description": "Analysis 31892465-hmfGnTxdzJcQ: ER (REAPPRAISE-Negative>LOOK-Negative) (inverse)\n  Contrast: LOOK-Negative > REAPPRAISE-Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small volume correction; p < 0.005; voxel-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Unique negative and neutral pictures from the International Affective Picture System; instructions: LOOK: simply look at the picture; REAPPRAISE: think about the image in a less negative way.\n  Participants: n = 15; patients; DSM-IV; Structured Clinical Interview for DSM-IV Axis I Disorders; ROC sample: dependence 76.5%, abuse 23.5%; time since last drink 18.60 ± 14.35 hours; average drinks/day during past month 8.22 ± 5.02. ER sample: dependence 73.3%, abuse 26.7%; time since last drink 19.79 ± 15.42 hours; average drinks/day during past month 7.63 ± 4.76.\n  Medical condition: Alcohol use disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Second-level contrasts; general linear model; terms: ER condition; ER rating period; ER motion parameters; ER motion parameters squared; ER high-pass filter parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl2)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31892465-cixtwQ2kaoAD",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "ROC Parametric Analysis",
+     "description": "Analysis 31892465-cixtwQ2kaoAD: ROC Parametric Analysis\n  Contrast: parametric modulation, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 56; combined voxelwise and cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Unique pictures of alcohol and food; instructions: NOW: think about the immediate effects of consuming the item; LATER: think about the long-term effects of regularly consuming the item. Participants were not explicitly told to reduce craving.\n  Participants: n = 17; patients; DSM-IV; Structured Clinical Interview for DSM-IV Axis I Disorders; ROC sample: dependence 76.5%, abuse 23.5%; time since last drink 18.60 ± 14.35 hours; average drinks/day during past month 8.22 ± 5.02. ER sample: dependence 73.3%, abuse 26.7%; time since last drink 19.79 ± 15.42 hours; average drinks/day during past month 7.63 ± 4.76.\n  Medical condition: Alcohol use disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: parametric analysis; general linear model; terms: self-reported craving; ROC condition; ROC rating period; ROC motion parameters; ROC motion parameters squared; ROC high-pass filter parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl2)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31892465-dwmZtZu6JXND",
+     "table_id": "tbl2",
+     "table_label": "tbl2",
+     "table_caption": "",
+     "name": "Conjunction: ROC (LATER>NOW) and ER (REAPPRAISE-Negative>LOOK-Negative)",
+     "description": "Analysis 31892465-dwmZtZu6JXND: Conjunction: ROC (LATER>NOW) and ER (REAPPRAISE-Negative>LOOK-Negative)\n  Contrast: LATER; REAPPRAISE-Negative > NOW; LOOK-Negative [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FWE; p < 0.001; cluster extent 2; combined voxelwise and cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: Unique pictures of alcohol and food; Unique negative and neutral pictures from the International Affective Picture System; instructions: NOW: think about the immediate effects of consuming the item; LATER: think about the long-term effects of regularly consuming the item. Participants were not explicitly told to reduce craving.; LOOK: simply...\n  Participants: patients; DSM-IV; Structured Clinical Interview for DSM-IV Axis I Disorders; ROC sample: dependence 76.5%, abuse 23.5%; time since last drink 18.60 ± 14.35 hours; average drinks/day during past month 8.22 ± 5.02. ER sample: dependence 73.3%, abuse 26.7%; time since last drink 19.79 ± 15.42 hours; average drinks/day during past month 7.63 ± 4.76.\n  Medical condition: Alcohol use disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: minimum statistic approach; general linear model; terms: ROC condition; ROC rating period; ROC motion parameters; ROC motion parameters squared; ROC high-pass filter parameters; ER condition (+4 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl2)",
+     "n_points": 2
+    }
+   ]
+  },
+  {
+   "pmid": "31911320",
+   "title": "Daily-life affective instability in emotional distress disorders is associated with function and structure of posterior parietal cortex.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/31911320/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/31911320/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "31911320-Qv6z2V27UfKY",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Negative Picture Viewing for Negative Attend Condition > Neutral Attend",
+     "description": "Analysis 31911320-Qv6z2V27UfKY: Negative Picture Viewing for Negative Attend Condition > Neutral Attend\n  No features were extracted for this analysis.\n  Reported peaks: 12 (Table s1-table-001)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "31911320-BdJR3WrXsuja",
+     "table_id": "s1-table-001",
+     "table_label": "s1-table-001",
+     "table_caption": "",
+     "name": "Negative Picture Viewing for Positive Reappraisal Condition > Neutral Attend",
+     "description": "Analysis 31911320-BdJR3WrXsuja: Negative Picture Viewing for Positive Reappraisal Condition > Neutral Attend\n  No features were extracted for this analysis.\n  Reported peaks: 9 (Table s1-table-001)",
+     "n_points": 9
+    },
+    {
+     "analysis_id": "31911320-PcYn5x2WYScY",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Clusters using standard threshold of z > 3.1",
+     "description": "Analysis 31911320-PcYn5x2WYScY: Clusters using standard threshold of z > 3.1\n  No features were extracted for this analysis.\n  Reported peaks: 7 (Table s1-table-002)",
+     "n_points": 7
+    },
+    {
+     "analysis_id": "31911320-FdY7TmNWKoTc",
+     "table_id": "s1-table-002",
+     "table_label": "s1-table-002",
+     "table_caption": "",
+     "name": "Clusters using stricter threshold of z > 3.7",
+     "description": "Analysis 31911320-FdY7TmNWKoTc: Clusters using stricter threshold of z > 3.7\n  No features were extracted for this analysis.\n  Reported peaks: 6 (Table s1-table-002)",
+     "n_points": 6
+    },
+    {
+     "analysis_id": "31911320-A5nBi6WVZ5th",
+     "table_id": "s1-table-003",
+     "table_label": "s1-table-003",
+     "table_caption": "",
+     "name": "MNI Peak Coordinates",
+     "description": "Analysis 31911320-A5nBi6WVZ5th: MNI Peak Coordinates\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-003)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "31911320-zWaGqunBjJmb",
+     "table_id": "tbl0002",
+     "table_label": "tbl0002",
+     "table_caption": "",
+     "name": "Whole-brain neural activation correlation for positive reappraisal > negative attend with daily-life affective instability.",
+     "description": "Analysis 31911320-zWaGqunBjJmb: Whole-brain neural activation correlation for positive reappraisal > negative attend with daily-life affective instability.\n  Contrast: Positive Reappraisal > Negative Attend [cross subject regression, within-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian Random Field (GRF) theory; z < 1.96; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 34 emotionally neutral IAPS pictures; 34 emotionally negative IAPS pictures for Negative Attend; 34 emotionally negative IAPS pictures for Positive Reappraisal; Fixation cross; 100 ms tone; instructions: Pay attention to each picture throughout its presentation without changing emotions for better or worse; after hearing a tone, decrease neg...\n  Participants: n = 26; patients; age mean 25.63, sd 6.04; 27 female, 0 male; DSM-5; Mini-International Neuropsychiatric Interview (M.I.N.I. 7.0); Structured Interview for DSM-IV Personality (SIDP-IV); Final sample: anxiety disorder only n=8; mood disorder only n=4; comorbid anxiety/mood n=9; comorbid anxiety/BPD n=1; comorbid mood/BPD n=1; comorbid anxiety/mood/BPD n=4.\n  Medical condition: comorbid: anxiety; Anxiety; borderline personality disorder; Borderline Personality Disorder\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FMRIB's Local Analysis of Mixed Effects (FLAME); terms: condition; trial period; daily-life affective instability\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0002)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "31911320-aYqqZPx2KDJN",
+     "table_id": "tbl0003",
+     "table_label": "tbl0003",
+     "table_caption": "",
+     "name": "Daily-life affective instability associations with whole-brain regional cortical morphometric measures.",
+     "description": "Analysis 31911320-aYqqZPx2KDJN: Daily-life affective instability associations with whole-brain regional cortical morphometric measures.\n  Contrast: cross subject regression, within-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Bonferroni correction for both hemispheres and Monte Carlo simulations; p < 0.05; vertex and cluster-level\n  Participants: n = 27; patients; age mean 25.63, sd 6.04; 27 female, 0 male; DSM-5; Mini-International Neuropsychiatric Interview (M.I.N.I. 7.0); Structured Interview for DSM-IV Personality (SIDP-IV); Final sample: anxiety disorder only n=8; mood disorder only n=4; comorbid anxiety/mood n=9; comorbid anxiety/BPD n=1; comorbid mood/BPD n=1; comorbid anxiety/mood/BPD n=4.\n  Medical condition: comorbid: anxiety; Anxiety; borderline personality disorder; Borderline Personality Disorder\n  Measure: structural morphometry other (structural morphometry)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: General whole-brain linear models at each vertex; terms: daily-life affective instability; age; intracranial volume\n  Coordinate space: MNI\n  Reported peaks: 2 (Table tbl0003)",
+     "n_points": 2
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "31892465": "ca5c0b0f9b5f7a87",
+  "31911320": "4cf3f8889d5f6615"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0135.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "31892465": "1bc58f3e8d203687",
+  "31911320": "81ecf2aaaa745aa6"
+ }
+}

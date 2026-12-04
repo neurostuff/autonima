@@ -1,0 +1,111 @@
+{
+ "pmid": "38450743",
+ "tables": [
+  {
+   "table_id": "t2",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "38450743-uiYsqkyft9FZ",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "Passive Viewing—Imaginary pill",
+   "description": "Analysis 38450743-uiYsqkyft9FZ: Passive Viewing—Imaginary pill\n  Contrast: Passive Viewing; Disgust (healthy participants) > Imaginary pill; Neutral (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; uncorrected p < 0.05; voxel-level\n  Regions: ventrolateral prefrontal cortex (VLPFC); insula; pallidum; amygdala; dorsolateral prefrontal cortex (DLPFC) (defined by atlas)\n  Task: emotion; design: event related; stimuli: 30 disgusting images from the International Affective Picture System and a previous placebo study; 30 neutral images consisting of pixelated versions of the disgust images; instructions: OLP pill: remember that the placebo can help reduce negative emotional reactions. Imaginary pill: remember that the imaginary placebo can help reduce negative emotional rea...\n  Participants: n = 66; healthy participants; age mean 24.15; 21.45, sd 7.39; 3.08; 66 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding open label\n  Model: Second-level analysis; First-level analysis; terms: Group; image category; rating scales; six motion parameters; first derivative of motion parameters\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t2)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -49.0,
+      15.0,
+      27.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.04
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -39.0,
+      -13.0,
+      9.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.45
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      21.0,
+      -10.0,
+      -6.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.01
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "38450743-7PAvqz3H2GmW",
+   "table_id": "t2",
+   "table_label": "t2",
+   "table_caption": "",
+   "name": "OLP pill—Imaginary pill",
+   "description": "Analysis 38450743-7PAvqz3H2GmW: OLP pill—Imaginary pill\n  Contrast: OLP pill; Disgust (healthy participants) > Imaginary pill; Neutral (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; uncorrected p < 0.05; voxel-level\n  Regions: ventrolateral prefrontal cortex (VLPFC); insula; pallidum; amygdala; dorsolateral prefrontal cortex (DLPFC) (defined by atlas)\n  Task: emotion; design: event related; stimuli: 30 disgusting images from the International Affective Picture System and a previous placebo study; 30 neutral images consisting of pixelated versions of the disgust images; instructions: OLP pill: remember that the placebo can help reduce negative emotional reactions. Imaginary pill: remember that the imaginary placebo can help reduce negative emotional rea...\n  Participants: n = 66; healthy participants; age mean 23.85; 21.45, sd 6.97; 3.08; 66 female, 0 male\n  Measure: bold response (functional bold)\n  Design: allocation randomized; assignment structure parallel; blinding open label\n  Model: Second-level analysis; First-level analysis; terms: Group; image category; rating scales; six motion parameters; first derivative of motion parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t2)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -14.0,
+      3.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.19
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "b89f128999e8504c",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/38450743.analyses.json",
+  "sha256": "a8a16d9ff73a4b12"
+ }
+}

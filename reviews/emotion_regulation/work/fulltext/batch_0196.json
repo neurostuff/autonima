@@ -1,0 +1,245 @@
+{
+ "stage": "fulltext",
+ "batch_id": "fulltext-0196",
+ "skill": "screen-and-select",
+ "objective": "Identify task-based neuroimaging studies in which participants (healthy or clinical) are instructed to regulate their emotions, and that report whole-brain activation coordinates, for coordinate-based meta-analyses of down-regulation, up-regulation and maintenance of emotion.\n",
+ "criteria": {
+  "I1": "Human participants, healthy or clinical, any age",
+  "I2": "A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli",
+  "I3": "Task-based fMRI (not PET or other modalities)",
+  "I4": "Whole-brain activation results reported as stereotaxic peak coordinates",
+  "E1": "Results reported only for regions of interest, with no whole-brain coordinates",
+  "E2": "Review, meta-analysis or reanalysis of previously published data only",
+  "E3": "Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response",
+  "E4": "PET or other non-fMRI modality"
+ },
+ "instructions": null,
+ "output": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0196.out.jsonl",
+ "items": [
+  {
+   "pmid": "39814264",
+   "title": "Neurophysiological Markers of Regulation Success in Everyday Life in Depression.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/39814264/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/39814264/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "39814264-VDqETjFBsib7",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Physiological Success: Reactivity (Maintain vs. Look)",
+     "description": "Analysis 39814264-VDqETjFBsib7: Physiological Success: Reactivity (Maintain vs. Look)\n  No features were extracted for this analysis.\n  Reported peaks: 11 (Table s1-table-004)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "39814264-jcF8ihqfpnpG",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Physiological Success (Positive)",
+     "description": "Analysis 39814264-jcF8ihqfpnpG: Physiological Success (Positive)\n  No features were extracted for this analysis.\n  Reported peaks: 11 (Table s1-table-004)",
+     "n_points": 11
+    },
+    {
+     "analysis_id": "39814264-phStWdj7s5AB",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Physiological Success (Negative)",
+     "description": "Analysis 39814264-phStWdj7s5AB: Physiological Success (Negative)\n  Contrast: maintain > look [cross subject regression, between-group]\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: 3dClustsim; p < 0.005; cluster extent 57; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Neutral images; Aversive images; instructions: View neutral images, attend to and feel what you naturally feel when viewing aversive images, or use reappraisal to reduce negative feelings evoked by aversive images.\n  Participants: n = 74; patients and healthy participants; age mean 25.62; 26.64, sd 3.84; 4.17; 0 female, 32 male; DSM-5; Diagnostic Interview for Genetic Studies; No lifetime psychiatric disorder and no first-degree family members with known or suspected psychopathology.; Remitted MDD; lifetime comorbid diagnoses included dysthymia (14.0%), panic disorder (7.0%), agoraphobia (2.3%), specific phobia (2.3%), soci...\n  Medical condition: comorbid: major depressive disorder; Depressive Disorder; primary: dysthymic disorder; Mood Disorder; panic disorder; Panic Disorder; agoraphobia; Phobia (+10 more)\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: second-level regression model; First-level models; terms: physiological success; site; sex; age; mean framewise displacement; intercept of HRV (+1 more)\n  Coordinate space: MNI\n  Reported peaks: 2 (Table s1-table-004)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "39814264-tZmDLNUhpjca",
+     "table_id": "s1-table-004",
+     "table_label": "s1-table-004",
+     "table_caption": "",
+     "name": "Physiological Success: Regulation (Reappraise vs. Maintain)",
+     "description": "Analysis 39814264-tZmDLNUhpjca: Physiological Success: Regulation (Reappraise vs. Maintain)\n  No features were extracted for this analysis.\n  Reported peaks: 15 (Table s1-table-004)",
+     "n_points": 15
+    },
+    {
+     "analysis_id": "39814264-S3j9hSyP74Pq",
+     "table_id": "s1-table-3",
+     "table_label": "s1-table-3",
+     "table_caption": "",
+     "name": "Perceived Success: Reactivity (Maintain vs. Look)",
+     "description": "Analysis 39814264-S3j9hSyP74Pq: Perceived Success: Reactivity (Maintain vs. Look)\n  No features were extracted for this analysis.\n  Reported peaks: 14 (Table s1-table-3)",
+     "n_points": 14
+    },
+    {
+     "analysis_id": "39814264-BHupSFc6pQab",
+     "table_id": "s1-table-3",
+     "table_label": "s1-table-3",
+     "table_caption": "",
+     "name": "Perceived Success: Regulation (Reappraise vs. Maintain)",
+     "description": "Analysis 39814264-BHupSFc6pQab: Perceived Success: Regulation (Reappraise vs. Maintain)\n  No features were extracted for this analysis.\n  Reported peaks: 12 (Table s1-table-3)",
+     "n_points": 12
+    },
+    {
+     "analysis_id": "39814264-XXzwZPkpGZHJ",
+     "table_id": "s1-table-4",
+     "table_label": "s1-table-4",
+     "table_caption": "",
+     "name": "Perceived Success: Reactivity (Maintain vs. Look) — Perceived Success (Positive)",
+     "description": "Analysis 39814264-XXzwZPkpGZHJ: Perceived Success: Reactivity (Maintain vs. Look) — Perceived Success (Positive)\n  No features were extracted for this analysis.\n  Reported peaks: 1 (Table s1-table-4)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39814264-mu4yoHw6DkjZ",
+     "table_id": "s1-table-4",
+     "table_label": "s1-table-4",
+     "table_caption": "",
+     "name": "Perceived Success: Regulation (Reappraise vs. Maintain) — Perceived Success (Negative)",
+     "description": "Analysis 39814264-mu4yoHw6DkjZ: Perceived Success: Regulation (Reappraise vs. Maintain) — Perceived Success (Negative)\n  No features were extracted for this analysis.\n  Reported peaks: 3 (Table s1-table-4)",
+     "n_points": 3
+    },
+    {
+     "analysis_id": "39814264-r9PK5jvsCHdN",
+     "table_id": "s1-table-4",
+     "table_label": "s1-table-4",
+     "table_caption": "",
+     "name": "Physiological Success: Reactivity (Maintain vs. Look) — Physiological Success (Positive)",
+     "description": "Analysis 39814264-r9PK5jvsCHdN: Physiological Success: Reactivity (Maintain vs. Look) — Physiological Success (Positive)\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-4)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "39814264-etWk7sLTgVgV",
+     "table_id": "s1-table-4",
+     "table_label": "s1-table-4",
+     "table_caption": "",
+     "name": "Physiological Success: Reactivity (Maintain vs. Look) — Physiological Success (Negative)",
+     "description": "Analysis 39814264-etWk7sLTgVgV: Physiological Success: Reactivity (Maintain vs. Look) — Physiological Success (Negative)\n  No features were extracted for this analysis.\n  Reported peaks: 2 (Table s1-table-4)",
+     "n_points": 2
+    },
+    {
+     "analysis_id": "39814264-s4yemY7C5oEV",
+     "table_id": "s1-table-4",
+     "table_label": "s1-table-4",
+     "table_caption": "",
+     "name": "Physiological Success: Regulation (Reappraise vs. Maintain) — Physiological Success (Positive)",
+     "description": "Analysis 39814264-s4yemY7C5oEV: Physiological Success: Regulation (Reappraise vs. Maintain) — Physiological Success (Positive)\n  No features were extracted for this analysis.\n  Reported peaks: 5 (Table s1-table-4)",
+     "n_points": 5
+    },
+    {
+     "analysis_id": "39814264-R3fe5oS4nUGf",
+     "table_id": "tbl3",
+     "table_label": "tbl3",
+     "table_caption": "",
+     "name": "Perceived Success: Reactivity (Maintain vs. Look)",
+     "description": "Analysis 39814264-R3fe5oS4nUGf: Perceived Success: Reactivity (Maintain vs. Look)\n  No features were extracted for this analysis.\n  Reported peaks: 10 (Table tbl3)",
+     "n_points": 10
+    },
+    {
+     "analysis_id": "39814264-mzsnVxS4Rjgq",
+     "table_id": "tbl4",
+     "table_label": "tbl4",
+     "table_caption": "",
+     "name": "Perceived Success: Regulation (Reappraise vs. Maintain) — Perceived Success (Positive)",
+     "description": "Analysis 39814264-mzsnVxS4Rjgq: Perceived Success: Regulation (Reappraise vs. Maintain) — Perceived Success (Positive)\n  No features were extracted for this analysis.\n  Reported peaks: 8 (Table tbl4)",
+     "n_points": 8
+    },
+    {
+     "analysis_id": "39814264-xCwyNDhcrvEX",
+     "table_id": "tbl4",
+     "table_label": "tbl4",
+     "table_caption": "",
+     "name": "Physiological Success: Regulation (Reappraise vs. Maintain) — Physiological Success (Negative)",
+     "description": "Analysis 39814264-xCwyNDhcrvEX: Physiological Success: Regulation (Reappraise vs. Maintain) — Physiological Success (Negative)\n  No features were extracted for this analysis.\n  Reported peaks: 10 (Table tbl4)",
+     "n_points": 10
+    }
+   ]
+  },
+  {
+   "pmid": "39855474",
+   "title": "Large-scale functional network connectivity alterations in adolescents with major depression and non-suicidal self-injury.",
+   "text_file": "/home/user/autonima/reviews/emotion_regulation/docs/39855474/text.md",
+   "tables_dir": "/home/user/autonima/reviews/emotion_regulation/docs/39855474/tables",
+   "source": "neurostore",
+   "text_flagged_incomplete": false,
+   "incomplete_reason": null,
+   "analyses": [
+    {
+     "analysis_id": "39855474-MBo42uxoBVkj",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "pDMN",
+     "description": "Analysis 39855474-MBo42uxoBVkj: pDMN\n  Contrast: NSSI (patients) > HC (healthy participants) [contrast, between-group]\n  Result: connectivity\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: cluster-level FWE; p < 0.001; cluster-level\n  Regions: pDMN (defined by same study analysis)\n  Task: Rest Task; design: continuous; instructions: Lie still in the scanner with eyes closed, stay awake, and minimize head movement.\n  Participants: n = 89; patients and healthy participants; age mean 15.83; 16.02, sd 1.55; 1.81; 60 female, 29 male; DSM-5; 17-item Hamilton Depression Scale (HAMD); NSSI behavior and function scale; HAMD 23.83 ± 5.57; CRSNSSI 2.57 ± 1.23.; HAMD 1.62 ± 2.11; CRSNSSI 0.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: component loading (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Voxel-wise intra-network functional connectivity group comparison; group ICA (GICA); terms: group\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39855474-TZWFZp4tLrkM",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "lFPN",
+     "description": "Analysis 39855474-TZWFZp4tLrkM: lFPN\n  Contrast: NSSI (patients) > HC (healthy participants) [contrast, between-group]\n  Result: connectivity\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: cluster-level FWE; p < 0.001; cluster-level\n  Regions: lFPN (defined by same study analysis)\n  Task: Rest Task; design: continuous; instructions: Lie still in the scanner with eyes closed, stay awake, and minimize head movement.\n  Participants: n = 89; patients and healthy participants; age mean 15.83; 16.02, sd 1.55; 1.81; 60 female, 29 male; DSM-5; 17-item Hamilton Depression Scale (HAMD); NSSI behavior and function scale; HAMD 23.83 ± 5.57; CRSNSSI 2.57 ± 1.23.; HAMD 1.62 ± 2.11; CRSNSSI 0.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: component loading (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Voxel-wise intra-network functional connectivity group comparison; group ICA (GICA); terms: group\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0010)",
+     "n_points": 1
+    },
+    {
+     "analysis_id": "39855474-hJsn4REc4ZPD",
+     "table_id": "tbl0010",
+     "table_label": "tbl0010",
+     "table_caption": "",
+     "name": "aDMN",
+     "description": "Analysis 39855474-hJsn4REc4ZPD: aDMN\n  Contrast: HC (healthy participants) > NSSI (patients) [contrast, between-group]\n  Result: connectivity\n  Model fit over: region of interest\n  Inference restricted to: region of interest\n  Thresholding: cluster-level FWE; p < 0.001; cluster-level\n  Regions: aDMN (defined by same study analysis)\n  Task: Rest Task; design: continuous; instructions: Lie still in the scanner with eyes closed, stay awake, and minimize head movement.\n  Participants: n = 89; patients and healthy participants; age mean 15.83; 16.02, sd 1.55; 1.81; 60 female, 29 male; DSM-5; 17-item Hamilton Depression Scale (HAMD); NSSI behavior and function scale; HAMD 23.83 ± 5.57; CRSNSSI 2.57 ± 1.23.; HAMD 1.62 ± 2.11; CRSNSSI 0.\n  Medical condition: primary: major depressive disorder; Depressive Disorder\n  Measure: component loading (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Voxel-wise intra-network functional connectivity group comparison; group ICA (GICA); terms: group\n  Coordinate space: MNI\n  Reported peaks: 1 (Table tbl0010)",
+     "n_points": 1
+    }
+   ]
+  }
+ ],
+ "_criteria_hash": "ac33cba975332f14",
+ "_input_hashes": {
+  "39814264": "634df97c0ace045f",
+  "39855474": "a872ffc9c6ff5dde"
+ },
+ "_protocol_version": 1,
+ "record_guidance": "neurostore/references/reading-records.md",
+ "texts_file": "/home/user/autonima/reviews/emotion_regulation/work/fulltext/batch_0196.texts.md",
+ "selection_criteria": {
+  "GI1": "Whole-brain analysis (not restricted to a region of interest)",
+  "GE1": "Conjunction analysis",
+  "GE2": "Region-of-interest or small-volume-corrected analysis",
+  "GE3": "Between-group contrast (for example patients versus controls)",
+  "GE4": "Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response",
+  "GE5": "Correlation with a behavioural, clinical or other covariate",
+  "GE6": "Connectivity or other non-activation maps"
+ },
+ "selection_instructions": null,
+ "targets": {
+  "down_regulation": {
+   "description": "Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)",
+    "E3": "Distraction or attention-deployment tasks with no instruction to change emotion"
+   }
+  },
+  "up_regulation": {
+   "description": "Activation when participants increase their emotional response using reappraisal, compared with a baseline condition",
+   "criteria": {
+    "I1": "Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit",
+    "I2": "The regulation strategy is reappraisal",
+    "E1": "Strategies other than reappraisal",
+    "E2": "Passive emotional reactivity contrasts with no regulation instruction"
+   }
+  },
+  "maintain": {
+   "description": "Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline",
+   "criteria": {
+    "I1": "Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm",
+    "E1": "Contrasts of regulation (up or down) against maintain, which belong to the regulation targets"
+   }
+  }
+ },
+ "_analyses_hashes": {
+  "39814264": "da42e553b78a5350",
+  "39855474": "ee6bfc92b8962d7b"
+ }
+}

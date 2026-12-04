@@ -1,0 +1,174 @@
+{
+ "pmid": "42138028",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  },
+  {
+   "table_id": "tab3",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 4,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 4
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "42138028-JDMZgYKxmoGr",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "symptoms × neighborhood personal crime interaction",
+   "description": "Analysis 42138028-JDMZgYKxmoGr: symptoms × neighborhood personal crime interaction\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      -2.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -4.05
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "42138028-34BkyCej9ZZh",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "symptoms × neighborhood personal crime interaction during Reappraise Negative condition",
+   "description": "Analysis 42138028-34BkyCej9ZZh: symptoms × neighborhood personal crime interaction during Reappraise Negative condition\n  No features were extracted for this analysis.\n  Reported peaks: 1",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      12.0,
+      -2.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": -1.7
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "42138028-w3BLtkC9DdRG",
+   "table_id": "tab3",
+   "table_label": "tab3",
+   "table_caption": "",
+   "name": "Personal crime",
+   "description": "Analysis 42138028-w3BLtkC9DdRG: Personal crime\n  Contrast: interaction, between-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: 3dClustSim cluster-size correction; second-nearest-neighbor clustering, two-sided thresholding, ACF estimated using 3dFWHMx; version 19.3.16; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Neutral and negative International Affective Picture System (IAPS) images; Fixation cross; instructions: Look Neutral or Look Negative without changing emotional response; Reappraise Negative by decreasing emotional response using situation-focused reappraisal. Participants were trained before scanning using different images.\n  Participants: n = 90; patients; age mean 30.37; 25.18, sd 10.56; 6.9; 61 female, 28 male; DSM-5; Structured Clinical Interview for DSM-5; Depression symptoms in the mild range; HAMD 14.16 (SD 4.54), LSAS 37.29 (SD 17.57).; Social anxiety symptoms in the marked range; LSAS 79.23 (SD 16.27), HAMD 8.64 (SD 4.49).\n  Medical condition: primary: major depressive disorder; Depressive Disorder; social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Whole-brain regression: symptoms × neighborhood personal crime interaction; terms: Overall symptom severity; Neighborhood personal crime; Symptoms × neighborhood personal crime; Patient age\n  Reported peaks: 3 (Table tab3)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -56.0,
+      6.0,
+      22.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.71
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      12.0,
+      -2.0,
+      40.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 4.02
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -8.0,
+      48.0,
+      14.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.63
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "42138028-6sjriJ43ghjA",
+   "table_id": "tab3",
+   "table_label": "tab3",
+   "table_caption": "",
+   "name": "Property crime",
+   "description": "Analysis 42138028-6sjriJ43ghjA: Property crime\n  Contrast: interaction, between-group\n  Result: association\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: 3dClustSim cluster-size correction; second-nearest-neighbor clustering, two-sided thresholding, ACF estimated using 3dFWHMx; version 19.3.16; p < 0.001; cluster-level\n  Task: Emotion Regulation Task; design: block; stimuli: Neutral and negative International Affective Picture System (IAPS) images; Fixation cross; instructions: Look Neutral or Look Negative without changing emotional response; Reappraise Negative by decreasing emotional response using situation-focused reappraisal. Participants were trained before scanning using different images.\n  Participants: n = 90; patients; age mean 30.37; 25.18, sd 10.56; 6.9; 61 female, 28 male; DSM-5; Structured Clinical Interview for DSM-5; Depression symptoms in the mild range; HAMD 14.16 (SD 4.54), LSAS 37.29 (SD 17.57).; Social anxiety symptoms in the marked range; LSAS 79.23 (SD 16.27), HAMD 8.64 (SD 4.49).\n  Medical condition: primary: major depressive disorder; Depressive Disorder; social phobia; Social Phobia\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Whole-brain regression: symptoms × neighborhood property crime interaction; terms: Overall symptom severity; Neighborhood property crime; Symptoms × neighborhood property crime; Patient age\n  Reported peaks: 1 (Table tab3)",
+   "n_points": 1,
+   "points": [
+    {
+     "xyz": [
+      -42.0,
+      -12.0,
+      36.0
+     ],
+     "space": null,
+     "values": [
+      {
+       "kind": "z-statistic",
+       "value": 3.95
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "07d8f0fd288cc929",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/42138028.analyses.json",
+  "sha256": "8d0b53042e4c8887"
+ }
+}

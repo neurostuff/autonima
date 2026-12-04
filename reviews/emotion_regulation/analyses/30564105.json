@@ -1,0 +1,137 @@
+{
+ "pmid": "30564105",
+ "tables": [
+  {
+   "table_id": "t5",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 3,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 3
+  },
+  {
+   "table_id": "t6",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "30564105-kmcK338P8KsN",
+   "table_id": "t5",
+   "table_label": "t5",
+   "table_caption": "",
+   "name": "YP minus RA",
+   "description": "Analysis 30564105-kmcK338P8KsN: YP minus RA\n  Contrast: YP; EE > RA; EN [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 20; voxel-level\n  Task: Facial Emotion Recognition Task; design: block; stimuli: I am Sam (2001); The Champ (1979); Schindler’s List (1993); Two clips of people laughing; Six silent nature scenes; instructions: Focus on emotions during the pre-MRI sensitizing period; rate happiness, sadness and anger after each clip, with 0 indicating no emotional response and 8 a very strong emotional response.\n  Participants: n = 31; age mean 35.89; 32.58, sd 11.51; 9.13; 22 female, 9 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group, second-level, t-tests; Subject-wise, first-level general linear model; terms: Group; Condition\n  Coordinate space: MNI\n  Reported peaks: 3 (Table t5)",
+   "n_points": 3,
+   "points": [
+    {
+     "xyz": [
+      -30.0,
+      -55.0,
+      58.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.09
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -51.0,
+      -22.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.69
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      60.0,
+      -19.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.32
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  },
+  {
+   "analysis_id": "30564105-bEpGMdevTc8H",
+   "table_id": "t6",
+   "table_label": "t6",
+   "table_caption": "",
+   "name": "RA minus YP",
+   "description": "Analysis 30564105-bEpGMdevTc8H: RA minus YP\n  Contrast: RA; EE > YP; EN [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.005; cluster extent 20; voxel-level\n  Task: Facial Emotion Recognition Task; design: block; stimuli: I am Sam (2001); The Champ (1979); Schindler’s List (1993); Two clips of people laughing; Six silent nature scenes; instructions: Focus on emotions during the pre-MRI sensitizing period; rate happiness, sadness and anger after each clip, with 0 indicating no emotional response and 8 a very strong emotional response.\n  Participants: n = 31; age mean 35.89; 32.58, sd 11.51; 9.13; 22 female, 9 male\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group, second-level, t-tests; Subject-wise, first-level general linear model; terms: Group; Condition\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t6)",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      42.0,
+      20.0,
+      34.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 4.35
+      }
+     ],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      36.0,
+      -64.0,
+      22.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "kind": "t-statistic",
+       "value": 3.91
+      }
+     ],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "b1cea3b785d95ea7",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/30564105.analyses.json",
+  "sha256": "6178a0863251d678"
+ }
+}

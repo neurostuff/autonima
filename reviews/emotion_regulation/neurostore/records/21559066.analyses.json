@@ -1,0 +1,554 @@
+{
+ "neurostore": {
+  "base_study_id": "34yCz5EbhkhU",
+  "version_id": "ruLWMTx4NPxp",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T11:49:34.850405+00:00"
+ },
+ "analyses": [
+  {
+   "key": "nDqaW9WYAXnv",
+   "name": "[MEDITATORS UNFAIR > CONTROLS UNFAIR]",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      44.0,
+      -4.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.2,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -4.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.15,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      36.0,
+      -28.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.97,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      -24.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.51,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      -64.0,
+      40.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.05,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -69.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.52,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21559066-nDqaW9WYAXnv: [MEDITATORS UNFAIR > CONTROLS UNFAIR]\n  Contrast: Meditators (healthy participants) > Controls (healthy participants) [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; cluster extent 11; voxel-level\n  Task: Ultimatum Game Task; design: event related; stimuli: Bar graphs showing splits of $20; Accept and Reject choices; instructions: Accept or reject each offer using a button box, pressing with the hand corresponding to the preferred choice. Human offers were described as real offers from a different person each round, with proposers paid according to the participant's decision.\n  Participants: n = 66; healthy participants; age mean 40.4; 36.8, sd 10.4; 10.1; 31 female, 35 male; Normal or corrected-to-normal vision; no current use of psychoactive medications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANOVA model using the beta estimates of the regressors of interest; general linear model; terms: group; offer type; six estimated motion parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t1)"
+  },
+  {
+   "key": "hoBshnsNURRF",
+   "name": "[CONTROLS UNFAIR > MEDITATORS UNFAIR]",
+   "description": null,
+   "table_id": "t1",
+   "points": [
+    {
+     "coordinates": [
+      24.0,
+      -96.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.86,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -28.0,
+      -92.0,
+      0.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 6.3,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -16.0,
+      -64.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.94,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      16.0,
+      -76.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.38,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      -52.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.6,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -12.0,
+      4.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.11,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21559066-hoBshnsNURRF: [CONTROLS UNFAIR > MEDITATORS UNFAIR]\n  Contrast: Controls (healthy participants) > Meditators (healthy participants) [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; cluster extent 11; voxel-level\n  Task: Ultimatum Game Task; design: event related; stimuli: Bar graphs showing splits of $20; Accept and Reject choices; instructions: Accept or reject each offer using a button box, pressing with the hand corresponding to the preferred choice. Human offers were described as real offers from a different person each round, with proposers paid according to the participant's decision.\n  Participants: n = 66; healthy participants; age mean 40.4; 36.8, sd 10.4; 10.1; 31 female, 35 male; Normal or corrected-to-normal vision; no current use of psychoactive medications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANOVA model using the beta estimates of the regressors of interest; general linear model; terms: group; offer type; six estimated motion parameters\n  Coordinate space: MNI\n  Reported peaks: 6 (Table t1)"
+  },
+  {
+   "key": "prc2Eb38xUZx",
+   "name": "Within group main effects of unfairness for human conditions [meditators unfair\u2009>\u2009meditators fair].",
+   "description": null,
+   "table_id": "t2",
+   "points": [
+    {
+     "coordinates": [
+      -4.0,
+      44.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.8,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -36.0,
+      4.0,
+      8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.55,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      32.0,
+      -24.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.58,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -32.0,
+      -24.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.13,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      -44.0,
+      68.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.02,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      16.0,
+      -20.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.8,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      16.0,
+      -16.0,
+      12.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.43,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      4.0,
+      -12.0,
+      4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.65,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      -52.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.82,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21559066-prc2Eb38xUZx: Within group main effects of unfairness for human conditions [meditators unfair\u2009>\u2009meditators fair].\n  Contrast: unfair > fair [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; cluster extent 11; voxel-level\n  Task: Ultimatum Game Task; design: event related; stimuli: Bar graphs showing splits of $20; Accept and Reject choices; instructions: Accept or reject each offer using a button box, pressing with the hand corresponding to the preferred choice. Human offers were described as real offers from a different person each round, with proposers paid according to the participant's decision.\n  Participants: n = 26; healthy participants; age mean 40.4, sd 10.4; 10 female, 16 male; Normal or corrected-to-normal vision; no current use of psychoactive medications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANOVA model using the beta estimates of the regressors of interest; general linear model; terms: group; offer type; six estimated motion parameters\n  Coordinate space: MNI\n  Reported peaks: 9 (Table t2)"
+  },
+  {
+   "key": "7jjN4RHzJQdd",
+   "name": "Within group main effects of unfairness for human conditions [controls unfair\u2009>\u2009controls fair].",
+   "description": null,
+   "table_id": "t3",
+   "points": [
+    {
+     "coordinates": [
+      32.0,
+      20.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.29,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -44.0,
+      24.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.83,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      60.0,
+      16.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.44,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -8.0,
+      60.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.16,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      8.0,
+      28.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.4,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -4.0,
+      36.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.22,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      16.0,
+      32.0,
+      56.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.82,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      48.0,
+      -28.0,
+      -8.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.52,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      -52.0,
+      -40.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.37,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      60.0,
+      -52.0,
+      28.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 5.7,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      24.0,
+      -76.0,
+      -32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.52,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21559066-7jjN4RHzJQdd: Within group main effects of unfairness for human conditions [controls unfair\u2009>\u2009controls fair].\n  Contrast: unfair > fair [contrast, within-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: FDR; cluster extent 11; voxel-level\n  Task: Ultimatum Game Task; design: event related; stimuli: Bar graphs showing splits of $20; Accept and Reject choices; instructions: Accept or reject each offer using a button box, pressing with the hand corresponding to the preferred choice. Human offers were described as real offers from a different person each round, with proposers paid according to the participant's decision.\n  Participants: n = 40; healthy participants; age mean 36.8, sd 10.1; 21 female, 19 male; Normal or corrected-to-normal vision; no current use of psychoactive medications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANOVA model using the beta estimates of the regressors of interest; general linear model; terms: group; offer type; six estimated motion parameters\n  Coordinate space: MNI\n  Reported peaks: 11 (Table t3)"
+  },
+  {
+   "key": "eosdKGD5qUrP",
+   "name": "[MEDITATORS UNFAIR > MEDITATORS FAIR] > [CONTROLS UNFAIR > CONTROLS FAIR]",
+   "description": null,
+   "table_id": "t4",
+   "points": [
+    {
+     "coordinates": [
+      48.0,
+      -28.0,
+      20.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.82,
+       "kind": "t-statistic"
+      }
+     ]
+    },
+    {
+     "coordinates": [
+      20.0,
+      -44.0,
+      72.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.79,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21559066-eosdKGD5qUrP: [MEDITATORS UNFAIR > MEDITATORS FAIR] > [CONTROLS UNFAIR > CONTROLS FAIR]\n  Contrast: Meditators; unfair (healthy participants) > Controls; fair (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel-level\n  Task: Ultimatum Game Task; design: event related; stimuli: Bar graphs showing splits of $20; Accept and Reject choices; instructions: Accept or reject each offer using a button box, pressing with the hand corresponding to the preferred choice. Human offers were described as real offers from a different person each round, with proposers paid according to the participant's decision.\n  Participants: n = 66; healthy participants; age mean 40.4; 36.8, sd 10.4; 10.1; 31 female, 35 male; Normal or corrected-to-normal vision; no current use of psychoactive medications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANOVA model using the beta estimates of the regressors of interest; general linear model; terms: group; offer type; six estimated motion parameters\n  Coordinate space: MNI\n  Reported peaks: 2 (Table t4)"
+  },
+  {
+   "key": "43kcfCsxVpdT",
+   "name": "[CONTROLS UNFAIR > CONTROLS FAIR] > [MEDITATORS UNFAIR > MEDITATORS FAIR]",
+   "description": null,
+   "table_id": "t4",
+   "points": [
+    {
+     "coordinates": [
+      48.0,
+      -56.0,
+      32.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 4.06,
+       "kind": "t-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 21559066-43kcfCsxVpdT: [CONTROLS UNFAIR > CONTROLS FAIR] > [MEDITATORS UNFAIR > MEDITATORS FAIR]\n  Contrast: Controls; unfair (healthy participants) > Meditators; fair (healthy participants) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Thresholding: none; p < 0.001; cluster extent 11; voxel-level\n  Task: Ultimatum Game Task; design: event related; stimuli: Bar graphs showing splits of $20; Accept and Reject choices; instructions: Accept or reject each offer using a button box, pressing with the hand corresponding to the preferred choice. Human offers were described as real offers from a different person each round, with proposers paid according to the participant's decision.\n  Participants: n = 66; healthy participants; age mean 40.4; 36.8, sd 10.4; 10.1; 31 female, 35 male; Normal or corrected-to-normal vision; no current use of psychoactive medications.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: ANOVA model using the beta estimates of the regressors of interest; general linear model; terms: group; offer type; six estimated motion parameters\n  Coordinate space: MNI\n  Reported peaks: 1 (Table t4)"
+  }
+ ]
+}

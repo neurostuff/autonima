@@ -1,0 +1,60 @@
+{
+ "pmid": "20674090",
+ "tables": [
+  {
+   "table_id": "record",
+   "status": "imported",
+   "space": null,
+   "note": null,
+   "points": 2,
+   "verified_row": 0,
+   "verified_table_only": 0,
+   "unverified": 0,
+   "from_records": 2
+  }
+ ],
+ "analyses": [
+  {
+   "analysis_id": "20674090-HehNdoLsRJgM",
+   "table_id": "record",
+   "table_label": "record",
+   "table_caption": "",
+   "name": "increase and decrease reappraisals > view condition",
+   "description": "Analysis 20674090-HehNdoLsRJgM: increase and decrease reappraisals > view condition\n  Contrast: increase; decrease > view [contrast, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference over: whole brain\n  Thresholding: Gaussian random field theory; Z < 2.58; cluster-level\n  Task: Emotion Regulation Task; design: event related; stimuli: 27 unpleasant International Affective Picture System pictures; 12 neutral International Affective Picture System pictures; Prerecorded auditory cognitive reappraisal instructions; Green dot; instructions: Follow prerecorded increase, decrease, or view instructions; keep gaze within the highlighted area; respond to a green dot by button press...\n  Participants: n = 31; healthy participants; age mean 19.25; 59.87, sd 1.43; 3.14, min 18.0; 55.0, max 22.0; 65.0; 17 female, 0 male; No reported history of psychiatric or neurological disorders; no current psychoactive medication use.\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: FMRIB's Local Analysis of Mixed Effects (FLAME stage 1); fixed effects model; General Linear Model; terms: reappraisal goal; gaze direction; neutral picture gaze-direction EVs; green-dot detection\n  Coordinate space: MNI\n  Reported peaks: 2",
+   "n_points": 2,
+   "points": [
+    {
+     "xyz": [
+      -6.0,
+      26.0,
+      24.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    },
+    {
+     "xyz": [
+      -50.0,
+      10.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [],
+     "verification": "source"
+    }
+   ]
+  }
+ ],
+ "stage": "extraction",
+ "batch_id": "import",
+ "agent": "neurostore",
+ "ingested_at": "2026-12-04T20:07:45+00:00",
+ "criteria_hash": "373f19c6167c7486",
+ "input_hash": "f4e66d32e155ff43",
+ "protocol_version": 1,
+ "source": {
+  "path": "/home/user/autonima/reviews/emotion_regulation/neurostore/records/20674090.analyses.json",
+  "sha256": "59e323f6a21f7c3a"
+ }
+}

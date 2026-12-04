@@ -1,0 +1,56 @@
+{
+ "neurostore": {
+  "base_study_id": "kvMNdwKoycGS",
+  "version_id": "ZHzwaPSZhjWp",
+  "source": "study_schema",
+  "version_updated_at": "2026-11-28T14:24:48.703958+00:00"
+ },
+ "analyses": [
+  {
+   "key": "GfuACSmEeeGe",
+   "name": "trauma participants > comparison youth during emotional conflict regulation",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      -46.0,
+      30.0,
+      38.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.1,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25413183-GfuACSmEeeGe: trauma participants > comparison youth during emotional conflict regulation\n  Contrast: trauma participants; postincongruent incongruent; iI (patients) > comparison youth; postcongruent incongruent; cI (patients) [interaction, between-group]\n  Result: contrast\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; voxel-level\n  Task: Conflict/Interference (unspecified); stimuli: Child emotion-face stimuli of varied ethnicities, ages 10\u201317 years; Overlying FEAR or HAPPY words; instructions: Identify the underlying facial emotion (fearful or happy) while ignoring an overlying emotion word (FEAR or HAPPY).\n  Participants: n = 30; patients; age mean 12.7; 12.76, sd 2.09; 2.21; 24 female, 0 male; Children's Trauma Assessment Center Screen Checklist; Trauma types included physical abuse, neglectful home environment, domestic violence, other violence, separations from parent or caregiver, and sexual abuse or exposure. Anxiety and depressive symptoms did not differ from comparison youth.; Anxiety and depressive symptoms...\n  Medical condition: comorbid: injury\n  Measure: bold response (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: Group-level random-effects two-sample t-tests; terms: group; trial type\n  Coordinate space: MNI\n  Reported peaks: 1"
+  },
+  {
+   "key": "g6gamZGk7afr",
+   "name": "group difference in amygdala-pgACC connectivity during emotional conflict regulation (iI-cI)",
+   "description": null,
+   "table_id": null,
+   "points": [
+    {
+     "coordinates": [
+      6.0,
+      28.0,
+      -4.0
+     ],
+     "space": "MNI",
+     "values": [
+      {
+       "value": 3.64,
+       "kind": "z-statistic"
+      }
+     ]
+    }
+   ],
+   "document": "Analysis 25413183-g6gamZGk7afr: group difference in amygdala-pgACC connectivity during emotional conflict regulation (iI-cI)\n  Contrast: trauma-exposed youth; postincongruent incongruent; iI (patients) > comparison participants; postcongruent incongruent; cI (patients) [interaction, between-group]\n  Result: connectivity\n  Connectivity: connectivity method ppi; inference target connectivity parameter; seed regions bilateral amygdala; target regions pgACC\n  Model fit over: whole brain\n  Inference restricted to: region of interest\n  Thresholding: FWE small-volume correction; voxel-level\n  Regions: bilateral amygdala; pgACC (defined by atlas; prior literature)\n  Task: Conflict/Interference (unspecified); stimuli: Child emotion-face stimuli of varied ethnicities, ages 10\u201317 years; Overlying FEAR or HAPPY words; instructions: Identify the underlying facial emotion (fearful or happy) while ignoring an overlying emotion word (FEAR or HAPPY).\n  Participants: n = 30; patients; age mean 12.7; 12.76, sd 2.09; 2.21; 24 female, 0 male; Children's Trauma Assessment Center Screen Checklist; Trauma types included physical abuse, neglectful home environment, domestic violence, other violence, separations from parent or caregiver, and sexual abuse or exposure. Anxiety and depressive symptoms did not differ from comparison youth.; Anxiety and depressive symptoms...\n  Medical condition: comorbid: injury\n  Measure: connectivity strength (functional bold)\n  Design: allocation not applicable; assignment structure observational cohorts\n  Model: random-effects group analysis using two-sample t-tests; psychophysiologic interaction analysis; terms: group; trial type; amygdala time course; psychological variable\n  Coordinate space: MNI\n  Reported peaks: 1"
+  }
+ ]
+}
