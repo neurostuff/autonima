@@ -1,0 +1,93 @@
+# Emotion regulation CBMA: NeuroStore records, combined screening and selection.
+# Drafted from the Synthesizer emotion-regulation example; not yet registered.
+objective: >
+  Identify task-based neuroimaging studies in which participants (healthy or
+  clinical) are instructed to regulate their emotions, and that report
+  whole-brain activation coordinates, for coordinate-based meta-analyses of
+  down-regulation, up-regulation and maintenance of emotion.
+
+judges:
+  harness: claude
+  model: claude-sonnet-5-5
+
+search:
+  # Topic terms only: NeuroStore indexes neuroimaging studies, so no fMRI or PET clause.
+  query: >-
+    ("emotion regulation"[tiab] OR "emotional regulation"[tiab] OR "regulation of emotion"[tiab]
+    OR "cognitive reappraisal"[tiab] OR "emotion reappraisal"[tiab] OR "reappraisal"[tiab]
+    OR "expressive suppression"[tiab] OR "emotion suppression"[tiab]
+    OR "regulate emotion"[tiab] OR "regulating emotion"[tiab] OR "regulate their emotion"[tiab]
+    OR "up-regulation of emotion"[tiab] OR "down-regulation of emotion"[tiab]
+    OR "upregulation of emotion"[tiab] OR "downregulation of emotion"[tiab])
+  neurostore:
+    search_full_text: false
+    data_type: coordinate
+
+screening:
+  abstract:
+    inclusion:
+      - Human participants
+      - A task in which participants are instructed to regulate, or to maintain, their emotional response
+      - Functional MRI (fMRI) of brain activation
+    exclusion:
+      - Review, meta-analysis, commentary, editorial or protocol without new data
+      - Animal study
+  fulltext:
+    inclusion:
+      - Human participants, healthy or clinical, any age
+      - A task in which participants are instructed to regulate (decrease or increase) or to maintain their emotional response to emotional stimuli
+      - Task-based fMRI (not PET or other modalities)
+      - Whole-brain activation results reported as stereotaxic peak coordinates
+    exclusion:
+      - Results reported only for regions of interest, with no whole-brain coordinates
+      - Review, meta-analysis or reanalysis of previously published data only
+      - Empathy or perspective-taking study in which participants take a self- or other-oriented perspective toward a depicted person, with no instruction to amplify or dampen their own emotional response
+      - PET or other non-fMRI modality
+    select_analyses: true
+
+fulltext:
+  sources:
+    - type: neurostore
+
+extraction:
+  neurostore: {}
+
+selection:
+  global:
+    inclusion:
+      - Whole-brain analysis (not restricted to a region of interest)
+    exclusion:
+      - Conjunction analysis
+      - Region-of-interest or small-volume-corrected analysis
+      - Between-group contrast (for example patients versus controls)
+      - Contrast from an empathy or perspective-taking task with no instruction to amplify or dampen one's own emotional response
+      - Correlation with a behavioural, clinical or other covariate
+      - Connectivity or other non-activation maps
+  targets:
+    - name: down_regulation
+      description: Activation when participants decrease their emotional response using reappraisal, compared with a baseline condition
+      inclusion:
+        - Contrast of instructed down-regulation (decrease) against a non-regulation baseline such as view, maintain or permit
+        - The regulation strategy is reappraisal
+      exclusion:
+        - Strategies other than reappraisal (suppression, distraction, distancing not framed as reappraisal)
+        - Passive emotional reactivity contrasts with no regulation instruction (for example negative > neutral viewing)
+        - Distraction or attention-deployment tasks with no instruction to change emotion
+    - name: up_regulation
+      description: Activation when participants increase their emotional response using reappraisal, compared with a baseline condition
+      inclusion:
+        - Contrast of instructed up-regulation (increase, enhance, amplify) against a non-regulation baseline such as view, maintain or permit
+        - The regulation strategy is reappraisal
+      exclusion:
+        - Strategies other than reappraisal
+        - Passive emotional reactivity contrasts with no regulation instruction
+    - name: maintain
+      description: Activation when participants are instructed to maintain or simply experience their emotional response, compared with a baseline
+      inclusion:
+        - Contrast of an instructed maintain, view or permit-emotion condition against a neutral or other baseline within a regulation paradigm
+      exclusion:
+        - Contrasts of regulation (up or down) against maintain, which belong to the regulation targets
+
+meta:
+  estimator: mkdadensity
+  corrector: fdr
