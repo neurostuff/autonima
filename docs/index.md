@@ -1,5 +1,12 @@
 # Autonima
 
+!!! tip "This project is now Synthesizer (recommended for most users)"
+    This workflow is now actively developed as **[Synthesizer](https://github.com/neurostuff/synthesizer)**, an agent skill for Claude Code, Codex, Gemini CLI, and other coding agents.
+
+    **For most users, Synthesizer is the preferred way to run a meta-analysis:** describe your question in plain language, plan and register a protocol, audit a pilot in an interactive review page, and run the full synthesis using your existing coding-agent subscription—with no separate API keys or manual YAML configuration required.
+
+    Start at **[neurostuff.github.io/synthesizer](https://neurostuff.github.io/synthesizer/)**. This repository (`autonima`) remains the standalone Python/API pipeline for scripted API-key workflows and reproducing the benchmarked pipeline.
+
 Autonima is a large language model (LLM)-guided framework for neuroimaging
 meta-analysis. It automates article screening against expert-defined eligibility
 criteria, parses heterogeneous coordinate tables into the distinct analyses that
